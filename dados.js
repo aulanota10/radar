@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 27/11/2026
+//  Última verificação: 28/11/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "27/11/2026";
+window.RADAR_ATUALIZADO = "28/11/2026";
 
 window.CONCURSOS = [
   {
@@ -41950,7 +41950,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-08-03",
       "fim": "2026-11-27",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 286,00"
     },
     "etapas": [
@@ -47381,7 +47381,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-03",
       "fim": "2026-11-27",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 290,00 (R$ 160,00 em Tradução e Interpretação Libras/Língua Portuguesa)"
     },
     "etapas": [
@@ -50498,6 +50498,242 @@ window.CONCURSOS = [
     "edital": {
       "numero": "223/2026 - STGP/IGCE/CRC",
       "publicacao": "2026-10-08",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1862-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Cirurgia Pediátrica",
+    "campi": "Rio de Janeiro - RJ e Centro Biomédico – CBI; Faculdade de Ciências Médicas – FCM; Departamento de Cirurgia Geral - DCG",
+    "titulacao": "Mestrado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 5.530,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2026-11-16",
+      "fim": "2026-12-15",
+      "situacao": "aberta",
+      "taxa": "R$ 276,52"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-04"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-06"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-06"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-01-04",
+      "fim": "2027-01-06"
+    },
+    "logo": "uerj.png",
+    "formacoes_status": "nao_extraido",
+    "familias": [],
+    "formacoes": [],
+    "familias_pos": [],
+    "areas_formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-13",
+        "documento": "",
+        "muda": "vagas, remuneração e inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1862-2026"
+      ],
+      "extraido_em": "2026-11-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-imecc-39824-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 10-P-39824/2026, publicado em 25/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Modelos Probabilísticos e de Regressão",
+    "campi": "Departamento de Estatística, Instituto de Matemática, Estatística e Computação Científica",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-11-30",
+      "fim": "2027-01-13",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-26",
+          "fim": "2027-04-27"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-05-05"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "I - Observância do tempo de aula; II - Pertinência do tema escolhido com o ponto escolhido para a aula; III - Clareza e didática da exposição",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultandose, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição). Facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição (9.4.2); o edital não diz que recursos a sala oferece"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-26",
+          "fim": "2027-04-27"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-05-05"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-05-05"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "junho/2027 (data prevista, Anexo I, item 16)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-26",
+      "fim": "2027-05-05"
+    },
+    "logo": "unicamp.png",
+    "formacoes_status": "nao_extraido",
+    "familias": [],
+    "formacoes": [],
+    "familias_pos": [],
+    "areas_formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-imecc-39824-2026"
+      ],
+      "extraido_em": "2026-11-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "10-P-39824/2026",
+      "publicacao": "2026-11-25",
       "alteracoes": 0
     },
     "vagas_total": 1
