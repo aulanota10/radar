@@ -11,3 +11,5 @@ Observação: na pasta documentos/uerj-1861-2026 o edital.pdf é de Cirurgia Ped
 ## Para o Samuel
 
 A pasta uerj-1861-2026 do vigia mistura dois concursos da FCM/UERJ (Pediatria e Cirurgia Pediátrica); vale conferir se a ficha 1861 deve seguir como Pediatria e se a Cirurgia Pediátrica precisa de ficha própria.
+
+Rodada de publicação: não disparada, porque a ferramenta do GitHub para disparar workflow não existe nesta sessão. A publicação fica para a próxima Rodada diária do Radar; como a de hoje ainda não tinha rodado, ela já deve sair com as duas liberações (atenção à UNESP IGCE 223, cuja inscrição termina em 01/12/2026).
