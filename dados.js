@@ -1695,7 +1695,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 36 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 39 documentos de alteração publicados depois",
     "vagas": "20 vagas (10 ampla concorrência, 5 pretos, 1 indígena, 4 PcD)",
     "areas": "16 áreas, entre elas Antropologia, Subárea: Teoria Antropológica, Arquitetura e Urbanismo, Subárea: Projeto Arquitetônico: fundamentos e tecnologia, Ciências Agrárias, Subárea: Entomologia Agrícola, Ciências da Saúde/Medicina, Subárea: Anatomia Patológica e Patologia Clínica e Direito, Subárea: Direito Internacional Público",
     "campi": "Instituto de Filosofia e Ciências Humanas - Departamento de Antropologia, Faculdade de Arquitetura - Departamento de Arquitetura, Faculdade de Agronomia - Departamento de Fitossanidade e Faculdade de Medicina - Departamento de Patologia",
@@ -1746,8 +1746,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-09",
-          "fim": "2026-12-18",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais): 09/11 a 10/11; 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 11/11 a 13/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 12/11 a 18/11; 1.2.9 (Engenharia, Subárea: Polímeros): 19/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica) e 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11 a 25/11; 1.2.10 (Farmacologia): 25/11 a 27/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 25/11 a 29/11; 1.2.5 (Direito, Subárea: Direito Internacional…) e 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 30/11 a 01/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 11/12 a 12/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 13/12 a 17/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 15/12 a 18/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 16/12"
+          "fim": "2026-12-16",
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais): 09/11 a 10/11; 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 11/11 a 13/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 12/11 a 18/11; 1.2.9 (Engenharia, Subárea: Polímeros): 19/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica) e 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11 a 25/11; 1.2.10 (Farmacologia): 25/11 a 27/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 25/11 a 29/11; 1.2.5 (Direito, Subárea: Direito Internacional…) e 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 30/11 a 01/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 09/12 a 10/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…) e 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 11/12 a 12/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 16/12"
         },
         "detalhe": {
           "duracao": "Aula de 35 a 55 minutos, pela Resolução 93/2021 do CONSUN. Fora do intervalo, desconto de 0,10 ponto por minuto. Passando 10 minutos do teto, a banca interrompe a exposição",
@@ -1781,7 +1781,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-09",
           "fim": "2026-12-14",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 09/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 10/11 a 11/11; 1.2.9 (Engenharia, Subárea: Polímeros): 17/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica), 1.2.8 (Educação, Subárea: Sociologia da Educação) e 1.2.10 (Farmacologia): 23/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11 a 24/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 28/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11 a 02/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 02/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 06/12 a 07/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 08/12 a 10/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 09/12 a 10/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 14/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 09/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 10/11 a 11/11; 1.2.9 (Engenharia, Subárea: Polímeros): 17/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica), 1.2.8 (Educação, Subárea: Sociologia da Educação) e 1.2.10 (Farmacologia): 23/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11 a 24/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 28/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11 a 02/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 02/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 05/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 08/12 a 09/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 09/12 a 10/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 14/12"
         },
         "detalhe": {}
       },
@@ -1793,14 +1793,14 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-10",
           "fim": "2026-12-15",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 10/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 11/11 a 12/11; 1.2.9 (Engenharia, Subárea: Polímeros): 18/11; 1.2.10 (Farmacologia) e 1.2.14 (Medicina Interna, Subárea: Nefrologia): 24/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 24/11 a 25/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 25/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica): 25/11 a 27/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 01/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 03/12 a 04/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 08/12 a 13/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 11/12 a 15/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 13/12 a 14/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 15/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 10/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 11/11 a 12/11; 1.2.9 (Engenharia, Subárea: Polímeros): 18/11; 1.2.10 (Farmacologia) e 1.2.14 (Medicina Interna, Subárea: Nefrologia): 24/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 24/11 a 25/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 25/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica): 25/11 a 27/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 01/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 03/12 a 04/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 07/12 a 08/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 09/12 a 10/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 13/12 a 14/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 15/12"
         },
         "detalhe": {}
       }
     ],
     "periodo_provas": {
       "inicio": "2026-11-03",
-      "fim": "2026-12-18"
+      "fim": "2026-12-16"
     },
     "logo": "ufrgs.png",
     "formacoes_status": "completo",
@@ -2738,6 +2738,21 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Cronograma Reformulado (Ciências Agrárias, Entomologia Agrícola)",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-30",
+        "documento": "Cronograma Reformulado (Teatro, Ensino de Teatro)",
+        "muda": "datas da prova escrita, datas da prova de títulos, datas e datas da prova didática"
+      },
+      {
+        "data": "2026-11-27",
+        "documento": "Cronograma Final (Arquitetura e Urbanismo, Projeto Arquitetônico), SEI 8294479",
+        "muda": "datas da prova de títulos, datas e datas da prova didática"
+      },
+      {
         "data": "2026-11-25",
         "documento": "Retificação do Cronograma Reformulado (Ecofisiologia e Manejo de Plantas de Lavoura)",
         "muda": "datas da prova escrita"
@@ -2781,21 +2796,6 @@ window.CONCURSOS = [
         "data": "2026-11-16",
         "documento": "Cronograma Reformulado no Ato de Instalação",
         "muda": "datas da prova escrita, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Final",
-        "muda": "datas da prova de títulos, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Reformulado Ato de Instalação",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Final Retificado",
-        "muda": "datas da prova didática"
       }
     ],
     "inscritos": {
@@ -2827,7 +2827,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "09/2026",
       "publicacao": "2026-08-19",
-      "alteracoes": 36
+      "alteracoes": 39
     },
     "vagas_total": 20
   },
@@ -10311,7 +10311,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 2 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 3 documentos de alteração publicados depois",
     "vagas": "9 vagas",
     "areas": "Ciências da Saúde/ Medicina/ Ginecologia e Obstetrícia, Ciências da Saúde/ Medicina/ Anestesiologia, Ciências da Saúde/ Fonoaudiologia (com ênfase em Linguagem Infantil), Engenharias/ Engenharia Química/ Processos industriais de Engenharia Química, Engenharias/ Engenharia Elétrica/ Circuitos Elétricos, Magnéticos e Eletrônicos/ Circuitos Eletrônicos (com ênfase em Microeletrônica) e Ciências Sociais Aplicadas/ Administração/ Administração de produção/ Administração financeira/ Administração de setores específicos",
     "campi": "Santa Maria e Palmeira das Missões",
@@ -10843,6 +10843,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Cronograma Definitivo - 1ª Etapa do Concurso - Prova Escrita (Administração)",
+        "muda": "datas da prova escrita"
+      },
+      {
         "data": "2026-09-25",
         "documento": "Comunicado (Coordenadoria de Concursos/PROGEP), de 25 de setembro de 2026",
         "muda": "inscrição"
@@ -10871,7 +10876,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "221/2026",
       "publicacao": "2026-08-24",
-      "alteracoes": 2
+      "alteracoes": 3
     },
     "vagas_total": 9
   },
@@ -15681,7 +15686,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso",
     "nivel": "EBTT",
     "uf": "MT",
-    "numero_edital": "Edital nº 03/2026, publicado em 16/07/2026, com 7 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 03/2026, publicado em 16/07/2026, com 8 documentos de alteração publicados depois",
     "vagas": "21 vagas",
     "areas": "10 áreas, entre elas Administração, Informática, Física, Matemática e Manutenção de Aeronaves",
     "campi": "Cuiabá/MT, Alta Floresta, Confresa, Juína e Pontes e Lacerda",
@@ -16601,6 +16606,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Edital Retificador 06/2026",
+        "muda": "datas da prova didática"
+      },
+      {
         "data": "2026-10-28",
         "documento": "Edital Retificador 05/2026",
         "muda": "datas da prova didática, datas da prova de títulos, datas e etapas do concurso"
@@ -16668,7 +16678,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "03/2026",
       "publicacao": "2026-07-16",
-      "alteracoes": 7
+      "alteracoes": 8
     },
     "vagas_total": 21
   },
@@ -25167,7 +25177,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 607/2026, publicado em 02/09/2026, com 12 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 607/2026, publicado em 02/09/2026, com 13 documentos de alteração publicados depois",
     "vagas": "4 vagas (3 ampla concorrência, 1 pessoas negras)",
     "areas": "Língua Portuguesa e suas respectivas literaturas, Redação e Libras, Direito, com ênfase em Direito Geral e Direito Empresarial, abrangendo os componentes curriculares de Filosofia do Direito, Direito Empresarial e Direito do Trabalho, Direito, com ênfase em Filosofia, Sociologia, Filosofia do Direito, Sociologia Jurídica e disciplinas da área básica do Direito e Direito, com ênfase em Direito Civil e Direito Processual Civil, abrangendo os componentes curriculares de Teoria Geral do Direito Civil, Direito das Obrigações, Teoria Geral dos Contratos, Direitos Reais, Direito de Família, Direito das Sucessões e Direito Processual Civil",
     "campi": "Congonhas, Ribeirão das Neves e Arcos",
@@ -25441,6 +25451,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "COMUNICADO /AVISO - SORTEIO PÚBLICO DO TEMA DA PROVA DIDÁTICA (Campus Ribeirão das Neves)",
+        "muda": "datas da prova didática"
+      },
+      {
         "data": "2026-10-22",
         "documento": "Lista de Inscritos para participar da Vaga especial para pessoas Indígenas – PI (versão…",
         "muda": "inscritos homologados"
@@ -25494,11 +25509,6 @@ window.CONCURSOS = [
         "data": "2026-09-08",
         "documento": "Retificação nº 04",
         "muda": "prova de títulos"
-      },
-      {
-        "data": "2026-09-04",
-        "documento": "Retificação nº 1",
-        "muda": "datas da prova objetiva, datas da prova escrita, datas da prova didática e datas da prova de títulos e outros pontos"
       }
     ],
     "inscritos": {
@@ -25518,7 +25528,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "607/2026",
       "publicacao": "2026-09-02",
-      "alteracoes": 12
+      "alteracoes": 13
     },
     "vagas_total": 4
   },
@@ -43691,7 +43701,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Pelotas",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 34 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 35 documentos de alteração publicados depois",
     "vagas": "32 vagas, com 40% reservadas a negros, indígenas e quilombolas e 5% a pessoas com deficiência",
     "areas": "28 áreas, entre elas Mercadologia, Teoria da Computação, Ciência da Computação, Processamento de Sinais e Eletrônica e Irrigação e Drenagem",
     "campi": "Pelotas e/ou proximidades",
@@ -45279,6 +45289,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "EDITAL CPP Nº 028/2026 RETIFICAÇÕES ÁREA: Terapia Ocupacional Social",
+        "muda": "inscritos homologados"
+      },
+      {
         "data": "2026-11-26",
         "documento": "Edital CPP nº 028/2026, Retificação local de início",
         "muda": "datas"
@@ -45332,11 +45347,6 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Formulário de homologação, banca e cronograma, área 19 (SEI nº 4379841)",
         "muda": "datas, datas da prova escrita e datas da prova didática"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Formulário de homologação, banca e cronograma, área 12 (SEI nº 4381551)",
-        "muda": "datas, datas da prova escrita e datas da prova didática"
       }
     ],
     "inscritos": {
@@ -45358,7 +45368,7 @@ window.CONCURSOS = [
       "16": 10,
       "17": 1,
       "18": 6,
-      "19": 7,
+      "19": 8,
       "20": 6,
       "21": 30,
       "22": 25,
@@ -45380,7 +45390,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "028/2026",
       "publicacao": "2026-09-14",
-      "alteracoes": 34
+      "alteracoes": 35
     },
     "vagas_total": 32
   },
@@ -45820,7 +45830,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade do Estado da Bahia",
     "nivel": "Magistério Superior",
     "uf": "BA",
-    "numero_edital": "Edital nº 085/2026, publicado em 09/09/2026, com 2 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 085/2026, publicado em 09/09/2026, com 3 documentos de alteração publicados depois",
     "vagas": "7 vagas (5 ampla concorrência, 2 para autodeclarados negros, cadastro de reserva para PcD)",
     "areas": "7 áreas, entre elas Saúde da Mulher; Componente(s) Curricular(es): Ginecologia; Obstetrícia, Clínica Médica; Componente(s) Curricular(es): Clínica Médica; Semiologia Médica, Saúde da Criança e do Adolescente; Componente(s) Curricular(es): Pediatria, Saúde Mental; Componente(s) Curricular(es): Psiquiatria; Internato em Saúde Mental e Oftalmologia; Componente(s) Curricular(es): Oftalmologia",
     "campi": "Salvador/BA",
@@ -45858,7 +45868,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-12-03",
-          "fim": "2026-12-05"
+          "fim": "2026-12-04",
+          "nota": "Datas por área: 003 (Saúde da Criança e do Adolescente…) e 005 (Oftalmologia; Componente(s) Curricular(es)…): 03/12; 006 (Medicina de Família e Comunidade…): 03/12 a 04/12; 001 (Saúde da Mulher; Componente(s)…), 002 (Clínica Médica; Componente(s)…), 004 (Saúde Mental; Componente(s) Curricular(es)…) e 007 (Cirurgia; Componente(s) Curricular(es)…): 04/12"
         },
         "detalhe": {
           "duracao": "Mínimo de 40 e máximo de 50 minutos",
@@ -46356,6 +46367,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Cronograma do Sorteio do Ponto e da realização da Aula Pública (Edital nº 085/2026)",
+        "muda": "datas da prova didática"
+      },
+      {
         "data": "2026-10-30",
         "documento": "Edital nº 101/2026 (convocação para a Prova Escrita)",
         "muda": "datas da prova escrita e prova escrita"
@@ -46386,7 +46402,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "085/2026",
       "publicacao": "2026-09-09",
-      "alteracoes": 2
+      "alteracoes": 3
     },
     "vagas_total": 7
   },
@@ -49837,19 +49853,19 @@ window.CONCURSOS = [
       }
     ],
     "inscritos": {
-      "01": 13,
-      "02": 91,
-      "03": 5,
+      "01": 10,
+      "02": 75,
+      "03": 4,
       "04": 7,
       "05": 5,
-      "06": 170,
+      "06": 126,
       "07": 5,
-      "08": 12,
-      "09": 42,
-      "10": 34,
-      "11": 16,
-      "12": 7,
-      "13": 26,
+      "08": 8,
+      "09": 38,
+      "10": 31,
+      "11": 14,
+      "12": 5,
+      "13": 23,
       "14": 9
     },
     "fonte_dados": {
@@ -66718,7 +66734,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE DA INTEGRAÇÃO INTERNACIONAL DA LUSOFONIA AFRO-BRASILEIRA",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 14/2026, publicado em 01/10/2026, com 19 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 14/2026, publicado em 01/10/2026, com 20 documentos de alteração publicados depois",
     "vagas": "15 vagas",
     "areas": "9 áreas, entre elas Avaliação Nutricional e Nutrição Clínica, Fundamentos da Terapia Ocupacional, Atividades e Recursos Terapêuticos Ocupacionais, Práticas em Atenção Primária à Saúde/Semiologia Médica, Anatomia Humana e Cirurgia e Medicina Baseada em Evidências, Epidemiologia e Pesquisa Clínica",
     "campi": "Baturité/CE e São Francisco do Conde/BA",
@@ -66756,8 +66772,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-10",
-          "fim": "2026-12-04",
-          "nota": "Datas por área: Saúde da Mulher, Métodos de Imagem e Psiquiatria: 10/11; Medicina Baseada em Evidências… e Saúde da Criança: 17/11; Práticas em Atenção Primária à… e Anatomia Humana e Cirurgia: 24/11; Fundamentos da Terapia Ocupacional…: 01/12; Avaliação Nutricional e Nutrição Clínica: 02/12 a 04/12"
+          "fim": "2026-12-10",
+          "nota": "Datas por área: Saúde da Mulher, Métodos de Imagem e Psiquiatria: 10/11; Medicina Baseada em Evidências… e Saúde da Criança: 17/11; Práticas em Atenção Primária à… e Anatomia Humana e Cirurgia: 24/11; Fundamentos da Terapia Ocupacional…: 01/12; Avaliação Nutricional e Nutrição Clínica: 10/12"
         },
         "detalhe": {
           "duracao": "De 45 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
@@ -66777,8 +66793,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-13",
-          "fim": "2026-12-09",
-          "nota": "Datas por área: Saúde da Mulher, Métodos de Imagem e Psiquiatria: 13/11; Medicina Baseada em Evidências… e Saúde da Criança: 23/11; Práticas em Atenção Primária à… e Anatomia Humana e Cirurgia: 27/11; Fundamentos da Terapia Ocupacional…: 07/12; Avaliação Nutricional e Nutrição Clínica: 09/12"
+          "fim": "2026-12-16",
+          "nota": "Datas por área: Saúde da Mulher, Métodos de Imagem e Psiquiatria: 13/11; Medicina Baseada em Evidências… e Saúde da Criança: 23/11; Práticas em Atenção Primária à… e Anatomia Humana e Cirurgia: 27/11; Fundamentos da Terapia Ocupacional…: 07/12; Avaliação Nutricional e Nutrição Clínica: 16/12"
         },
         "detalhe": {}
       },
@@ -66789,15 +66805,15 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-19",
-          "fim": "2026-12-16",
-          "nota": "Datas por área: Saúde da Mulher: 19/11; Métodos de Imagem: 19/11; Psiquiatria: 19/11; Saúde da Criança: 27/11; Medicina Baseada em Evidências…: 27/11; Práticas em Atenção Primária à…: 03/12; Anatomia Humana e Cirurgia: 03/12; Fundamentos da Terapia Ocupacional…: 11/12; Avaliação Nutricional e Nutrição Clínica: 16/12"
+          "fim": "2026-12-22",
+          "nota": "Datas por área: Saúde da Mulher: 19/11; Métodos de Imagem: 19/11; Psiquiatria: 19/11; Saúde da Criança: 27/11; Medicina Baseada em Evidências…: 27/11; Práticas em Atenção Primária à…: 03/12; Anatomia Humana e Cirurgia: 03/12; Fundamentos da Terapia Ocupacional…: 11/12; Avaliação Nutricional e Nutrição Clínica: 22/12"
         },
         "detalhe": {}
       }
     ],
     "periodo_provas": {
       "inicio": "2026-11-03",
-      "fim": "2026-12-04"
+      "fim": "2026-12-10"
     },
     "logo": "unilab.png",
     "formacoes_status": "edital",
@@ -67378,6 +67394,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Cronograma (atualizado) do Setor de Estudos Avaliação Nutricional e Nutrição Clínica, SEI…",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
         "data": "2026-11-19",
         "documento": "Cronograma de Atividades de 19/11/2026 (Avaliação Nutricional e Nutrição Clínica)",
         "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
@@ -67431,11 +67452,6 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Cronograma de Atividades – Métodos de Imagem (28/10/2026)",
         "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Cronograma de Atividades – Psiquiatria (28/10/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
       }
     ],
     "inscritos": {
@@ -67458,7 +67474,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "14/2026",
       "publicacao": "2026-10-01",
-      "alteracoes": 19
+      "alteracoes": 20
     },
     "vagas_total": 15
   },
@@ -81352,7 +81368,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Federal do ABC",
     "nivel": "Magistério Superior",
     "uf": "SP",
-    "numero_edital": "Edital nº 53/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 53/2026, com 2 documentos de alteração publicados depois",
     "vagas": "79 vagas",
     "areas": "58 áreas, entre elas Ciência da Computação / Computação Gráfica, Ciência da Computação / Engenharia de Software, Ciência de Dados / Ciência de Dados Computacional, Economia / Macroeconomia e Educação Especial e Inclusiva / Educação Especial, Educação Inclusiva, Educação, Educação Matemática, Psicologia, Pedagogia",
     "campi": "",
@@ -82530,6 +82546,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-27",
+        "documento": "Edital nº 55/2026 (Segundo Termo de Retificação)",
+        "muda": "datas da prova didática"
+      },
+      {
         "data": "2026-11-23",
         "documento": "Edital nº 54/2026 (Primeiro Termo de Retificação)",
         "muda": "datas"
@@ -82545,7 +82566,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "53/2026",
-      "alteracoes": 1
+      "alteracoes": 2
     },
     "vagas_total": 79
   },
@@ -98727,7 +98748,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 3 documentos de alteração publicados depois",
     "vagas": "25 vagas",
     "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
     "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
@@ -98841,7 +98862,7 @@ window.CONCURSOS = [
         "area": "Botânica, Subárea: Fisiologia Vegetal",
         "campus": "Instituto de Biociências - Departamento de Botânica",
         "vagas": 1,
-        "requisito": "Doutorado em Botânica, na subárea de Fisiologia Vegetal",
+        "requisito": "Doutorado em uma das seguintes áreas do conhecimento, conforme a classificação da CAPES: I - Botânica, integrante da área de avaliação Biodiversidade; II - Agronomia ou Recursos Florestais e Engenharia Florestal, integrantes da área de avaliação Ciências Agrárias I; ou III - Biologia Geral ou Genética, integrantes da área de avaliação Ciências Biológicas I.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
         "fonte": "1.2.1, p. 1",
@@ -98856,6 +98877,87 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Recursos Florestais e Engenharia Florestal",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Recursos Florestais e Engenharia Florestal",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Geral",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Geral",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética",
             "curso": null,
             "familia": "Biológicas",
             "afins": false,
@@ -100209,6 +100311,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Edital de Retificação nº 41",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-11-30",
+        "documento": "Programas, Disposições e Diretrizes das Provas (Ciências Biológicas, Ecologia)…",
+        "muda": "prova de títulos"
+      },
+      {
         "data": "2026-11-26",
         "documento": "Edital de Retificação nº 40",
         "muda": "inscrição"
@@ -100225,7 +100337,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11/2026",
       "publicacao": "2026-11-25",
-      "alteracoes": 1
+      "alteracoes": 3
     },
     "vagas_total": 25
   },
@@ -101813,5 +101925,3894 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 1
+  },
+  {
+    "id": "furb-008-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 008/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Fundamentos Metodológicos do Atletismo",
+    "campi": "Blumenau/SC",
+    "titulacao": "Doutorado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-14"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-15"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-14",
+      "fim": "2027-04-15"
+    },
+    "no_radar_desde": "2026-12-01",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Fundamentos Metodológicos do Atletismo",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Educação Física e Pós-Graduação em nível de Doutorado na área de Educação Física ou Doutorado em Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Educação"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 008/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-008-2026"
+      ],
+      "extraido_em": "2026-12-01",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "008/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "furb-009-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 009/2026, publicado em 05/10/2026",
+    "vagas": "1 vaga",
+    "areas": "Engenharia Bioquímica",
+    "campi": "Blumenau/SC",
+    "titulacao": "Doutorado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-14"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-15"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-14",
+      "fim": "2027-04-15"
+    },
+    "no_radar_desde": "2026-12-01",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Engenharia Bioquímica",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Química e Pós-Graduação em nível de Doutorado em Engenharia Química ou Engenharia Bioquímica ou Engenharia de Alimentos.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia Química",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Química",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Bioquímica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Alimentos",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "familias_pos": [
+      "Agrárias",
+      "Engenharias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-009-2026"
+      ],
+      "extraido_em": "2026-12-01",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "009/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "furb-010-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 010/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Otorrinolaringologia",
+    "campi": "Blumenau/SC",
+    "titulacao": "Especialização",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-15"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-16"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-15",
+      "fim": "2027-04-16"
+    },
+    "no_radar_desde": "2026-12-01",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Otorrinolaringologia",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina e, no mínimo, Residência Médica ou Pós-Graduação em nível de Especialização em Otorrinolaringologia, conforme item 3.5e).",
+        "nivel_minimo": "especializacao",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1"
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Especialização",
+          "total": 2428.96
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Mestrado",
+          "total": 2612.52
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 010/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-010-2026"
+      ],
+      "extraido_em": "2026-12-01",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "010/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufopa-01-2026",
+    "sigla": "UFOPA",
+    "instituicao": "Universidade Federal do Oeste do Pará",
+    "nivel": "Magistério Superior",
+    "uf": "PA",
+    "numero_edital": "Edital nº 1 - CESCON/UFOPA, publicado em 01/12/2026",
+    "vagas": "47 vagas",
+    "areas": "34 áreas, entre elas Microbiologia e Imunologia, Jornalismo - Produção Audiovisual, Planejamento Visual e Inovação, Arqueologia Histórica, Engenharia Civil/Geotécnica, Estruturas e Engenharia Hidráulica e Projetos Mecânicos e Mecânica dos Sólidos",
+    "campi": "Santarém, Alenquer, Itaituba, Juruti, Monte Alegre, Óbidos, Oriximiná e Rurópolis (todas as provas em Santarém)",
+    "titulacao": "Conforme a área",
+    "regime": "40h - DE e 40h",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40h DE, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFOPA",
+    "link_oficial": "https://concursos.ufopa.edu.br/",
+    "inscricao": {
+      "inicio": "2026-12-10",
+      "fim": "2027-01-10",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 180,00. Pedido de isenção de 10/12 a 16/12"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-21"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-25"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos tem desconto na nota",
+          "arguicao": "Sim, por até 15 minutos",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: Plano de aula: Clareza na redação do plano e aplicação correta das… 0,50; Plano de aula: Relação entre os objetivos propostos e o tema sorteado 0,50; Plano de aula: Coerência entre objetivos, conteúdos, procedimentos… 0,50; Aspectos didático-metodológicos: Relaciona o tema da aula com a área… 1,00; Aspectos didático-metodológicos: Utiliza de forma adequada recursos… 1,00; Apresentação: Demonstra preparação e segurança em relação aos… 1,00; Apresentação: Utiliza a linguagem de forma correta, adequada e clara 1,00; Apresentação: Utiliza de maneira correta a terminologia e os… 1,00; Apresentação: Desenvolver a aula no tempo previsto (mínimo 50 e… 1,00; Apresentação: Aborda o tema de modo a atingir os objetivos propostos… 1,00; Arguição: O candidato contempla, nas respostas, os pontos levantados… 0,75; Arguição: O candidato argumenta e defende suas ideias com coerência 0,75",
+          "plano_de_aula": "Exigido: 3 vias, entregues no horário estabelecido para o início das atividades da Prova Didática do respectivo grupo ou dia de realização (21.6 e 21.6.1), conforme o Anexo I (entrega das apresentações e planos de aula), com identificação, Área de Concurso, ponto sorteado, objetivos, conteúdo, procedimentos didático-metodológicos, recursos a serem utilizados, referências bibliográficas e avaliação",
+          "recursos": "Fornecidos: notebook, projetor multimídia, quadro branco, pincéis e apagador. O candidato pode usar recursos próprios (A pessoa candidata poderá utilizar outros materiais ou recursos didático-pedagógicos pertinentes à sua apresentação, desde que sua utilização seja compatível com a natureza)"
+        },
+        "peso": "4",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de Memorial e Projeto de Atuação Profissional",
+        "tipo": "memorial",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-27"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Julgamento de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-26"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-02",
+          "nota": "Prazo máximo: até essa data, pelo edital"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-21",
+      "fim": "2027-02-27"
+    },
+    "no_radar_desde": "2026-12-01",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Microbiologia e Imunologia",
+        "campus": "Instituto de Biodiversidade e Florestas - IBEF Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Bacharelado ou Licenciatura em Biologia ou Ciências Biológicas ou Biomedicina ou Biotecnologia ou Engenharia de Bioprocessos ou Farmácia e Doutorado em Microbiologia e/ou Imunologia ou Biodiversidade e Biotecnologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Biologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biotecnologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Bioprocessos",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Farmácia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Microbiologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imunologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Microbiologia e Imunologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade e Biotecnologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Jornalismo - Produção Audiovisual, Planejamento Visual e Inovação",
+        "campus": "Instituto de Ciências da Sociedade - ICS Santarém",
+        "vagas": 2,
+        "requisito": "Graduação em Jornalismo ou em Comunicação Social com habilitação em Jornalismo e Doutorado em Comunicação ou Comunicação Social ou Comunicação e Cultura; ou Ciência da Comunicação ou Ciência da Informação ou Estudos da Mídia; ou Jornalismo ou Imagem e Som ou Meios e Processos Audiovisuais ou Cinema e Audiovisual ou Design ou Administração ou Sociologia ou Ciências Sociais ou Sociologia e Antropologia ou Antropologia ou Educação ou Artes ou Artes Visuais.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Jornalismo",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Cultura",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Comunicação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Informação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Mídia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imagem e Som",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Meios e Processos Audiovisuais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema e Audiovisual",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia e Antropologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Arqueologia Histórica",
+        "campus": "Instituto de Ciências da Sociedade - ICS Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Arqueologia ou História ou Ciências Sociais ou Antropologia, e Doutorado em Arqueologia ou História ou Ciências Sociais ou Antropologia com Ênfase em Arqueologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1"
+      },
+      {
+        "codigo": "04",
+        "area": "Engenharia Civil/Geotécnica, Estruturas e Engenharia Hidráulica",
+        "campus": "Instituto de Ciências e Tecnologia das Águas ICTA - Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Civil e Doutorado em Engenharia Civil ou Geotecnia ou Engenharia de Estruturas ou Engenharia Hidráulica e Saneamento ou Recursos Hídricos e Saneamento Ambiental.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Civil",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geotecnia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Estruturas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Hidráulica e Saneamento",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Recursos Hídricos e Saneamento Ambiental",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05-1",
+        "area": "Projetos Mecânicos e Mecânica dos Sólidos",
+        "campus": "Instituto de Engenharia e Geociências IEG - Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Mecânica, Engenharia Física, Engenharia Civil, Engenharia Naval, Engenharia Aeronáutica, Engenharia Mecatrônica, Engenharia Metalúrgica ou Engenharia de Materiais e Mestrado em Engenharia Mecânica, Engenharia de Materiais, Engenharia Naval, Engenharia Civil, Eng. Aeronáutica, Eng. Mecatrônica ou Ciências Mecânicas.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia Mecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Metalúrgica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Materiais",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Materiais",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Naval",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Civil",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Aeronáutica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Mecânicas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05-2",
+        "area": "Projetos Mecânicos e Mecânica dos Sólidos",
+        "campus": "Campus Universitário de Itaituba",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Mecânica, Engenharia Física, Engenharia Civil, Engenharia Naval, Engenharia Aeronáutica, Engenharia Mecatrônica, Engenharia Metalúrgica ou Engenharia de Materiais e Mestrado em Engenharia Mecânica, Engenharia de Materiais, Engenharia Naval, Engenharia Civil, Eng. Aeronáutica, Eng. Mecatrônica ou Ciências Mecânicas.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia Mecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Metalúrgica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Materiais",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Materiais",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Naval",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Civil",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Aeronáutica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Mecânicas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06",
+        "area": "Engenharia de Machine Learning e Sistemas Inteligentes",
+        "campus": "Instituto de Engenharia e Geociências IEG - Santarém",
+        "vagas": 3,
+        "requisito": "Mestrado em Computação ou Física ou Matemática ou Probabilidade e Estatística ou Engenharia Elétrica ou Engenharia Biomédica.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Física",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Biomédica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Tecnologias Sociais e Digitais",
+        "campus": "Instituto de Formação Interdisciplinar e Intercultural IFII - Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Bacharelado em Turismo ou Bacharelado em Gestão do Turismo ou Licenciatura em Turismo ou Tecnologia em Gestão do Turismo e Doutorado em Turismo ou Antropologia ou Sociologia Ciências Ambientais ou Gestão de Recursos Naturais e Desenvolvimento Local na Amazônia; ou Desenvolvimento Socioambiental ou Ciências do Ambiente e Sustentabilidade na Amazônia ou Sociedade e Cultura na Amazônia; ou Educação ou em Desenvolvimento, Tecnologias e Sociedade ou Doutorado em Tecnologia e Sociedade.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Turismo",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Turismo",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Turismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Gestão de Recursos Naturais e Desenvolvimento Local na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Desenvolvimento Socioambiental",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências do Ambiente e Sustentabilidade na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociedade e Cultura na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Desenvolvimento, Tecnologias e Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Tecnologia e Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08",
+        "area": "Hotelaria, gastronomia e eventos",
+        "campus": "Instituto de Formação Interdisciplinar e Intercultural IFII - Santarém",
+        "vagas": 1,
+        "requisito": "Bacharelado em Turismo ou Tecnólogo em Gastronomia ou Tecnólogo em Hotelaria ou Tecnólogo em Turismo e Doutorado em Turismo ou Hospitalidade ou Hotelaria ou Gastronomia ou Administração ou Ciências Ambientais e Desenvolvimento Socioambiental.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1"
+      },
+      {
+        "codigo": "09",
+        "area": "História da Educação",
+        "campus": "Instituto de Formação Interdisciplinar e Intercultural IFII - Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Licenciatura em História e Mestrado em História ou em Educação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Especialidades Médicas",
+        "campus": "Instituto de Saúde Coletiva ISCO - Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; Residência Médica ou Título de Especialista, com respectivo Registro de Qualificação de Especialista (RQE), em uma das seguintes especialidades: Endocrinologia e Reumatologia e Gastroenterologia ou Hematologia.",
+        "nivel_minimo": "especializacao",
+        "regime": "40h",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Endocrinologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Endocrinologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Gastroenterologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Gastroenterologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Hematologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Hematologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Psiquiatria",
+        "campus": "Instituto de Saúde Coletiva ISCO - Santarém",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; Residência Médica em Psiquiatria ou Título de Especialista em Psiquiatria com Registro de Qualificação de Especialista (RQE) em Psiquiatria no respectivo Conselho Regional de Medicina.",
+        "nivel_minimo": "especializacao",
+        "regime": "40h",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "12",
+        "area": "Auditoria, Perícia, Governança e Prática Contábil",
+        "campus": "Campus Universitário de Alenquer",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Contábeis e Mestrado em Ciências Contábeis ou Contabilidade e Controladoria ou Controladoria e Finanças ou Contabilidade e Administração.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Ciências Contábeis",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Contabilidade e Controladoria",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Controladoria e Finanças",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Contabilidade e Administração",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "13",
+        "area": "Contabilidade Rural, Ambiental e do Terceiro Setor",
+        "campus": "Campus Universitário de Alenquer",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Contábeis e Mestrado em Ciências Contábeis ou Contabilidade e Controladoria ou Controladoria e Finanças ou Contabilidade e Administração ou Administração ou Ciências da Sociedade.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Contábeis",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Contabilidade e Controladoria",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Controladoria e Finanças",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Contabilidade e Administração",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14",
+        "area": "Contabilidade Gerencial, Custos e Controladoria",
+        "campus": "Campus Universitário de Alenquer",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Contábeis e Mestrado em Ciências Contábeis ou Contabilidade e Controladoria ou Controladoria e Finanças ou Contabilidade e Administração ou Administração ou Ciências da Sociedade.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Contábeis",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Contabilidade e Controladoria",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Controladoria e Finanças",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Contabilidade e Administração",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15",
+        "area": "Métodos Quantitativos Aplicados às Ciências Contábeis",
+        "campus": "Campus Universitário de Alenquer",
+        "vagas": 1,
+        "requisito": "Graduação em Estatística ou em Matemática ou em Ciência de Dados e Mestrado em Estatística ou Ciência de Dados ou Probabilidade e Estatística.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Estatística",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência de Dados",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "16",
+        "area": "Administração",
+        "campus": "Campus Universitário de Alenquer",
+        "vagas": 1,
+        "requisito": "Graduação em Administração e Mestrado em Administração ou em Administração de Empresas ou em Administração Pública ou em Gestão Pública ou em Ciências da Sociedade.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Administração",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração de Empresas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração Pública",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Gestão Pública",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "17",
+        "area": "Álgebra e Geometria",
+        "campus": "Campus Universitário de Itaituba",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática e Doutorado em Matemática ou Matemática Aplicada ou Matemática Computacional ou Educação/Ensino de Ciências e Matemática ou Modelagem Computacional ou Ciências da Computação ou Matemática Pura e Aplicada ou Probabilidade e Estatística.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação em Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelagem Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Pura e Aplicada",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "18",
+        "area": "Engenharia de Produção",
+        "campus": "Campus Universitário de Itaituba",
+        "vagas": 2,
+        "requisito": "Graduação em Engenharia de Produção ou Engenharia Industrial e Mestrado em Engenharia de Produção ou Engenharia Industrial ou Engenharia Mecânica ou Engenharia Naval e Oceânica ou Engenharia Química ou Engenharia de Transportes.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Industrial",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Industrial",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Naval e Oceânica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Química",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Transportes",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "19",
+        "area": "Ciência e Manejo do Solo, da Água e da Vegetação",
+        "campus": "Campus Universitário de Juruti",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Agrárias ou Agronomia ou Engenharia Florestal e Doutorado em Engenharia Florestal ou Ciências Florestais ou Ciências de Florestas Tropicais ou Ciência do Solo ou Solos e Nutrição de Plantas ou Ciências Ambientais.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Agrárias",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Florestal",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Florestal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Florestais",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências de Florestas Tropicais",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência do Solo",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Solos e Nutrição de Plantas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "20",
+        "area": "Tecnologia da Madeira e de Produtos Florestais",
+        "campus": "Campus Universitário de Juruti",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Florestal e Doutorado em Ciência e Tecnologia da Madeira ou Ciência da Madeira ou Ciências Ambientais.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Florestal",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência e Tecnologia da Madeira",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Madeira",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "21",
+        "area": "Manejo e Produção Florestal",
+        "campus": "Campus Universitário de Juruti",
+        "vagas": 2,
+        "requisito": "Graduação em Engenharia Florestal e Doutorado em Engenharia Florestal ou Ciências Florestais ou Ciências de Florestas Tropicais ou Recursos Florestais ou Ciências Ambientais.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Florestal",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Florestal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Florestais",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências de Florestas Tropicais",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Recursos Florestais",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "22",
+        "area": "Engenharia de Minas/Lavra e Tratamento de Minérios",
+        "campus": "Campus Universitário de Juruti",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia de Minas e Mestrado em Engenharia de Minas ou Tecnologia Mineral ou Engenharia Metalúrgica e Materiais ou Engenharia Ambiental.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Minas",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Minas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Tecnologia Mineral",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Metalúrgica e Materiais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Ambiental",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "23-1",
+        "area": "Formação de Professores de Matemática",
+        "campus": "Campus Universitário de Monte Alegre",
+        "vagas": 1,
+        "requisito": "Graduação em Licenciatura em Matemática ou Licenciatura Integrada em Matemática e Física e Mestrado em Educação ou Educação Matemática ou Ensino de Matemática ou Educação em Ciências e Matemática ou Ensino de Ciências e Matemática ou Educação Especial e Doutorado em Educação ou Educação Matemática ou Ensino de Matemática ou Educação em Ciências e Matemática ou Ensino de Ciências e Matemática ou Educação na Amazônia ou Ciências Ambientais ou Educação Especial.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ensino de Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação em Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ensino de Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação em Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "23-2",
+        "area": "Formação de Professores de Matemática",
+        "campus": "Campus Universitário de Itaituba",
+        "vagas": 1,
+        "requisito": "Graduação em Licenciatura em Matemática ou Licenciatura Integrada em Matemática e Física e Mestrado em Educação ou Educação Matemática ou Ensino de Matemática ou Educação em Ciências e Matemática ou Ensino de Ciências e Matemática ou Educação Especial e Doutorado em Educação ou Educação Matemática ou Ensino de Matemática ou Educação em Ciências e Matemática ou Ensino de Ciências e Matemática ou Educação na Amazônia ou Ciências Ambientais ou Educação Especial.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ensino de Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação em Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ensino de Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação em Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "24-1",
+        "area": "Agronomia/ Fitopatologia",
+        "campus": "Campus Universitário de Monte Alegre",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica e Doutorado em Fitopatologia ou Fitossanidade ou Proteção de Plantas ou Produção Vegetal ou Fitotecnia ou Agronomia ou Ciências Ambientais ou Biodiversidade e Biotecnologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitopatologia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitossanidade",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Proteção de Plantas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Produção Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitotecnia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade e Biotecnologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "24-2",
+        "area": "Agronomia/ Fitopatologia",
+        "campus": "Campus Universitário Rurópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica e Doutorado em Fitopatologia ou Fitossanidade ou Proteção de Plantas ou Produção Vegetal ou Fitotecnia ou Agronomia ou Ciências Ambientais ou Biodiversidade e Biotecnologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitopatologia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitossanidade",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Proteção de Plantas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Produção Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitotecnia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade e Biotecnologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "25-1",
+        "area": "Agronomia/ Melhoramento Vegetal",
+        "campus": "Campus Universitário de Monte Alegre",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica e Doutorado em Melhoramento Vegetal ou Melhoramento de Plantas ou Genética e Melhoramento de Plantas ou Agronomia ou Fitotecnia ou Produção Vegetal.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Melhoramento Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Melhoramento de Plantas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética e Melhoramento de Plantas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitotecnia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Produção Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "25-2",
+        "area": "Agronomia/ Melhoramento Vegetal",
+        "campus": "Campus Universitário Rurópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica e Doutorado em Melhoramento Vegetal ou Melhoramento de Plantas ou Genética e Melhoramento de Plantas ou Agronomia ou Fitotecnia ou Produção Vegetal.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Melhoramento Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Melhoramento de Plantas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética e Melhoramento de Plantas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitotecnia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Produção Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "26",
+        "area": "Sistemática, evolução e biogeografia",
+        "campus": "Campus Universitário de Monte Alegre",
+        "vagas": 1,
+        "requisito": "Licenciatura em Ciências Biológicas ou em Ciências Naturais, com habilitação em Ciências Biológicas, e Doutorado em Biodiversidade ou Genética ou Biologia Animal ou Zoologia ou Botânica ou Biologia Evolutiva ou Evolução ou Sistemática ou Taxonomia ou Filogenia ou Ciências Ambientais.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Naturais",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Animal",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Zoologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Evolutiva",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Evolução",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemática",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Taxonomia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filogenia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "27-1",
+        "area": "Direito Público e Fundamentos do Direito",
+        "campus": "Campus Universitário de Óbidos",
+        "vagas": 1,
+        "requisito": "Graduação em Direito e Mestrado em Direito ou Direito Público ou Direito Privado ou Direito Processual Civil e do Trabalho ou Direitos Humanos ou Ciências da Sociedade ou em Educação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Público",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Privado",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Processual Civil e do Trabalho",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direitos Humanos",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "27-2",
+        "area": "Direito Público e Fundamentos do Direito",
+        "campus": "Campus Universitário Rurópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Direito e Mestrado em Direito ou Direito Público ou Direito Privado ou Direito Processual Civil e do Trabalho ou Direitos Humanos ou Ciências da Sociedade ou em Educação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Público",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Privado",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Processual Civil e do Trabalho",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direitos Humanos",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "28",
+        "area": "Inteligência Artificial e Aprendizado de Máquina",
+        "campus": "Campus Universitário de Oriximiná",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação ou Sistemas de Informação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Elétrica ou Inteligência Artificial e Mestrado em Ciência da Computação ou Sistemas de Informação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Elétrica ou Propriedade Intelectual e Transferência de Tecnologia para a Inovação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Inteligência Artificial",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "29",
+        "area": "Fundamentos, Arquitetura e Desenvolvimento de Sistemas Computacionais",
+        "campus": "Campus Universitário de Oriximiná",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação ou Sistemas de Informação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Elétrica e Mestrado em Ciência da Computação ou Sistemas de Informação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Elétrica.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "30",
+        "area": "Inteligência Artificial Aplicada e Sistemas Inteligentes",
+        "campus": "Campus Universitário de Oriximiná",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação ou Sistemas de Informação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Elétrica ou Inteligência Artificial e Mestrado em Ciência da Computação ou Sistemas de Informação ou Engenharia da Computação ou Engenharia de Software ou Engenharia Elétrica ou Propriedade Intelectual e Transferência de Tecnologia para a Inovação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Inteligência Artificial",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "31",
+        "area": "Zoologia",
+        "campus": "Campus Universitário de Oriximiná",
+        "vagas": 1,
+        "requisito": "Graduação nas áreas de Ciências Biológicas ou Biologia ou Agronomia e Doutorado nas áreas de Zoologia ou Biologia Animal ou Biodiversidade ou Ciências Ambientais.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Zoologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Animal",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "32-1",
+        "area": "Educação infantil, didática, formação docente e estágio supervisionado",
+        "campus": "Campus Universitário de Rurópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Pedagogia e Doutorado em Educação ou em Educação na Amazônia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "32-2",
+        "area": "Educação infantil, didática, formação docente e estágio supervisionado",
+        "campus": "Campus Universitário de Itaituba",
+        "vagas": 1,
+        "requisito": "Graduação em Pedagogia e Doutorado em Educação ou em Educação na Amazônia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "33",
+        "area": "Alfabetização/Anos Iniciais, Fundamentos e Metodologias dos Anos Iniciais",
+        "campus": "Campus Universitário de Rurópolis",
+        "vagas": 3,
+        "requisito": "Graduação em Pedagogia ou Licenciatura em Letras e Doutorado em Educação ou em Educação na Amazônia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "34",
+        "area": "Direito Processual e Prática Jurídica",
+        "campus": "Campus Universitário de Rurópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Direito e Mestrado em Direito ou Direito Público ou Direito Privado ou Direito Processual Civil e do Trabalho ou Direitos Humanos ou Ciências da Sociedade ou em Educação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h - DE",
+        "fonte": "Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Público",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Privado",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direito Processual Civil e do Trabalho",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Direitos Humanos",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40h DE",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Especialização",
+          "vb": 4478.03,
+          "rt": 671.71,
+          "total": 5149.74
+        }
+      ],
+      "fonte": "item 3.7 (Quadro 2 - Remuneração inicial), p. 2"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "4",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "NF = (3E + 4D + 2MPAP + 1T) ÷ 10 (média aritmética ponderada da prova escrita, prova didática, prova de Memorial e Projeto de Atuação Profissional e julgamento de títulos)"
+    },
+    "logo": "ufopa.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufopa-01-2026"
+      ],
+      "extraido_em": "2026-12-01",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "1 - CESCON/UFOPA",
+      "publicacao": "2026-12-01",
+      "alteracoes": 0
+    },
+    "vagas_total": 47
   }
 ];
