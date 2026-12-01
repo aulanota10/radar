@@ -1,11 +1,54 @@
 # Relatório do compilador do Radar · 01/12/2026
 
-106 concursos no dados.js gerado, 106 no publicado; 108 vieram das extrações.
+110 concursos no dados.js gerado, 106 no publicado; 112 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (3 concursos)
+## O que muda no Radar em relação ao publicado (15 concursos)
 
-**uerj-227-2026**
-- inscrição: aberta → encerrada
+**ufrgs-09-2026**
+- Prova Didática: 09/11/2026 a 18/12/2026 → 09/11/2026 a 16/12/2026
+- Exame de Títulos e Trabalhos: nota da data alterada
+- Defesa da Produção Intelectual: nota da data alterada
+- editais alterado
+
+**ufsm-221-2026**
+- editais alterado
+
+**ifmt-03-2026**
+- editais alterado
+
+**ifmg-2026**
+- editais alterado
+
+**ufpel-028-2026**
+- editais alterado
+
+**uneb-085-2026**
+- Aula Pública: 03/12/2026 a 05/12/2026 → 03/12/2026 a 04/12/2026
+- editais alterado
+
+**unilab-14-2026**
+- Prova didática: 10/11/2026 a 04/12/2026 → 10/11/2026 a 10/12/2026
+- Avaliação de títulos: 13/11/2026 a 09/12/2026 → 13/11/2026 a 16/12/2026
+- Resultado final: 19/11/2026 a 16/12/2026 → 19/11/2026 a 22/12/2026
+- editais alterado
+
+**ufabc-53-2026**
+- editais: "Edital nº 53/2026, com 1 documento de alteração publicado depois" → "Edital nº 53/2026, com 2 documentos de alteração publicados depois"
+
+**ufrgs-11-2026**
+- editais alterado
+
+**furb-008-2026**
+- concurso novo no Radar
+
+**furb-009-2026**
+- concurso novo no Radar
+
+**furb-010-2026**
+- concurso novo no Radar
+
+**ufopa-01-2026**
+- concurso novo no Radar
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
@@ -43,12 +86,15 @@ Já estavam no relatório anterior e seguem sem conferência.
 **unesp-assistente-2026**
 - vagas: o dados.js anterior dizia "1 vaga por edital, em 8 concursos independentes", a extração soma 8 (publicado o anterior)
 
-## Liberados após conferência (46 concursos)
+## Liberados após conferência (48 concursos)
 
 Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerado publica o valor da extração.
 
 **ufrn-058-2026**
 - texto corrigido após conferência (2026-11-08): campi
+
+**ufrgs-09-2026**
+- Prova Didática: dados.js anterior 09/11/2026 a 18/12/2026, extração 09/11/2026 a 16/12/2026 (liberado após conferência: publicada a extração)
 
 **unespar-023-2026**
 - vagas: o dados.js anterior dizia "26 vagas", a extração soma 26 (liberado após conferência: publicada a extração)
@@ -117,6 +163,7 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-08): campi
 
 **uneb-085-2026**
+- Aula Pública: dados.js anterior 03/12/2026 a 05/12/2026, extração 03/12/2026 a 04/12/2026 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **ufrpe-21-2026**
@@ -162,6 +209,9 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-08): campi
 
 **unilab-14-2026**
+- Prova didática: dados.js anterior 10/11/2026 a 04/12/2026, extração 10/11/2026 a 10/12/2026 (liberado após conferência: publicada a extração)
+- Avaliação de títulos: dados.js anterior 13/11/2026 a 09/12/2026, extração 13/11/2026 a 16/12/2026 (liberado após conferência: publicada a extração)
+- Resultado final: dados.js anterior 19/11/2026 a 16/12/2026, extração 19/11/2026 a 22/12/2026 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **uerj-255-2026**
@@ -202,6 +252,9 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **ufla-144-2026**
 - vagas: o dados.js anterior dizia "17 vagas", a extração soma 17 (liberado após conferência: publicada a extração)
+
+**ufopa-01-2026**
+- texto corrigido após conferência (2026-12-01): campi
 
 ## Mantido do dados.js anterior (25 concursos)
 
