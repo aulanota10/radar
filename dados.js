@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 24/11/2026
+//  Última verificação: 30/11/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "24/11/2026";
+window.RADAR_ATUALIZADO = "30/11/2026";
 
 window.CONCURSOS = [
   {
@@ -1490,112 +1490,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "O ponto da aula sai no mesmo dia da prova escrita, 13/09, e a janela da didática é apertada: aula, defesa de memorial e títulos entre 14/09 e 23/10, prazo estendido pela retificação do DOU de 09/10. São três eliminatórias com mínimo 7,0 cada. O plano de aula vale 2 dos 10 pontos da didática e é entregue 30 minutos antes, em PDF. É ponto que se ganha em casa.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-05",
-        "documento": "Distribuição das vagas das ações afirmativas (lista única), versão 2",
-        "muda": "ajustes no edital"
-      },
-      {
-        "data": "2026-10-19",
-        "documento": "",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-10-09",
-        "documento": "Aviso de Retificação do Edital nº 058/2026-Progesp (DOU nº 192, de 09/10/2026)",
-        "muda": "datas da prova didática, datas da memorial e datas da prova de títulos"
-      },
-      {
-        "data": "2026-10-03",
-        "documento": "",
-        "muda": "datas da prova de títulos"
-      },
-      {
-        "data": "2026-09-29",
-        "documento": "",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-09-28",
-        "documento": "Ficha de Expectativa de Resposta da Prova Escrita - 1ª Retificação",
-        "muda": "prova escrita"
-      },
-      {
-        "data": "2026-09-28",
-        "documento": "",
-        "muda": "datas da prova de títulos"
-      },
-      {
-        "data": "2026-09-28",
-        "documento": "",
-        "muda": "datas da prova de títulos"
-      },
-      {
-        "data": "2026-09-27",
-        "documento": "",
-        "muda": "datas da prova de títulos"
-      },
-      {
-        "data": "2026-09-24",
-        "documento": "",
-        "muda": "datas da memorial"
-      },
-      {
-        "data": "2026-09-23",
-        "documento": "",
-        "muda": "datas da memorial"
-      },
-      {
-        "data": "2026-09-22",
-        "documento": "",
-        "muda": "datas da prova didática"
-      }
-    ],
-    "inscritos": {
-      "267380": 26,
-      "267515": 26,
-      "267703": 4,
-      "267710": 28,
-      "267774": 63,
-      "267823": 23,
-      "268032": 53,
-      "268266": 9,
-      "268284": 6,
-      "268407": 86,
-      "268538": 16,
-      "268797": 7,
-      "269023": 34,
-      "270307": 24,
-      "704339": 2,
-      "704501": 23,
-      "704590": 27,
-      "704591": 44,
-      "720982": 40,
-      "721003": 19,
-      "721017": 62,
-      "860518": 15,
-      "873028": 19,
-      "917861": 14,
-      "924708": 1,
-      "924736": 23
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrn-058-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "058/2026-PROGESP",
-      "publicacao": "2026-04-30",
-      "alteracoes": 20
-    },
-    "vagas_total": 26,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -1687,7 +1581,113 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NFC = 0,4 . PE + 0,3 . PD + 0,2 . MPAP + 0,1 . PT"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-05",
+        "documento": "Distribuição das vagas das ações afirmativas (lista única), versão 2",
+        "muda": "ajustes no edital"
+      },
+      {
+        "data": "2026-10-19",
+        "documento": "",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-09",
+        "documento": "Aviso de Retificação do Edital nº 058/2026-Progesp (DOU nº 192, de 09/10/2026)",
+        "muda": "datas da prova didática, datas da memorial e datas da prova de títulos"
+      },
+      {
+        "data": "2026-10-03",
+        "documento": "",
+        "muda": "datas da prova de títulos"
+      },
+      {
+        "data": "2026-09-29",
+        "documento": "",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-09-28",
+        "documento": "Ficha de Expectativa de Resposta da Prova Escrita - 1ª Retificação",
+        "muda": "prova escrita"
+      },
+      {
+        "data": "2026-09-28",
+        "documento": "",
+        "muda": "datas da prova de títulos"
+      },
+      {
+        "data": "2026-09-28",
+        "documento": "",
+        "muda": "datas da prova de títulos"
+      },
+      {
+        "data": "2026-09-27",
+        "documento": "",
+        "muda": "datas da prova de títulos"
+      },
+      {
+        "data": "2026-09-24",
+        "documento": "",
+        "muda": "datas da memorial"
+      },
+      {
+        "data": "2026-09-23",
+        "documento": "",
+        "muda": "datas da memorial"
+      },
+      {
+        "data": "2026-09-22",
+        "documento": "",
+        "muda": "datas da prova didática"
+      }
+    ],
+    "inscritos": {
+      "704591": 44,
+      "924708": 1,
+      "704339": 2,
+      "924736": 23,
+      "268266": 9,
+      "267823": 23,
+      "268797": 7,
+      "269023": 34,
+      "917861": 14,
+      "268284": 6,
+      "267380": 26,
+      "721003": 19,
+      "704590": 27,
+      "267774": 63,
+      "721017": 62,
+      "873028": 19,
+      "268032": 53,
+      "267515": 26,
+      "267710": 28,
+      "270307": 24,
+      "720982": 40,
+      "860518": 15,
+      "704501": 23,
+      "267703": 4,
+      "268538": 16,
+      "268407": 86
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrn-058-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "058/2026-PROGESP",
+      "publicacao": "2026-04-30",
+      "alteracoes": 20
+    },
+    "vagas_total": 26
   },
   {
     "id": "ufrgs-09-2026",
@@ -1695,7 +1695,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 32 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 36 documentos de alteração publicados depois",
     "vagas": "20 vagas (10 ampla concorrência, 5 pretos, 1 indígena, 4 PcD)",
     "areas": "16 áreas, entre elas Antropologia, Subárea: Teoria Antropológica, Arquitetura e Urbanismo, Subárea: Projeto Arquitetônico: fundamentos e tecnologia, Ciências Agrárias, Subárea: Entomologia Agrícola, Ciências da Saúde/Medicina, Subárea: Anatomia Patológica e Patologia Clínica e Direito, Subárea: Direito Internacional Público",
     "campi": "Instituto de Filosofia e Ciências Humanas - Departamento de Antropologia, Faculdade de Arquitetura - Departamento de Arquitetura, Faculdade de Agronomia - Departamento de Fitossanidade e Faculdade de Medicina - Departamento de Patologia",
@@ -1747,7 +1747,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-09",
           "fim": "2026-12-18",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais): 09/11 a 10/11; 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 11/11 a 13/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 12/11 a 18/11; 1.2.9 (Engenharia, Subárea: Polímeros): 19/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica) e 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11 a 25/11; 1.2.10 (Farmacologia): 25/11 a 27/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 25/11 a 29/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 30/11 a 01/12; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 01/12 a 02/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 11/12 a 12/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 13/12 a 17/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 15/12 a 18/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 16/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais): 09/11 a 10/11; 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 11/11 a 13/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 12/11 a 18/11; 1.2.9 (Engenharia, Subárea: Polímeros): 19/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica) e 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11 a 25/11; 1.2.10 (Farmacologia): 25/11 a 27/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 25/11 a 29/11; 1.2.5 (Direito, Subárea: Direito Internacional…) e 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 30/11 a 01/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 11/12 a 12/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 13/12 a 17/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 15/12 a 18/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 16/12"
         },
         "detalhe": {
           "duracao": "Aula de 35 a 55 minutos, pela Resolução 93/2021 do CONSUN. Fora do intervalo, desconto de 0,10 ponto por minuto. Passando 10 minutos do teto, a banca interrompe a exposição",
@@ -1781,7 +1781,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-09",
           "fim": "2026-12-14",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 09/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 10/11 a 11/11; 1.2.9 (Engenharia, Subárea: Polímeros): 17/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica), 1.2.8 (Educação, Subárea: Sociologia da Educação) e 1.2.10 (Farmacologia): 23/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11 a 24/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11 a 02/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 02/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 06/12 a 07/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 08/12 a 10/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 09/12 a 10/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 14/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 09/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 10/11 a 11/11; 1.2.9 (Engenharia, Subárea: Polímeros): 17/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica), 1.2.8 (Educação, Subárea: Sociologia da Educação) e 1.2.10 (Farmacologia): 23/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11 a 24/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 28/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11 a 02/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 02/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 06/12 a 07/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 08/12 a 10/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 09/12 a 10/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 14/12"
         },
         "detalhe": {}
       },
@@ -1793,7 +1793,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-10",
           "fim": "2026-12-15",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 10/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 11/11 a 12/11; 1.2.9 (Engenharia, Subárea: Polímeros): 18/11; 1.2.10 (Farmacologia) e 1.2.14 (Medicina Interna, Subárea: Nefrologia): 24/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 24/11 a 25/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 25/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica): 25/11 a 27/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 01/12; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura) e 1.2.15 (Odontologia, Subárea: Cariologia ou…): 03/12 a 04/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 08/12 a 13/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 11/12 a 15/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 13/12 a 14/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 15/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 10/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 11/11 a 12/11; 1.2.9 (Engenharia, Subárea: Polímeros): 18/11; 1.2.10 (Farmacologia) e 1.2.14 (Medicina Interna, Subárea: Nefrologia): 24/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 24/11 a 25/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 25/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica): 25/11 a 27/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 01/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 03/12 a 04/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 08/12 a 13/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 11/12 a 15/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 13/12 a 14/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 15/12"
         },
         "detalhe": {}
       }
@@ -2654,102 +2654,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Aqui o tema da aula é seu. A Resolução 93/2021 diz que a prova didática é de livre escolha do candidato dentro do programa do Departamento, sem sorteio, e o título e o resumo são entregues antes pelo sistema. Isso muda tudo no preparo: dá para escolher o tema em que você é mais forte e ensaiar meses antes. Em troca, a banca cobra coerência entre o resumo entregue e a aula dada. Tempo de 35 a 55 minutos, com desconto de 0,10 por minuto fora disso. E o corte de 7,0 é próprio da didática: nota abaixo disso reprova mesmo com média geral boa.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-23",
-        "documento": "Cronograma Reformulado (SEI nº 8280184)",
-        "muda": "datas da prova de títulos, datas e datas da prova didática"
-      },
-      {
-        "data": "2026-11-19",
-        "documento": "Cronograma Final (SEI nº 8274559)",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Cronograma Final (SEI nº 8266602)",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Reformulado",
-        "muda": "datas da prova escrita, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Reformulado no Ato de Instalação",
-        "muda": "datas da prova escrita, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Final",
-        "muda": "datas da prova de títulos, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Reformulado Ato de Instalação",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Final Retificado",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-11-14",
-        "documento": "Cronograma Final",
-        "muda": "datas da prova de títulos, datas e datas da prova didática"
-      },
-      {
-        "data": "2026-11-13",
-        "documento": "Edital de Retificação nº 39",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Cronograma Final",
-        "muda": "datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Cronograma Final",
-        "muda": "datas da prova de títulos, datas e datas da prova didática"
-      }
-    ],
-    "inscritos": {
-      "10": 69,
-      "11": 33,
-      "12": 21,
-      "13": 27,
-      "14": 6,
-      "15": 18,
-      "16": 38,
-      "01": 96,
-      "02": 36,
-      "03": 35,
-      "04": 6,
-      "05": 51,
-      "06": 26,
-      "07": 26,
-      "09": 61,
-      "08": 130
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrgs-09-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "09/2026",
-      "publicacao": "2026-08-19",
-      "alteracoes": 32
-    },
-    "vagas_total": 20,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -2829,7 +2733,103 @@ window.CONCURSOS = [
         }
       ],
       "formula": "8.4.1: A média de aprovação de cada candidato será calculada pela média aritmética das notas finais da Prova Escrita, da Defesa da Produção Intelectual, da Prova Didática e, se houver, da Prova Prática, com cálculo até a segunda casa decimal, sem arredondamento. 8.5: A média final classificatória de cada candidato, utilizada para fins de ordenamento entre os aprovados, será calculada pela média aritmética das notas finais da Prova Escrita, da Prova Didática, do Exame de Títulos e Trabalhos, da Defesa da Produção Intelectual e, se houver, da Prova Prática, com cálculo até a segunda casa decimal, sem arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-25",
+        "documento": "Retificação do Cronograma Reformulado (Ecofisiologia e Manejo de Plantas de Lavoura)",
+        "muda": "datas da prova escrita"
+      },
+      {
+        "data": "2026-11-25",
+        "documento": "Cronograma Final (Ecofisiologia e Manejo de Plantas de Lavoura)",
+        "muda": "datas da prova de títulos, datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-24",
+        "documento": "Informativo - Retificação do Cronograma Inicial (Entomologia Agrícola)",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-11-24",
+        "documento": "Cronograma Reformulado (Ecofisiologia e Manejo de Plantas de Lavoura)",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-23",
+        "documento": "Cronograma Reformulado (SEI nº 8280184)",
+        "muda": "datas da prova de títulos, datas e datas da prova didática"
+      },
+      {
+        "data": "2026-11-19",
+        "documento": "Cronograma Final (SEI nº 8274559)",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-18",
+        "documento": "Cronograma Final (SEI nº 8266602)",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-16",
+        "documento": "Cronograma Reformulado",
+        "muda": "datas da prova escrita, datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-16",
+        "documento": "Cronograma Reformulado no Ato de Instalação",
+        "muda": "datas da prova escrita, datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-16",
+        "documento": "Cronograma Final",
+        "muda": "datas da prova de títulos, datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-16",
+        "documento": "Cronograma Reformulado Ato de Instalação",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-11-16",
+        "documento": "Cronograma Final Retificado",
+        "muda": "datas da prova didática"
+      }
+    ],
+    "inscritos": {
+      "01": 96,
+      "02": 36,
+      "03": 35,
+      "04": 6,
+      "13": 27,
+      "05": 51,
+      "06": 26,
+      "07": 26,
+      "16": 38,
+      "10": 69,
+      "11": 33,
+      "12": 21,
+      "14": 6,
+      "15": 18,
+      "09": 61,
+      "08": 130
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrgs-09-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "09/2026",
+      "publicacao": "2026-08-19",
+      "alteracoes": 36
+    },
+    "vagas_total": 20
   },
   {
     "id": "ufscar-004-2026",
@@ -6866,22 +6866,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Atenção à armadilha que elimina de fato: o plano de aula é enviado ANTES da prova, em PDF, por um Google Forms que abre na página do concurso. Quem não envia não apresenta e leva zero na didática. Não é entrega em mãos no dia, como na maioria dos concursos. A aula é de 30 a 50 minutos, com desconto de até 5 pontos por estourar ou ficar curto, e a sala é fechada: nem público nem outros candidatos assistem. A UFSCar dá computador e datashow. A didática é classificatória, decide colocação e não elimina. As datas exatas de sorteio e de envio do plano estão no Anexo VI, que não sai no DOU e só existe em concursos.ufscar.br.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufscar-004-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "004/26",
-      "publicacao": "2026-08-12",
-      "alteracoes": 0
-    },
-    "vagas_total": 89,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -6928,7 +6912,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "15.1: Será considerada aprovada no concurso, observado o item 15.5, a pessoa que tenha obtido média aritmética geral de todas as fases indicadas no capítulo 10, igual ou superior a 7 (sete), sendo que na fase da prova escrita, de caráter eliminatório, deverá obter média igual ou superior a 7 (sete). 15.2: Para classificação geral, a Comissão Julgadora calculará a média aritmética das médias obtidas pelas pessoas candidatas em cada fase, considerando até a segunda casa decimal, sem arredondamentos. Desse modo, a primeira classificada será a pessoa que obtiver a maior média geral."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufscar-004-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "004/26",
+      "publicacao": "2026-08-12",
+      "alteracoes": 0
+    },
+    "vagas_total": 89
   },
   {
     "id": "unespar-023-2026",
@@ -8317,64 +8317,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "O ponto da aula sai em 18/10 e a aula só acontece a partir de 16/11. São quase quatro semanas com o tema na mão, então aqui ninguém perde por falta de tempo, perde por preparação genérica. Com peso 4, a banca espera aula ensaiada e cronometrada. Esquecer as três cópias impressas do plano de aula elimina.",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Prova didática: os critérios somam 10,5 pontos, mas o edital declara total de 10. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "alteracoes": [
-      {
-        "data": "2026-11-04",
-        "documento": "Edital nº 023/2026 - CPPS (versão 2 da página)",
-        "muda": "prova prática"
-      },
-      {
-        "data": "2026-09-09",
-        "documento": "EDITAL N.º 029/2026 - CPPS",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-09-02",
-        "documento": "EDITAL N.º 025/2026 - CPPS",
-        "muda": "etapas do concurso, prova prática, prova didática e vagas"
-      }
-    ],
-    "inscritos": {
-      "1320": 3,
-      "1321": 16,
-      "1322": 1,
-      "1323": 5,
-      "1381": 61,
-      "1382": 16,
-      "1383": 69,
-      "1385": 10,
-      "1395": 6,
-      "1396": 32,
-      "1398": 21,
-      "1401": 24,
-      "1402": 23,
-      "1404": 36,
-      "1405": 62,
-      "1406": 20,
-      "1412": 20,
-      "1414": 26,
-      "1415": 26,
-      "1416": 9,
-      "1474": 40
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unespar-023-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "023/2026 - CPPS",
-      "publicacao": "2026-08-24",
-      "alteracoes": 3
-    },
-    "vagas_total": 26,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -8412,7 +8354,65 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A nota final das provas será calculada por média aritmética ponderada, obedecendo o seguinte critério: I. A nota da Prova Escrita, referente ao texto sobre o tema do ponto sorteado juntamente com a questão objetiva do ECA, atribuída pela Banca Examinadora terá peso 3; II. A nota da Prova Didática atribuída pela Banca Examinadora terá peso 4 e, III. A nota da Prova de Títulos terá peso 3."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Prova didática: os critérios somam 10,5 pontos, mas o edital declara total de 10. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "alteracoes": [
+      {
+        "data": "2026-11-04",
+        "documento": "Edital nº 023/2026 - CPPS (versão 2 da página)",
+        "muda": "prova prática"
+      },
+      {
+        "data": "2026-09-09",
+        "documento": "EDITAL N.º 029/2026 - CPPS",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-09-02",
+        "documento": "EDITAL N.º 025/2026 - CPPS",
+        "muda": "etapas do concurso, prova prática, prova didática e vagas"
+      }
+    ],
+    "inscritos": {
+      "1381": 61,
+      "1382": 16,
+      "1383": 69,
+      "1385": 10,
+      "1406": 20,
+      "1414": 26,
+      "1415": 26,
+      "1416": 9,
+      "1405": 62,
+      "1322": 1,
+      "1323": 5,
+      "1321": 16,
+      "1396": 32,
+      "1398": 21,
+      "1395": 6,
+      "1474": 40,
+      "1401": 24,
+      "1402": 23,
+      "1320": 3,
+      "1412": 20,
+      "1404": 36
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unespar-023-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "023/2026 - CPPS",
+      "publicacao": "2026-08-24",
+      "alteracoes": 3
+    },
+    "vagas_total": 26
   },
   {
     "id": "uerj-2026",
@@ -9813,6 +9813,7 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Na UERJ o jogo é a virada de 24 horas: o ponto sai um dia antes, quase sempre no dia seguinte à prova escrita, e você entra em sala na manhã seguinte. Não dá para montar a aula na hora, tem que chegar com as 10 possibilidades já pré-montadas. E a aula é longa, 50 a 60 minutos, exige aula de verdade e não resumo apressado. Cada departamento abre a sua seleção, com cronograma próprio: confira o seu em prossim.uerj.br.",
+    "no_radar_desde": "2026-09-15",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -9845,8 +9846,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 20
     },
-    "vagas_total": 21,
-    "no_radar_desde": "2026-09-15"
+    "vagas_total": 21
   },
   {
     "id": "unila-204-2026",
@@ -10149,43 +10149,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Tudo acontece em quatro dias: escrita em 19/10 e aula já em 20 ou 21/10, com o ponto sorteado depois que você entrega a escrita. Os 10 pontos estão publicados no Edital 205/2026, então a aula de 45 minutos precisa estar pronta para qualquer um deles antes de você viajar. Confira se a sua formação bate exatamente com a combinação de graduação e doutorado exigida.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-16",
-        "documento": "Edital nº 326/2026/DICS",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-11-05",
-        "documento": "Edital nº 314/2026/DICS",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-07-30",
-        "documento": "Edital nº 211/2026/DICS/DAP/PROGEPE (Retificação de Edital nº 204/2026)",
-        "muda": "vagas"
-      }
-    ],
-    "inscritos": {
-      "01": 8,
-      "02": 1,
-      "03": 44
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unila-204-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "204/2026",
-      "alteracoes": 3
-    },
-    "vagas_total": 6,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -10213,7 +10176,7 @@ window.CONCURSOS = [
           "regime": "20 horas",
           "titulacao": "Doutorado",
           "vb": 3090.43,
-          "rt": 1777,
+          "rt": 1777.0,
           "total": 4867.43
         },
         {
@@ -10303,7 +10266,44 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NF= (PE+PD+PAA+PT)/4. Em que: PE corresponde à nota final obtida na prova escrita; PD, à nota final da prova didática; PAA, à nota final da defesa da proposta de atuação acadêmica; e PT, à nota final da prova de títulos. 14.15.1 Quando houver Prova Prática (PP), a NFC será calculada pela seguinte fórmula: NF = (PE + PD + PAA + PT + PP) / 5"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-16",
+        "documento": "Edital nº 326/2026/DICS",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-11-05",
+        "documento": "Edital nº 314/2026/DICS",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-07-30",
+        "documento": "Edital nº 211/2026/DICS/DAP/PROGEPE (Retificação de Edital nº 204/2026)",
+        "muda": "vagas"
+      }
+    ],
+    "inscritos": {
+      "01": 8,
+      "02": 1,
+      "03": 44
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unila-204-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "204/2026",
+      "alteracoes": 3
+    },
+    "vagas_total": 6
   },
   {
     "id": "ufsm-221-2026",
@@ -10342,7 +10342,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-08",
           "fim": "2027-02-21",
-          "nota": "Datas por área: 06 (Ciências Sociais Aplicadas/ Administração/…): 30/11; demais áreas: 08/11 a 21/02"
+          "nota": "Datas por área: 06 (Ciências Sociais Aplicadas/ Administração/…): 30/11; 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 14/12; demais áreas: 08/11 a 21/02"
         },
         "detalhe": {
           "duracao": "5 horas",
@@ -10355,8 +10355,9 @@ window.CONCURSOS = [
         "tipo": "didatica",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "O cronograma de cada etapa do certame será publicado e atualizado na página do concurso"
+          "tipo": "exata",
+          "valor": "2027-01-15",
+          "nota": "Datas por área: 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 15/01; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
@@ -10374,8 +10375,9 @@ window.CONCURSOS = [
         "tipo": "memorial",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "O cronograma de cada etapa do certame será publicado e atualizado na página do concurso"
+          "tipo": "exata",
+          "valor": "2027-01-15",
+          "nota": "Datas por área: 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 15/01; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {},
         "peso": "3"
@@ -10778,43 +10780,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "A UFSM abre uma janela larga de provas, então a didática pode cair de novembro a fevereiro. Preparação longa, com a defesa de produção intelectual junto, que muita gente subestima. Atenção: a inscrição geral fechou em 23/09, mas a área de Ciências da Saúde, Medicina, Anestesiologia foi reaberta de 28/09 a 27/10 por comunicado de 25/09. Se a sua área é essa, ainda dá tempo.",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "alteracoes": [
-      {
-        "data": "2026-09-25",
-        "documento": "Comunicado (Coordenadoria de Concursos/PROGEP), de 25 de setembro de 2026",
-        "muda": "inscrição"
-      },
-      {
-        "data": "2026-08-25",
-        "documento": "Retificação do Edital de Concurso Público N. 221, de 20 de agosto de 2026",
-        "muda": "inscrição e remuneração"
-      }
-    ],
-    "inscritos": {
-      "01": 8,
-      "03": 13,
-      "04": 28,
-      "05": 15,
-      "06": 55
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufsm-221-2026"
-      ],
-      "extraido_em": "2026-10-03",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "221/2026",
-      "publicacao": "2026-08-24",
-      "alteracoes": 2
-    },
-    "vagas_total": 9,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -10871,7 +10836,44 @@ window.CONCURSOS = [
         }
       ],
       "formula": "8.15.3: a nota final de cada candidato(a) consistirá no somatório das notas ponderadas da 1ª Etapa (Prova Escrita), da 2ª Etapa (Prova Didática, Prova de Defesa de Produção Intelectual e Prova Prática (se prevista)) e da nota ponderada na Prova de Títulos: I - Nota da 1ª Etapa: Valor 10,00 (dez) e Peso 3,5; II - Nota da 2ª Etapa: Valor 10,00 (dez) e Peso 4,5; III - Nota da 3ª Etapa: Valor 10,00 (dez) e Peso 2 (dois). 8.13.15: o resultado da 2ª etapa consistirá no somatório das notas ponderadas das Provas: I - Prova Didática, com Valor 10,00 (dez) e Peso 7,00 (sete); II - Prova de Defesa de Produção Intelectual, com Valor 10,00 (dez) e Peso 3,00 (três). 8.13.23: serão considerados classificados(as) os candidatos(as) com nota mínima de 7,00 (sete) no resultado definitivo da 2ª etapa. 8.12.1: nota mínima de 7,00 (sete) na Prova Escrita."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "alteracoes": [
+      {
+        "data": "2026-09-25",
+        "documento": "Comunicado (Coordenadoria de Concursos/PROGEP), de 25 de setembro de 2026",
+        "muda": "inscrição"
+      },
+      {
+        "data": "2026-08-25",
+        "documento": "Retificação do Edital de Concurso Público N. 221, de 20 de agosto de 2026",
+        "muda": "inscrição e remuneração"
+      }
+    ],
+    "inscritos": {
+      "01": 8,
+      "03": 13,
+      "04": 28,
+      "05": 15,
+      "06": 55
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufsm-221-2026"
+      ],
+      "extraido_em": "2026-10-03",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "221/2026",
+      "publicacao": "2026-08-24",
+      "alteracoes": 2
+    },
+    "vagas_total": 9
   },
   {
     "id": "ufsj-2026",
@@ -11521,6 +11523,40 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição até 04/10 e provas prováveis entre 12/11 e 11/12, com a data exata confirmada em 16/10, no mínimo 20 dias antes. Três regras da UFSJ eliminam quem não leu o edital. A presença no sorteio do ponto é obrigatória: faltar ao sorteio elimina, e não é só perder a vez. Todo o material da aula, inclusive slides e plano de aula, é entregue ANTES do início das provas do concurso e não pode ser alterado depois; quem falta a essa entrega dá a aula sem nenhum recurso, no quadro. E o tema é único para todos os concorrentes do mesmo CPD, então a comparação é direta. A defesa de plano de trabalho é etapa própria: prepare o documento junto, não deixe para depois.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40 (quarenta) horas semanais",
+          "titulacao": "Especialização",
+          "vb": 4478.03,
+          "rt": 671.71,
+          "total": 5149.74
+        },
+        {
+          "regime": "40 (quarenta) horas semanais",
+          "titulacao": "Mestrado",
+          "vb": 4478.03,
+          "rt": 1679.26,
+          "total": 6157.29
+        },
+        {
+          "regime": "40 (quarenta) horas semanais",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.33
+        },
+        {
+          "regime": "40 (quarenta) horas semanais com dedicação exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 2.9, Quadro 2, p. 2"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -11566,41 +11602,7 @@ window.CONCURSOS = [
     "edital": {
       "alteracoes": 0
     },
-    "vagas_total": 12,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "40 (quarenta) horas semanais",
-          "titulacao": "Especialização",
-          "vb": 4478.03,
-          "rt": 671.71,
-          "total": 5149.74
-        },
-        {
-          "regime": "40 (quarenta) horas semanais",
-          "titulacao": "Mestrado",
-          "vb": 4478.03,
-          "rt": 1679.26,
-          "total": 6157.29
-        },
-        {
-          "regime": "40 (quarenta) horas semanais",
-          "titulacao": "Doutorado",
-          "vb": 4478.03,
-          "rt": 3862.3,
-          "total": 8340.33
-        },
-        {
-          "regime": "40 (quarenta) horas semanais com dedicação exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77,
-          "total": 13753.96
-        }
-      ],
-      "fonte": "item 2.9, Quadro 2, p. 2"
-    }
+    "vagas_total": 12
   },
   {
     "id": "ufla-127-2026",
@@ -11752,34 +11754,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "O sorteio do tema está previsto para 27/09, às 8h, e a aula acontece a partir de 28/09. O currículo vai pelo sistema até 26/09. Os temas e a bibliografia já estão publicados, então quem fez a escrita de 30/08 deve montar os planos agora, sem esperar o resultado.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-08-24",
-        "documento": "Edital nº 136/2026",
-        "muda": "prova escrita"
-      },
-      {
-        "data": "2026-08-21",
-        "documento": "Edital PROGEPE nº 136, de 21 de agosto de 2026",
-        "muda": "datas da prova escrita e prova escrita"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufla-127-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "127/2026",
-      "publicacao": "2026-06-29",
-      "alteracoes": 2
-    },
-    "vagas_total": 8,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -11821,7 +11795,35 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A nota final de cada pessoa candidata será a soma das notas obtidas em todas as provas (escrita, didática e títulos), com uma casa decimal, sem arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-08-24",
+        "documento": "Edital nº 136/2026",
+        "muda": "prova escrita"
+      },
+      {
+        "data": "2026-08-21",
+        "documento": "Edital PROGEPE nº 136, de 21 de agosto de 2026",
+        "muda": "datas da prova escrita e prova escrita"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufla-127-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "127/2026",
+      "publicacao": "2026-06-29",
+      "alteracoes": 2
+    },
+    "vagas_total": 8
   },
   {
     "id": "ifsuldeminas-188-2026",
@@ -12593,6 +12595,70 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "A prova objetiva virou dia único, 13/09, em dois turnos. Confira o seu turno e a sua sala no Comprovante Definitivo de Inscrição. Aula curta, de 15 a 20 minutos, com tema sorteado 24h antes: formato que exige recorte muito preciso do conteúdo, e ainda tem arguição de até 10 minutos depois.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Graduação",
+          "vb": 6397.19,
+          "total": 6397.19
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.19,
+          "rt": 639.72,
+          "total": 7036.91
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.63
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 1.14, Quadro 3, p. 4"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova objetiva",
+          "vale": "100",
+          "minimo": "60",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "100",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "NF = [(NO × 2) + (ND × 3) + (NT × 1)] ÷ 6 NF - Nota Final NO - Nota na Prova Objetiva ND - Nota na Prova de Desempenho Didático NT - Nota na Prova de Títulos"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -12690,71 +12756,7 @@ window.CONCURSOS = [
       "publicacao": "2026-07-27",
       "alteracoes": 19
     },
-    "vagas_total": 19,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Graduação",
-          "vb": 6397.19,
-          "total": 6397.19
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Aperfeiçoamento",
-          "vb": 6397.19,
-          "rt": 639.72,
-          "total": 7036.91
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Especialização",
-          "vb": 6397.19,
-          "rt": 1279.44,
-          "total": 7676.63
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Mestrado",
-          "vb": 6397.19,
-          "rt": 3198.59,
-          "total": 9595.78
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77,
-          "total": 13753.96
-        }
-      ],
-      "fonte": "item 1.14, Quadro 3, p. 4"
-    },
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova objetiva",
-          "vale": "100",
-          "minimo": "60",
-          "peso": "2",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "100",
-          "peso": "3",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "100",
-          "peso": "1",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "NF = [(NO × 2) + (ND × 3) + (NT × 1)] ÷ 6 NF - Nota Final NO - Nota na Prova Objetiva ND - Nota na Prova de Desempenho Didático NT - Nota na Prova de Títulos"
-    }
+    "vagas_total": 19
   },
   {
     "id": "ifsc-01-2026",
@@ -14387,99 +14389,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Nota mínima alta na prova didática, 70 pontos. A prova escrita reúne objetiva e discursiva no mesmo dia, 27/09, no turno da tarde. Duas retificações em agosto mudaram o número de convocados para a didática, então confira a sua posição depois do resultado da escrita.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-23",
-        "documento": "Comunicado - Prova de Desempenho Didático - Área Artes Cênicas",
-        "muda": "etapas do concurso"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Edital de Convocação nº 13/2026",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Edital de Convocação nº 13/2026 (versão republicada)",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-08-19",
-        "documento": "Edital de 18 de agosto de 2026 (retificação do Edital nº 1/2026)",
-        "muda": "pontuação e prova objetiva"
-      },
-      {
-        "data": "2026-08-14",
-        "documento": "Edital de 13 de agosto de 2026 (retificação do Edital nº 1/2026)",
-        "muda": "vagas, remuneração, prova escrita e prova didática e outros pontos"
-      },
-      {
-        "data": "2026-08-07",
-        "documento": "Comunicado - Alteração de cronograma",
-        "muda": "datas"
-      }
-    ],
-    "inscritos": {
-      "10": 59,
-      "11": 132,
-      "12": 92,
-      "13": 63,
-      "14": 78,
-      "15": 14,
-      "16": 98,
-      "17": 69,
-      "18": 38,
-      "19": 67,
-      "20": 127,
-      "21": 63,
-      "22": 106,
-      "23": 176,
-      "24": 137,
-      "25": 73,
-      "26": 195,
-      "27": 158,
-      "28": 154,
-      "29": 123,
-      "30": 103,
-      "31": 200,
-      "32": 58,
-      "33": 67,
-      "34": 171,
-      "35": 67,
-      "36": 148,
-      "37": 61,
-      "38": 116,
-      "39": 45,
-      "40": 239,
-      "41": 148,
-      "42": 72,
-      "43": 173,
-      "01": 127,
-      "02": 112,
-      "03": 74,
-      "04": 46,
-      "05": 75,
-      "06": 71,
-      "07": 17,
-      "08": 15,
-      "09": 28
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ifsc-01-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "01/2026",
-      "publicacao": "2026-07-20",
-      "alteracoes": 6
-    },
-    "vagas_total": 46,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -14551,7 +14460,100 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NF = (NO x 0,4) + (ND x 0,1) + (NDD x 0,3) + (NT x 0,2)"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-23",
+        "documento": "Comunicado - Prova de Desempenho Didático - Área Artes Cênicas",
+        "muda": "etapas do concurso"
+      },
+      {
+        "data": "2026-11-11",
+        "documento": "Edital de Convocação nº 13/2026",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-11-11",
+        "documento": "Edital de Convocação nº 13/2026 (versão republicada)",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-08-19",
+        "documento": "Edital de 18 de agosto de 2026 (retificação do Edital nº 1/2026)",
+        "muda": "pontuação e prova objetiva"
+      },
+      {
+        "data": "2026-08-14",
+        "documento": "Edital de 13 de agosto de 2026 (retificação do Edital nº 1/2026)",
+        "muda": "vagas, remuneração, prova escrita e prova didática e outros pontos"
+      },
+      {
+        "data": "2026-08-07",
+        "documento": "Comunicado - Alteração de cronograma",
+        "muda": "datas"
+      }
+    ],
+    "inscritos": {
+      "01": 127,
+      "02": 112,
+      "03": 74,
+      "04": 46,
+      "05": 75,
+      "06": 71,
+      "07": 17,
+      "08": 15,
+      "09": 28,
+      "10": 59,
+      "11": 132,
+      "12": 92,
+      "13": 63,
+      "14": 78,
+      "15": 14,
+      "16": 98,
+      "17": 69,
+      "18": 38,
+      "19": 67,
+      "20": 127,
+      "21": 63,
+      "22": 106,
+      "23": 176,
+      "24": 137,
+      "25": 73,
+      "26": 195,
+      "27": 158,
+      "28": 154,
+      "29": 123,
+      "30": 103,
+      "31": 200,
+      "32": 58,
+      "33": 67,
+      "34": 171,
+      "35": 67,
+      "36": 148,
+      "37": 61,
+      "38": 116,
+      "39": 45,
+      "40": 239,
+      "41": 148,
+      "42": 72,
+      "43": 173
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ifsc-01-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "01/2026",
+      "publicacao": "2026-07-20",
+      "alteracoes": 6
+    },
+    "vagas_total": 46
   },
   {
     "id": "urca-2026",
@@ -15547,6 +15549,44 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Cronograma novo, publicado em 20/08/2026, substituiu o anterior. A prova escrita é em 18/10 e a didática de 13 a 15/11, com tema sorteado 24 horas antes. Universidade estadual do Ceará, regime estatutário estadual.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40 horas - Professor Auxiliar/Nível A",
+          "vb": 5227.69,
+          "total": 7371.05
+        },
+        {
+          "regime": "20 horas - Professor Auxiliar/Nível A",
+          "vb": 2613.84,
+          "total": 3685.52
+        }
+      ],
+      "fonte": "item 14.24.1, Quadro I, p. 8"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "6",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "6",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "A Nota Final (NF) de cada candidato, para efeito da classificação final do Concurso, resultará da média aritmética simples com duas casas decimais, das notas por ele obtidas nas três Provas das fases do concurso a que se submeteu, seguindo arredondamento da Resolução n° 866/66 do IBGE."
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -15597,6 +15637,15 @@ window.CONCURSOS = [
       }
     ],
     "inscritos": {
+      "01": 32,
+      "02": 6,
+      "03": 2,
+      "04": 2,
+      "05": 4,
+      "06": 17,
+      "07": 2,
+      "08": 3,
+      "09": 9,
       "10": 5,
       "11": 2,
       "12": 8,
@@ -15609,16 +15658,7 @@ window.CONCURSOS = [
       "19": 113,
       "20": 14,
       "21": 52,
-      "22": 59,
-      "01": 32,
-      "02": 6,
-      "03": 2,
-      "04": 2,
-      "05": 4,
-      "06": 17,
-      "07": 2,
-      "08": 3,
-      "09": 9
+      "22": 59
     },
     "fonte_dados": {
       "origem": "extracao_v2",
@@ -15633,45 +15673,7 @@ window.CONCURSOS = [
       "publicacao": "2026-06-22",
       "alteracoes": 9
     },
-    "vagas_total": 26,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "40 horas - Professor Auxiliar/Nível A",
-          "vb": 5227.69,
-          "total": 7371.05
-        },
-        {
-          "regime": "20 horas - Professor Auxiliar/Nível A",
-          "vb": 2613.84,
-          "total": 3685.52
-        }
-      ],
-      "fonte": "item 14.24.1, Quadro I, p. 8"
-    },
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "10",
-          "minimo": "6",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "minimo": "6",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "10",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "A Nota Final (NF) de cada candidato, para efeito da classificação final do Concurso, resultará da média aritmética simples com duas casas decimais, das notas por ele obtidas nas três Provas das fases do concurso a que se submeteu, seguindo arredondamento da Resolução n° 866/66 do IBGE."
-    }
+    "vagas_total": 26
   },
   {
     "id": "ifmt-03-2026",
@@ -16525,80 +16527,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "O Anexo XVI já lista os cinco temas possíveis de cada área, e só um é sorteado em 14/10. Quem está habilitado pode preparar as cinco aulas desde já, sem esperar o sorteio: é a melhor janela de preparo do radar. A aula acontece entre 29/10 e 29/11, e a sua data sai na convocação de 09/10, o que dá uma das melhores janelas de preparo do calendário. Mas o tempo é curto e rígido: 30 a 35 minutos, com um minuto de tolerância, e sair disso zera os 5 pontos de gestão do tempo, sem meio-termo. Plano de aula em três vias impressas, entregue antes de começar, e ele precisa bater com a aula, porque a banca avalia a coerência entre os dois. A sala tem só quadro e pincel: se levar projetor, são 5 minutos para montar, e o que passar sai do seu tempo de aula. Corte de 65 pontos na aula. Quem concorre a Português/Espanhol dá duas aulas, uma em cada língua.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-28",
-        "documento": "Edital Retificador 05/2026",
-        "muda": "datas da prova didática, datas da prova de títulos, datas e etapas do concurso"
-      },
-      {
-        "data": "2026-10-14",
-        "documento": "",
-        "muda": "lotações e datas da prova didática"
-      },
-      {
-        "data": "2026-10-02",
-        "documento": "",
-        "muda": "banca"
-      },
-      {
-        "data": "2026-08-20",
-        "documento": "Edital Retificador 04/2026",
-        "muda": "reserva de vagas"
-      },
-      {
-        "data": "2026-08-06",
-        "documento": "Edital Retificador 03/2026",
-        "muda": "datas e inscrição"
-      },
-      {
-        "data": "2026-07-23",
-        "documento": "Edital Retificador 02/2026",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-07-22",
-        "documento": "Edital Retificador e Complementar 01/2026",
-        "muda": "vagas e prova de títulos"
-      }
-    ],
-    "inscritos": {
-      "10": 88,
-      "11": 6,
-      "12": 39,
-      "13": 46,
-      "14": 38,
-      "15": 36,
-      "16": 103,
-      "17": 108,
-      "18": 53,
-      "19": 46,
-      "01": 143,
-      "02": 41,
-      "03": 58,
-      "04": 46,
-      "05": 48,
-      "06": 66,
-      "07": 79,
-      "08": 66,
-      "09": 97
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ifmt-03-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "03/2026",
-      "publicacao": "2026-07-16",
-      "alteracoes": 7
-    },
-    "vagas_total": 21,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -16668,7 +16596,81 @@ window.CONCURSOS = [
         }
       ],
       "formula": "PF = [(PPO x 3) + (PDD x 3) + (PPT x 1)] ÷ 7"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-28",
+        "documento": "Edital Retificador 05/2026",
+        "muda": "datas da prova didática, datas da prova de títulos, datas e etapas do concurso"
+      },
+      {
+        "data": "2026-10-14",
+        "documento": "",
+        "muda": "lotações e datas da prova didática"
+      },
+      {
+        "data": "2026-10-02",
+        "documento": "",
+        "muda": "banca"
+      },
+      {
+        "data": "2026-08-20",
+        "documento": "Edital Retificador 04/2026",
+        "muda": "reserva de vagas"
+      },
+      {
+        "data": "2026-08-06",
+        "documento": "Edital Retificador 03/2026",
+        "muda": "datas e inscrição"
+      },
+      {
+        "data": "2026-07-23",
+        "documento": "Edital Retificador 02/2026",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-07-22",
+        "documento": "Edital Retificador e Complementar 01/2026",
+        "muda": "vagas e prova de títulos"
+      }
+    ],
+    "inscritos": {
+      "01": 143,
+      "02": 41,
+      "03": 58,
+      "04": 46,
+      "05": 48,
+      "06": 66,
+      "07": 79,
+      "08": 66,
+      "09": 97,
+      "10": 88,
+      "11": 6,
+      "12": 39,
+      "13": 46,
+      "14": 38,
+      "15": 36,
+      "16": 103,
+      "17": 108,
+      "18": 53,
+      "19": 46
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ifmt-03-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "03/2026",
+      "publicacao": "2026-07-16",
+      "alteracoes": 7
+    },
+    "vagas_total": 21
   },
   {
     "id": "ufpe-08-2026",
@@ -19316,28 +19318,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Aprovação exige nota mínima 7,0 em cada etapa eliminatória. A nota final é a média ponderada das provas. Homologação prevista para janeiro de 2027.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-08-07",
-        "documento": "1ª Retificação",
-        "muda": "vagas e reserva de vagas"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufpe-08-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "08/2026",
-      "alteracoes": 1
-    },
-    "vagas_total": 40,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -19424,7 +19404,29 @@ window.CONCURSOS = [
         }
       ],
       "formula": "22.1, II: a pontuação final deverá resultar da média ponderada obtida nas provas Escrita, Didática, Defesa de Memorial, de Títulos e, quando aplicável, à prova Didático-Prática e Defesa do Plano de Trabalho, limitada à segunda casa decimal; 22.1, III: os pesos serão definidos pelos Centros Acadêmicos e divulgados através das Informações Complementares ao Edital de cada Área, devendo a soma deles ser igual a 10, e observados os pesos mínimos: a) Prova Escrita com peso mínimo de 03 (três) pontos; e b) Prova Didática com peso mínimo de 03 (três) pontos."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-08-07",
+        "documento": "1ª Retificação",
+        "muda": "vagas e reserva de vagas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufpe-08-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "08/2026",
+      "alteracoes": 1
+    },
+    "vagas_total": 40
   },
   {
     "id": "ufba-06-2026",
@@ -21354,117 +21356,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Aqui está a regra mais dura do radar inteiro: o ponto é sorteado apenas 2 HORAS antes da sua aula, e logo em seguida você tem de entregar 3 vias impressas do plano de aula daquele ponto, sob pena de eliminação. Não dá para escrever o plano na hora. Quem entra nesse concurso precisa chegar com plano pronto e impresso para TODOS os pontos do programa. A aula é de 50 a 60 minutos e não há arguição: a banca não pergunta nada, o que torna a coerência entre plano e aula o eixo da avaliação. Peso 3, o mesmo da escrita. O barema é próprio de cada Congregação e fica publicado junto com o edital da sua área. As provas correm de 03/09 a 06/11, com a data da sua área avisada 30 dias antes.",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Avaliação de títulos, área 22 (Sistema de informação gerencial aplicado à…): um item vale até 30 pontos, acima do teto do seu grupo (20). Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "alteracoes": [
-      {
-        "data": "2026-10-27",
-        "documento": "Cronograma final das provas, Geodésia e Topografia (retificado em 27/10/2026)",
-        "muda": "datas, datas da prova didática e datas da memorial"
-      },
-      {
-        "data": "2026-10-27",
-        "documento": "Cronograma atualizado, Geotecnia (27/10/2026)",
-        "muda": "datas, datas da prova didática, datas da memorial e lotações"
-      },
-      {
-        "data": "2026-10-24",
-        "documento": "Retificação do cronograma do resultado final, Sociologia das Desigualdades Sociais",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-10-21",
-        "documento": "Cronograma do concurso, Eletrotécnica",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-10-21",
-        "documento": "Cronograma retificado em 21/10/2026, Sociologia das Desigualdades Sociais",
-        "muda": "datas da prova escrita, datas da prova didática e datas da memorial"
-      },
-      {
-        "data": "2026-10-20",
-        "documento": "Cronograma de atividades e realização das provas, Química Analítica: Eletroanalítica",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-10-19",
-        "documento": "Cronograma complementar, Perspectivas Indígenas nas Artes",
-        "muda": "datas da prova didática e datas da memorial"
-      },
-      {
-        "data": "2026-10-19",
-        "documento": "Barema da Defesa do Memorial, Geofísica Aplicada (retificado)",
-        "muda": "memorial"
-      },
-      {
-        "data": "2026-10-19",
-        "documento": "Cronograma para realização das provas (atualizado), Química Analítica - Eletroanalítica",
-        "muda": "datas da prova escrita, datas da prova didática e datas da memorial"
-      },
-      {
-        "data": "2026-10-16",
-        "documento": "Cronograma de realização atualizado, Gestão e Educação Permanente em Saúde e Enfermagem",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-10-16",
-        "documento": "Cronograma de realização atualizado, Fundamentos de Enfermagem no Cuidado Individual e…",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-10-16",
-        "documento": "Cronograma de realização atualizado, Enfermagem no Cuidado à Saúde da Mulher na Atenção…",
-        "muda": "datas da prova didática e datas"
-      }
-    ],
-    "inscritos": {
-      "10": 19,
-      "11": 19,
-      "12": 16,
-      "13": 9,
-      "14": 111,
-      "15": 90,
-      "16": 63,
-      "17": 122,
-      "18": 3,
-      "19": 2,
-      "20": 8,
-      "21": 4,
-      "22": 1,
-      "23": 106,
-      "24": 8,
-      "25": 11,
-      "26": 41,
-      "27": 28,
-      "36": 23,
-      "37": 10,
-      "03": 61,
-      "04": 67,
-      "02": 20,
-      "01": 38,
-      "05": 41,
-      "09": 13,
-      "06": 12,
-      "07": 40,
-      "08": 14
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufba-06-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "06/2026",
-      "publicacao": "2026-06-25",
-      "alteracoes": 24
-    },
-    "vagas_total": 35,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -21602,7 +21493,118 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A nota final atribuída a cada candidato/a por cada examinador/a será a resultante da média ponderada das notas das Provas, considerados os pesos previstos no item 8.1 deste Edital. Será considerado/a aprovado/a o/a candidato/a que alcançar, da maioria dos/as examinadores/as, a nota final mínima 7,0 (sete)."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Avaliação de títulos, área 22 (Sistema de informação gerencial aplicado à…): um item vale até 30 pontos, acima do teto do seu grupo (20). Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "alteracoes": [
+      {
+        "data": "2026-10-27",
+        "documento": "Cronograma final das provas, Geodésia e Topografia (retificado em 27/10/2026)",
+        "muda": "datas, datas da prova didática e datas da memorial"
+      },
+      {
+        "data": "2026-10-27",
+        "documento": "Cronograma atualizado, Geotecnia (27/10/2026)",
+        "muda": "datas, datas da prova didática, datas da memorial e lotações"
+      },
+      {
+        "data": "2026-10-24",
+        "documento": "Retificação do cronograma do resultado final, Sociologia das Desigualdades Sociais",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-21",
+        "documento": "Cronograma do concurso, Eletrotécnica",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-21",
+        "documento": "Cronograma retificado em 21/10/2026, Sociologia das Desigualdades Sociais",
+        "muda": "datas da prova escrita, datas da prova didática e datas da memorial"
+      },
+      {
+        "data": "2026-10-20",
+        "documento": "Cronograma de atividades e realização das provas, Química Analítica: Eletroanalítica",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-10-19",
+        "documento": "Cronograma complementar, Perspectivas Indígenas nas Artes",
+        "muda": "datas da prova didática e datas da memorial"
+      },
+      {
+        "data": "2026-10-19",
+        "documento": "Barema da Defesa do Memorial, Geofísica Aplicada (retificado)",
+        "muda": "memorial"
+      },
+      {
+        "data": "2026-10-19",
+        "documento": "Cronograma para realização das provas (atualizado), Química Analítica - Eletroanalítica",
+        "muda": "datas da prova escrita, datas da prova didática e datas da memorial"
+      },
+      {
+        "data": "2026-10-16",
+        "documento": "Cronograma de realização atualizado, Gestão e Educação Permanente em Saúde e Enfermagem",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-10-16",
+        "documento": "Cronograma de realização atualizado, Fundamentos de Enfermagem no Cuidado Individual e…",
+        "muda": "datas da prova didática e datas"
+      },
+      {
+        "data": "2026-10-16",
+        "documento": "Cronograma de realização atualizado, Enfermagem no Cuidado à Saúde da Mulher na Atenção…",
+        "muda": "datas da prova didática e datas"
+      }
+    ],
+    "inscritos": {
+      "03": 61,
+      "04": 67,
+      "13": 9,
+      "25": 11,
+      "24": 8,
+      "02": 20,
+      "15": 90,
+      "27": 28,
+      "12": 16,
+      "23": 106,
+      "16": 63,
+      "01": 38,
+      "05": 41,
+      "18": 3,
+      "21": 4,
+      "19": 2,
+      "14": 111,
+      "09": 13,
+      "11": 19,
+      "36": 23,
+      "37": 10,
+      "06": 12,
+      "07": 40,
+      "10": 19,
+      "08": 14,
+      "22": 1,
+      "20": 8,
+      "26": 41,
+      "17": 122
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufba-06-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "06/2026",
+      "publicacao": "2026-06-25",
+      "alteracoes": 24
+    },
+    "vagas_total": 35
   },
   {
     "id": "uftm-28-2026",
@@ -21830,60 +21832,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Confira a data da SUA lotação: as aulas começam em 01/10 na Odontologia e só terminam em 24/11 na Lotação 01. O formato é duro. O tema sai com 24 horas de antecedência, em sessão de presença obrigatória, e no dia da aula você fica confinado até apresentar. São 50 minutos com tolerância de 5, e quem fala menos de 35 minutos está eliminado na hora. O plano de aula vai em quatro vias impressas e em PDF por e-mail uma hora antes do confinamento. No fim, a banca pode arguir por até 30 minutos.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-28",
-        "documento": "Aviso nº 04",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-10-02",
-        "documento": "Portaria de Pessoal nº 975",
-        "muda": "datas da prova prática"
-      },
-      {
-        "data": "2026-09-11",
-        "documento": "Portaria de Pessoal nº 880",
-        "muda": "lotações"
-      },
-      {
-        "data": "2026-09-04",
-        "documento": "Portaria de Pessoal nº 866",
-        "muda": "datas da prova didática, lotações e prova didática"
-      },
-      {
-        "data": "2026-08-25",
-        "documento": "Retificação nº 2",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-07-23",
-        "documento": "Retificação nº 1",
-        "muda": "datas da prova escrita"
-      }
-    ],
-    "inscritos": {
-      "01": 63,
-      "02": 16,
-      "03": 32,
-      "04": 68
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uftm-28-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "28/2026",
-      "publicacao": "2026-07-20",
-      "alteracoes": 6
-    },
-    "vagas_total": 4,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -21991,7 +21939,61 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 3.1, tabela de remuneração, p. 2"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-28",
+        "documento": "Aviso nº 04",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-10-02",
+        "documento": "Portaria de Pessoal nº 975",
+        "muda": "datas da prova prática"
+      },
+      {
+        "data": "2026-09-11",
+        "documento": "Portaria de Pessoal nº 880",
+        "muda": "lotações"
+      },
+      {
+        "data": "2026-09-04",
+        "documento": "Portaria de Pessoal nº 866",
+        "muda": "datas da prova didática, lotações e prova didática"
+      },
+      {
+        "data": "2026-08-25",
+        "documento": "Retificação nº 2",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-07-23",
+        "documento": "Retificação nº 1",
+        "muda": "datas da prova escrita"
+      }
+    ],
+    "inscritos": {
+      "01": 63,
+      "02": 16,
+      "03": 32,
+      "04": 68
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uftm-28-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "28/2026",
+      "publicacao": "2026-07-20",
+      "alteracoes": 6
+    },
+    "vagas_total": 4
   },
   {
     "id": "ufs-08-2026",
@@ -22682,6 +22684,24 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "As provas podem cair a qualquer momento entre 21/09/2026 e 11/01/2027, conforme o departamento definir. O primeiro calendário saiu em 24/09, o de Ciências Contábeis, com aula em 04 e 05/11. Acompanhe cmop.ufs.br, porque o aviso do seu departamento pode vir com pouca antecedência.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Magistério Superior - 40 horas semanais",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3
+        },
+        {
+          "regime": "Magistério do Ensino Básico, Técnico e Tecnológico (EBTT) - Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 1.3, p. 1"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -22714,25 +22734,7 @@ window.CONCURSOS = [
       "publicacao": "2026-07-15",
       "alteracoes": 1
     },
-    "vagas_total": 8,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "Magistério Superior - 40 horas semanais",
-          "titulacao": "Doutorado",
-          "vb": 4478.03,
-          "rt": 3862.3
-        },
-        {
-          "regime": "Magistério do Ensino Básico, Técnico e Tecnológico (EBTT) - Dedicação Exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77
-        }
-      ],
-      "fonte": "item 1.3, p. 1"
-    }
+    "vagas_total": 8
   },
   {
     "id": "unifesp-2026",
@@ -25104,6 +25106,7 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Não é um concurso só: são 19 editais independentes, cada um com a sua vaga, o seu cronograma e as suas regras. Abra o da sua área antes de qualquer coisa, em phpu.unifesp.br/concurso/inscricao/editais, e confirme se ele é de Magistério Superior ou EBTT. O radar ainda não tem as datas das provas confirmadas em fonte oficial, e por isso não publica período: preferimos não informar a informar errado.",
+    "no_radar_desde": "2026-09-15",
     "detalhamento": "completo",
     "avisos_edital": [
       "Edital 365/2026, avaliação de títulos: os critérios somam 102 pontos, mas o edital declara total de 100. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
@@ -25156,8 +25159,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 38
     },
-    "vagas_total": 41,
-    "no_radar_desde": "2026-09-15"
+    "vagas_total": 41
   },
   {
     "id": "ifmg-2026",
@@ -25362,6 +25364,79 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição aberta até 29/09. A retificação de 04/09 empurrou a prova escrita para 29/11 e a didática para 15 a 19/02/2027, com entrega de memorial antes da aula. São quase três meses entre a escrita e a aula: tempo de sobra para quem começar cedo.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Graduação",
+          "vb": 6397.19,
+          "total": 7589.19
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.19,
+          "rt": 639.72,
+          "total": 8228.91
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 8868.63
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 10787.78
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 14945.96
+        }
+      ],
+      "total_soma": [
+        "vencimento básico",
+        "retribuição por titulação",
+        "auxílio-alimentação"
+      ],
+      "fonte": "item 14.10, Quadro II, p. 22"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova objetiva",
+          "vale": "100",
+          "minimo": "60",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova escrita",
+          "vale": "100",
+          "minimo": "60",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "minimo": "60",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "100",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "Nota Final = Nota da Prova Objetiva + Nota da Prova Dissertativa + Nota da Prova de Desempenho didático + Nota da Prova de Títulos"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -25445,80 +25520,7 @@ window.CONCURSOS = [
       "publicacao": "2026-09-02",
       "alteracoes": 12
     },
-    "vagas_total": 4,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Graduação",
-          "vb": 6397.19,
-          "total": 7589.19
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Aperfeiçoamento",
-          "vb": 6397.19,
-          "rt": 639.72,
-          "total": 8228.91
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Especialização",
-          "vb": 6397.19,
-          "rt": 1279.44,
-          "total": 8868.63
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Mestrado",
-          "vb": 6397.19,
-          "rt": 3198.59,
-          "total": 10787.78
-        },
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77,
-          "total": 14945.96
-        }
-      ],
-      "total_soma": [
-        "vencimento básico",
-        "retribuição por titulação",
-        "auxílio-alimentação"
-      ],
-      "fonte": "item 14.10, Quadro II, p. 22"
-    },
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova objetiva",
-          "vale": "100",
-          "minimo": "60",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova escrita",
-          "vale": "100",
-          "minimo": "60",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "100",
-          "minimo": "60",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "100",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "Nota Final = Nota da Prova Objetiva + Nota da Prova Dissertativa + Nota da Prova de Desempenho didático + Nota da Prova de Títulos"
-    }
+    "vagas_total": 4
   },
   {
     "id": "ufpe-09-2026",
@@ -26310,21 +26312,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "É o concurso do campus de Sertânia, no sertão de Pernambuco, e a metade das vagas puxa para Medicina Veterinária e Energias Renováveis. A inscrição fechou em 23/08 e as provas caem entre 14/10 e 05/11, mas a data exata é da sua unidade acadêmica e deveria ter saído no SIGRH até 14/09. Quem está inscrito precisa olhar o SIGRH agora, porque o intervalo entre a divulgação e a prova é curto. As regras da aula estão na Resolução 15/2022 do CEPE, não no edital: leia a resolução, não só o edital.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufpe-09-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "09/2026",
-      "alteracoes": 1
-    },
-    "vagas_total": 16,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -26411,7 +26398,22 @@ window.CONCURSOS = [
         }
       ],
       "formula": "II - a pontuação final deverá resultar da média ponderada obtida nas provas Escrita, Didática, Defesa de Memorial, de Títulos e, quando aplicável, à prova Didático-Prática e Defesa do Plano de Trabalho; III - os pesos serão definidos pelos Centros Acadêmicos e divulgados através das Informações Complementares ao Edital de cada Área, devendo a soma deles ser igual a 10, e observados os pesos mínimos: a) Prova Escrita com peso mínimo de 03 (três) pontos; e b) Prova Didática com peso mínimo de 03 (três) pontos."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufpe-09-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "09/2026",
+      "alteracoes": 1
+    },
+    "vagas_total": 16
   },
   {
     "id": "unimontes-2026",
@@ -37652,6 +37654,7 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "É o maior concurso docente estadual aberto no Brasil hoje, mais de 400 vagas, e o primeiro da Unimontes desde 2016. Inscrição aberta agora e prova de conhecimentos entre janeiro e fevereiro de 2027, conforme o edital: são de quatro a cinco meses de preparo, cenário raro. As 24 horas entre o sorteio e a aula definem o preparo aqui, dá para montar o plano com calma, mas não dá para improvisar repertório.",
+    "no_radar_desde": "2026-09-15",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -37691,8 +37694,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 27
     },
-    "vagas_total": 408,
-    "no_radar_desde": "2026-09-15"
+    "vagas_total": 408
   },
   {
     "id": "ufrj-942-2026",
@@ -37842,24 +37844,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição encerrada em 27/09 às 23h59 e prova só a partir do fim de dezembro. É o maior prazo de preparo do radar. Vaga única e muito específica. O detalhamento da prova didática não está no edital, sai no cronograma da Escola de Música, publicado com 30 dias de antecedência.",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Avaliação de títulos: a ficha de avaliação soma 100 pontos, mas a nota da etapa é dada em 10. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrj-942-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "942/2026",
-      "publicacao": "2026-08-24",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -37902,7 +37886,25 @@ window.CONCURSOS = [
         }
       ],
       "formula": "Art. 51: Cada examinador(a) extrairá a média aritmética simples (média final) das notas por ele(a) atribuídas a cada candidato(a). Art. 52: Os(As) candidatos(as), desde que alcancem da maioria dos(as) examinadores(as) a média aritmética simples mínima de 7 (sete), serão classificados(as) de acordo com os números de indicações de cada examinador(a), que serão definidas pela classificação dada pelas respectivas médias aritméticas; primeiro colocado é o de maior número de indicações, e o processo se refaz para os seguintes (parágrafo único). Art. 53: em caso de empate entre examinadores, sucessivamente: I - indicações pelas notas da apreciação de títulos e trabalhos; II - da prova didática; III - da prova escrita; IV - da arguição do memorial; V - da prova prática, quando houver; VI - maior tempo no exercício de funções docentes; § 4º: candidato com 60 anos ou mais tem a idade como primeiro critério de desempate."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Avaliação de títulos: a ficha de avaliação soma 100 pontos, mas a nota da etapa é dada em 10. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrj-942-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "942/2026",
+      "publicacao": "2026-08-24",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufsm-198-2026",
@@ -37910,7 +37912,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 198/2026, publicado em 29/06/2026, com 5 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 198/2026, publicado em 29/06/2026, com 6 documentos de alteração publicados depois",
     "vagas": "8 vagas",
     "areas": "7 áreas, entre elas Ciências Agrárias/ Medicina Veterinária/ Clínica e Cirurgia Animal (Ênfase em Medicina de Ruminantes), Engenharias/ Engenharia Sanitária, Ciências Exatas e da Terra/ Matemática, Multidisciplinar/Ensino/ Ensino de Ciências e Matemática e Ciências Exatas e da Terra/ Geociências/ Micrometeorologia",
     "campi": "Santa Maria",
@@ -38518,11 +38520,29 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Cada área tem cronograma próprio. A 2ª etapa (didática e defesa) começa em 17/11 em Matemática, em 23/11 em Ensino de Ciências e Matemática e, pela previsão do memorando, em 30/11 em Micrometeorologia. A instalação da 1ª etapa tem presença obrigatória, e quem falta ou chega atrasado é eliminado. Confira o cronograma da sua área. Se você está inscrito, o que manda é o sorteio 24 horas antes e a média 7,0 na segunda etapa.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.98
+        }
+      ],
+      "fonte": "item 13.2, p. 17"
+    },
     "detalhamento": "completo",
     "avisos_edital": [
       "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
     ],
     "alteracoes": [
+      {
+        "data": "2026-11-25",
+        "documento": "Cronograma retificado da segunda etapa (Ensino de Ciências e Matemática)",
+        "muda": "datas da prova didática"
+      },
       {
         "data": "2026-11-23",
         "documento": "Cronograma da 2ª e 3ª etapa (Micrometeorologia)",
@@ -38569,22 +38589,9 @@ window.CONCURSOS = [
     "edital": {
       "numero": "198/2026",
       "publicacao": "2026-06-29",
-      "alteracoes": 5
+      "alteracoes": 6
     },
-    "vagas_total": 8,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "Dedicação Exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77,
-          "total": 13753.98
-        }
-      ],
-      "fonte": "item 13.2, p. 17"
-    }
+    "vagas_total": 8
   },
   {
     "id": "uema-2026",
@@ -39574,6 +39581,27 @@ window.CONCURSOS = [
     ],
     "formacoes_nota": "Extraídos os Editais 132, 137 e 139/2026. Faltam 129, 130, 133 e 134/2026.",
     "observacao": "Este é o mais imprevisível do radar. O concurso ficou parado por liminar de julho a setembro e voltou em 04/09 e, até agora, não publicou o novo calendário. Quem está inscrito precisa olhar o site da UEMA todo dia, porque o novo calendário sai a qualquer momento e o intervalo entre convocação e aula tende a ser curto. Regra dura de plano de aula: três vias na mão ou eliminação. Os editais 131, 135, 136, 138 e 140 seguem suspensos.",
+    "no_radar_desde": "2026-09-15",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "1.6: O resultado final do concurso será obtido pela média aritmética simples das médias da prova escrita e da prova didática, e da nota atribuída aos títulos. Em caso de empate, desempate em favor do candidato que tiver, nesta ordem: I - a maior média na prova didática; II - a maior média na prova escrita; III - a maior média no julgamento de títulos; IV - o maior tempo no magistério superior; V - a maior idade; VI - maior número de pontos obtidos com produção científica. 1.2.1: apto à prova didática quem obtiver na escrita nota igual ou superior a 7,0, pela média aritmética simples das notas dos membros da Comissão Examinadora; 1.5: títulos restritos a quem obtiver na prova didática nota igual ou superior a 7,0."
+    },
     "detalhamento": "completo",
     "avisos_edital": [
       "Editais 129/2026-GR/UEMA, 130/2026-GR/UEMA, 131/2026-GR/UEMA, 132/2026-GR/UEMA, 133/2026-GR/UEMA, 134/2026-GR/UEMA, 135/2026-GR/UEMA, 136/2026-GR/UEMA, 137/2026-GR/UEMA, 138/2026-GR/UEMA, 139/2026-GR/UEMA e 140/2026-GR/UEMA, remuneração: o edital informa total de R$ 11.294,38, mas vencimento (R$ 7.058,99) mais retribuição (R$ 4.235,29) dão R$ 11.294,28. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
@@ -39600,28 +39628,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 12
     },
-    "vagas_total": 34,
-    "no_radar_desde": "2026-09-15",
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "minimo": "7",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "minimo": "7",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "1.6: O resultado final do concurso será obtido pela média aritmética simples das médias da prova escrita e da prova didática, e da nota atribuída aos títulos. Em caso de empate, desempate em favor do candidato que tiver, nesta ordem: I - a maior média na prova didática; II - a maior média na prova escrita; III - a maior média no julgamento de títulos; IV - o maior tempo no magistério superior; V - a maior idade; VI - maior número de pontos obtidos com produção científica. 1.2.1: apto à prova didática quem obtiver na escrita nota igual ou superior a 7,0, pela média aritmética simples das notas dos membros da Comissão Examinadora; 1.5: títulos restritos a quem obtiver na prova didática nota igual ou superior a 7,0."
-    }
+    "vagas_total": 34
   },
   {
     "id": "ufu-118-2026",
@@ -40547,34 +40554,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "O tema sai na véspera e a aula tem de 40 a 50 minutos, com até 30 minutos de arguição e nota mínima 70. Entre a escrita de 27/09 e a aula há um mês ou mais, conforme o seu edital específico: é tempo para ensaiar com cronômetro todos os pontos da lista.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-09-21",
-        "documento": "Edital PROGEP nº 152/2026 (Edital de Retificação)",
-        "muda": "prova de títulos"
-      },
-      {
-        "data": "2026-08-12",
-        "documento": "Edital PROGEP nº 146/2026 (Edital de Retificação)",
-        "muda": "datas da prova didática"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufu-118-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "118/2026",
-      "publicacao": "2026-07-27",
-      "alteracoes": 2
-    },
-    "vagas_total": 10,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -40682,7 +40661,35 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 4.1, tabela Dedicação Exclusiva (DE), p. 6"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-09-21",
+        "documento": "Edital PROGEP nº 152/2026 (Edital de Retificação)",
+        "muda": "prova de títulos"
+      },
+      {
+        "data": "2026-08-12",
+        "documento": "Edital PROGEP nº 146/2026 (Edital de Retificação)",
+        "muda": "datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufu-118-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "118/2026",
+      "publicacao": "2026-07-27",
+      "alteracoes": 2
+    },
+    "vagas_total": 10
   },
   {
     "id": "ufmg-1632-1633-2026",
@@ -40892,6 +40899,7 @@ window.CONCURSOS = [
     ],
     "formacoes_nota": "Extraído o Edital 1.632/2026. Falta o 1.633/2026.",
     "observacao": "Pelo edital, as provas caem entre 16/09 e 15/11/2026, e a convocação sai com só 15 dias de aviso: a lista de pontos precisa estar estudada antes dela. No Edital 1.632 NÃO há prova escrita, só Títulos, Prova Didática e Prova Prática de desenho de observação, então a aula de 50 minutos decide de verdade, e ela é ainda o primeiro critério de desempate. Como no 1638, a UFMG não pede plano de aula: o que a banca julga é a aula e a arguição que vem depois. A nota vai de 0 a 100 em número inteiro. O Edital 1.633 tem página própria no site da Escola de Belas Artes.",
+    "no_radar_desde": "2026-09-15",
     "detalhamento": "completo",
     "avisos_edital": [],
     "inscritos": {
@@ -40910,8 +40918,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 2
     },
-    "vagas_total": 2,
-    "no_radar_desde": "2026-09-15"
+    "vagas_total": 2
   },
   {
     "id": "ufmg-1638-2026",
@@ -41049,37 +41056,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "A convocação sai com apenas 15 dias de aviso, então a lista de pontos precisa estar estudada antes dela. Três particularidades da UFMG. Não se exige plano de aula: o que a banca julga é a aula e a arguição que vem depois dela. O tempo é de 50 minutos, mas o edital diz que estourar não anula a prova nem desclassifica por si só, o que é raro e tira parte da pressão do relógio. E a nota vai de 0 a 100 em número inteiro, com todas as provas em peso 1, sendo a didática o primeiro critério de desempate. A escrita tem uma hora inicial de consulta bibliográfica: leve o material organizado.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-03",
-        "documento": "Cronograma Atualizado (Anexo da Ata de Atualização do Cronograma)",
-        "muda": "datas da prova de títulos, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-07-28",
-        "documento": "Edital nº 1.706, de 23 de julho de 2026",
-        "muda": "ajustes no edital"
-      }
-    ],
-    "inscritos": {
-      "01": 13
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-1638-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "1638/2026",
-      "publicacao": "2026-07-16",
-      "alteracoes": 2
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -41113,7 +41089,38 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-03",
+        "documento": "Cronograma Atualizado (Anexo da Ata de Atualização do Cronograma)",
+        "muda": "datas da prova de títulos, datas da prova didática e datas"
+      },
+      {
+        "data": "2026-07-28",
+        "documento": "Edital nº 1.706, de 23 de julho de 2026",
+        "muda": "ajustes no edital"
+      }
+    ],
+    "inscritos": {
+      "01": 13
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-1638-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "1638/2026",
+      "publicacao": "2026-07-16",
+      "alteracoes": 2
+    },
+    "vagas_total": 1
   },
   {
     "id": "uncisal-01-2026",
@@ -42948,33 +42955,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Concurso de banca grande, com 43 vagas imediatas e 109 de cadastro de reserva, e metade dos cargos em especialidades médicas. A objetiva de 22/11 é o filtro: quem não passa nela não chega à aula. A didática só é convocada em 30/12, então ela cai em 2027 e há tempo de preparo. Duas regras fogem do padrão. A aula é HÍBRIDA, com a banca por vídeo e você presencialmente na sala, o que muda o jeito de olhar, de usar o quadro e de controlar o ritmo: vale ensaiar para câmera. E o plano de aula vale 2,00 dos 10,00, é enviado por upload depois do sorteio do tema e antes da aula, em modelo próprio do Cebraspe. Quem não envia está eliminado, sem chance de compensar. Aula de até 30 minutos, mais 10 de arguição, e o corte é 6,00.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-05",
-        "documento": "Edital nº 5 - UNCISAL, de 5 de novembro de 2026",
-        "muda": "datas da prova objetiva"
-      },
-      {
-        "data": "2026-07-16",
-        "documento": "Edital nº 2 - UNCISAL, de 16 de julho de 2026",
-        "muda": "vagas e prova de títulos"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uncisal-01-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "1/2026",
-      "alteracoes": 2
-    },
-    "vagas_total": 43,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -43004,7 +42984,34 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A nota final no concurso será o somatório da nota final nas provas objetivas (NFPO), da nota na prova didática (NPD) e da pontuação na avaliação de títulos."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-05",
+        "documento": "Edital nº 5 - UNCISAL, de 5 de novembro de 2026",
+        "muda": "datas da prova objetiva"
+      },
+      {
+        "data": "2026-07-16",
+        "documento": "Edital nº 2 - UNCISAL, de 16 de julho de 2026",
+        "muda": "vagas e prova de títulos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uncisal-01-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "1/2026",
+      "alteracoes": 2
+    },
+    "vagas_total": 43
   },
   {
     "id": "unifal-002-2026",
@@ -43620,22 +43627,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Os oito editais de área saíram em 11/09/2026 e cada um tem prazo e cronograma próprios: abra o da sua antes de tudo. A aula é longa, de 50 a 60 minutos, e o ponto sai logo depois do sorteio da escrita, com no mínimo 24 horas de antecedência. Duas coisas pegam quem não lê o edital inteiro. O plano de aula é entregue no sorteio da ordem de apresentação, não no dia da aula, em 3 a 5 vias impressas e lacradas. E não há arguição: o edital veda a interação com a banca, então a aula é julgada sozinha. Em Língua Inglesa, o plano vai escrito em inglês.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unifal-002-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "002/2026",
-      "publicacao": "2026-09-11",
-      "alteracoes": 0
-    },
-    "vagas_total": 8,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -43676,7 +43667,23 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 3.1, Quadro 2"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unifal-002-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "002/2026",
+      "publicacao": "2026-09-11",
+      "alteracoes": 0
+    },
+    "vagas_total": 8
   },
   {
     "id": "ufpel-028-2026",
@@ -43684,7 +43691,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Pelotas",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 33 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 34 documentos de alteração publicados depois",
     "vagas": "32 vagas, com 40% reservadas a negros, indígenas e quilombolas e 5% a pessoas com deficiência",
     "areas": "28 áreas, entre elas Mercadologia, Teoria da Computação, Ciência da Computação, Processamento de Sinais e Eletrônica e Irrigação e Drenagem",
     "campi": "Pelotas e/ou proximidades",
@@ -45234,9 +45241,48 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "A janela de provas é larga, de 23/11 a 11/12, e a data e a hora de cada área estão no formulário de homologação publicado em 30/10. Dá para montar a aula antes disso. Plano de aula é obrigatório, uma cópia por examinador, e a sessão é gravada em áudio e vídeo. Não existe corte só na didática: o que elimina é a nota final abaixo de 7,0.",
+    "no_radar_desde": "2026-09-15",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40h com DE",
+          "titulacao": "Residência",
+          "vb": 6397.19,
+          "rt": 671.71,
+          "total": 5149.74
+        },
+        {
+          "regime": "40h com DE",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "40h com DE",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        },
+        {
+          "regime": "20h",
+          "titulacao": "Residência",
+          "vb": 3198.59,
+          "rt": 319.86,
+          "total": 3518.45
+        }
+      ],
+      "fonte": "item 3.2, Tabela I, p. 2"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
+      {
+        "data": "2026-11-26",
+        "documento": "Edital CPP nº 028/2026, Retificação local de início",
+        "muda": "datas"
+      },
       {
         "data": "2026-11-17",
         "documento": "Edital CPP nº 028/2026 Convocação, Procedimento de Confirmação Complementar à…",
@@ -45291,14 +45337,18 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Formulário de homologação, banca e cronograma, área 12 (SEI nº 4381551)",
         "muda": "datas, datas da prova escrita e datas da prova didática"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Formulário de homologação, banca e cronograma, área 06 (SEI nº 4384914)",
-        "muda": "datas, datas da prova escrita e datas da prova didática"
       }
     ],
     "inscritos": {
+      "01": 36,
+      "02": 8,
+      "03": 25,
+      "04": 16,
+      "05": 8,
+      "06": 24,
+      "07": 13,
+      "08": 10,
+      "09": 28,
       "10": 47,
       "11": 21,
       "12": 28,
@@ -45317,16 +45367,7 @@ window.CONCURSOS = [
       "25": 27,
       "26": 20,
       "27": 160,
-      "28": 32,
-      "01": 36,
-      "02": 8,
-      "03": 25,
-      "04": 16,
-      "05": 8,
-      "06": 24,
-      "07": 13,
-      "08": 10,
-      "09": 28
+      "28": 32
     },
     "fonte_dados": {
       "origem": "extracao_v2",
@@ -45339,43 +45380,9 @@ window.CONCURSOS = [
     "edital": {
       "numero": "028/2026",
       "publicacao": "2026-09-14",
-      "alteracoes": 33
+      "alteracoes": 34
     },
-    "vagas_total": 32,
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "40h com DE",
-          "titulacao": "Residência",
-          "vb": 6397.19,
-          "rt": 671.71,
-          "total": 5149.74
-        },
-        {
-          "regime": "40h com DE",
-          "titulacao": "Mestrado",
-          "vb": 6397.19,
-          "rt": 3198.59,
-          "total": 9595.78
-        },
-        {
-          "regime": "40h com DE",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77,
-          "total": 13753.96
-        },
-        {
-          "regime": "20h",
-          "titulacao": "Residência",
-          "vb": 3198.59,
-          "rt": 319.86,
-          "total": 3518.45
-        }
-      ],
-      "fonte": "item 3.2, Tabela I, p. 2"
-    }
+    "vagas_total": 32
   },
   {
     "id": "uesc-050-2026",
@@ -45741,6 +45748,34 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "É a didática mais próxima do radar. Computação e Engenharia Civil têm aula em 23/09 e o ponto é sorteado no mesmo dia, sem 24 horas de preparo. Medicina cai entre 25/09 e 14/10. O candidato já indicou 1ª e 2ª opção de ponto na inscrição e a aula sai dessas opções, então a preparação é sobre dois temas conhecidos. Confirme a data da sua área no cronograma de 30/08 publicado no portal.",
+    "no_radar_desde": "2026-09-15",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1"
+        }
+      ],
+      "formula": "8.2: a média ponderada das notas da Prova Escrita, da Prova Didática e da defesa do Plano de Trabalho é a Média Parcial (MP), de caráter classificatório e eliminatório, MP = [(PE x 2) + (PD x 2) + (PL x 1)] / 5 (Anexo IX); 8.2.1: aprovado(a) quem obtiver MP igual ou superior a 7,00 (sete); 8.3: a Média Final (MF) é a média ponderada da Prova Escrita, da Prova Didática, da defesa do Plano de Trabalho e da Prova de Títulos, de caráter apenas classificatório, MF = [(PE x 2) + (PD x 2) + (PL x 1) + (PT x 1)] / 6 (Anexo IX); 8.4: médias na escala de 0,00 a 10,00, com dois algarismos decimais."
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -45777,35 +45812,7 @@ window.CONCURSOS = [
       "numero": "50/2026",
       "alteracoes": 4
     },
-    "vagas_total": 4,
-    "no_radar_desde": "2026-09-15",
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "10",
-          "minimo": "7",
-          "peso": "2",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "peso": "2"
-        },
-        {
-          "etapa": "Projeto ou plano de trabalho",
-          "vale": "10",
-          "peso": "1"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "10",
-          "peso": "1"
-        }
-      ],
-      "formula": "8.2: a média ponderada das notas da Prova Escrita, da Prova Didática e da defesa do Plano de Trabalho é a Média Parcial (MP), de caráter classificatório e eliminatório, MP = [(PE x 2) + (PD x 2) + (PL x 1)] / 5 (Anexo IX); 8.2.1: aprovado(a) quem obtiver MP igual ou superior a 7,00 (sete); 8.3: a Média Final (MF) é a média ponderada da Prova Escrita, da Prova Didática, da defesa do Plano de Trabalho e da Prova de Títulos, de caráter apenas classificatório, MF = [(PE x 2) + (PD x 2) + (PL x 1) + (PT x 1)] / 6 (Anexo IX); 8.4: médias na escala de 0,00 a 10,00, com dois algarismos decimais."
-    }
+    "vagas_total": 4
   },
   {
     "id": "uneb-085-2026",
@@ -46314,6 +46321,37 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "A aula pública pesa 4, o mesmo que a prova escrita, e junto com o memorial define tudo. O plano de aula é obrigatório em três vias e esquecer custa 2 pontos direto na nota. Não há arguição depois da aula, então a banca julga a aula em si, sem chance de recuperar na resposta. A fórmula é (escrita x 4 + aula x 4 + memorial x 2) dividido por 10, e o corte é 7,0.",
+    "no_radar_desde": "2026-09-15",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "4",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "4",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "7.9: NPF = [(PE × 4) + (AP × 4) + (AM × 2)] ÷ 10, em que PE = média obtida na Prova Escrita, AP = média obtida na Aula Pública e AM = média obtida na Apresentação de Memorial; 7.9.1: classificado(a) para a Prova de Títulos quem obtiver NPF igual ou superior a 7,0 (sete); 7.11: NF = NPF + PT, em que PT = nota da Prova de Títulos; 9.7: classificação final em ordem decrescente da Nota Final (NF)."
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -46350,38 +46388,7 @@ window.CONCURSOS = [
       "publicacao": "2026-09-09",
       "alteracoes": 2
     },
-    "vagas_total": 7,
-    "no_radar_desde": "2026-09-15",
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "10",
-          "minimo": "7",
-          "peso": "4",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "minimo": "7",
-          "peso": "4",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Memorial",
-          "vale": "10",
-          "peso": "2",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "10",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "7.9: NPF = [(PE × 4) + (AP × 4) + (AM × 2)] ÷ 10, em que PE = média obtida na Prova Escrita, AP = média obtida na Aula Pública e AM = média obtida na Apresentação de Memorial; 7.9.1: classificado(a) para a Prova de Títulos quem obtiver NPF igual ou superior a 7,0 (sete); 7.11: NF = NPF + PT, em que PT = nota da Prova de Títulos; 9.7: classificação final em ordem decrescente da Nota Final (NF)."
-    }
+    "vagas_total": 7
   },
   {
     "id": "usp-fm-199-2026",
@@ -46546,22 +46553,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição longa, de 21/09 a 04/11, o que dá tempo real de preparo. A aula é de 40 a 60 minutos e divide o julgamento com o memorial arguido e com um seminário de proposta de pesquisa, então o candidato precisa chegar com três peças prontas, não só com a aula. A mesma página da FMUSP lista cerca de 28 editais de Professor Doutor ativos em 2026: vale abrir a lista inteira antes de escolher.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-fm-199-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "DVACAD/FM/199/2026",
-      "publicacao": "2026-09-14",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -46591,7 +46582,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas, observados os pesos fixados no item 4 (memorial 4, prova didática 3, seminário 3) e a eventual aplicação da pontuação diferenciada (PD = (MCA - MCPPI) / MCPPI; NFCPPI = (1 + PD) * NSCPPI). 9: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 11: serão considerados habilitados os candidatos que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 12: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas. 13: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-fm-199-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "DVACAD/FM/199/2026",
+      "publicacao": "2026-09-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufrpe-21-2026",
@@ -47730,34 +47737,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição até 13/10 e aula só em 15 ou 16 de dezembro: quase três meses de preparo, o que é raro. Três coisas decidem aqui. O plano de aula vale 1,0 da nota, pela coerência entre o que está escrito e o que você faz na aula, e sem as quatro vias na mão você não entra na sala. Não há arguição, então a banca julga a aula e nada mais, sem chance de recuperar na resposta. E o tempo vale outro 1,0, com 0,5 de desconto extra se sair do intervalo de 45 a 55 minutos. A sala tem só lousa, marcador e apagador, e o tempo de montar seu equipamento corre dentro da aula. O barema é conhecimento 3,0, exposição 2,0, atualização científica 1,5, metodologia e recurso didático 1,5, coerência com o plano 1,0 e tempo 1,0.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-09-21",
-        "documento": "Edital nº 24/2026",
-        "muda": "vagas e reserva de vagas"
-      },
-      {
-        "data": "2026-09-14",
-        "documento": "Edital nº 23/2026",
-        "muda": "vagas"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrpe-21-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "21/2026",
-      "publicacao": "2026-09-08",
-      "alteracoes": 2
-    },
-    "vagas_total": 12,
     "no_radar_desde": "2026-09-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -47802,7 +47781,35 @@ window.CONCURSOS = [
         }
       ],
       "formula": "Nota Final do Concurso (NFC) = (3,0 x PE) + (3,0 x PD)+(2,0 x PA) + (2,0 x PT), sobre 10; PE = Nota Final da Prova Escrita; PD = Nota Final da Prova Didática; PA = Nota Final da Prova de Defesa de Plano de Atividades; PT = Nota Final da Prova de Títulos. 23.2: média ponderada das notas finais das provas, com precisão de duas casas decimais. 16.5: nota mínima 7,0 em cada fase eliminatória. 24.5, c: reprovado o candidato que não obtiver nota final igual ou superior a 7,0, ou que não atenda ao Anexo II do Decreto nº 9.739/2019; 24.5.1: o candidato aprovado em todas as fases eliminatórias e com nota final inferior a 7,0 por causa da Prova de Títulos está aprovado, desde que atenda ao quantitativo do Anexo II do Decreto nº 9.739/2019."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-09-21",
+        "documento": "Edital nº 24/2026",
+        "muda": "vagas e reserva de vagas"
+      },
+      {
+        "data": "2026-09-14",
+        "documento": "Edital nº 23/2026",
+        "muda": "vagas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrpe-21-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "21/2026",
+      "publicacao": "2026-09-08",
+      "alteracoes": 2
+    },
+    "vagas_total": 12
   },
   {
     "id": "unesp-assistente-2026",
@@ -48230,6 +48237,7 @@ window.CONCURSOS = [
     ],
     "formacoes_nota": "Extraídos os Editais 88, 112, 729 e 743/2026. Faltam 091, 163, 217 e 336/2026.",
     "observacao": "São 8 concursos independentes, cada um com uma vaga e prazo próprio de inscrição, o último até 03/12/2026. Confira o seu antes de tudo. As regras da aula são iguais nos oito, e duas mudam todo o preparo. A primeira: o ponto é sorteado no dia da prova escrita, então o tema é conhecido com antecedência e dá para preparar com calma, coisa rara em concurso. A segunda: o tempo é tudo ou nada. Menos de 40 ou mais de 60 minutos zera a prova inteira, não desconta ponto. O plano de aula vale 1,0 e é entregue no dia, antes de começar. Quem elimina é a escrita, com corte 7,0; a didática decide a colocação. Cada edital tem página própria em inscricoes.unesp.br.",
+    "no_radar_desde": "2026-09-16",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -48250,8 +48258,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 8
     },
-    "vagas_total": 8,
-    "no_radar_desde": "2026-09-16"
+    "vagas_total": 8
   },
   {
     "id": "unesp-titular-2026",
@@ -48271,7 +48278,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-08-03",
       "fim": "2026-11-27",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 286,00"
     },
     "etapas": [
@@ -48555,6 +48562,7 @@ window.CONCURSOS = [
     ],
     "formacoes_nota": "Extraídos os Editais 68, 111, 135, 138, 139, 340 e 444/2026. Faltam 084, 161, 210, 294 e 305/2026.",
     "observacao": "São 10 concursos independentes, cada um com prazo próprio, o último até 27/11/2026 (Edital 96/2026 FCF): confira o seu antes de tudo. O funcionamento é o oposto de tudo o mais no radar. Não há sorteio de ponto: o próprio candidato escolhe o assunto da aula na inscrição e já entrega ali o plano de aula e a bibliografia. A aula é de 50 a 60 minutos e em nível de pós-graduação, não de graduação. Como o tema é escolhido e o plano vai antes, a banca julga exatamente o que você se propôs a fazer, e a coerência entre proposta e execução é o que está em jogo. A didática pesa 1, contra 2 dos títulos, então decide desempate mais do que classificação. Exige Livre-Docência há pelo menos 6 anos: é concurso para quem já está na carreira, não porta de entrada. Cada edital tem página própria em inscricoes.unesp.br.",
+    "no_radar_desde": "2026-09-16",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -48577,8 +48585,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 10
     },
-    "vagas_total": 10,
-    "no_radar_desde": "2026-09-16"
+    "vagas_total": 10
   },
   {
     "id": "usp-if-58-2026",
@@ -48688,22 +48695,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Não tem prova escrita: a aula de 40 a 60 minutos, em nível de pós-graduação e com programa fechado de mecânica quântica, pesa 3 e divide a nota com o memorial arguido e o projeto de pesquisa. Dá para fazer em inglês.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-if-58-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "IF 58/2026",
-      "publicacao": "2026-07-01",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-09-22",
     "remuneracao_tabela": {
       "linhas": [
@@ -48733,7 +48724,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "Item 7: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas, observados os pesos fixados no item 3 (memorial 4, didática 3, projeto 3) e a eventual aplicação da pontuação diferenciada (§§ 1º a 6º). Item 08: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. Item 10: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). Item 11: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. Item 12: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações será decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-if-58-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "IF 58/2026",
+      "publicacao": "2026-07-01",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "usp-fm-152-168-2026",
@@ -49094,6 +49101,7 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "São 7 concursos independentes, cada um com prazo próprio: 152 e 153 fecham em 30/09, 154 e 155 em 02/10, e 166, 167 e 168 em 23/10. Leia o seu edital para saber duração da aula, sorteio e demais provas.",
+    "no_radar_desde": "2026-09-22",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -49112,8 +49120,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "editais": 7
-    },
-    "no_radar_desde": "2026-09-22"
+    }
   },
   {
     "id": "ufrn-108-2026",
@@ -49734,60 +49741,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição de 28/09 a 23/10 pelo SIGRH. Depois das retificações de 22/09 e 29/09, o edital passou de 9 para 15 vagas, em 14 áreas, espalhadas por Natal, Caicó, Santa Cruz e Currais Novos, então trabalhe sempre pela versão retificada. A escrita e o sorteio dos temas da didática são em 21/02/2027, às 8h, menos nas áreas do Departamento de Informática e Matemática Aplicada, que fazem a escrita às 14h do mesmo dia, pela retificação de 09/10. Leia o edital antes de se inscrever e confira os pontos da sua área.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-27",
-        "documento": "Edital nº 108/2026-PROGESP republicado (versão 3), com a marca \"(Retificado no DOU nº…",
-        "muda": "inscrição, prazo de inscrição e datas"
-      },
-      {
-        "data": "2026-10-09",
-        "documento": "Aviso de Retificação do Edital nº 108/2026-Progesp (DOU nº 192, de 09/10/2026)",
-        "muda": "datas da prova escrita e datas da prova didática"
-      },
-      {
-        "data": "2026-09-29",
-        "documento": "Aviso de Retificação do Edital nº 108/2026-Progesp (DOU nº 184, de 29/09/2026)",
-        "muda": "vagas e reserva de vagas"
-      },
-      {
-        "data": "2026-09-22",
-        "documento": "Retificação do Edital nº 108/2026-Progesp (DOU nº 179, de 22/09/2026)",
-        "muda": "vagas e reserva de vagas"
-      }
-    ],
-    "inscritos": {
-      "10": 34,
-      "11": 16,
-      "12": 7,
-      "13": 26,
-      "14": 9,
-      "01": 13,
-      "02": 91,
-      "03": 5,
-      "04": 7,
-      "05": 5,
-      "06": 170,
-      "07": 5,
-      "08": 12,
-      "09": 42
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrn-108-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "108/2026-PROGESP",
-      "publicacao": "2026-09-16",
-      "alteracoes": 4
-    },
-    "vagas_total": 15,
     "no_radar_desde": "2026-09-22",
     "remuneracao_tabela": {
       "linhas": [
@@ -49858,7 +49811,61 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NFC = 0,4 . PE + 0,3 . PD + 0,2 . MPAP + 0,1 . PT"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-27",
+        "documento": "Edital nº 108/2026-PROGESP republicado (versão 3), com a marca \"(Retificado no DOU nº…",
+        "muda": "inscrição, prazo de inscrição e datas"
+      },
+      {
+        "data": "2026-10-09",
+        "documento": "Aviso de Retificação do Edital nº 108/2026-Progesp (DOU nº 192, de 09/10/2026)",
+        "muda": "datas da prova escrita e datas da prova didática"
+      },
+      {
+        "data": "2026-09-29",
+        "documento": "Aviso de Retificação do Edital nº 108/2026-Progesp (DOU nº 184, de 29/09/2026)",
+        "muda": "vagas e reserva de vagas"
+      },
+      {
+        "data": "2026-09-22",
+        "documento": "Retificação do Edital nº 108/2026-Progesp (DOU nº 179, de 22/09/2026)",
+        "muda": "vagas e reserva de vagas"
+      }
+    ],
+    "inscritos": {
+      "01": 13,
+      "02": 91,
+      "03": 5,
+      "04": 7,
+      "05": 5,
+      "06": 170,
+      "07": 5,
+      "08": 12,
+      "09": 42,
+      "10": 34,
+      "11": 16,
+      "12": 7,
+      "13": 26,
+      "14": 9
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrn-108-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "108/2026-PROGESP",
+      "publicacao": "2026-09-16",
+      "alteracoes": 4
+    },
+    "vagas_total": 15
   },
   {
     "id": "ufersa-030-2026",
@@ -51236,69 +51243,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "A aula cai de 30/11 a 03/12, conforme o grupo, e o ponto sai com 24 horas de antecedência, tirado de 9 pontos do Anexo I, sem o que já caiu na escrita. São 40 a 60 minutos, com três vias impressas do plano de aula e gravação em áudio e vídeo. O cronograma é provisório: confirme o seu grupo antes de fechar a agenda.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-27",
-        "documento": "Anexo II - Cronograma provisório (retificado em 27/10/2026)",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-10-13",
-        "documento": "Edital nº 033/2026",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-09-30",
-        "documento": "Edital nº 32/2026",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-09-25",
-        "documento": "Edital nº 031/2026",
-        "muda": "vagas, reserva de vagas, inscrição e datas"
-      }
-    ],
-    "inscritos": {
-      "10": 27,
-      "11": 17,
-      "12": 29,
-      "13": 30,
-      "14": 37,
-      "15": 35,
-      "16": 7,
-      "17": 2,
-      "18": 24,
-      "19": 64,
-      "20": 6,
-      "21": 12,
-      "22": 18,
-      "23": 20,
-      "24": 9,
-      "02": 40,
-      "03": 22,
-      "04": 13,
-      "05": 10,
-      "06": 36,
-      "07": 6,
-      "08": 10,
-      "09": 24
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufersa-030-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "030/2026",
-      "publicacao": "2026-09-21",
-      "alteracoes": 4
-    },
-    "vagas_total": 24,
     "no_radar_desde": "2026-09-22",
     "remuneracao_tabela": {
       "linhas": [
@@ -51369,7 +51313,70 @@ window.CONCURSOS = [
         }
       ],
       "formula": "Índice de Classificação: IC = ((3PE+3PD+2MPT+2ET)/10), em conformidade com a letra \"b\" do Art. 23 da Resolução CONSUNI/UFERSA 003/2012 (8.2). Aprovado o candidato com média mínima 7,0 na Prova Escrita, na Prova de Aptidão Didática e na defesa do Memorial e Plano de Trabalho (8.2.1); classificado o candidato aprovado dentro do número de vagas da disciplina/área, após a aplicação da pontuação do Exame de Títulos na fórmula (8.2.2)."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-27",
+        "documento": "Anexo II - Cronograma provisório (retificado em 27/10/2026)",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-13",
+        "documento": "Edital nº 033/2026",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-09-30",
+        "documento": "Edital nº 32/2026",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-09-25",
+        "documento": "Edital nº 031/2026",
+        "muda": "vagas, reserva de vagas, inscrição e datas"
+      }
+    ],
+    "inscritos": {
+      "02": 40,
+      "03": 22,
+      "04": 13,
+      "05": 10,
+      "06": 36,
+      "07": 6,
+      "08": 10,
+      "09": 24,
+      "10": 27,
+      "11": 17,
+      "12": 29,
+      "13": 30,
+      "14": 37,
+      "15": 35,
+      "16": 7,
+      "17": 2,
+      "18": 24,
+      "19": 64,
+      "20": 6,
+      "21": 12,
+      "22": 18,
+      "23": 20,
+      "24": 9
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufersa-030-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "030/2026",
+      "publicacao": "2026-09-21",
+      "alteracoes": 4
+    },
+    "vagas_total": 24
   },
   {
     "id": "ufc-48-2026",
@@ -54319,103 +54326,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição de 04/10, às 10h, a 13/10 pelo site da CCV. São 65 vagas em 55 áreas e seis campi, número fixado pelo Aditivo nº 02, então a primeira coisa é achar a sua área no quadro de vagas e ler o cronograma próprio dela. As datas das provas estão no edital e no site do concurso.",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Prova didática, áreas 33 (Aprendizado de Máquina e Visão Computacional), 34 (Cibersegurança), 35 (Criptografia), 36 (Engenharia de Software Seguro), 37 (Forense Digital), 38 (Processamento de Dados em Larga Escala e…), 39 (Processamento de Linguagem Natural) e 40 (Sistemas de Informação): os critérios somam 9 pontos, mas o edital declara total de 10. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "alteracoes": [
-      {
-        "data": "2026-10-21",
-        "documento": "Aditivo nº 04 ao Edital nº 48/2026/CCV/UFC",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-09-28",
-        "documento": "Aditivo nº 03 ao Edital nº 48/2026/CCV/UFC",
-        "muda": "vagas, prova escrita, prova didática e etapas do concurso e outros pontos"
-      },
-      {
-        "data": "2026-09-23",
-        "documento": "Aditivo nº 01 ao Edital nº 48/2026/CCV/UFC",
-        "muda": "datas, prazo de inscrição e inscrição"
-      },
-      {
-        "data": "2026-09-23",
-        "documento": "Aditivo nº 02 ao Edital nº 48/2026/CCV/UFC",
-        "muda": "vagas e reserva de vagas"
-      }
-    ],
-    "inscritos": {
-      "10": 68,
-      "11": 25,
-      "12": 29,
-      "13": 3,
-      "14": 5,
-      "15": 12,
-      "16": 9,
-      "17": 47,
-      "18": 26,
-      "19": 8,
-      "20": 55,
-      "21": 1,
-      "22": 29,
-      "23": 24,
-      "24": 89,
-      "25": 10,
-      "26": 48,
-      "27": 26,
-      "28": 24,
-      "29": 3,
-      "30": 14,
-      "31": 16,
-      "32": 4,
-      "33": 17,
-      "34": 2,
-      "35": 2,
-      "36": 12,
-      "37": 3,
-      "38": 8,
-      "39": 12,
-      "40": 21,
-      "41": 14,
-      "42": 11,
-      "43": 29,
-      "44": 42,
-      "45": 40,
-      "46": 12,
-      "47": 17,
-      "48": 8,
-      "49": 5,
-      "50": 7,
-      "51": 8,
-      "52": 5,
-      "53": 7,
-      "54": 6,
-      "55": 27,
-      "01": 5,
-      "02": 35,
-      "03": 10,
-      "04": 16,
-      "05": 9,
-      "06": 16,
-      "07": 21,
-      "08": 23,
-      "09": 26
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufc-48-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "48/2026/CCV/UFC",
-      "publicacao": "2026-09-23",
-      "alteracoes": 4
-    },
-    "vagas_total": 65,
     "no_radar_desde": "2026-09-23",
     "remuneracao_tabela": {
       "linhas": [
@@ -54470,7 +54380,104 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 3.5, Quadro 1, p. 7"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Prova didática, áreas 33 (Aprendizado de Máquina e Visão Computacional), 34 (Cibersegurança), 35 (Criptografia), 36 (Engenharia de Software Seguro), 37 (Forense Digital), 38 (Processamento de Dados em Larga Escala e…), 39 (Processamento de Linguagem Natural) e 40 (Sistemas de Informação): os critérios somam 9 pontos, mas o edital declara total de 10. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "alteracoes": [
+      {
+        "data": "2026-10-21",
+        "documento": "Aditivo nº 04 ao Edital nº 48/2026/CCV/UFC",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-09-28",
+        "documento": "Aditivo nº 03 ao Edital nº 48/2026/CCV/UFC",
+        "muda": "vagas, prova escrita, prova didática e etapas do concurso e outros pontos"
+      },
+      {
+        "data": "2026-09-23",
+        "documento": "Aditivo nº 01 ao Edital nº 48/2026/CCV/UFC",
+        "muda": "datas, prazo de inscrição e inscrição"
+      },
+      {
+        "data": "2026-09-23",
+        "documento": "Aditivo nº 02 ao Edital nº 48/2026/CCV/UFC",
+        "muda": "vagas e reserva de vagas"
+      }
+    ],
+    "inscritos": {
+      "01": 5,
+      "02": 35,
+      "03": 10,
+      "04": 16,
+      "05": 9,
+      "06": 16,
+      "07": 21,
+      "08": 23,
+      "09": 26,
+      "10": 68,
+      "11": 25,
+      "12": 29,
+      "13": 3,
+      "14": 5,
+      "15": 12,
+      "16": 9,
+      "17": 47,
+      "18": 26,
+      "19": 8,
+      "20": 55,
+      "21": 1,
+      "22": 29,
+      "23": 24,
+      "24": 89,
+      "25": 10,
+      "26": 48,
+      "27": 26,
+      "28": 24,
+      "29": 3,
+      "30": 14,
+      "31": 16,
+      "32": 4,
+      "33": 17,
+      "34": 2,
+      "35": 2,
+      "36": 12,
+      "37": 3,
+      "38": 8,
+      "39": 12,
+      "40": 21,
+      "41": 14,
+      "42": 11,
+      "43": 29,
+      "44": 42,
+      "45": 40,
+      "46": 12,
+      "47": 17,
+      "48": 8,
+      "49": 5,
+      "50": 7,
+      "51": 8,
+      "52": 5,
+      "53": 7,
+      "54": 6,
+      "55": 27
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufc-48-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "48/2026/CCV/UFC",
+      "publicacao": "2026-09-23",
+      "alteracoes": 4
+    },
+    "vagas_total": 65
   },
   {
     "id": "ufvjm-101-2026",
@@ -54478,7 +54485,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 7 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 14 documentos de alteração publicados depois",
     "vagas": "24 vagas",
     "areas": "23 áreas, entre elas Ciência da Computação (ou Informática) OU Engenharias - Subárea: Análise de Algoritmos e Complexidade de Computação ou Metodologia e Técnicas da Computação ou Banco de Dados ou Sistemas de Informação ou Linguagens de Programação ou Inteligência Artificial ou Inteligência Computacional, Ciência da Computação (ou Informática) OU Engenharias - Subárea: Sistemas de Computação OU Arquitetura de Sistemas de Computação OU Hardware OU Linguagens de Programação OU Metodologia e Técnicas da Computação OU Sistemas de Informação OU Inteligência Artificia, Interdisciplinar, Sociologia, Odontologia (4.02.00.00- 0) - Subárea: Clínica Odontológica (4.02.01.00-7) - Especialidade: em Dentística ou Prótese Dentária e Ciências Exatas e da Terra/Química",
     "campi": "Conceição do Mato Dentro, Diamantina, Janaúba, Teófilo Otoni e Unaí",
@@ -54538,9 +54545,9 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2026-12-14",
+          "valor": "2026-12-28",
           "fim": "2027-05-05",
-          "nota": "Para Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…), o documento traz 15/02/2026 a 26/02/2026, com o ano provavelmente trocado; confira na página do concurso. Datas por área: Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.21 (Educação (70800006) - Subárea: Fundamentos…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12 a 05/02; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 14/12 a 17/02; Área 101.1 (Ciência da Computação (ou Informática) OU…), Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.2 (Ciência da Computação (ou Informática) OU…): 29/12 a 22/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
+          "nota": "Datas por área: Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos",
@@ -54561,9 +54568,9 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2026-12-14",
-          "fim": "2027-04-15",
-          "nota": "Datas por área: Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.21 (Educação (70800006) - Subárea: Fundamentos…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12 a 05/02; Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 08/04"
+          "valor": "2026-12-28",
+          "fim": "2027-04-16",
+          "nota": "Datas por área: Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 04/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 10/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 08/04"
         },
         "detalhe": {}
       },
@@ -54573,9 +54580,9 @@ window.CONCURSOS = [
         "carater": "Classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2026-12-14",
+          "valor": "2026-12-28",
           "fim": "2027-05-06",
-          "nota": "Para Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…), o documento traz 15/02/2026 a 26/02/2026, com o ano provavelmente trocado; confira na página do concurso. Datas por área: Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.21 (Educação (70800006) - Subárea: Fundamentos…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12 a 05/02; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 14/12 a 17/02; Área 101.1 (Ciência da Computação (ou Informática) OU…), Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.2 (Ciência da Computação (ou Informática) OU…): 29/12 a 22/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
+          "nota": "Datas por área: Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
         },
         "detalhe": {}
       },
@@ -56185,6 +56192,19 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Inscrição até 23/10 e 24 vagas de doutorado em seis cidades de Minas. Seis áreas (101.3, 101.7, 101.8, 101.9, 101.20 e 101.23) tiveram a inscrição prorrogada até 06/11 pelo Edital 102/2026, de 08/10. A aula é de 40 a 50 minutos, o tema sai com 24 horas de antecedência e o corte é 70 pontos, com arguição de até 15 minutos. Cada área tem cronograma próprio nas Instruções Específicas, com datas que o próprio documento chama de estimativas e que podem mudar com aviso de 10 dias úteis antes da primeira prova. Em Odontologia e em Química, por exemplo, a escrita está prevista para 30/11 e a didática para 26/01 e 16/02/2027.",
+    "no_radar_desde": "2026-09-28",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40 horas semanais com Dedicação Exclusiva (DE)",
+          "titulacao": "Doutorado",
+          "vb": 6180.86,
+          "rt": 7107.99,
+          "total": 13288.85
+        }
+      ],
+      "fonte": "item 2.3, p. 9"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -56210,22 +56230,9 @@ window.CONCURSOS = [
     "edital": {
       "numero": "101/2026",
       "publicacao": "2026-09-24",
-      "alteracoes": 7
+      "alteracoes": 14
     },
-    "vagas_total": 24,
-    "no_radar_desde": "2026-09-28",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "40 horas semanais com Dedicação Exclusiva (DE)",
-          "titulacao": "Doutorado",
-          "vb": 6180.86,
-          "rt": 7107.99,
-          "total": 13288.85
-        }
-      ],
-      "fonte": "item 2.3, p. 9"
-    }
+    "vagas_total": 24
   },
   {
     "id": "ufrn-109-2026",
@@ -56631,44 +56638,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Edital novo, saiu em 22/09, com 9 vagas de EBTT: três de inteligência artificial no IMD, Matemática e Geografia na Escola Agrícola de Jundiaí, duas na Escola de Música e duas de Enfermagem na Escola de Saúde. Saíram duas retificações, em 28 e em 29/09, e a versão retificada do edital foi publicada em 29/09, então trabalhe sempre pela versão mais nova. O período de inscrição e as datas de prova continuam sem confirmação em fonte oficial legível: o PDF do edital não abriu nesta verificação. Baixe o edital retificado em sigrh.ufrn.br e confira o cronograma e os pontos da sua área.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-09",
-        "documento": "Aviso de Retificação do Edital nº 109/2026-Progesp (DOU nº 192, de 09/10/2026)",
-        "muda": "prova de títulos"
-      },
-      {
-        "data": "2026-10-08",
-        "documento": "Anexo II, Produção Musical, versão 2 (PROVA DIDÁTICA – ATUALIZADO EM 08/10/2026)",
-        "muda": "prova didática"
-      },
-      {
-        "data": "2026-09-29",
-        "documento": "Aviso de Retificação do Edital nº 109/2026-Progesp (28 de setembro de 2026)",
-        "muda": "reserva de vagas"
-      },
-      {
-        "data": "2026-09-28",
-        "documento": "Aviso de Retificação do Edital nº 109/2026-Progesp (25 de setembro de 2026)",
-        "muda": "remuneração, datas e prova escrita"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrn-109-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "109/2026-PROGESP",
-      "publicacao": "2026-09-22",
-      "alteracoes": 4
-    },
-    "vagas_total": 9,
     "no_radar_desde": "2026-09-28",
     "remuneracao_tabela": {
       "linhas": [
@@ -56739,7 +56708,56 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NFC = 0,4 . PE + 0,3 . PD + 0,2 . MPAP + 0,1 . PT"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-09",
+        "documento": "Aviso de Retificação do Edital nº 109/2026-Progesp (DOU nº 192, de 09/10/2026)",
+        "muda": "prova de títulos"
+      },
+      {
+        "data": "2026-10-08",
+        "documento": "Anexo II, Produção Musical, versão 2 (PROVA DIDÁTICA – ATUALIZADO EM 08/10/2026)",
+        "muda": "prova didática"
+      },
+      {
+        "data": "2026-09-29",
+        "documento": "Aviso de Retificação do Edital nº 109/2026-Progesp (28 de setembro de 2026)",
+        "muda": "reserva de vagas"
+      },
+      {
+        "data": "2026-09-28",
+        "documento": "Aviso de Retificação do Edital nº 109/2026-Progesp (25 de setembro de 2026)",
+        "muda": "remuneração, datas e prova escrita"
+      }
+    ],
+    "inscritos": {
+      "01": 19,
+      "02": 29,
+      "03": 61,
+      "04": 127,
+      "05": 135,
+      "06": 143,
+      "07": 73,
+      "08": 74,
+      "09": 95
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrn-109-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "109/2026-PROGESP",
+      "publicacao": "2026-09-22",
+      "alteracoes": 4
+    },
+    "vagas_total": 9
   },
   {
     "id": "unicamp-cotil-06-2026",
@@ -56864,22 +56882,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Uma vaga de professor de ensino técnico no colégio técnico da Unicamp em Limeira, para quem tem Engenharia Civil e seis meses de experiência, sem exigir pós. A carreira é a de Magistério Secundário Técnico da Unicamp, não a EBTT federal, mas a aula é para ensino técnico. A didática tem o maior peso do concurso, 5 de 12, e a aula é curta, até 30 minutos, com tema sorteado 24 horas antes de uma lista de 10 divulgada com 20 dias úteis de antecedência.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unicamp-cotil-06-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "06/2026",
-      "publicacao": "2026-09-04",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-09-28",
     "nota_final": {
       "fases": [
@@ -56905,7 +56907,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "6.4: A nota final de cada examinador será a média ponderada das notas atribuídas por ele ao candidato em cada prova. 5.6: Prova Escrita peso 2 (dois); Prova de Títulos peso 2 (dois); Prova Didática peso 5 (cinco); Prova de Arguição peso 3 (três). 6.5: Cada examinador fará a classificação dos candidatos pela sequência decrescente das médias apuradas e indicará o candidato para preenchimento das vagas existentes, de acordo com as notas finais obtidas nos termos do item 6.4.1. O próprio examinador decidirá os casos de empate, considerando-se os critérios definidos pelo item 6.10. 6.8: Serão considerados habilitados os candidatos que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 6.9: Será indicado para admissão o candidato que obtiver o primeiro lugar, isto é, maior número de indicações da Comissão Julgadora. 6.10: O empate nas indicações será decidido pela Comissão Julgadora, dando-se preferência ao candidato que obtiver maior média na Prova Didática; na Prova de Arguição; na Prova Escrita; na Prova de Títulos; persistindo o empate, a decisão caberá, por votação, à Comissão Julgadora, com voto de desempate do Presidente, se couber."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-cotil-06-2026"
+      ],
+      "extraido_em": "2026-10-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "06/2026",
+      "publicacao": "2026-09-04",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ifsp-183-2026",
@@ -59267,44 +59285,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "O maior concurso EBTT aberto agora: 45 vagas em 21 cidades de São Paulo, com Informática (18 vagas) e Pedagogia (7) concentrando a maior parte. Inscrição de 06/10 a 17/11, banca própria do IFSP, sem banca terceirizada. O detalhe que muda o preparo: não há sorteio de ponto no dia da aula. O tema de cada área sai em 04/11/2026, ou seja, você tem quase quatro meses para construir a aula antes de apresentá-la entre 27/02 e 07/03/2027. Aula de 45 minutos, mais até 10 de arguição, com três vias do plano de aula entregues à banca e corte de 60 pontos.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-09",
-        "documento": "Comunicado nº 7/2026 - CONC-IFSP/RET/IFSP",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-10-20",
-        "documento": "Comunicado nº 4/2026 - CONC-IFSP/RET/IFSP",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-10-05",
-        "documento": "Edital de Retificação nº 188, de 2 de outubro de 2026",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-09-29",
-        "documento": "Comunicado nº 1/2026 - CONC-IFSP/RET/IFSP",
-        "muda": "datas e datas da prova objetiva"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ifsp-183-2026"
-      ],
-      "extraido_em": "2026-10-23",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "183/2026",
-      "publicacao": "2026-09-29",
-      "alteracoes": 4
-    },
-    "vagas_total": 47,
     "no_radar_desde": "2026-09-29",
     "remuneracao_tabela": {
       "linhas": [
@@ -59359,7 +59339,45 @@ window.CONCURSOS = [
         }
       ],
       "formula": "22.1. A nota final de cada etapa será calculada a partir da nota obtida multiplicada pelo peso atribuído à etapa. 22.4. A nota final será calculada pela soma dos valores obtidos em cada etapa, sendo que a Prova de Desempenho Didático terá peso igual a quatro, a Prova Objetiva terá peso igual a três e a Prova de Títulos terá peso igual a três."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-09",
+        "documento": "Comunicado nº 7/2026 - CONC-IFSP/RET/IFSP",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-10-20",
+        "documento": "Comunicado nº 4/2026 - CONC-IFSP/RET/IFSP",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-05",
+        "documento": "Edital de Retificação nº 188, de 2 de outubro de 2026",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-09-29",
+        "documento": "Comunicado nº 1/2026 - CONC-IFSP/RET/IFSP",
+        "muda": "datas e datas da prova objetiva"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ifsp-183-2026"
+      ],
+      "extraido_em": "2026-10-23",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "183/2026",
+      "publicacao": "2026-09-29",
+      "alteracoes": 4
+    },
+    "vagas_total": 47
   },
   {
     "id": "ifmg-1077-2026",
@@ -60169,48 +60187,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "São 33 vagas de EBTT em 19 áreas, nos campi Ibirité, Sabará, Piumhi e Betim, com inscrição de 13/10 a 13/11/2026 e objetiva e dissertativa no mesmo dia, 24/01/2027. O detalhe que muda o preparo: o tema da prova de desempenho didático é sorteado em 24/01, no dia da objetiva, e é um só para todos os candidatos da área. Como a aula só acontece entre 19 e 29/04/2027, quem passar na dissertativa terá quase três meses com o tema conhecido. A aula vai de 40 a 50 minutos e pode ser interrompida se passar do tempo, há até 20 minutos de arguição, e o plano de aula vale 10 dos 100 pontos.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-26",
-        "documento": "Retificação nº 05",
-        "muda": "reserva de vagas e vagas"
-      },
-      {
-        "data": "2026-10-23",
-        "documento": "Retificação nº 04",
-        "muda": "reserva de vagas e vagas"
-      },
-      {
-        "data": "2026-10-09",
-        "documento": "Retificação nº 01",
-        "muda": "reserva de vagas e vagas"
-      },
-      {
-        "data": "2026-10-09",
-        "documento": "Retificação nº 02",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-10-09",
-        "documento": "Retificação nº 03",
-        "muda": "prova didática e prova escrita"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ifmg-1077-2026"
-      ],
-      "extraido_em": "2026-10-07",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "1077/2026",
-      "alteracoes": 5
-    },
-    "vagas_total": 50,
     "no_radar_desde": "2026-10-07",
     "remuneracao_tabela": {
       "linhas": [
@@ -60283,7 +60259,75 @@ window.CONCURSOS = [
         }
       ],
       "formula": "Nota Final = Nota da Prova Objetiva + Nota da Prova Dissertativa + Nota da Prova de Desempenho didático + Nota da Prova de Títulos"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-26",
+        "documento": "Retificação nº 05",
+        "muda": "reserva de vagas e vagas"
+      },
+      {
+        "data": "2026-10-23",
+        "documento": "Retificação nº 04",
+        "muda": "reserva de vagas e vagas"
+      },
+      {
+        "data": "2026-10-09",
+        "documento": "Retificação nº 01",
+        "muda": "reserva de vagas e vagas"
+      },
+      {
+        "data": "2026-10-09",
+        "documento": "Retificação nº 02",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-10-09",
+        "documento": "Retificação nº 03",
+        "muda": "prova didática e prova escrita"
+      }
+    ],
+    "inscritos": {
+      "01": 735,
+      "02": 320,
+      "03": 263,
+      "04": 40,
+      "06": 16,
+      "07": 28,
+      "08": 138,
+      "09": 101,
+      "10": 32,
+      "22": 194,
+      "11": 517,
+      "25": 69,
+      "12": 465,
+      "13": 588,
+      "14": 294,
+      "15": 54,
+      "16": 804,
+      "17": 76,
+      "18": 229,
+      "23": 66,
+      "24": 299,
+      "19": 87,
+      "20": 272,
+      "21": 58
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ifmg-1077-2026"
+      ],
+      "extraido_em": "2026-10-07",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "1077/2026",
+      "alteracoes": 5
+    },
+    "vagas_total": 50
   },
   {
     "id": "ufmg-2229-2026",
@@ -60291,7 +60335,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Minas Gerais",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 2229/2026, publicado em 01/10/2026",
+    "numero_edital": "Edital nº 2229/2026, publicado em 01/10/2026, com 1 documento de alteração publicado depois",
     "vagas": "1 vaga",
     "areas": "Dermatologia",
     "campi": "DEPARTAMENTO DE CLÍNICA MÉDICA da FACULDADE DE MEDICINA",
@@ -60310,8 +60354,8 @@ window.CONCURSOS = [
         "tipo": "discursiva",
         "carater": "Eliminatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "O edital ainda não fixou a data"
+          "tipo": "exata",
+          "valor": "2027-01-26"
         },
         "detalhe": {
           "duracao": "5 horas",
@@ -60360,6 +60404,10 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
+    "periodo_provas": {
+      "inicio": "2027-01-26",
+      "fim": "2027-01-26"
+    },
     "logo": "ufmg.png",
     "formacoes_status": "edital",
     "familias": [
@@ -60418,25 +60466,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Uma vaga de professor assistente em Dermatologia na Faculdade de Medicina da UFMG, 40 horas, para quem tem residência ou título de especialista em Dermatologia e mestrado. O edital saiu no DOU de 01/10/2026 e não traz data final de inscrição: diz só que ela vai até 30 dias a partir da publicação. Confirme o prazo na página do concurso e não deixe para a última semana. As provas começam de 30 a 90 dias depois do fim das inscrições, e a lista de temas já está publicada na página do edital, então dá para começar agora. A aula tem 50 minutos garantidos, com tema sorteado 24 horas antes, e o edital não pede plano de aula: a banca julga a aula e a arguição.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "inscritos": {
-      "01": 9
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-2229-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "2229/2026",
-      "publicacao": "2026-10-01",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -60477,7 +60506,33 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-23",
+        "documento": "Edital nº 2669/2026",
+        "muda": "datas e datas da prova escrita"
+      }
+    ],
+    "inscritos": {
+      "01": 9
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2229-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2229/2026",
+      "publicacao": "2026-10-01",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufmg-2249-2026",
@@ -60592,22 +60647,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Uma vaga de professor assistente em Matemática no Instituto de Ciências Agrárias da UFMG, campus Montes Claros, em dedicação exclusiva, para doutores em Matemática ou área afim. Inscrição por e-mail de 07/10 a 05/11/2026, com pedido de isenção só até 14/10, e o concurso está previsto para começar entre 06/11/2026 e 04/02/2027. A escrita vem primeiro e tem uma hora inicial de consulta bibliográfica a material impresso, então leve o material organizado. Na didática, a aula tem 50 minutos garantidos, tema sorteado 24 horas antes e arguição depois, e o edital não pede plano de aula.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-2249-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "2249/2026",
-      "publicacao": "2026-10-06",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -60641,7 +60680,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2249-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2249/2026",
+      "publicacao": "2026-10-06",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufms-137-2026",
@@ -62758,28 +62813,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "São 42 vagas em 35 áreas, em Campo Grande, Aquidauana, Corumbá e Três Lagoas, com inscrição curta, de 12 a 25/10/2026, e todas as provas concentradas entre 08 e 12/12/2026. O detalhe que mais pesa no preparo: a UFMS só fornece quadro, giz ou pincel e apagador, e os equipamentos da sala não podem ser usados. Quem quiser projetar precisa levar computador e projetor próprios, com até dez minutos para montar, e cada minuto além disso custa três décimos da nota. A aula vai de 40 a 50 minutos, sem arguição, com o mesmo desconto de três décimos por minuto excedente e corte 7.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-13",
-        "documento": "Edital PROGEP/UFMS nº 140/2026",
-        "muda": "prova de títulos, memorial, recursos e banca e outros pontos"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufms-137-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "137/2026",
-      "alteracoes": 1
-    },
-    "vagas_total": 42,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -62809,7 +62842,29 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 6.1, p. 6"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-13",
+        "documento": "Edital PROGEP/UFMS nº 140/2026",
+        "muda": "prova de títulos, memorial, recursos e banca e outros pontos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufms-137-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "137/2026",
+      "alteracoes": 1
+    },
+    "vagas_total": 42
   },
   {
     "id": "ufpr-276-2026",
@@ -65786,39 +65841,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "São 32 vagas, uma por área, em Curitiba, Palotina e Toledo, e cada área tem prazo e período de provas próprios. Em 28 áreas a inscrição vai de 28/09 a 28/10/2026 e as provas caem, na maioria, na segunda quinzena de novembro; Radiologia Odontológica e as três áreas de Ciências Florestais só abrem inscrição entre dezembro e março, com provas em 2027. Confira o Anexo 02 do edital antes de qualquer coisa. O ponto que mais pesa: para passar na didática não basta média 7, é preciso nota 7 ou mais de pelo menos três membros da banca, regra que vale também para a escrita e para a prática, onde houver.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-08",
-        "documento": "Edital nº 291/26 - PROGEPE/2026",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-10-08",
-        "documento": "Edital nº 292/26 - PROGEPE/2026",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-10-01",
-        "documento": "Edital nº 288/26 - PROGEPE/2026",
-        "muda": "vagas"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufpr-276-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "276/2026",
-      "publicacao": "2026-09-25",
-      "alteracoes": 3
-    },
-    "vagas_total": 32,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -65923,7 +65945,40 @@ window.CONCURSOS = [
         }
       ],
       "formula": "soma dos pontos obtidos na prova escrita, prática (se houver), didática, análise do Curriculum Vitae e de defesa do Curriculum Vitae e projeto de pesquisa; classificação em ordem decrescente (9.10 e 9.10.2)"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-08",
+        "documento": "Edital nº 291/26 - PROGEPE/2026",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-10-08",
+        "documento": "Edital nº 292/26 - PROGEPE/2026",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-10-01",
+        "documento": "Edital nº 288/26 - PROGEPE/2026",
+        "muda": "vagas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufpr-276-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "276/2026",
+      "publicacao": "2026-09-25",
+      "alteracoes": 3
+    },
+    "vagas_total": 32
   },
   {
     "id": "ufv-47-2026",
@@ -66048,29 +66103,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Uma vaga em Direito Civil e Prática Processual Civil na UFV, em Viçosa, para doutores em Direito com graduação em Direito, em dedicação exclusiva. A inscrição vai até 11/10/2026, pelo sistema GPS da UFV. A escrita é em 09/11, a didática na data provável de 11/11 e a defesa do projeto de pesquisa em 12/11. Duas regras da aula eliminam sem discussão: ela precisa durar 50 minutos, com tolerância de 10 para mais ou para menos, e todo o material, inclusive computador, é entregue ao presidente da banca logo depois do sorteio da ordem de apresentação. Fugir do ponto sorteado também pode eliminar.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-12",
-        "documento": "Resultado Final do Concurso",
-        "muda": "datas"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufv-47-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "47/2026",
-      "publicacao": "2026-09-11",
-      "alteracoes": 1
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -66107,7 +66139,30 @@ window.CONCURSOS = [
         }
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-12",
+        "documento": "Resultado Final do Concurso",
+        "muda": "datas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-47-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "47/2026",
+      "publicacao": "2026-09-11",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufv-48-49-2026",
@@ -66272,6 +66327,17 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Duas vagas em Arquitetura e Urbanismo na UFV, em Viçosa: Projeto Arquitetônico e Urbanístico (Edital 48) e Teorias e práticas da arquitetura e do urbanismo contemporâneos (Edital 49), para doutores em dedicação exclusiva. A inscrição vai até 12/11/2026, pelo sistema GPS da UFV, e cada edital tem cronograma próprio, com a didática do 49 em 25/11 e a do 48 em 02/12. As regras da aula são duras: 50 minutos com tolerância de 10 para mais ou para menos, sob pena de eliminação, e todo o material, inclusive computador, fica com o presidente da banca desde o sorteio da ordem de apresentação.",
+    "no_radar_desde": "2026-10-11",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6180.86,
+          "rt": 7107.99
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -66286,18 +66352,7 @@ window.CONCURSOS = [
     "edital": {
       "editais": 2
     },
-    "vagas_total": 2,
-    "no_radar_desde": "2026-10-11",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "Dedicação Exclusiva (DE)",
-          "vb": 6180.86,
-          "rt": 7107.99
-        }
-      ],
-      "fonte": "item 2.2, p. 1"
-    }
+    "vagas_total": 2
   },
   {
     "id": "unila-240-2026",
@@ -66517,27 +66572,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Três vagas de doutorado na UNILA, em Foz do Iguaçu: Anatomia humana, Farmacologia clínica e Saúde da família. Inscrição de 28/09 a 27/10/2026, com as provas marcadas para a semana de 25 a 29/01/2027. O detalhe que muda o preparo é o ritmo: a escrita é na segunda de manhã, o ponto da aula é sorteado logo depois dela, sem repetir o ponto da escrita, e a didática vem na terça à tarde ou na quarta de manhã. A aula tem 45 minutos, em sessão fechada, com plano entregue à banca antes de começar, e as provas podem ser feitas em português ou espanhol.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "inscritos": {
-      "01": 10,
-      "02": 13,
-      "03": 39
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unila-240-2026"
-      ],
-      "extraido_em": "2026-10-09",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "240/2026",
-      "publicacao": "2026-09-24",
-      "alteracoes": 0
-    },
-    "vagas_total": 3,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -66565,7 +66599,7 @@ window.CONCURSOS = [
           "regime": "20 horas",
           "titulacao": "Doutorado",
           "vb": 3090.43,
-          "rt": 1777,
+          "rt": 1777.0,
           "total": 4867.43
         },
         {
@@ -66655,7 +66689,28 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NF= (PE+PD+PAA+PT)/4. Em que: PE corresponde à nota final obtida na prova escrita; PD, à nota final da prova didática; PAA, à nota final da defesa da proposta de atuação acadêmica; e PT, à nota final da prova de títulos. 14.15.1 Quando houver Prova Prática (PP), a NFC será calculada pela seguinte fórmula: NF = (PE + PD + PAA + PT + PP) / 5"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "inscritos": {
+      "01": 10,
+      "02": 13,
+      "03": 39
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unila-240-2026"
+      ],
+      "extraido_em": "2026-10-09",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "240/2026",
+      "publicacao": "2026-09-24",
+      "alteracoes": 0
+    },
+    "vagas_total": 3
   },
   {
     "id": "unilab-14-2026",
@@ -67211,93 +67266,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "São 15 vagas de doutorado em 9 áreas da saúde na Unilab, em Baturité (CE) e no Campus dos Malês, em São Francisco do Conde (BA), com inscrição de 05/10 a 03/11/2026 e cronograma próprio por área, de novembro ao início de dezembro. Na didática, o domínio do conteúdo vale 6 dos 10 pontos da ficha de avaliação, e o plano de aula vale 1. A aula tem de 45 a 50 minutos, começa 24 horas depois do sorteio do ponto, e qualquer recurso audiovisual é por conta do candidato. Faltar ao sorteio da ordem de apresentação elimina.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-19",
-        "documento": "Cronograma de Atividades de 19/11/2026 (Avaliação Nutricional e Nutrição Clínica)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Cronograma de Atividades – Fundamentos da Terapia Ocupacional, Atividades e Recursos…",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Cronograma SEI nº 1573527 – Avaliação Nutricional e Nutrição Clínica (18/11/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-12",
-        "documento": "",
-        "muda": "datas da prova escrita"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Cronograma de Atividades – Anatomia Humana e Cirurgia (11/11/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-10",
-        "documento": "Cronograma de Atividades – Práticas em Atenção Primária à Saúde/Semiologia Médica…",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-06",
-        "documento": "Cronograma de Atividades – Medicina Baseada em Evidências, Epidemiologia e Pesquisa…",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-05",
-        "documento": "Cronograma de Atividades – Saúde da Criança (05/11/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-03",
-        "documento": "Alteração do Cronograma",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Cronograma de Atividades – Saúde da Mulher (28/10/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Cronograma de Atividades – Métodos de Imagem (28/10/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Cronograma de Atividades – Psiquiatria (28/10/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      }
-    ],
-    "inscritos": {
-      "06": 5,
-      "07": 1,
-      "09": 3,
-      "02": 6,
-      "04": 6,
-      "01": 49,
-      "03": 8
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unilab-14-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "14/2026",
-      "publicacao": "2026-10-01",
-      "alteracoes": 19
-    },
-    "vagas_total": 15,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -67405,7 +67373,94 @@ window.CONCURSOS = [
           "carater": "Classificatória"
         }
       ]
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-19",
+        "documento": "Cronograma de Atividades de 19/11/2026 (Avaliação Nutricional e Nutrição Clínica)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-18",
+        "documento": "Cronograma de Atividades – Fundamentos da Terapia Ocupacional, Atividades e Recursos…",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-18",
+        "documento": "Cronograma SEI nº 1573527 – Avaliação Nutricional e Nutrição Clínica (18/11/2026)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-12",
+        "documento": "",
+        "muda": "datas da prova escrita"
+      },
+      {
+        "data": "2026-11-11",
+        "documento": "Cronograma de Atividades – Anatomia Humana e Cirurgia (11/11/2026)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-10",
+        "documento": "Cronograma de Atividades – Práticas em Atenção Primária à Saúde/Semiologia Médica…",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-06",
+        "documento": "Cronograma de Atividades – Medicina Baseada em Evidências, Epidemiologia e Pesquisa…",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-05",
+        "documento": "Cronograma de Atividades – Saúde da Criança (05/11/2026)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-11-03",
+        "documento": "Alteração do Cronograma",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-29",
+        "documento": "Cronograma de Atividades – Saúde da Mulher (28/10/2026)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-10-29",
+        "documento": "Cronograma de Atividades – Métodos de Imagem (28/10/2026)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
+        "data": "2026-10-29",
+        "documento": "Cronograma de Atividades – Psiquiatria (28/10/2026)",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      }
+    ],
+    "inscritos": {
+      "06": 5,
+      "07": 1,
+      "09": 3,
+      "02": 6,
+      "04": 6,
+      "01": 49,
+      "03": 8
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unilab-14-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "14/2026",
+      "publicacao": "2026-10-01",
+      "alteracoes": 19
+    },
+    "vagas_total": 15
   },
   {
     "id": "usp-iau-03-2026",
@@ -67512,22 +67567,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "Uma vaga de professor doutor em Representação e Linguagem no Instituto de Arquitetura e Urbanismo da USP, em dedicação integral à docência e à pesquisa. Inscrição de 05/10 a 03/11/2026, e as provas acontecem de 30 a 120 dias depois de o Diário Oficial do Estado publicar a aprovação das inscrições. O detalhe que muda o preparo: a lista de dez pontos da didática só é conhecida imediatamente antes do sorteio, então não há ponto para estudar antes, é o programa inteiro. A aula vai de 40 a 60 minutos, e terminar antes do 40º minuto dá nota zero. O memorial arguido pesa 4, mais que a escrita e a didática, que pesam 3 cada.",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-iau-03-2026"
-      ],
-      "extraido_em": "2026-10-11",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "DVACAD/IAU - nº 03/2026",
-      "publicacao": "2026-10-02",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-11",
     "remuneracao_tabela": {
       "linhas": [
@@ -67559,7 +67598,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 4 (prova escrita 3, memorial com arguição 4, prova didática 3) e a eventual aplicação da pontuação diferenciada do item 10. 6, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-iau-03-2026"
+      ],
+      "extraido_em": "2026-10-11",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "DVACAD/IAU - nº 03/2026",
+      "publicacao": "2026-10-02",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "uerj-244-2026",
@@ -67579,7 +67634,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-09-22",
       "fim": "2026-11-26",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 347,54"
     },
     "etapas": [
@@ -67741,32 +67796,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-18",
-        "documento": "EDITAL (alteração do calendário, DOERJ de 18/11/2026)",
-        "muda": "inscrição, datas, datas da prova escrita e datas da prova didática e outros pontos"
-      },
-      {
-        "data": "2026-09-09",
-        "documento": "Edital (errata) de 09/09/2026, item 3.f",
-        "muda": "inscrição"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-244-2026"
-      ],
-      "extraido_em": "2026-10-12",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-12",
     "nota_final": {
       "fases": [
@@ -67794,7 +67823,33 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula, no julgamento de títulos e trabalhos e na prova teórico-prática (10.7.2), maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-18",
+        "documento": "EDITAL (alteração do calendário, DOERJ de 18/11/2026)",
+        "muda": "inscrição, datas, datas da prova escrita e datas da prova didática e outros pontos"
+      },
+      {
+        "data": "2026-09-09",
+        "documento": "Edital (errata) de 09/09/2026, item 3.f",
+        "muda": "inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-244-2026"
+      ],
+      "extraido_em": "2026-10-12",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "uerj-255-2026",
@@ -67966,30 +68021,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-09",
-        "documento": "Aviso (data de divulgação da comissão examinadora - alteração)",
-        "muda": "datas"
-      }
-    ],
-    "inscritos": {
-      "01": 12
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-255-2026"
-      ],
-      "extraido_em": "2026-10-12",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-12",
     "nota_final": {
       "fases": [
@@ -68011,7 +68042,36 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-24",
+        "documento": "ERRATA Nº 01/2026",
+        "muda": "inscritos homologados"
+      },
+      {
+        "data": "2026-11-09",
+        "documento": "Aviso (data de divulgação da comissão examinadora - alteração)",
+        "muda": "datas"
+      }
+    ],
+    "inscritos": {
+      "01": 13
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-255-2026"
+      ],
+      "extraido_em": "2026-10-12",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "uerj-227-2026",
@@ -68136,7 +68196,7 @@ window.CONCURSOS = [
         "area": "BIOQUÍMICA (20800002)",
         "campus": "Centro Biomédico; Instituto de Biologia Roberto Alcantara Gomes; Departamento de Bioquímica",
         "vagas": 1,
-        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f) possuir título de doutor conferido por programa de pós-graduação credenciado em uma das seguintes áreas da CAPES: Ciências Biológicas I, II ou III, ou Medicina I, II ou III ou Biotecnologia ou pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g) possuir diploma de curso de graduação em Ciências Biológicas, OU Biomedicina, OU Biotecnologia, OU Farmácia, OU Medicina, OU Nutrição, OU Química, OU Enfermagem, OU Odontologia, OU Fisioterapia, OU Educação Física, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343, de 08 de dezembro de 2008.",
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f) possuir título de doutor conferido por programa de pós-graduação credenciado em uma das seguintes áreas da CAPES: Ciências Biológicas I, II ou III, ou Medicina I, II ou III ou Biotecnologia ou pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g) possuir diploma de curso de graduação em Ciências Biológicas, OU Biomedicina, OU Biotecnologia, OU Farmácia, OU Medicina, OU Nutrição, OU Química, OU Bioquímica, OU Enfermagem, OU Odontologia, OU Fisioterapia, OU Educação Física, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343, de 08 de dezembro de 2008.",
         "nivel_minimo": "doutorado",
         "regime": "CH Semanal 40",
         "fonte": "quadro preambular, p. 1",
@@ -68174,6 +68234,11 @@ window.CONCURSOS = [
           {
             "curso": "Química",
             "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Bioquímica",
+            "familia": "Biológicas",
             "carater": "exigida"
           },
           {
@@ -68265,9 +68330,41 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
+    "no_radar_desde": "2026-10-18",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula, no julgamento de títulos e trabalhos e na prova prática (10.7.2), maior idade e sorteio público."
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
+      {
+        "data": "2026-11-27",
+        "documento": "ERRATA IV (item 2, letra g)",
+        "muda": "vagas"
+      },
       {
         "data": "2026-11-19",
         "documento": "ERRATA IV (novo cronograma)",
@@ -68305,34 +68402,7 @@ window.CONCURSOS = [
     "edital": {
       "alteracoes": 0
     },
-    "vagas_total": 1,
-    "no_radar_desde": "2026-10-18",
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "10",
-          "minimo": "8",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "minimo": "8",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova prática",
-          "vale": "10",
-          "minimo": "8",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova de títulos"
-        }
-      ],
-      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula, no julgamento de títulos e trabalhos e na prova prática (10.7.2), maior idade e sorteio público."
-    }
+    "vagas_total": 1
   },
   {
     "id": "uerj-254-2026",
@@ -68351,8 +68421,8 @@ window.CONCURSOS = [
     "link_oficial": "https://prossim.uerj.br/",
     "inscricao": {
       "inicio": "2026-10-06",
-      "fim": "2026-11-05",
-      "situacao": "encerrada",
+      "fim": "2026-12-11",
+      "situacao": "aberta",
       "taxa": "R$ 347,54"
     },
     "etapas": [
@@ -68362,7 +68432,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-07"
+          "valor": "2027-01-25"
         },
         "detalhe": {
           "duracao": "4 horas",
@@ -68375,7 +68445,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-10"
+          "valor": "2027-01-28"
         },
         "detalhe": {
           "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
@@ -68390,7 +68460,7 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-14"
+          "valor": "2027-02-01"
         },
         "detalhe": {}
       },
@@ -68406,8 +68476,8 @@ window.CONCURSOS = [
       }
     ],
     "periodo_provas": {
-      "inicio": "2026-12-07",
-      "fim": "2026-12-10"
+      "inicio": "2027-01-25",
+      "fim": "2027-01-28"
     },
     "logo": "uerj.png",
     "formacoes_status": "edital",
@@ -68513,20 +68583,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-254-2026"
-      ],
-      "extraido_em": "2026-10-18",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-18",
     "nota_final": {
       "fases": [
@@ -68548,7 +68604,28 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-17",
+        "documento": "EDITAL (alteração dos itens 11.1, alíneas a a l e o a r)",
+        "muda": "prazo de inscrição, datas, datas da prova escrita e datas da prova didática e outros pontos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-254-2026"
+      ],
+      "extraido_em": "2026-10-18",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufg-22-2026",
@@ -70059,22 +70136,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufg-22-2026"
-      ],
-      "extraido_em": "2026-10-13",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "22/2026",
-      "publicacao": "2026-10-05",
-      "alteracoes": 0
-    },
-    "vagas_total": 34,
     "no_radar_desde": "2026-10-18",
     "remuneracao_tabela": {
       "linhas": [
@@ -70129,7 +70190,7 @@ window.CONCURSOS = [
           "regime": "20 horas",
           "titulacao": "Doutorado",
           "vb": 3090.43,
-          "rt": 1777,
+          "rt": 1777.0,
           "total": 4867.43
         }
       ],
@@ -70157,7 +70218,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "12.1.3: Média (M) = média aritmética das notas das provas, excetuando-se a Prova de Títulos, com duas casas decimais; 12.1.4: aprovado quem obtiver M igual ou maior do que 7,00 (sete); 12.2: MF = 0,80 x M + 0,20 x NT, onde M é a Média e NT é a Nota de Títulos; 12.3: classificação pela ordem decrescente das Médias Finais; 12.4: desempate pela prova escrita ou teórico-prática, depois a didática, depois a defesa de memorial e, por fim, a maior idade"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufg-22-2026"
+      ],
+      "extraido_em": "2026-10-13",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "22/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 0
+    },
+    "vagas_total": 34
   },
   {
     "id": "ufrb-01-2026",
@@ -70316,29 +70393,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-09",
-        "documento": "Retificação do Edital nº 01 de 01 de outubro de 2026",
-        "muda": "vagas, memorial, etapas do concurso e datas da memorial"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufrb-01-2026"
-      ],
-      "extraido_em": "2026-10-13",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "01/2026",
-      "publicacao": "2026-10-02",
-      "alteracoes": 1
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-18",
     "remuneracao_tabela": {
       "linhas": [
@@ -70382,7 +70436,30 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NFE1 = (PEx0,4)+(PDx0,6) (17.12); será eliminado o candidato que obtiver Nota Final da Etapa I inferior a 7,0 (17.13); NFE2 = (MEx0,4)+(PTx0,6) (17.15); RF= (NFE1+NFE2)/2 (17.16); o candidato que obtenha no Resultado Final (RF) a média aritmética inferior a 7,0 (sete) será reprovado (17.17)."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-09",
+        "documento": "Retificação do Edital nº 01 de 01 de outubro de 2026",
+        "muda": "vagas, memorial, etapas do concurso e datas da memorial"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrb-01-2026"
+      ],
+      "extraido_em": "2026-10-13",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "01/2026",
+      "publicacao": "2026-10-02",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufu-156-2026",
@@ -71341,22 +71418,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufu-156-2026"
-      ],
-      "extraido_em": "2026-10-13",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "156/2026",
-      "publicacao": "2026-10-05",
-      "alteracoes": 0
-    },
-    "vagas_total": 15,
     "no_radar_desde": "2026-10-18",
     "remuneracao_tabela": {
       "linhas": [
@@ -71464,7 +71525,23 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 4.1, tabela Dedicação Exclusiva (DE), p. 7"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufu-156-2026"
+      ],
+      "extraido_em": "2026-10-13",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "156/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 0
+    },
+    "vagas_total": 15
   },
   {
     "id": "ufv-58-2026",
@@ -71472,7 +71549,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 58/2026, publicado em 15/10/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 58/2026, publicado em 15/10/2026, com 2 documentos de alteração publicados depois",
     "vagas": "1 vaga",
     "areas": "Bases Morfofuncionais da Medicina",
     "campi": "Instituto de Ciências Biológicas e da Saúde, do Campus UFV-Rio Paranaíba",
@@ -71636,29 +71713,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-23",
-        "documento": "Edital de 22 de outubro de 2026 (retificação do Edital de Concurso Público nº 58/2026)",
-        "muda": "remuneração"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufv-58-2026"
-      ],
-      "extraido_em": "2026-10-18",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "58/2026",
-      "publicacao": "2026-10-15",
-      "alteracoes": 1
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-18",
     "remuneracao_tabela": {
       "linhas": [
@@ -71690,7 +71744,35 @@ window.CONCURSOS = [
         }
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-25",
+        "documento": "Resultado Final do Concurso",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-23",
+        "documento": "Edital de 22 de outubro de 2026 (retificação do Edital de Concurso Público nº 58/2026)",
+        "muda": "remuneração"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-58-2026"
+      ],
+      "extraido_em": "2026-10-18",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "58/2026",
+      "publicacao": "2026-10-15",
+      "alteracoes": 2
+    },
+    "vagas_total": 1
   },
   {
     "id": "unesp-fct-463-2026",
@@ -71857,6 +71939,37 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
+    "no_radar_desde": "2026-10-18",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de \"Processos formativos e Ensino e Aprendizagem\", do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 na prova escrita; eliminado o candidato com média da prova escrita menor que 7,0. 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 atribuídas por pelo menos 02 membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações dos membros da Banca Examinadora; empate nas indicações pela média geral. 14.5: critérios de desempate."
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -71889,38 +72002,7 @@ window.CONCURSOS = [
       "publicacao": "2026-09-28",
       "alteracoes": 3
     },
-    "vagas_total": 1,
-    "no_radar_desde": "2026-10-18",
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "10",
-          "minimo": "7",
-          "peso": "1",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "10",
-          "peso": "2",
-          "carater": "Classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "peso": "2",
-          "carater": "Classificatória"
-        },
-        {
-          "etapa": "Projeto ou plano de trabalho",
-          "vale": "10",
-          "peso": "1",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de \"Processos formativos e Ensino e Aprendizagem\", do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 na prova escrita; eliminado o candidato com média da prova escrita menor que 7,0. 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 atribuídas por pelo menos 02 membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações dos membros da Banca Examinadora; empate nas indicações pela média geral. 14.5: critérios de desempate."
-    }
+    "vagas_total": 1
   },
   {
     "id": "unifei-51-2026",
@@ -71949,8 +72031,9 @@ window.CONCURSOS = [
         "tipo": "discursiva",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "data, horário e local no edital de convocação (8.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (9.4.1, I)"
+          "tipo": "exata",
+          "valor": "2026-12-14",
+          "nota": "Datas por área: GEOMÁTICA e ENGENHARIA ELÉTRICA: 14/12; demais áreas: sem data (data, horário e local no edital de convocação (8.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (9.4.1, I))"
         },
         "detalhe": {
           "duracao": "3 horas"
@@ -71961,8 +72044,9 @@ window.CONCURSOS = [
         "tipo": "pratica",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "data no edital de convocação; o local é divulgado no primeiro dia de realização do concurso"
+          "tipo": "exata",
+          "valor": "2026-12-15",
+          "nota": "Datas por área: GEOMÁTICA: 15/12; demais áreas: sem data (data no edital de convocação; o local é divulgado no primeiro dia de realização do concurso)"
         },
         "detalhe": {}
       },
@@ -71971,8 +72055,9 @@ window.CONCURSOS = [
         "tipo": "didatica",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "24 horas após sorteio do tópico da Prova Didática (sorteio tema, didatica)"
+          "tipo": "exata",
+          "valor": "2026-12-15",
+          "nota": "Datas por área: GEOMÁTICA: 15/12; demais áreas: sem data (24 horas após sorteio do tópico da Prova Didática (sorteio tema, didatica))"
         },
         "detalhe": {
           "duracao": "50 minutos, com tolerância de 5 para mais ou para menos. Aos 55 minutos a banca interrompe",
@@ -71992,8 +72077,9 @@ window.CONCURSOS = [
         "tipo": "projeto",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "data no edital de convocação; ordem de apresentação igual à da Prova Didática"
+          "tipo": "exata",
+          "valor": "2026-12-15",
+          "nota": "Datas por área: GEOMÁTICA: 15/12; demais áreas: sem data (data no edital de convocação; ordem de apresentação igual à da Prova Didática)"
         },
         "detalhe": {}
       },
@@ -72018,6 +72104,10 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
+    "periodo_provas": {
+      "inicio": "2026-12-14",
+      "fim": "2026-12-15"
+    },
     "logo": "unifei.png",
     "formacoes_status": "edital",
     "familias": [
@@ -72357,36 +72447,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-15",
-        "documento": "Retificação de Edital nº 15/2026 - DDP",
-        "muda": "vagas"
-      }
-    ],
-    "inscritos": {
-      "01": 10,
-      "02": 8,
-      "03": 5,
-      "04": 1,
-      "05": 17
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unifei-51-2026"
-      ],
-      "extraido_em": "2026-10-18",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "51/2026",
-      "publicacao": "2026-10-09",
-      "alteracoes": 1
-    },
-    "vagas_total": 5,
     "no_radar_desde": "2026-10-18",
     "remuneracao_tabela": {
       "linhas": [
@@ -72432,7 +72492,37 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A classificação final deverá ser feita em ordem decrescente, observando-se a média global dos candidatos, calculada com duas casas decimais, tomando-se a média aritmética das notas médias em cada prova (eliminatória e classificatória)."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-15",
+        "documento": "Retificação de Edital nº 15/2026 - DDP",
+        "muda": "vagas"
+      }
+    ],
+    "inscritos": {
+      "01": 10,
+      "02": 8,
+      "03": 5,
+      "04": 1,
+      "05": 17
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unifei-51-2026"
+      ],
+      "extraido_em": "2026-10-18",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "51/2026",
+      "publicacao": "2026-10-09",
+      "alteracoes": 1
+    },
+    "vagas_total": 5
   },
   {
     "id": "ufmg-2349-2026",
@@ -72558,22 +72648,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-2349-2026"
-      ],
-      "extraido_em": "2026-10-21",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "2349/2026",
-      "publicacao": "2026-10-14",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-27",
     "remuneracao_tabela": {
       "linhas": [
@@ -72607,7 +72681,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2349-2026"
+      ],
+      "extraido_em": "2026-10-21",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2349/2026",
+      "publicacao": "2026-10-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufmg-2364-2026",
@@ -72733,22 +72823,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-2364-2026"
-      ],
-      "extraido_em": "2026-10-21",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "2364/2026",
-      "publicacao": "2026-10-14",
-      "alteracoes": 0
-    },
-    "vagas_total": 2,
     "no_radar_desde": "2026-10-27",
     "remuneracao_tabela": {
       "linhas": [
@@ -72782,7 +72856,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores. 10.5: desempate pela nota da Prova Didática, da Prova de Títulos e da Prova Escrita, nesta ordem."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2364-2026"
+      ],
+      "extraido_em": "2026-10-21",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2364/2026",
+      "publicacao": "2026-10-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 2
   },
   {
     "id": "ufv-57-2026",
@@ -72916,21 +73006,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufv-57-2026"
-      ],
-      "extraido_em": "2026-10-21",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "57/2026",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-27",
     "remuneracao_tabela": {
       "linhas": [
@@ -72967,7 +73042,22 @@ window.CONCURSOS = [
         }
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Memorial, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-57-2026"
+      ],
+      "extraido_em": "2026-10-21",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "57/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufv-59-2026",
@@ -73090,34 +73180,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-12",
-        "documento": "Edital de 11 de novembro de 2026, Retificação do Edital nº 59/2026",
-        "muda": "prova escrita e prova didática"
-      },
-      {
-        "data": "2026-10-23",
-        "documento": "Edital de 22 de outubro de 2026 (retificação do Edital de Concurso Público nº 59/2026)",
-        "muda": "remuneração"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufv-59-2026"
-      ],
-      "extraido_em": "2026-10-20",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "59/2026",
-      "publicacao": "2026-10-15",
-      "alteracoes": 2
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-27",
     "remuneracao_tabela": {
       "linhas": [
@@ -73154,7 +73216,35 @@ window.CONCURSOS = [
         }
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Memorial, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-12",
+        "documento": "Edital de 11 de novembro de 2026, Retificação do Edital nº 59/2026",
+        "muda": "prova escrita e prova didática"
+      },
+      {
+        "data": "2026-10-23",
+        "documento": "Edital de 22 de outubro de 2026 (retificação do Edital de Concurso Público nº 59/2026)",
+        "muda": "remuneração"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-59-2026"
+      ],
+      "extraido_em": "2026-10-20",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "59/2026",
+      "publicacao": "2026-10-15",
+      "alteracoes": 2
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufv-60-2026",
@@ -73162,7 +73252,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 60/2026, publicado em 15/10/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 60/2026, publicado em 15/10/2026, com 2 documentos de alteração publicados depois",
     "vagas": "1 vaga",
     "areas": "Habilidades Médicas e Prática Interprofissional e Trabalho em Saúde",
     "campi": "Instituto de Ciências Biológicas e da Saúde, do Campus UFV-Rio Paranaíba",
@@ -73271,29 +73361,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-10-23",
-        "documento": "Edital de 22 de outubro de 2026 (retificação do Edital de Concurso Público nº 60/2026)",
-        "muda": "remuneração"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufv-60-2026"
-      ],
-      "extraido_em": "2026-10-20",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "60/2026",
-      "publicacao": "2026-10-15",
-      "alteracoes": 1
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-27",
     "nota_final": {
       "fases": [
@@ -73315,7 +73382,35 @@ window.CONCURSOS = [
         }
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-25",
+        "documento": "Resultado Final do Concurso",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-10-23",
+        "documento": "Edital de 22 de outubro de 2026 (retificação do Edital de Concurso Público nº 60/2026)",
+        "muda": "remuneração"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-60-2026"
+      ],
+      "extraido_em": "2026-10-20",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "60/2026",
+      "publicacao": "2026-10-15",
+      "alteracoes": 2
+    },
+    "vagas_total": 1
   },
   {
     "id": "usp-fcf-050-2026",
@@ -73432,22 +73527,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-fcf-050-2026"
-      ],
-      "extraido_em": "2026-10-22",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "FCF/DVACAD nº 050/2026",
-      "publicacao": "2026-10-14",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-10-27",
     "remuneracao_tabela": {
       "linhas": [
@@ -73484,7 +73563,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 1, memorial com arguição 3, prova didática 3, plano de atividades com arguição 3) e a eventual aplicação da pontuação diferenciada do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-fcf-050-2026"
+      ],
+      "extraido_em": "2026-10-22",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "FCF/DVACAD nº 050/2026",
+      "publicacao": "2026-10-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufcspa-118-2026",
@@ -74794,39 +74889,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-18",
-        "documento": "Edital PROGESP nº 121/2026 (Retificação 03)",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Edital PROGESP nº 120/2026 (Retificação 02)",
-        "muda": "reserva de vagas"
-      },
-      {
-        "data": "2026-10-27",
-        "documento": "Edital PROGESP nº 119/2026 (Retificação 01)",
-        "muda": "vagas, remuneração e inscrição"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufcspa-118-2026"
-      ],
-      "extraido_em": "2026-10-28",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "118/2026",
-      "publicacao": "2026-10-26",
-      "alteracoes": 3
-    },
-    "vagas_total": 10,
     "no_radar_desde": "2026-10-28",
     "remuneracao_tabela": {
       "linhas": [
@@ -74876,7 +74938,40 @@ window.CONCURSOS = [
         }
       ],
       "formula": "14.6: A pontuação final de cada candidato será a média aritmética das notas finais das provas Dissertativa, de Defesa da Produção Intelectual, Didática e Prática (quando houver), com peso 70,00 (setenta), somada à nota do Exame de Títulos, com peso 30,00 (trinta). 14.2: estarão aptos para a Fase 2 (Exame de Títulos) os candidatos que obtiverem média igual ou superior a 70,00 (setenta) na Fase 1 e que não obtiverem nota zero (0) em nenhuma de suas avaliações."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-18",
+        "documento": "Edital PROGESP nº 121/2026 (Retificação 03)",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-11-11",
+        "documento": "Edital PROGESP nº 120/2026 (Retificação 02)",
+        "muda": "reserva de vagas"
+      },
+      {
+        "data": "2026-10-27",
+        "documento": "Edital PROGESP nº 119/2026 (Retificação 01)",
+        "muda": "vagas, remuneração e inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufcspa-118-2026"
+      ],
+      "extraido_em": "2026-10-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "118/2026",
+      "publicacao": "2026-10-26",
+      "alteracoes": 3
+    },
+    "vagas_total": 10
   },
   {
     "id": "ufg-20-2026",
@@ -74884,7 +74979,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Goiás",
     "nivel": "EBTT",
     "uf": "GO",
-    "numero_edital": "Edital nº 20/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 20/2026, publicado em 05/10/2026, com 2 documentos de alteração publicados depois",
     "vagas": "4 vagas",
     "areas": "Educação Inclusiva",
     "campi": "Goiânia/GO e Centro de Ensino e Pesquisa Aplicada à Educação (CEPAE/UFG), Câmpus da Região Metropolitana de Goiânia",
@@ -74993,29 +75088,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2025-10-10",
-        "documento": "Retificação do Edital nº 23/2025 (Retificação n. 1)",
-        "muda": "memorial, datas e datas da memorial"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufg-20-2026"
-      ],
-      "extraido_em": "2026-10-28",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "20/2026",
-      "publicacao": "2026-10-05",
-      "alteracoes": 1
-    },
-    "vagas_total": 4,
     "no_radar_desde": "2026-10-28",
     "remuneracao_tabela": {
       "linhas": [
@@ -75071,7 +75143,38 @@ window.CONCURSOS = [
         }
       ],
       "formula": "12.1.3: Média (M) = média aritmética das notas das provas, excetuando-se a Prova de Títulos, com duas casas decimais; 12.1.4: aprovado quem obtiver M igual ou maior do que 7,00 (sete); 12.2: MF = 0,80 x M + 0,20 x NT, onde M é a Média e NT é a Nota de Títulos; 12.3: classificação pela ordem decrescente das Médias Finais; 12.4: desempate pela prova escrita ou teórico-prática, depois a didática, depois a defesa de memorial e, por fim, a maior idade"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-23",
+        "documento": "Homologação das inscrições",
+        "muda": "datas"
+      },
+      {
+        "data": "2025-10-10",
+        "documento": "Retificação do Edital nº 23/2025 (Retificação n. 1)",
+        "muda": "memorial, datas e datas da memorial"
+      }
+    ],
+    "inscritos": {
+      "01": 27
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufg-20-2026"
+      ],
+      "extraido_em": "2026-10-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "20/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 2
+    },
+    "vagas_total": 4
   },
   {
     "id": "ufrrj-56-2026",
@@ -75091,7 +75194,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-26",
       "fim": "2026-11-24",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 330,00"
     },
     "etapas": [
@@ -76423,6 +76526,45 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
+    "no_radar_desde": "2026-11-02",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "DE",
+          "titulacao": "Doutorado",
+          "vb": 6180.86,
+          "rt": 7107.99,
+          "total": 13288.85
+        }
+      ],
+      "fonte": "item Quadro VI, p. 9"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "100",
+          "minimo": "70",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "minimo": "70",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "100",
+          "peso": "0,5"
+        }
+      ],
+      "formula": "nota final = somatório das notas finais de cada uma das três etapas: prova escrita (incluída a média relativa ao somatório da prova prática, quando houver), prova didática e análise de títulos e plano de trabalho, quando houver; com plano de trabalho, a nota final é acrescida da nota obtida no plano de trabalho multiplicada por 0,5 (5.12 e 5.12.1)"
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -76465,46 +76607,7 @@ window.CONCURSOS = [
       "publicacao": "2026-10-26",
       "alteracoes": 5
     },
-    "vagas_total": 24,
-    "no_radar_desde": "2026-11-02",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "DE",
-          "titulacao": "Doutorado",
-          "vb": 6180.86,
-          "rt": 7107.99,
-          "total": 13288.85
-        }
-      ],
-      "fonte": "item Quadro VI, p. 9"
-    },
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "100",
-          "minimo": "70",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "100",
-          "minimo": "70",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "carater": "Classificatória"
-        },
-        {
-          "etapa": "Projeto ou plano de trabalho",
-          "vale": "100",
-          "peso": "0,5"
-        }
-      ],
-      "formula": "nota final = somatório das notas finais de cada uma das três etapas: prova escrita (incluída a média relativa ao somatório da prova prática, quando houver), prova didática e análise de títulos e plano de trabalho, quando houver; com plano de trabalho, a nota final é acrescida da nota obtida no plano de trabalho multiplicada por 0,5 (5.12 e 5.12.1)"
-    }
+    "vagas_total": 24
   },
   {
     "id": "unifei-59-2026",
@@ -76524,7 +76627,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-26",
       "fim": "2026-11-26",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 200,00"
     },
     "etapas": [
@@ -79192,39 +79295,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-05",
-        "documento": "Retificação de Edital nº 18/2026 - DDP",
-        "muda": "reserva de vagas e vagas"
-      },
-      {
-        "data": "2026-10-27",
-        "documento": "Retificação de Edital nº 17/2026 - DDP",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-10-27",
-        "documento": "Formulário de Programa nº 10/2026 - DDP (Programa do Edital nº 59/2026, retificado em…",
-        "muda": "prova didática e etapas do concurso"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unifei-59-2026"
-      ],
-      "extraido_em": "2026-10-30",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "59/2026",
-      "publicacao": "2026-10-23",
-      "alteracoes": 3
-    },
-    "vagas_total": 29,
     "no_radar_desde": "2026-11-02",
     "remuneracao_tabela": {
       "linhas": [
@@ -79264,7 +79334,40 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A classificação final deverá ser feita em ordem decrescente, observando-se a média global dos candidatos, calculada com duas casas decimais, tomando-se a média aritmética das notas médias em cada prova (eliminatória e classificatória)."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-05",
+        "documento": "Retificação de Edital nº 18/2026 - DDP",
+        "muda": "reserva de vagas e vagas"
+      },
+      {
+        "data": "2026-10-27",
+        "documento": "Retificação de Edital nº 17/2026 - DDP",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-10-27",
+        "documento": "Formulário de Programa nº 10/2026 - DDP (Programa do Edital nº 59/2026, retificado em…",
+        "muda": "prova didática e etapas do concurso"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unifei-59-2026"
+      ],
+      "extraido_em": "2026-10-30",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "59/2026",
+      "publicacao": "2026-10-23",
+      "alteracoes": 3
+    },
+    "vagas_total": 29
   },
   {
     "id": "usp-ea-038-2026",
@@ -79377,22 +79480,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-ea-038-2026"
-      ],
-      "extraido_em": "2026-10-29",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "RH nº 038/2026",
-      "publicacao": "2026-10-23",
-      "alteracoes": 0
-    },
-    "vagas_total": 2,
     "no_radar_desde": "2026-11-02",
     "nota_final": {
       "fases": [
@@ -79419,7 +79506,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "12.5. Os(as) candidatos(as) não eliminados(as) serão classificados(as) a partir da média ponderada das notas obtidas nas provas objetiva (Peso 2), dissertativa (Peso 1) e prática (Peso 3). 14.1. As provas objetiva, dissertativa e prática serão avaliadas na escala de 0 (zero) a 10 (dez) pontos. 11.3. NFCPPI = (1 + PD) * NSCPPI (pontuação diferenciada a pretos(as), pardos(as) e indígenas em cada fase)."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-ea-038-2026"
+      ],
+      "extraido_em": "2026-10-29",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "RH nº 038/2026",
+      "publicacao": "2026-10-23",
+      "alteracoes": 0
+    },
+    "vagas_total": 2
   },
   {
     "id": "ufj-05-2026",
@@ -79439,7 +79542,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-03",
       "fim": "2026-11-27",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 290,00 (R$ 160,00 em Tradução e Interpretação Libras/Língua Portuguesa)"
     },
     "etapas": [
@@ -80204,31 +80307,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Prova didática, áreas Introdução a Fonoaudiologia, Linguagem oral…, Morfofisiologia, Introdução à Terapia…, Terapia Ocupacional nos Contextos… e Terapia Ocupacional nos Diferentes Contextos…: o item \"Domínio do conteúdo e abrangência do tema sorteado\" vale \"5,00 (seis)\", com o numeral e o extenso diferentes; a soma do barema fecha com 5,00. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "alteracoes": [
-      {
-        "data": "2026-11-03",
-        "documento": "Retificações nº 01 e nº 02 do Edital nº 05/2026 (DOU de 03/11/2026, seção 3, página 53)…",
-        "muda": "vagas, prova escrita, prova didática e etapas do concurso"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufj-05-2026"
-      ],
-      "extraido_em": "2026-11-05",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "05/2026",
-      "publicacao": "2026-10-27",
-      "alteracoes": 2
-    },
-    "vagas_total": 22,
     "no_radar_desde": "2026-11-05",
     "remuneracao_tabela": {
       "linhas": [
@@ -80283,7 +80361,32 @@ window.CONCURSOS = [
         }
       ],
       "formula": "13.5: M = (NO + ND) / 2 (prova escrita online) ou M = (NP + ND) / 2 (prova escrita presencial), onde NO e NP são as notas da Prova Escrita e ND a nota da Prova Didática; 13.3 e 13.6: MF = (M × 0,7) + (NT × 0,3), onde NT é a Nota da Prova de Títulos; 15.1.1: aprovadas na ampla concorrência as pessoas com nota mínima 7,00 na média (M), até o limite do Anexo II do Decreto nº 9.739/2019; 13.7: desempate por idade de 60 anos ou mais, depois Prova Didática, Prova Escrita, Prova de Títulos e idade maior"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Prova didática, áreas Introdução a Fonoaudiologia, Linguagem oral…, Morfofisiologia, Introdução à Terapia…, Terapia Ocupacional nos Contextos… e Terapia Ocupacional nos Diferentes Contextos…: o item \"Domínio do conteúdo e abrangência do tema sorteado\" vale \"5,00 (seis)\", com o numeral e o extenso diferentes; a soma do barema fecha com 5,00. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "alteracoes": [
+      {
+        "data": "2026-11-03",
+        "documento": "Retificações nº 01 e nº 02 do Edital nº 05/2026 (DOU de 03/11/2026, seção 3, página 53)…",
+        "muda": "vagas, prova escrita, prova didática e etapas do concurso"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufj-05-2026"
+      ],
+      "extraido_em": "2026-11-05",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "05/2026",
+      "publicacao": "2026-10-27",
+      "alteracoes": 2
+    },
+    "vagas_total": 22
   },
   {
     "id": "uerj-258-2026",
@@ -80303,7 +80406,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-19",
       "fim": "2026-11-26",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 347,55"
     },
     "etapas": [
@@ -80411,6 +80514,28 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
+    "no_radar_desde": "2026-11-06",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "1000"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
+    },
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -80441,29 +80566,7 @@ window.CONCURSOS = [
     "edital": {
       "alteracoes": 0
     },
-    "vagas_total": 1,
-    "no_radar_desde": "2026-11-06",
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "10",
-          "minimo": "8",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "10",
-          "minimo": "8",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "1000"
-        }
-      ],
-      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    "vagas_total": 1
   },
   {
     "id": "ufsm-252-2026",
@@ -80812,36 +80915,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "alteracoes": [
-      {
-        "data": "2026-11-17",
-        "documento": "Edital UFSM N. 257/2026",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Edital UFSM N. 254/2026",
-        "muda": "datas"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufsm-252-2026"
-      ],
-      "extraido_em": "2026-11-06",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "252/2026",
-      "publicacao": "2026-11-03",
-      "alteracoes": 2
-    },
-    "vagas_total": 6,
     "no_radar_desde": "2026-11-06",
     "remuneracao_tabela": {
       "linhas": [
@@ -80884,7 +80957,37 @@ window.CONCURSOS = [
         }
       ],
       "formula": "8.15.3: a nota final de cada candidato(a) consistirá no somatório das notas ponderadas da 1ª Etapa (Prova Escrita), da 2ª Etapa (Prova Didática, Prova de Defesa de Produção Intelectual e Prova Prática (se prevista)) e da nota ponderada na Prova de Títulos: I - Nota da 1ª Etapa: Valor 10,00 (dez) e Peso 3,5; II - Nota da 2ª Etapa: Valor 10,00 (dez) e Peso 4,5; III - Nota da 3ª Etapa: Valor 10,00 (dez) e Peso 2 (dois). 8.13.15: o resultado da 2ª etapa consistirá no somatório das notas ponderadas das Provas: I - Prova Didática, com Valor 10,00 (dez) e Peso 7,00 (sete); II - Prova de Defesa de Produção Intelectual, com Valor 10,00 (dez) e Peso 3,00 (três). 8.13.23: serão considerados classificados(as) os candidatos(as) com nota mínima de 7,00 (sete) no resultado definitivo da 2ª etapa. 8.12.1: nota mínima de 7,00 (sete) na Prova Escrita."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "alteracoes": [
+      {
+        "data": "2026-11-17",
+        "documento": "Edital UFSM N. 257/2026",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-11-11",
+        "documento": "Edital UFSM N. 254/2026",
+        "muda": "datas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufsm-252-2026"
+      ],
+      "extraido_em": "2026-11-06",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "252/2026",
+      "publicacao": "2026-11-03",
+      "alteracoes": 2
+    },
+    "vagas_total": 6
   },
   {
     "id": "uerj-1860-2026",
@@ -80898,14 +81001,14 @@ window.CONCURSOS = [
     "campi": "Cabo Frio e Centro Biomédico; Faculdade de Ciências Médicas; Departamento de Ciências Médicas Integradas - DEPCMI (Campus Cabo Frio)",
     "titulacao": "Mestrado",
     "regime": "CH Semanal 40",
-    "remuneracao": "R$ 5.236,22 de vencimento básico em CH Semanal 40",
+    "remuneracao": "R$ 5.530,48 de vencimento básico em CH Semanal 40",
     "banca": "Comissão própria da UERJ",
     "link_oficial": "https://prossim.uerj.br/",
     "inscricao": {
-      "inicio": "2026-11-01",
-      "fim": "2026-12-04",
-      "situacao": "aberta",
-      "taxa": "R$ 261,81"
+      "inicio": "2026-12-07",
+      "fim": "2027-01-29",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 276,52"
     },
     "etapas": [
       {
@@ -81064,20 +81167,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-1860-2026"
-      ],
-      "extraido_em": "2026-11-08",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-10",
     "nota_final": {
       "fases": [
@@ -81098,7 +81187,28 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-25",
+        "documento": "EDITAL (alteração dos itens Vencimento Base, 3.1.f e 11.1, DOERJ de 25/11/2026)",
+        "muda": "remuneração, inscrição, prazo de inscrição e datas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1860-2026"
+      ],
+      "extraido_em": "2026-11-08",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "uerj-1861-2026",
@@ -81112,14 +81222,14 @@ window.CONCURSOS = [
     "campi": "Rio de Janeiro - RJ e CENTRO BIOMÉDICO (CBI); FACULDADE DE CIÊNCIAS MÉDICAS (FCM); DEPARTAMENTO DE CIÊNCIAS MÉDICAS INTEGRADAS - DEPCMI (Campus Cabo Frio)",
     "titulacao": "Mestrado",
     "regime": "CH Semanal 40",
-    "remuneracao": "R$ 5.236,22 de vencimento básico em CH Semanal 40",
+    "remuneracao": "R$ 5.530,48 de vencimento básico em CH Semanal 40",
     "banca": "Comissão própria da UERJ",
     "link_oficial": "https://prossim.uerj.br/",
     "inscricao": {
-      "inicio": "2026-10-29",
-      "fim": "2026-11-13",
-      "situacao": "encerrada",
-      "taxa": "R$ 261,81"
+      "inicio": "2026-12-14",
+      "fim": "2027-01-11",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 276,52"
     },
     "etapas": [
       {
@@ -81128,7 +81238,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-07"
+          "valor": "2027-02-02"
         },
         "detalhe": {
           "duracao": "4 horas",
@@ -81141,7 +81251,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-09"
+          "valor": "2027-02-04"
         },
         "detalhe": {
           "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
@@ -81156,7 +81266,7 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-09"
+          "valor": "2027-02-04"
         },
         "detalhe": {}
       },
@@ -81172,8 +81282,8 @@ window.CONCURSOS = [
       }
     ],
     "periodo_provas": {
-      "inicio": "2026-12-07",
-      "fim": "2026-12-09"
+      "inicio": "2027-02-02",
+      "fim": "2027-02-04"
     },
     "logo": "uerj.png",
     "formacoes_status": "edital",
@@ -81193,20 +81303,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-1861-2026"
-      ],
-      "extraido_em": "2026-11-08",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-10",
     "nota_final": {
       "fases": [
@@ -81227,7 +81323,28 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 (meio ponto) como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos ao candidato, por um mesmo examinador, em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferida ao candidato, por um mesmo examinador, em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos ao candidato por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado no Concurso o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador apresenta proposta de classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe número de pontos igual ao número de candidatos aprovados, e os demais um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-27",
+        "documento": "EDITAL (alteração dos itens Vencimento Base, 3.1, f e 11.1)",
+        "muda": "remuneração, inscrição, prazo de inscrição e datas e outros pontos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1861-2026"
+      ],
+      "extraido_em": "2026-11-08",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufabc-53-2026",
@@ -81235,7 +81352,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Federal do ABC",
     "nivel": "Magistério Superior",
     "uf": "SP",
-    "numero_edital": "Edital nº 53/2026",
+    "numero_edital": "Edital nº 53/2026, com 1 documento de alteração publicado depois",
     "vagas": "79 vagas",
     "areas": "58 áreas, entre elas Ciência da Computação / Computação Gráfica, Ciência da Computação / Engenharia de Software, Ciência de Dados / Ciência de Dados Computacional, Economia / Macroeconomia e Educação Especial e Inclusiva / Educação Especial, Educação Inclusiva, Educação, Educação Matemática, Psicologia, Pedagogia",
     "campi": "",
@@ -81247,7 +81364,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-30",
       "fim": "2027-01-28",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 240,00. Pedido de isenção de 30/11 a 29/12"
     },
     "etapas": [
@@ -82364,21 +82481,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufabc-53-2026"
-      ],
-      "extraido_em": "2026-11-09",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "53/2026",
-      "alteracoes": 0
-    },
-    "vagas_total": 79,
     "no_radar_desde": "2026-11-10",
     "remuneracao_tabela": {
       "linhas": [
@@ -82423,7 +82525,29 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NF = [(1 x Prova I) + (3 x Prova II) + (3 x Prova III) + (3 x Prova IV)] / 10, calculada até a segunda casa decimal sem arredondamento"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-23",
+        "documento": "Edital nº 54/2026 (Primeiro Termo de Retificação)",
+        "muda": "datas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufabc-53-2026"
+      ],
+      "extraido_em": "2026-11-09",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "53/2026",
+      "alteracoes": 1
+    },
+    "vagas_total": 79
   },
   {
     "id": "uerj-264-2026",
@@ -82565,20 +82689,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-264-2026"
-      ],
-      "extraido_em": "2026-11-12",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-12",
     "nota_final": {
       "fases": [
@@ -82600,7 +82710,21 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-264-2026"
+      ],
+      "extraido_em": "2026-11-12",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufc-50-2026",
@@ -82821,28 +82945,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "inscritos": {
-      "01": 48,
-      "02": 28,
-      "03": 13,
-      "04": 14,
-      "05": 39
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufc-50-2026"
-      ],
-      "extraido_em": "2026-11-12",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "50/2026/CCV/UFC",
-      "alteracoes": 0
-    },
-    "vagas_total": 5,
     "no_radar_desde": "2026-11-12",
     "nota_final": {
       "fases": [
@@ -82865,7 +82967,29 @@ window.CONCURSOS = [
         }
       ],
       "formula": "18.5: A nota final do candidato será calculada pela média aritmética simples das notas obtidas em todas as etapas do concurso das quais tenha participado, incluída a prova de títulos, atribuindo-se igual peso a cada etapa. 18.6: NF = (NED + ND + NT) / 3, em que NF = nota final; NED = nota da prova escrita dissertativa; ND = nota da prova didática; e NT = nota da prova de títulos."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "inscritos": {
+      "01": 48,
+      "02": 28,
+      "03": 13,
+      "04": 14,
+      "05": 39
+    },
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufc-50-2026"
+      ],
+      "extraido_em": "2026-11-12",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "50/2026/CCV/UFC",
+      "alteracoes": 0
+    },
+    "vagas_total": 5
   },
   {
     "id": "unesp-fmb-80-2026",
@@ -82969,22 +83093,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unesp-fmb-80-2026"
-      ],
-      "extraido_em": "2026-11-12",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "80/2026",
-      "publicacao": "2026-09-28",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-12",
     "nota_final": {
       "fases": [
@@ -83005,7 +83113,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.1: as notas serão atribuídas individualmente pelos examinadores, variando de 0 (zero) a 10 (dez); 10.2: Prova de Títulos (julgamento de Memorial) peso 2, Prova Didática peso 1, Prova de Arguição do Memorial peso 1; 10.3: aprovados os candidatos que obtiverem média final igual ou superior a 7 (sete) atribuídas por, pelo menos, 3 (três) examinadores; 10.4: os examinadores indicarão, segundo as notas que atribuíram, o vencedor do concurso, que será o que obtiver o maior número de indicações; 10.5: a ordem de classificação será estabelecida em razão da nota atribuída pelos membros da Banca Examinadora; 10.6: em caso de empate, a classificação será feita pela média geral dos candidatos empatados"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-fmb-80-2026"
+      ],
+      "extraido_em": "2026-11-12",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "80/2026",
+      "publicacao": "2026-09-28",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "uerj-1865-2026",
@@ -83372,20 +83496,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-1865-2026"
-      ],
-      "extraido_em": "2026-11-13",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-13",
     "nota_final": {
       "fases": [
@@ -83408,7 +83518,21 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1865-2026"
+      ],
+      "extraido_em": "2026-11-13",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufc-52-2026",
@@ -83995,22 +84119,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufc-52-2026"
-      ],
-      "extraido_em": "2026-11-15",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "52/2026/CCV/UFC",
-      "publicacao": "2026-11-13",
-      "alteracoes": 0
-    },
-    "vagas_total": 11,
     "no_radar_desde": "2026-11-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -84044,7 +84152,23 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 3.5, Quadro 1, p. 4"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufc-52-2026"
+      ],
+      "extraido_em": "2026-11-15",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "52/2026/CCV/UFC",
+      "publicacao": "2026-11-13",
+      "alteracoes": 0
+    },
+    "vagas_total": 11
   },
   {
     "id": "ufv-61-2026",
@@ -84181,29 +84305,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-06",
-        "documento": "Edital de 5 de novembro de 2026 (retificação do Edital de Concurso Público nº 61/2026)",
-        "muda": "datas da prova escrita, datas da prova didática e datas da projeto"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufv-61-2026"
-      ],
-      "extraido_em": "2026-11-15",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "61/2026",
-      "publicacao": "2026-11-04",
-      "alteracoes": 1
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -84240,7 +84341,30 @@ window.CONCURSOS = [
         }
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-06",
+        "documento": "Edital de 5 de novembro de 2026 (retificação do Edital de Concurso Público nº 61/2026)",
+        "muda": "datas da prova escrita, datas da prova didática e datas da projeto"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-61-2026"
+      ],
+      "extraido_em": "2026-11-15",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "61/2026",
+      "publicacao": "2026-11-04",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   },
   {
     "id": "unilab-15-2026",
@@ -85056,29 +85180,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-11",
-        "documento": "Retificação do Edital nº 15/2026",
-        "muda": "vagas e etapas do concurso"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unilab-15-2026"
-      ],
-      "extraido_em": "2026-11-15",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "15/2026",
-      "publicacao": "2026-11-09",
-      "alteracoes": 1
-    },
-    "vagas_total": 16,
     "no_radar_desde": "2026-11-15",
     "remuneracao_tabela": {
       "linhas": [
@@ -85168,7 +85269,30 @@ window.CONCURSOS = [
         }
       ],
       "fonte": "item 2.1, p. 2"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-11",
+        "documento": "Retificação do Edital nº 15/2026",
+        "muda": "vagas e etapas do concurso"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unilab-15-2026"
+      ],
+      "extraido_em": "2026-11-15",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "15/2026",
+      "publicacao": "2026-11-09",
+      "alteracoes": 1
+    },
+    "vagas_total": 16
   },
   {
     "id": "usp-ee-061-2026",
@@ -85286,29 +85410,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-04",
-        "documento": "RETIFICAÇÃO - EDITAL EE Nº 061/2026, DE 27 DE OUTUBRO DE 2026",
-        "muda": "datas"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-ee-061-2026"
-      ],
-      "extraido_em": "2026-11-16",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "EE nº 061/2026",
-      "publicacao": "2026-10-28",
-      "alteracoes": 1
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-16",
     "remuneracao_tabela": {
       "linhas": [
@@ -85345,7 +85446,30 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 4 (prova escrita 1, memorial com arguição 4, prova didática 3, projeto de pesquisa e arguição 2) e a eventual aplicação da pontuação diferenciada do item 11. 6, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 12: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 14: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 15: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 16: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-04",
+        "documento": "RETIFICAÇÃO - EDITAL EE Nº 061/2026, DE 27 DE OUTUBRO DE 2026",
+        "muda": "datas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-ee-061-2026"
+      ],
+      "extraido_em": "2026-11-16",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "EE nº 061/2026",
+      "publicacao": "2026-10-28",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   },
   {
     "id": "usp-eesc-32-2026",
@@ -85451,22 +85575,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "usp-eesc-32-2026"
-      ],
-      "extraido_em": "2026-11-16",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "DVACAD/EESC Nº 32",
-      "publicacao": "2026-10-16",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-16",
     "remuneracao_tabela": {
       "linhas": [
@@ -85498,7 +85606,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 2, memorial com arguição 4, prova didática 4) e a eventual aplicação da pontuação diferenciada do item 9. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-eesc-32-2026"
+      ],
+      "extraido_em": "2026-11-16",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "DVACAD/EESC Nº 32",
+      "publicacao": "2026-10-16",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "uerj-259-2026",
@@ -85652,20 +85776,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "uerj-259-2026"
-      ],
-      "extraido_em": "2026-11-17",
-      "em_conferencia": true
-    },
-    "edital": {
-      "alteracoes": 0
-    },
-    "vagas_total": 2,
     "no_radar_desde": "2026-11-17",
     "nota_final": {
       "fases": [
@@ -85693,7 +85803,21 @@ window.CONCURSOS = [
         }
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2 (escrita, aula, prática, títulos), maior idade e sorteio público."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-259-2026"
+      ],
+      "extraido_em": "2026-11-17",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 2
   },
   {
     "id": "ufra-10-2026",
@@ -88806,22 +88930,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufra-10-2026"
-      ],
-      "extraido_em": "2026-11-19",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "10/2026",
-      "publicacao": "2026-11-19",
-      "alteracoes": 0
-    },
-    "vagas_total": 57,
     "no_radar_desde": "2026-11-19",
     "remuneracao_tabela": {
       "linhas": [
@@ -88866,7 +88974,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "NF = (2 x AC + 4 x PD + 3 x PECE) / 9, em que AC é a Avaliação Curricular, PD a Prova Didática e PECE a Prova Escrita de Conhecimentos Específicos; nota final de corte igual ou maior que 6,00 (14.1)"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufra-10-2026"
+      ],
+      "extraido_em": "2026-11-19",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "10/2026",
+      "publicacao": "2026-11-19",
+      "alteracoes": 0
+    },
+    "vagas_total": 57
   },
   {
     "id": "ufmg-2257-2026",
@@ -89015,24 +89139,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [
-      "Avaliação de títulos: um item vale até 20 pontos, acima do teto do seu grupo (10). Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-2257-2026"
-      ],
-      "extraido_em": "2026-11-20",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "2257/2026",
-      "publicacao": "2026-10-06",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-20",
     "remuneracao_tabela": {
       "linhas": [
@@ -89066,7 +89172,25 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Avaliação de títulos: um item vale até 20 pontos, acima do teto do seu grupo (10). Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2257-2026"
+      ],
+      "extraido_em": "2026-11-20",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2257/2026",
+      "publicacao": "2026-10-06",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "unesp-fca-821-2026",
@@ -89203,22 +89327,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "unesp-fca-821-2026"
-      ],
-      "extraido_em": "2026-11-22",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "821/2026-CSCGP/FCA",
-      "publicacao": "2026-11-13",
-      "alteracoes": 0
-    },
-    "vagas_total": 1,
     "no_radar_desde": "2026-11-22",
     "nota_final": {
       "fases": [
@@ -89249,7 +89357,23 @@ window.CONCURSOS = [
         }
       ],
       "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Manejo Florestal do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-fca-821-2026"
+      ],
+      "extraido_em": "2026-11-22",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "821/2026-CSCGP/FCA",
+      "publicacao": "2026-11-13",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   },
   {
     "id": "ufla-144-2026",
@@ -89257,9 +89381,9 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Lavras",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 144/2026, publicado em 24/11/2026",
-    "vagas": "16 vagas",
-    "areas": "16 áreas, entre elas Agrometeorologia, Algoritmos, Estruturas de Dados e Programação Orientada a Objetos, Anatomia Patológica, Anatomia Veterinária dos Animais Domésticos e Silvestres e Arquitetura, Redes de Computadores e Sistemas Operacionais",
+    "numero_edital": "Edital nº 144/2026, publicado em 24/11/2026, com 1 documento de alteração publicado depois",
+    "vagas": "17 vagas",
+    "areas": "17 áreas, entre elas Agrometeorologia, Algoritmos, Estruturas de Dados e Programação Orientada a Objetos, Anatomia Patológica, Anatomia Veterinária dos Animais Domésticos e Silvestres e Arquitetura, Redes de Computadores e Sistemas Operacionais",
     "campi": "Lavras/MG, São Sebastião do Paraíso/MG, DEA/EENG - Lavras, DAC/ICET - Lavras, DME/FCS - Lavras e DMV/FZMV - Lavras",
     "titulacao": "Doutorado, exceto em Anatomia Patológica e Pediatria, que exigem especialização",
     "regime": "DE e 40 h",
@@ -89341,7 +89465,8 @@ window.CONCURSOS = [
       "Agrárias",
       "Exatas",
       "Computação",
-      "Engenharias"
+      "Engenharias",
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -90785,25 +90910,55 @@ window.CONCURSOS = [
             "carater": "exigida"
           }
         ]
+      },
+      {
+        "codigo": "17",
+        "area": "Direito do Trabalho e Direito Processual do Trabalho",
+        "campus": "DIR/FCSA Lavras",
+        "vagas": 1,
+        "requisito": "Graduação em Direito e Doutorado em Direito ou Subárea das Ciências Sociais Aplicadas ou Interdisciplinar em Sociais e Humanidades, além de inscrição ativa na Ordem dos Advogados do Brasil (OAB)",
+        "nivel_minimo": "doutorado",
+        "regime": "DE",
+        "fonte": "1.2 (Tabela 2), p. 1",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais Aplicadas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Interdisciplinar em Sociais e Humanidades",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufla-144-2026"
-      ],
-      "extraido_em": "2026-11-24",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "144/2026",
-      "publicacao": "2026-11-24",
-      "alteracoes": 0
-    },
-    "vagas_total": 16,
     "no_radar_desde": "2026-11-24",
     "remuneracao_tabela": {
       "linhas": [
@@ -90850,7 +91005,30 @@ window.CONCURSOS = [
         }
       ],
       "formula": "A nota final de cada candidato será a soma das notas obtidas em todas as provas (escrita, didática, defesa do Plano de Trabalho e títulos), com uma casa decimal, sem arredondamento."
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-26",
+        "documento": "Edital nº 146/2026",
+        "muda": "vagas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufla-144-2026"
+      ],
+      "extraido_em": "2026-11-24",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "144/2026",
+      "publicacao": "2026-11-24",
+      "alteracoes": 1
+    },
+    "vagas_total": 17
   },
   {
     "id": "ufmt-02-2026",
@@ -90870,7 +91048,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-30",
       "fim": "2026-12-22",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 200,00. Pedido de isenção de 30/11 a 03/12"
     },
     "etapas": [
@@ -98386,44 +98564,6 @@ window.CONCURSOS = [
       }
     ],
     "observacao": "",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-18",
-        "documento": "Anexo I – Quadro de Vagas (retificado em 19/11/2026)",
-        "muda": "vagas"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Anexo II – Cronograma do Concurso (Retificado em 19/11/2026)",
-        "muda": "datas"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Anexo V – Temas para a Prova Didática (Retificado em 19/11/2026)",
-        "muda": "prova didática"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Anexo III – Conteúdo Programático e Bibliografia Básica da Prova Escrita (Retificado em…",
-        "muda": "prova escrita"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmt-02-2026"
-      ],
-      "extraido_em": "2026-11-24",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "2/PROGEP/UFMT, de 17 de novembro de 2026",
-      "publicacao": "2026-11-18",
-      "alteracoes": 4
-    },
-    "vagas_total": 86,
     "no_radar_desde": "2026-11-24",
     "remuneracao_tabela": {
       "linhas": [
@@ -98452,7 +98592,7 @@ window.CONCURSOS = [
           "regime": "20 HORAS",
           "titulacao": "Doutorado",
           "vb": 3090.43,
-          "rt": 1777,
+          "rt": 1777.0,
           "total": 5367.43
         },
         {
@@ -98541,6 +98681,3137 @@ window.CONCURSOS = [
         }
       ],
       "formula": "PF = (N1 + N2 × 2) / 3 + N3, onde PF é a Pontuação Final, N1 a pontuação na Prova Escrita, N2 a pontuação na Prova Didática e N3 a pontuação na Avaliação de Títulos (20.1 e 20.2)"
-    }
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-18",
+        "documento": "Anexo I – Quadro de Vagas (retificado em 19/11/2026)",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-11-18",
+        "documento": "Anexo II – Cronograma do Concurso (Retificado em 19/11/2026)",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-11-18",
+        "documento": "Anexo V – Temas para a Prova Didática (Retificado em 19/11/2026)",
+        "muda": "prova didática"
+      },
+      {
+        "data": "2026-11-18",
+        "documento": "Anexo III – Conteúdo Programático e Bibliografia Básica da Prova Escrita (Retificado em…",
+        "muda": "prova escrita"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmt-02-2026"
+      ],
+      "extraido_em": "2026-11-24",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2/PROGEP/UFMT, de 17 de novembro de 2026",
+      "publicacao": "2026-11-18",
+      "alteracoes": 4
+    },
+    "vagas_total": 86
+  },
+  {
+    "id": "ufrgs-11-2026",
+    "sigla": "UFRGS",
+    "instituicao": "Universidade Federal do Rio Grande do Sul",
+    "nivel": "Magistério Superior",
+    "uf": "RS",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 1 documento de alteração publicado depois",
+    "vagas": "25 vagas",
+    "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
+    "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
+    "titulacao": "Doutorado, exceto em Patologia, Subárea: Patologia Humana Geral e Aplicada, que exige mestrado",
+    "regime": "Dedicação Exclusiva, 20 horas e 40 horas",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE), chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFRGS",
+    "link_oficial": "https://www.ufrgs.br/progesp/edital-11-2026-concurso-publico-docente/",
+    "inscricao": {
+      "inicio": "2026-12-02",
+      "fim": "2026-12-16",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 340,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "As provas do concurso terão início em prazo não inferior a 30 (trinta) dias, contados da data de publicação do presente Edital no Diário Oficial da União"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "Prova Prática",
+        "tipo": "pratica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 35 a 55 minutos. Fora desse intervalo há desconto na nota",
+          "nota_minima": "7 em 10",
+          "criterios": "I - adequação científica, técnica e/ou artística do tema à área do…; II - domínio do tema; III - capacidade de organizar as ideias com objetividade, rigor…; IV - clareza didática"
+        },
+        "temas": {
+          "min": 3,
+          "max": 44
+        }
+      },
+      {
+        "nome": "Projeto de Pesquisa ou de Extensão (avaliado na Defesa da Produção Intelectual)",
+        "tipo": "projeto",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Exame de Títulos e Trabalhos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Defesa da Produção Intelectual",
+        "tipo": "outra",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "logo": "ufrgs.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Agrárias",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Botânica, Subárea: Fisiologia Vegetal",
+        "campus": "Instituto de Biociências - Departamento de Botânica",
+        "vagas": 1,
+        "requisito": "Doutorado em Botânica, na subárea de Fisiologia Vegetal",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.1, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Ciências Agrárias, Subárea Agrometeorologia",
+        "campus": "Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia",
+        "vagas": 1,
+        "requisito": "Doutorado em Agronomia, Fitotecnia, Ciências Agrárias, Engenharia Agrícola, Engenharia de Sistemas Agrícolas, Produção Vegetal ou Meteorologia Aplicada, ou em outro curso de doutorado com área de concentração, ênfase ou opção em uma dessas áreas",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fitotecnia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Agrícola",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Sistemas Agrícolas",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Produção Vegetal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Meteorologia Aplicada",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Ciências Biológicas, Subárea Biofísica",
+        "campus": "Instituto de Biociências - Departamento de Biofísica",
+        "vagas": 1,
+        "requisito": "Doutorado em uma das grandes áreas de Ciências Biológicas ou Ciências da Saúde, ou em uma das áreas de Química, Física ou Informática",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.3, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Química",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Física",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Informática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Ciências Biológicas, Subárea Ecologia",
+        "campus": "Instituto de Biociências - Departamento de Ecologia",
+        "vagas": 1,
+        "requisito": "Doutorado em Ecologia ou em área do conhecimento compreendida em uma das áreas de avaliação Biodiversidade ou Ciências Biológicas I, conforme a classificação da CAPES",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.4, p. 2",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05",
+        "area": "Ciências Econômicas, Subárea Macroeconomia",
+        "campus": "Faculdade de Ciências Econômicas - Departamento de Economia e Relações Internacionais",
+        "vagas": 2,
+        "requisito": "Doutorado em Economia, Teoria Econômica, Desenvolvimento Econômico, Ciências Econômicas, Economia do Desenvolvimento, Economia Pública ou Economia Aplicada",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.5, p. 2",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Teoria Econômica",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Desenvolvimento Econômico",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Econômicas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia do Desenvolvimento",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia Pública",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia Aplicada",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06",
+        "area": "Cirurgia, Subárea Anestesiologia",
+        "campus": "Faculdade de Medicina - Departamento de Cirurgia",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Doutorado em Ciências da Saúde e qualificação em Anestesiologia comprovada por Residência Médica concluída ou por título de especialista obtido mediante aprovação em prova de título, com Registro de Qualificação de Especialista — RQE em Anestesiologia",
+        "nivel_minimo": "doutorado",
+        "regime": "20 horas",
+        "fonte": "1.2.6, p. 2",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Anestesiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Anestesiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Computação Moderna: Algoritmos, Linguagens e Inteligência Artificial",
+        "campus": "Instituto de Informática - Departamento de Informática Aplicada",
+        "vagas": 2,
+        "requisito": "Doutorado em Computação ou doutorado com outra denominação, desde que o título tenha sido expedido ou reconhecido por programa de pós-graduação vinculado à área de avaliação Ciência da Computação da CAPES",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.7, p. 2",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08",
+        "area": "Educação, Subárea: Educação Especial",
+        "campus": "Faculdade de Educação - Departamento de Estudos Especializados",
+        "vagas": 1,
+        "requisito": "Doutorado em Educação, em Educação Especial ou em Letras",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.8, p. 2",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09",
+        "area": "Epidemiologia Veterinária",
+        "campus": "Faculdade de Veterinária - Departamento de Medicina Veterinária Preventiva",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária e Doutorado em uma das grandes áreas de Ciências Agrárias, Ciências Biológicas ou Ciências da Saúde, com tese na área de Epidemiologia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.9, p. 2",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Esportes, Subárea: Voleibol",
+        "campus": "Escola de Educação Física, Fisioterapia e Dança - Departamento de Educação Física, Fisioterapia e Dança",
+        "vagas": 1,
+        "requisito": "Graduação em Educação Física, bacharelado ou licenciatura, e Doutorado com tese na área de Educação Física ou Ciências do Esporte",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.10, p. 2",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências do Esporte",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Genética Vegetal Aplicada à Biotecnologia",
+        "campus": "Instituto de Biociências - Departamento de Genética",
+        "vagas": 1,
+        "requisito": "Doutorado em Genética e/ou Biologia Molecular ou Biologia Celular e Molecular",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.11, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Molecular",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética e Biologia Molecular",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Celular e Molecular",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "12",
+        "area": "Geografia, Subárea: Geografia Física",
+        "campus": "Instituto de Geociências - Departamento de Geografia",
+        "vagas": 1,
+        "requisito": "Doutorado em Geografia, em Geociências ou em Sensoriamento Remoto",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.12, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geociências",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sensoriamento Remoto",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "13",
+        "area": "Geologia Estrutural",
+        "campus": "Instituto de Geociências - Departamento de Geologia",
+        "vagas": 1,
+        "requisito": "Doutorado em Geologia ou Ciências ou Geociências (conforme área e subáreas de conhecimento da CAPES), com tese no tema de Geologia Estrutural",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.13, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geologia",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geociências",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geociências",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14",
+        "area": "História, Subárea: História da América Espanhola e da América Latina Contemporânea",
+        "campus": "Instituto de Filosofia e Ciências Humanas - Departamento de História",
+        "vagas": 2,
+        "requisito": "Doutorado em História",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.14, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15",
+        "area": "Língua Inglesa",
+        "campus": "Instituto de Letras - Departamento de Línguas Modernas",
+        "vagas": 1,
+        "requisito": "Doutorado em Letras, Estudos da Linguagem, Linguística, Linguística Aplicada ou Língua Inglesa",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.15, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Língua Inglesa",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "16",
+        "area": "Medicina Interna",
+        "campus": "Faculdade de Medicina - Departamento de Medicina Interna",
+        "vagas": 2,
+        "requisito": "Exige-se, cumulativamente: I – Graduação em Medicina. II – Residência Médica concluída em programa reconhecido pelo Ministério da Educação, no âmbito da Comissão Nacional de Residência Médica (CNRM), em uma das seguintes especialidades: Clínica Médica, Cardiologia, Dermatologia, Endocrinologia e Metabologia, Gastroenterologia, Hematologia e Hemoterapia, Infectologia, Medicina de Emergência, Medicina Intensiva, Nefrologia, Neurologia, Oncologia Clínica, Pneumologia ou Reumatologia. III – Doutorado em uma das grandes áreas de Ciências da Saúde ou Ciências Biológicas, ou na área de Educação, integrante da grande área de Ciências Humanas, conforme a Tabela de Áreas do Conhecimento da Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES).",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas",
+        "fonte": "1.2.16, p. 3",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Clínica Médica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Cardiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Dermatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Endocrinologia e Metabologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Gastroenterologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Hematologia e Hemoterapia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Infectologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Medicina de Emergência",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Medicina Intensiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Nefrologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Neurologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Oncologia Clínica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Pneumologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "17",
+        "area": "Música, Subárea: Percussão",
+        "campus": "Instituto de Artes - Departamento de Música",
+        "vagas": 1,
+        "requisito": "Doutorado em Música, Educação, Sociologia, Letras, Ciências Sociais, Filosofia, Semiótica, Performance Musical, Performance de Música Contemporânea, Performance de Percussão, Composição, Educação Musical ou Musicologia, com tese defendida na temática da música",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.17, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Semiótica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Performance Musical",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Performance de Música Contemporânea",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Performance de Percussão",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Composição",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Musical",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Musicologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "18",
+        "area": "Oftalmologia",
+        "campus": "Faculdade de Medicina - Departamento de Oftalmologia e Otorrinolaringologia",
+        "vagas": 1,
+        "requisito": "Exige-se, cumulativamente: I – Graduação em Medicina; II – Doutorado na área da saúde; e III – uma das seguintes qualificações em Oftalmologia: Residência Médica concluída em programa credenciado pela Comissão Nacional de Residência Médica (CNRM) ou Título de Especialista em Oftalmologia emitido pelo Conselho Brasileiro de Oftalmologia em conjunto com a Associação Médica Brasileira (CBO/AMB).",
+        "nivel_minimo": "doutorado",
+        "regime": "20 horas",
+        "fonte": "1.2.18, p. 4",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "área da saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Oftalmologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "área da saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Oftalmologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "19",
+        "area": "Parasitologia, Subárea: Biologia aplicada aos vetores e agentes parasitários de doenças do homem e dos animais domésticos",
+        "campus": "Instituto de Ciências Básicas da Saúde - Departamento de Microbiologia, Imunologia e Parasitologia",
+        "vagas": 1,
+        "requisito": "Doutorado em Parasitologia ou doutorado em área integrante das grandes áreas de Ciências Biológicas, Ciências da Saúde ou Ciências Agrárias, com tese relacionada à Parasitologia ou às Doenças Parasitárias",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.19, p. 4",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Parasitologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "20",
+        "area": "Patologia, Subárea: Patologia Humana Geral e Aplicada",
+        "campus": "Faculdade de Medicina - Departamento de Patologia",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica concluída em Patologia e titulação mínima de Mestre, exigidas cumulativamente. O título de Doutor também atende ao requisito de titulação mínima",
+        "nivel_minimo": "mestrado",
+        "regime": "20 horas",
+        "fonte": "1.2.20, p. 4",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Patologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "21",
+        "area": "Topologia Geral e Geometria Diferencial",
+        "campus": "Instituto de Matemática e Estatística - Departamento de Matemática Pura e Aplicada",
+        "vagas": 1,
+        "requisito": "Título de doutor em Matemática ou Probabilidade e Estatística ou com outras denominações, desde que tenham sido emitidos ou reconhecidos por Programas cuja \"Área de Avaliação\" na CAPES seja \"Matemática\" ou \" Probabilidade e Estatística\"",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "1.2.21, p. 4",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "20 horas",
+          "titulacao": "Mestrado",
+          "vb": 3198.59,
+          "rt": 799.65,
+          "total": 3998.24
+        },
+        {
+          "regime": "20 horas",
+          "titulacao": "Doutorado",
+          "vb": 3198.59,
+          "rt": 1839.19,
+          "total": 5037.78
+        },
+        {
+          "regime": "40 horas",
+          "titulacao": "Mestrado",
+          "vb": 4478.03,
+          "rt": 1679.26,
+          "total": 6157.29
+        },
+        {
+          "regime": "40 horas",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.33
+        },
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 6.1, p. 16"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Defesa de produção",
+          "vale": "10",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.4.1: A média de aprovação de cada candidato será calculada pela média aritmética das notas finais da Prova Escrita, da Defesa da Produção Intelectual, da Prova Didática e, se houver, da Prova Prática, com cálculo até a segunda casa decimal, sem arredondamento. 8.5: A média final classificatória de cada candidato, utilizada para fins de ordenamento entre os aprovados, será calculada pela média aritmética das notas finais da Prova Escrita, da Prova Didática, do Exame de Títulos e Trabalhos, da Defesa da Produção Intelectual e, se houver, da Prova Prática, com cálculo até a segunda casa decimal, sem arredondamento."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-26",
+        "documento": "Edital de Retificação nº 40",
+        "muda": "inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufrgs-11-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "11/2026",
+      "publicacao": "2026-11-25",
+      "alteracoes": 1
+    },
+    "vagas_total": 25
+  },
+  {
+    "id": "ufv-62-2026",
+    "sigla": "UFV",
+    "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 62/2026, publicado em 10/11/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Ensino de Geografia",
+    "campi": "Departamento de Geografia, do Centro de Ciências Humanas, Letras e Artes",
+    "titulacao": "Doutorado",
+    "regime": "Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE)",
+    "banca": "Comissão própria da UFV",
+    "link_oficial": "https://www.ufv.br/soc",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU de 10/11/2026; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-11"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova de Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-14",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "50 minutos, com tolerância de 10 para mais ou para menos",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: I - Foco no ponto sorteado, aspecto passível de eliminação do…; II - Atualidade e exatidão de conteúdo, conceitos e informações; III - Coerência das estratégias didáticas com os objetivos e…; IV - Domínio do tema, segurança e clareza na apresentação da aula; V - Adequação na distribuição do tempo para abordagem dos tópicos da…; VI - Qualidade e utilização eficiente dos recursos didáticos; VII - Capacidade de análise e síntese do conteúdo tratado; VIII - Utilização de exemplos significativos",
+          "recursos": "Fornecidos: retroprojetor, projetor (tipo data show), quadro de giz ou quadro branco e computador. Proibidos: outro material didático diferente daquele entregue ao presidente da Banca. O candidato pode usar recursos próprios (todos os candidatos entregarão ao presidente da Banca todos os recursos didáticos para uso na prova de didática, inclusive dispositivos eletrônicos ou computador pessoal, se for o caso)"
+        },
+        "temas": {
+          "min": 11,
+          "max": 11
+        }
+      },
+      {
+        "nome": "Prova de Defesa de Projeto em Ensino e Pesquisa",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-15",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-01-11",
+      "fim": "2027-01-14"
+    },
+    "logo": "ufv.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Humanas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Humanas",
+      "Educação"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ensino de Geografia",
+        "campus": "Departamento de Geografia, do Centro de Ciências Humanas, Letras e Artes",
+        "vagas": 1,
+        "requisito": "Graduação em Geografia e Doutorado em Educação e/ou Geografia.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva (DE)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-19",
+        "documento": "Edital de 18 de novembro de 2026 (retificação do Edital de Concurso Público nº 62/2026)",
+        "muda": "datas da prova escrita, datas da prova didática e datas da projeto"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-62-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "62/2026",
+      "publicacao": "2026-11-10",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unesp-faac-250-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista “Júlio de Mesquita Filho”",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 250/2026 - STGP/FAAC, publicado em 05/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Arquitetura e Urbanismo (60400005)",
+    "campi": "Bauru e Departamento de Arquitetura, Urbanismo e Paisagismo (DAUP) da Faculdade de Arquitetura, Artes, Comunicação e Design (FAAC) do Câmpus de Bauru",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2026-11-13",
+      "fim": "2026-12-14",
+      "situacao": "aberta",
+      "taxa": "R$ 286,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0; c) Domínio teórico e conceitual do assunto 2,0; d) Exatidão e atualidade das informações 1,0; e) Desenvolvimento sequencial do tema em ordem lógica 1,0; f) Clareza e objetividade na exposição do tema 1,0; g) Adequação da linguagem ao contexto de aula de graduação 1,0; h) Capacidade de síntese e abrangência 1,0; i) Utilização adequada dos recursos didáticos disponíveis 1,0",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Arquitetura e Design"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Arquitetura e Design"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Arquitetura e Urbanismo (60400005)",
+        "campus": "Departamento de Arquitetura, Urbanismo e Paisagismo (DAUP) da Faculdade de Arquitetura, Artes, Comunicação e Design (FAAC) do Câmpus de Bauru",
+        "vagas": 1,
+        "requisito": "Graduação em Arquitetura e Urbanismo. Título de Doutor homologado na área de conhecimento objeto do concurso ou áreas afins.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Arquitetura e Urbanismo",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Arquitetura e Urbanismo",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Paisagismo - (60404000), do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-faac-250-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "250/2026 - STGP/FAAC",
+      "publicacao": "2026-11-05",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unesp-fcat-107-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista “Júlio de Mesquita Filho”",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 107/2026 DTAd/FCAT, publicado em 21/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Ciências Agrárias",
+    "campi": "Dracena e Departamento de Produção Animal da Faculdade de Ciências Agrárias e Tecnológicas do Câmpus de Dracena",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2026-10-27",
+      "fim": "2026-12-26",
+      "situacao": "aberta",
+      "taxa": "R$ 286,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0; c) Domínio teórico e conceitual do assunto 2,0; d) Exatidão e atualidade das informações 1,0; e) Desenvolvimento sequencial do tema em ordem lógica 1,0; f) Clareza e objetividade na exposição do tema 1,0; g) Adequação da linguagem ao contexto de aula de graduação 1,0; h) Capacidade de síntese e abrangência 1,0; i) Utilização adequada dos recursos didáticos disponíveis 1,0",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Agrárias"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ciências Agrárias",
+        "campus": "Departamento de Produção Animal da Faculdade de Ciências Agrárias e Tecnológicas do Câmpus de Dracena",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia, Engenharia Agronômica, Medicina Veterinária ou Zootecnia. Título de Doutor homologado na área de conhecimento objeto do concurso.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Zootecnia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Sistema de Produção, do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-26",
+        "documento": "Despacho da Diretora da Divisão Técnica Administrativa, de 25/11/2026",
+        "muda": "inscrição, projeto, prazo de inscrição e datas e outros pontos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-fcat-107-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "107/2026 DTAd/FCAT",
+      "publicacao": "2026-10-21",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unesp-ibb-839-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista “Júlio de Mesquita Filho”",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 839/2026-CSCGP/IBB, publicado em 25/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Parasitologia",
+    "campi": "Botucatu e Departamento de Biodiversidade e Bioestatística do Instituto de Biociências do Câmpus de Botucatu",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2026-12-07",
+      "fim": "2027-01-05",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 286,00. Pedido de isenção de 07/12 a 11/12"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0; c) Domínio teórico e conceitual do assunto 2,0; d) Exatidão e atualidade das informações 1,0; e) Desenvolvimento sequencial do tema em ordem lógica 1,0; f) Clareza e objetividade na exposição do tema 1,0; g) Adequação da linguagem ao contexto de aula de graduação 1,0; h) Capacidade de síntese e abrangência 1,0; i) Utilização adequada dos recursos didáticos disponíveis 1,0",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Biológicas",
+      "Agrárias",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Biológicas"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Parasitologia",
+        "campus": "Departamento de Biodiversidade e Bioestatística do Instituto de Biociências do Câmpus de Botucatu",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária ou Humana, Zootecnia, Ciências Biológicas, Biomedicina. Título de Doutor homologado na área de conhecimento objeto do concurso.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Zootecnia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Parasitologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Parasitologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Parasitologia Humana ou de Animais Terrestres, do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-ibb-839-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "839/2026-CSCGP/IBB",
+      "publicacao": "2026-11-25",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unesp-ibilce-356-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 356/2026-CSJRP, publicado em 27/10/2026",
+    "vagas": "1 vaga",
+    "areas": "Tecnologia de Alimentos",
+    "campi": "São José do Rio Preto e Departamento de Engenharia e Tecnologia de Alimentos do Instituto de Biociências, Letras e Ciências Exatas do Campus de São José do Rio Preto",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2026-11-09",
+      "fim": "2026-12-10",
+      "situacao": "aberta",
+      "taxa": "R$ 286,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0; c) Domínio teórico e conceitual do assunto 2,0; d) Exatidão e atualidade das informações 1,0; e) Desenvolvimento sequencial do tema em ordem lógica 1,0; f) Clareza e objetividade na exposição do tema 1,0; g) Adequação da linguagem ao contexto de aula de graduação 1,0; h) Capacidade de síntese e abrangência 1,0; i) Utilização adequada dos recursos didáticos disponíveis 1,0",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Agrárias"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Tecnologia de Alimentos",
+        "campus": "Departamento de Engenharia e Tecnologia de Alimentos do Instituto de Biociências, Letras e Ciências Exatas do Campus de São José do Rio Preto",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia de Alimentos, Ciência de Alimentos, Ciência e Tecnologia de Alimentos ou Tecnologia de Alimentos. Título de Doutor homologado na área de conhecimento objeto do concurso ou em áreas afins.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Alimentos",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência de Alimentos",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência e Tecnologia de Alimentos",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Tecnologia de Alimentos",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Tecnologia de Alimentos",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Tecnologia de Alimentos",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Tecnologia de Panificação, do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-ibilce-356-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "356/2026-CSJRP",
+      "publicacao": "2026-10-27",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unesp-igce-223-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 223/2026 - STGP/IGCE/CRC, publicado em 08/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Engenharia Sanitária",
+    "campi": "Rio Claro e Departamento de Engenharia Ambiental do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2026-10-13",
+      "fim": "2026-12-01",
+      "situacao": "aberta",
+      "taxa": "R$ 286,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0 ponto; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0 ponto; c) Domínio teórico e conceitual do assunto 2,0 pontos; d) Exatidão e atualidade das informações 1,0 ponto; e) Desenvolvimento sequencial do tema em ordem lógica 1,0 ponto; f) Clareza e objetividade na exposição do tema 1,0 ponto; g) Adequação da linguagem ao contexto de aula de graduação 1,0 ponto; h) Capacidade de síntese e abrangência 1,0 ponto; i) Utilização adequada dos recursos didáticos disponíveis 1,0 ponto",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Engenharias"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Engenharia Sanitária",
+        "campus": "Departamento de Engenharia Ambiental do Instituto de Geociências e Ciências Exatas do Câmpus de Rio Claro",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia. Título de Doutor homologado na área de conhecimento objeto do concurso.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Sanitária",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Sanitária",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-27",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de “Planejamento Territorial, Urbano e Ambiental”, do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-11",
+        "documento": "COMUNICADO DE PRORROGAÇÃO DE INSCRIÇÕES",
+        "muda": "inscrição, projeto, prazo de inscrição e datas e outros pontos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-igce-223-2026"
+      ],
+      "extraido_em": "2026-11-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "223/2026 - STGP/IGCE/CRC",
+      "publicacao": "2026-10-08",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1862-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Cirurgia Pediátrica",
+    "campi": "Rio de Janeiro - RJ e Centro Biomédico – CBI; Faculdade de Ciências Médicas – FCM; Departamento de Cirurgia Geral - DCG",
+    "titulacao": "Mestrado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 5.530,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2026-11-16",
+      "fim": "2026-12-15",
+      "situacao": "aberta",
+      "taxa": "R$ 276,52"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-04"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-06"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-06"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-01-04",
+      "fim": "2027-01-06"
+    },
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Cirurgia Pediátrica",
+        "campus": "Centro Biomédico – CBI; Faculdade de Ciências Médicas – FCM; Departamento de Cirurgia Geral - DCG",
+        "vagas": 1,
+        "requisito": "Mestrado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de Mestre em Ciências OU Medicina OU Ciências Médicas OU Ciências da Saúde, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Medicina e título de residência médica em Cirurgia Pediátrica, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "mestrado",
+        "regime": "CH Semanal 40",
+        "fonte": "Item tabela de área e vagas, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Cirurgia Pediátrica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Médicas",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-28",
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 (meio ponto) como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos ao candidato, por um mesmo examinador, em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferida ao candidato, por um mesmo examinador, em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos ao candidato por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado no Concurso o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador apresenta proposta de classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe número de pontos igual ao número de candidatos aprovados, e os demais um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-13",
+        "documento": "",
+        "muda": "vagas, remuneração e inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1862-2026"
+      ],
+      "extraido_em": "2026-11-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-imecc-39824-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 10-P-39824/2026, publicado em 25/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Modelos Probabilísticos e de Regressão",
+    "campi": "Departamento de Estatística, Instituto de Matemática, Estatística e Computação Científica",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-11-30",
+      "fim": "2027-01-13",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-26",
+          "fim": "2027-04-27"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-05-05"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "I - Observância do tempo de aula; II - Pertinência do tema escolhido com o ponto escolhido para a aula; III - Clareza e didática da exposição",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultandose, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição). Facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição (9.4.2); o edital não diz que recursos a sala oferece"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-26",
+          "fim": "2027-04-27"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-05-05"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-05-05"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "junho/2027 (data prevista, Anexo I, item 16)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-26",
+      "fim": "2027-05-05"
+    },
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Modelos Probabilísticos e de Regressão",
+        "campus": "Departamento de Estatística, Instituto de Matemática, Estatística e Computação Científica",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I - Seja Doutor em Estatística ou áreas afins; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "1.1, quadro, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-11-28",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora em cada uma das provas desta Fase. 11.2.2, II: classificação na Fase I pela média ponderada das notas atribuídas pelos examinadores, sendo a nota final a média das notas finais conferidas por cada examinador. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 3, didática 2, arguição 3). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática, nos títulos, na arguição e na escrita; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-imecc-39824-2026"
+      ],
+      "extraido_em": "2026-11-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "10-P-39824/2026",
+      "publicacao": "2026-11-25",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   }
 ];
