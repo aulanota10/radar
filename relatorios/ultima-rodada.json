@@ -1,13 +1,13 @@
 {
-  "data": "2026-11-29",
-  "mudancas": 2,
+  "data": "2026-12-01",
+  "mudancas": 3,
   "conflitos_novos": 0,
   "didatica_encerrada": 18,
-  "pull_request": 60,
-  "pull_request_url": "https://github.com/aulanota10/radar/pull/60",
+  "pull_request": 61,
+  "pull_request_url": "https://github.com/aulanota10/radar/pull/61",
   "dados_mudou": true,
   "sem_mudanca": false,
   "mesclado_automatico": true,
-  "relatorio": "relatorios/relatorio-2026-11-29.md",
-  "execucao": "https://github.com/aulanota10/radar/actions/runs/46316831781"
+  "relatorio": "relatorios/relatorio-2026-12-01.md",
+  "execucao": "https://github.com/aulanota10/radar/actions/runs/46588101462"
 }
