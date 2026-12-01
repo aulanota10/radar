@@ -103,8 +103,10 @@ NAO_PUBLICA = re.compile(r"n[ãa]o p[úu]blica", re.I)
 TIPOS_COTA_PELO_TEXTO = {"recurso", "recurso_resultado", "outro"}
 # Conferência de 15/11/2026 (UFRGS 09, área 07): o acesso obrigatório 5 minutos antes do "Procedimento de Análise
 # Documental para Caracterização da Deficiência" (tipo "outro") ia a quem não marcou cota.
+# Conferência de 01/12/2026 (IFSULDEMINAS 188): o título "Caracterização de Deficiência, 188 2026, Recursal" diz
+# "de", não "da", e o aviso do documento ia a quem não marcou cota.
 COTA_TEXTO = re.compile(r"autodeclara[çc][ãa]o|heteroidentifica|equipe multidisciplinar|biopsicossocial"
-                        r"|caracteriza[çc][ãa]o da defici[êe]ncia", re.I)
+                        r"|caracteriza[çc][ãa]o d[ae] defici[êe]ncia", re.I)
 COTA_MISTO = re.compile(r"memorial|prova|t[íi]tulo|did[áa]tica|inscri|pontua|homologa", re.I)
 # Conferência de 12/11/2026 (IFSULDEMINAS 188): "candidatos inscritos nas vagas para Pessoas Pretas ou Pardas" e
 # "pelo sistema de inscrição" não misturam outra etapa; só dizem quem recorre e por onde. Saem antes do teste.

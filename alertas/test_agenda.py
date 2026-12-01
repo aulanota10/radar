@@ -629,6 +629,9 @@ class CotaEComissao(unittest.TestCase):
             "descricao_literal": "Acesso obrigatório ao link da webconferência com 5 (cinco) minutos de antecedência do "
                                  "início do Procedimento de Análise Documental para Caracterização da Deficiência e Entrevista"}))
 
+    def test_titulo_caracterizacao_de_deficiencia_e_so_cota(self):  # IFSULDEMINAS 188, conferência de 01/12/2026
+        self.assertTrue(A.titulo_so_cota("Caracterização de Deficiência, 188 2026, Recursal"))
+
     def test_recurso_de_heteroidentificacao_e_so_cota(self):  # IFMG 1077: o extrator tipou como recurso
         self.assertTrue(A.so_cota({"tipo_evento": "recurso",
                                    "descricao_literal": "Interposição de recursos contra o resultado preliminar dos " + self.LIT_COTA}))
