@@ -489,5 +489,13 @@
    "evidencia": "Quadro de vagas do item 3.3 do Edital nº 52/2026/CCV/UFC (DOU de 13/11/2026, p. 3 e 4): vagas nos campi de Fortaleza (Centro de Ciências, IEFES e Faculdade de Medicina), Itapajé e Sobral. O texto compilado listava unidades de Fortaleza e Itapajé e deixava Sobral de fora. Correção feita na primeira publicação, a pedido do Samuel, em 15/11/2026.",
    "conferido_em": "2026-11-15"
   }
+ ],
+ "ufopa-01-2026": [
+  {
+   "campo": "campi",
+   "texto": "Santarém, Alenquer, Itaituba, Juruti, Monte Alegre, Óbidos, Oriximiná e Rurópolis (todas as provas em Santarém)",
+   "evidencia": "Quadro 2 do Edital nº 1 - CESCON/UFOPA (unidades das 47 vagas na extração ufopa-01-2026) e item 1.3 (provas na Unidade Tapajós, Santarém). O compilador mostrava só as 4 primeiras unidades, todas de Santarém, e escondia os 7 campi regionais.",
+   "conferido_em": "2026-12-01"
+  }
  ]
 }
