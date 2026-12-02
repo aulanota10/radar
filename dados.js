@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 01/12/2026
+//  Última verificação: 02/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "01/12/2026";
+window.RADAR_ATUALIZADO = "02/12/2026";
 
 window.CONCURSOS = [
   {
@@ -1695,7 +1695,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 39 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 40 documentos de alteração publicados depois",
     "vagas": "20 vagas (10 ampla concorrência, 5 pretos, 1 indígena, 4 PcD)",
     "areas": "16 áreas, entre elas Antropologia, Subárea: Teoria Antropológica, Arquitetura e Urbanismo, Subárea: Projeto Arquitetônico: fundamentos e tecnologia, Ciências Agrárias, Subárea: Entomologia Agrícola, Ciências da Saúde/Medicina, Subárea: Anatomia Patológica e Patologia Clínica e Direito, Subárea: Direito Internacional Público",
     "campi": "Instituto de Filosofia e Ciências Humanas - Departamento de Antropologia, Faculdade de Arquitetura - Departamento de Arquitetura, Faculdade de Agronomia - Departamento de Fitossanidade e Faculdade de Medicina - Departamento de Patologia",
@@ -2738,6 +2738,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-01",
+        "documento": "Informativo: Retificação do Cronograma Reformulado (Ciências Agrárias, Entomologia…",
+        "muda": "datas da prova escrita"
+      },
+      {
         "data": "2026-11-30",
         "documento": "Cronograma Reformulado (Ciências Agrárias, Entomologia Agrícola)",
         "muda": "datas da prova didática e datas"
@@ -2791,11 +2796,6 @@ window.CONCURSOS = [
         "data": "2026-11-16",
         "documento": "Cronograma Reformulado",
         "muda": "datas da prova escrita, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Reformulado no Ato de Instalação",
-        "muda": "datas da prova escrita, datas da prova didática e datas"
       }
     ],
     "inscritos": {
@@ -2827,7 +2827,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "09/2026",
       "publicacao": "2026-08-19",
-      "alteracoes": 39
+      "alteracoes": 40
     },
     "vagas_total": 20
   },
@@ -22725,7 +22725,7 @@ window.CONCURSOS = [
       "01": 141,
       "02": 33,
       "03": 15,
-      "04": 49,
+      "04": 48,
       "05": 329,
       "06": 22,
       "07": 1,
@@ -98760,7 +98760,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-02",
       "fim": "2026-12-16",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 340,00"
     },
     "etapas": [
@@ -101350,7 +101350,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-13",
       "fim": "2026-12-01",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 286,00"
     },
     "etapas": [
@@ -101995,7 +101995,16 @@ window.CONCURSOS = [
       "inicio": "2027-04-14",
       "fim": "2027-04-15"
     },
-    "no_radar_desde": "2026-12-01",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Educação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -102035,14 +102044,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Educação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-01",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -102073,9 +102076,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -102169,7 +102169,16 @@ window.CONCURSOS = [
       "inicio": "2027-04-14",
       "fim": "2027-04-15"
     },
-    "no_radar_desde": "2026-12-01",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Agrárias",
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -102218,14 +102227,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Engenharias"
-    ],
-    "familias_pos": [
-      "Agrárias",
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-01",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -102256,9 +102259,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -102345,7 +102345,11 @@ window.CONCURSOS = [
       "inicio": "2027-04-15",
       "fim": "2027-04-16"
     },
-    "no_radar_desde": "2026-12-01",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -102358,9 +102362,8 @@ window.CONCURSOS = [
         "fonte": "2, p. 1"
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-01",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -102401,9 +102404,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -102525,7 +102525,35 @@ window.CONCURSOS = [
       "inicio": "2027-02-21",
       "fim": "2027-02-27"
     },
-    "no_radar_desde": "2026-12-01",
+    "logo": "ufopa.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -105711,33 +105739,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Artes",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-01",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -105795,9 +105798,6 @@ window.CONCURSOS = [
       ],
       "formula": "NF = (3E + 4D + 2MPAP + 1T) ÷ 10 (média aritmética ponderada da prova escrita, prova didática, prova de Memorial e Projeto de Atuação Profissional e julgamento de títulos)"
     },
-    "logo": "ufopa.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -105814,5 +105814,536 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 47
+  },
+  {
+    "id": "furb-011-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 011/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "2 vagas",
+    "areas": "Urologia",
+    "campi": "Blumenau/SC",
+    "titulacao": "Especialização",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-15"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-16"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-15",
+      "fim": "2027-04-16"
+    },
+    "no_radar_desde": "2026-12-02",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Urologia",
+        "campus": "",
+        "vagas": 2,
+        "requisito": "Graduação em Medicina e, no mínimo, Residência Médica ou Pós-Graduação em nível de Especialização em Urologia, conforme item 3.5e).",
+        "nivel_minimo": "especializacao",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1"
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Especialização",
+          "total": 2428.96
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Mestrado",
+          "total": 2612.52
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 011/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-011-2026"
+      ],
+      "extraido_em": "2026-12-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "011/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 2
+  },
+  {
+    "id": "furb-012-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 012/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Saúde Animal / Diagnóstico por Imagem",
+    "campi": "Blumenau/SC",
+    "titulacao": "Mestrado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-19"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-20"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-19",
+      "fim": "2027-04-20"
+    },
+    "no_radar_desde": "2026-12-02",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Saúde Animal / Diagnóstico por Imagem",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária e Pós-Graduação Latu Sensu em Diagnóstico por Imagem Veterinária e, no mínimo, Pós-Graduação em nível de Mestrado em Diagnóstico por Imagem Veterinária, ou Medicina Veterinária, ou Ciência Animal ou Ciências Veterinárias.",
+        "nivel_minimo": "mestrado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "especializacao",
+            "area_literal": "Diagnóstico por Imagem Veterinária",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Diagnóstico por Imagem Veterinária",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Veterinárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "familias_pos": [
+      "Agrárias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Mestrado",
+          "total": 2612.52
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 012/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-012-2026"
+      ],
+      "extraido_em": "2026-12-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "012/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "furb-013-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 013/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Desenvolvimento e Aprendizagem Motora",
+    "campi": "Blumenau/SC",
+    "titulacao": "Doutorado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-26"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-27"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-26",
+      "fim": "2027-04-27"
+    },
+    "no_radar_desde": "2026-12-02",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Desenvolvimento e Aprendizagem Motora",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Educação Física e Pós-Graduação em nível de Doutorado na área de Educação Física ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Educação"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 013/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-013-2026"
+      ],
+      "extraido_em": "2026-12-02",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "013/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   }
 ];
