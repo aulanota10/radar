@@ -106444,7 +106444,26 @@ window.CONCURSOS = [
       "inicio": "2027-03-07",
       "fim": "2027-05-09"
     },
-    "no_radar_desde": "2026-12-03",
+    "logo": "ifg.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "401",
@@ -107871,24 +107890,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-03",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -107949,9 +107952,6 @@ window.CONCURSOS = [
       ],
       "formula": "Nota Final = [(Dissertativa × 3) + (Didática × 4) + (Títulos × 2) + (Projeto × 1)] ÷ 10; a nota do projeto só é computada se o candidato alcançar 60,0 na Prova Didática (14.3)"
     },
-    "logo": "ifg.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -107968,5 +107968,563 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 63
+  },
+  {
+    "id": "furb-014-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 014/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Cirurgia de Grandes Animais",
+    "campi": "Blumenau/SC",
+    "titulacao": "Mestrado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-26"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-27"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-26",
+      "fim": "2027-04-27"
+    },
+    "no_radar_desde": "2026-12-03",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Cirurgia de Grandes Animais",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária e, no mínimo, Pós-Graduação em nível de Mestrado nas áreas de Cirurgia de Grandes Animais, ou Medicina Veterinária, ou Ciência Animal ou Ciências Veterinárias.",
+        "nivel_minimo": "mestrado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Cirurgia de Grandes Animais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Veterinárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "familias_pos": [
+      "Agrárias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Mestrado",
+          "total": 2612.52
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 014/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-014-2026"
+      ],
+      "extraido_em": "2026-12-03",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "014/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "furb-015-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 015/2026, publicado em 05/10/2026",
+    "vagas": "1 vaga",
+    "areas": "Fenômenos de Transporte e Termodinâmica",
+    "campi": "Blumenau/SC",
+    "titulacao": "Doutorado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-27"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-28"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-27",
+      "fim": "2027-04-28"
+    },
+    "no_radar_desde": "2026-12-03",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Fenômenos de Transporte e Termodinâmica",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Química e Pós-Graduação em nível de Doutorado em Engenharia Química ou Engenharia Mecânica.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia Química",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Química",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "familias_pos": [
+      "Engenharias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-015-2026"
+      ],
+      "extraido_em": "2026-12-03",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "015/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "furb-016-2026",
+    "sigla": "FURB",
+    "instituicao": "Fundação Universidade Regional de Blumenau",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 016/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "vagas": "1 vaga",
+    "areas": "Patologia Veterinária",
+    "campi": "Blumenau/SC",
+    "titulacao": "Mestrado",
+    "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+    "remuneracao": "",
+    "banca": "Comissão própria da FURB",
+    "link_oficial": "https://concursosdocentes.furb.br",
+    "inscricao": {
+      "inicio": "2026-10-21",
+      "fim": "2026-12-04",
+      "situacao": "aberta",
+      "taxa": "R$ 230,34"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-05-03"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-05-04"
+        },
+        "detalhe": {
+          "arguicao": "Sim",
+          "plano_de_aula": "Exigido: 01 (uma) cópia a cada membro da banca examinadora, entregues no início da Prova Didática",
+          "recursos": "Fornecidos: quadro com giz ou pincel e projetor multimídia. O candidato pode usar recursos próprios (O candidato poderá, também a seu critério, utilizar outros recursos didáticos e/ou equipamentos, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso). Outros recursos didáticos e/ou equipamentos do candidato, sobre os quais a FURB não se responsabilizará por eventuais problemas decorrentes do uso"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Exame de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Após o encerramento das provas escrita de conhecimento e didática, para os candidatos que obtiverem nota igual ou superior a 7,5 (sete vírgula cinco)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-05-03",
+      "fim": "2027-05-04"
+    },
+    "no_radar_desde": "2026-12-03",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Patologia Veterinária",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária e, no mínimo, Pós-Graduação em nível de Mestrado em Patologia Veterinária, ou Medicina Veterinária, ou Ciência Animal ou Ciências Veterinárias.",
+        "nivel_minimo": "mestrado",
+        "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Patologia Veterinária",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Veterinárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "familias_pos": [
+      "Agrárias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Mestrado",
+          "total": 2612.52
+        },
+        {
+          "regime": "Tempo Parcial Horista - TPH, 08 horas-aula semanais",
+          "titulacao": "Doutorado",
+          "total": 2981.92
+        }
+      ],
+      "fonte": "item 2.1, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "minimo": "7,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
+    },
+    "logo": "furb.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-10-07",
+        "documento": "Edital de Retificação do Edital nº 016/2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "furb-016-2026"
+      ],
+      "extraido_em": "2026-12-03",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "016/2026",
+      "publicacao": "2026-10-05",
+      "alteracoes": 1
+    },
+    "vagas_total": 1
   }
 ];
