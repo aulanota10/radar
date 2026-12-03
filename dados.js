@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 02/12/2026
+//  Última verificação: 03/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "02/12/2026";
+window.RADAR_ATUALIZADO = "03/12/2026";
 
 window.CONCURSOS = [
   {
@@ -79403,7 +79403,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-11",
       "fim": "2026-12-02",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 250,00"
     },
     "etapas": [
@@ -80602,7 +80602,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-03",
       "fim": "2026-12-02",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 412,60"
     },
     "etapas": [
@@ -105884,7 +105884,11 @@ window.CONCURSOS = [
       "inicio": "2027-04-15",
       "fim": "2027-04-16"
     },
-    "no_radar_desde": "2026-12-02",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -105897,9 +105901,8 @@ window.CONCURSOS = [
         "fonte": "2, p. 1"
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-02",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -105940,9 +105943,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -106036,7 +106036,15 @@ window.CONCURSOS = [
       "inicio": "2027-04-19",
       "fim": "2027-04-20"
     },
-    "no_radar_desde": "2026-12-02",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Agrárias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -106103,13 +106111,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Agrárias"
-    ],
-    "familias_pos": [
-      "Agrárias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-02",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -106145,9 +106148,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -106241,7 +106241,16 @@ window.CONCURSOS = [
       "inicio": "2027-04-26",
       "fim": "2027-04-27"
     },
-    "no_radar_desde": "2026-12-02",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Educação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -106281,14 +106290,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Educação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-02",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -106319,9 +106322,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -106345,5 +106345,1628 @@ window.CONCURSOS = [
       "alteracoes": 1
     },
     "vagas_total": 1
+  },
+  {
+    "id": "ifg-02-2026",
+    "sigla": "IFG",
+    "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
+    "nivel": "EBTT",
+    "uf": "GO",
+    "numero_edital": "Edital nº 2/2026, publicado em 03/12/2026",
+    "vagas": "63 vagas",
+    "areas": "34 áreas, entre elas Agronomia, Arquitetura e Urbanismo, Artes Visuais, Biomedicina e Biotecnologia",
+    "campi": "Câmpus Cidade de Goiás, Câmpus Formosa, Câmpus Jataí e Câmpus Uruaçu",
+    "titulacao": "Graduação, exceto em Engenharia de Segurança do Trabalho, que exige especialização",
+    "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40h DE",
+    "banca": "Instituto AOCP",
+    "link_oficial": "https://www.institutoaocp.org.br",
+    "inscricao": {
+      "inicio": "2026-12-17",
+      "fim": "2027-01-14",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 200,00. Pedido de isenção de 17/12 a 18/12"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Dissertativa",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-07"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova de Desempenho Didático",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-30",
+          "fim": "2027-05-09"
+        },
+        "detalhe": {
+          "arguicao": "Sim, por até 10 minutos",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "60 em 100",
+          "criterios": "100 pontos: Organização do Trabalho Pedagógico: Apresentação do plano de aula e… 10 PONTOS (0% Insuficiente 0,0; 25% Regular 2,5; 50% Bom 5,0; 75% Muito Bom 7,5; 100% Excelente 10,0); Organização do Trabalho Pedagógico: Organização da exposição e… 8 PONTOS (0,0; 2,0; 4,0; 6,0; 8,0); Organização do Trabalho Pedagógico: Planejamento e uso do tempo 4 PONTOS (0,0; 1,0; 2,0; 3,0; 4,0); Organização do Trabalho Pedagógico: Elaboração e uso dos recursos… 8 PONTOS (0,0; 2,0; 4,0; 6,0; 8,0); Organização do Trabalho Pedagógico: Proposta de métodos de avaliação 4 PONTOS (0,0; 1,0; 2,0; 3,0; 4,0); Comunicação: Apresentação (voz, postura e gestos) 10 PONTOS (0,0; 2,5; 5,0; 7,5; 10,0); Comunicação: Linguagem empregada 4 PONTOS (0,0; 1,0; 2,0; 3,0; 4,0); Domínio Do Conteúdo: Domínio do conteúdo 44 PONTOS (0,0; 11,0; 22,0; 33,0; 44,0); Domínio Do Conteúdo: Habilidade na consolidação dos conceitos 8 PONTOS (0,0; 2,0; 4,0; 6,0; 8,0)",
+          "plano_de_aula": "Exigido: entregue impresso, em 3 vias de igual teor, devidamente datadas e assinadas, entregue à Banca Examinadora da Prova de Desempenho Didático, no início da sua realização, com Objetivos",
+          "recursos": "Fornecidos: sala de aula. Proibidos: objetos e/ou equipamentos citados no item 19 deste Edital. O candidato pode usar recursos próprios (o candidato poderá utilizar quaisquer recursos didáticos compatíveis, sendo disponibilizada apenas a sala de aula)"
+        },
+        "peso": "4",
+        "temas": {
+          "min": 9,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Apresentação de Projeto de Pesquisa e/ou Extensão",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-30",
+          "fim": "2027-05-09"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de Títulos e Experiência Profissional",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-26",
+          "fim": "2027-04-30"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-07"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-07",
+      "fim": "2027-05-09"
+    },
+    "no_radar_desde": "2026-12-03",
+    "areas_formacoes": [
+      {
+        "codigo": "401",
+        "area": "Agronomia",
+        "campus": "Câmpus Cidade de Goiás",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 1",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "402-1",
+        "area": "Arquitetura e Urbanismo",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Arquitetura e Urbanismo",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "402-2",
+        "area": "Arquitetura e Urbanismo",
+        "campus": "Câmpus Jataí",
+        "vagas": 1,
+        "requisito": "Graduação em Arquitetura e Urbanismo",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "403-1",
+        "area": "Artes Visuais",
+        "campus": "Câmpus Cidade de Goiás",
+        "vagas": 1,
+        "requisito": "Graduação em: Artes Visuais ou Educação Artística com Habilitação em Artes Visuais",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Artes Visuais",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Artística",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "403-2",
+        "area": "Artes Visuais",
+        "campus": "Câmpus Uruaçu",
+        "vagas": 1,
+        "requisito": "Graduação em: Artes Visuais ou Educação Artística com Habilitação em Artes Visuais",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Artes Visuais",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Artística",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "404",
+        "area": "Biomedicina",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Biomedicina",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "405",
+        "area": "Biotecnologia",
+        "campus": "Câmpus Goiânia Oeste",
+        "vagas": 1,
+        "requisito": "Graduação em Biotecnologia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Biotecnologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "406",
+        "area": "Ciência da Computação/Inteligência Artificial",
+        "campus": "Câmpus Uruaçu",
+        "vagas": 3,
+        "requisito": "Graduação em: Informática, Ciência da Computação, Engenharia de Computação, Sistemas de Informação, Inteligência Artificial, Ensino Superior com ênfase em Inteligência Artificial",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2"
+      },
+      {
+        "codigo": "407-1",
+        "area": "Ciência da Computação/Metodologia e Técnicas da Computação",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Engenharia de Software",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise e Desenvolvimento de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "407-2",
+        "area": "Ciência da Computação/Metodologia e Técnicas da Computação",
+        "campus": "Câmpus Luziânia",
+        "vagas": 2,
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Engenharia de Software",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise e Desenvolvimento de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "408-1",
+        "area": "Ciência da Computação/Sistema de Computação",
+        "campus": "Câmpus Águas Lindas",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Redes de Computadores",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise e Desenvolvimento de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Redes de Computadores",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "408-2",
+        "area": "Ciência da Computação/Sistema de Computação",
+        "campus": "Câmpus Cidade de Goiás",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Redes de Computadores",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise e Desenvolvimento de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Redes de Computadores",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "408-3",
+        "area": "Ciência da Computação/Sistema de Computação",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Redes de Computadores",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise e Desenvolvimento de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Redes de Computadores",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "409-1",
+        "area": "Ciências Sociais",
+        "campus": "Câmpus Anápolis",
+        "vagas": 1,
+        "requisito": "Graduação em: Ciências Sociais ou Sociologia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "409-2",
+        "area": "Ciências Sociais",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em: Ciências Sociais ou Sociologia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "409-3",
+        "area": "Ciências Sociais",
+        "campus": "Câmpus Inhumas",
+        "vagas": 1,
+        "requisito": "Graduação em: Ciências Sociais ou Sociologia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "409-4",
+        "area": "Ciências Sociais",
+        "campus": "Câmpus Senador Canedo",
+        "vagas": 1,
+        "requisito": "Graduação em: Ciências Sociais ou Sociologia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "409-5",
+        "area": "Ciências Sociais",
+        "campus": "Câmpus Uruaçu",
+        "vagas": 1,
+        "requisito": "Graduação em: Ciências Sociais ou Sociologia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "410-1",
+        "area": "Educação",
+        "campus": "Câmpus Goiânia Oeste",
+        "vagas": 1,
+        "requisito": "Graduação em Pedagogia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "410-2",
+        "area": "Educação",
+        "campus": "Câmpus Uruaçu",
+        "vagas": 1,
+        "requisito": "Graduação em Pedagogia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "411-1",
+        "area": "Educação Física",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Educação Física",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "411-2",
+        "area": "Educação Física",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Educação Física",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "412",
+        "area": "Eletrônica",
+        "campus": "Câmpus Valparaíso",
+        "vagas": 1,
+        "requisito": "Graduação em: Engenharia Eletrônica, Telecomunicações ou Computação.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2"
+      },
+      {
+        "codigo": "413",
+        "area": "Enfermagem",
+        "campus": "Câmpus Águas Lindas",
+        "vagas": 2,
+        "requisito": "Graduação em Enfermagem",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "414",
+        "area": "Engenharia Ambiental",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Ambiental",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Ambiental",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "415",
+        "area": "Engenharia de Minas",
+        "campus": "Câmpus Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia de Minas",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Minas",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "416-1",
+        "area": "Engenharia de Produção",
+        "campus": "Câmpus Senador Canedo",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia de Produção",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "416-2",
+        "area": "Engenharia de Produção",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia de Produção",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "417",
+        "area": "Engenharia de Segurança do Trabalho",
+        "campus": "Câmpus Uruaçu",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia, Agronomia ou Geologia acrescida de Especialização em Engenharia de Segurança do Trabalho",
+        "nivel_minimo": "especializacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Geologia",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "especializacao",
+            "area_literal": "Engenharia de Segurança do Trabalho",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "418",
+        "area": "Engenharia Mecânica",
+        "campus": "Câmpus Senador Canedo",
+        "vagas": 1,
+        "requisito": "Graduação em: Engenharia Mecânica ou Tecnologia em Eletromecânica",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Mecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Eletromecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "419",
+        "area": "Filosofia",
+        "campus": "Câmpus Itumbiara",
+        "vagas": 1,
+        "requisito": "Graduação em Filosofia, obtida em curso reconhecido pelo Ministério da Educação (MEC).",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Filosofia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "420-1",
+        "area": "Física",
+        "campus": "Câmpus Anápolis",
+        "vagas": 1,
+        "requisito": "Graduação em Física.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "420-2",
+        "area": "Física",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Física.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "420-3",
+        "area": "Física",
+        "campus": "Câmpus Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em Física.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "420-4",
+        "area": "Física",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Física.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "421",
+        "area": "Geodésia",
+        "campus": "Câmpus Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em: Engenharia Cartográfica e de Agrimensura; Engenharia de Agrimensura e Cartográfica; Engenharia Cartográfica; Engenharia de Agrimensura; Geoprocessamento; Agrimensura; Sensoriamento Remoto",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Agrimensura e Cartográfica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Cartográfica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Agrimensura",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sensoriamento Remoto",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "422-1",
+        "area": "Geografia",
+        "campus": "Câmpus Águas Lindas",
+        "vagas": 1,
+        "requisito": "Graduação em Geografia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "422-2",
+        "area": "Geografia",
+        "campus": "Câmpus Valparaíso",
+        "vagas": 1,
+        "requisito": "Graduação em Geografia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "422-3",
+        "area": "Geografia",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Geografia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "423",
+        "area": "Geomática",
+        "campus": "Câmpus Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em: Engenharia Cartográfica e de Agrimensura; Engenharia de Agrimensura e Cartográfica; Engenharia Cartográfica; Engenharia de Agrimensura; Geoprocessamento; Agrimensura; Sensoriamento Remoto; Geografia; Ciência da Computação; Engenharia da Computação",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Agrimensura e Cartográfica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Cartográfica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Agrimensura",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sensoriamento Remoto",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "424",
+        "area": "Geomática/Agrimensura",
+        "campus": "Câmpus Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em: Engenharia Cartográfica e de Agrimensura; Engenharia de Agrimensura e Cartográfica; Engenharia Cartográfica; Engenharia de Agrimensura; Geoprocessamento; Agrimensura; Sensoriamento Remoto",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Agrimensura e Cartográfica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Cartográfica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Agrimensura",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sensoriamento Remoto",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "425-1",
+        "area": "História",
+        "campus": "Câmpus Itumbiara",
+        "vagas": 1,
+        "requisito": "Graduação em História, reconhecida pelo Ministério da Educação (MEC).",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "425-2",
+        "area": "História",
+        "campus": "Câmpus Valparaíso",
+        "vagas": 1,
+        "requisito": "Graduação em História, reconhecida pelo Ministério da Educação (MEC).",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "426",
+        "area": "Letras - Português/Espanhol",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Letras- Português/Espanhol",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "427-1",
+        "area": "Letras - Português/Inglês (inclui Letras/Inglês)",
+        "campus": "Câmpus Anápolis",
+        "vagas": 1,
+        "requisito": "Graduação em Letras Português/Inglês.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2"
+      },
+      {
+        "codigo": "427-2",
+        "area": "Letras - Português/Inglês (inclui Letras/Inglês)",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Letras Português/Inglês.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2"
+      },
+      {
+        "codigo": "427-3",
+        "area": "Letras - Português/Inglês (inclui Letras/Inglês)",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Letras Português/Inglês.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2"
+      },
+      {
+        "codigo": "428-1",
+        "area": "Letras - Português/Libras",
+        "campus": "Câmpus Uruaçu",
+        "vagas": 1,
+        "requisito": "Graduação em Letras: Libras ou em Letras: Libras/ Língua Portuguesa como Segunda Língua ou Letras: Libras/Língua Portuguesa",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "428-2",
+        "area": "Letras - Português/Libras",
+        "campus": "Câmpus Valparaíso",
+        "vagas": 1,
+        "requisito": "Graduação em Letras: Libras ou em Letras: Libras/ Língua Portuguesa como Segunda Língua ou Letras: Libras/Língua Portuguesa",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "429-1",
+        "area": "Matemática",
+        "campus": "Câmpus Cidade de Goiás",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "429-2",
+        "area": "Matemática",
+        "campus": "Câmpus Formosa",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "429-3",
+        "area": "Matemática",
+        "campus": "Câmpus Valparaíso",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "429-4",
+        "area": "Matemática",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "430",
+        "area": "Mecatrônica",
+        "campus": "Câmpus Valparaíso",
+        "vagas": 2,
+        "requisito": "Graduação em: Engenharia Mecatrônica, Engenharia Automação Industrial, Engenharia Computação, Engenharia Robótica",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "431",
+        "area": "Moda",
+        "campus": "Câmpus Aparecida de Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em: Moda, Design de Moda, Desenho de Moda, Design e Moda, Estilismo, Engenharia Têxtil, Graduação em Produção do Vestuário, Design, Desenho Industrial, Design de Produto, Design - Moda, Negócios da Moda, Produtos da Moda, Planejamento de Coleção de Moda, Graduação em Produção Têxtil ou Vestuário.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Moda",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Design de Moda",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Têxtil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Design",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Desenho Industrial",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Produção Têxtil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "432",
+        "area": "Química Geral",
+        "campus": "Câmpus Quirinópolis",
+        "vagas": 1,
+        "requisito": "Graduação em Química; ou Engenharia Química.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Química",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "433",
+        "area": "Química Industrial",
+        "campus": "Câmpus Goiânia",
+        "vagas": 1,
+        "requisito": "Graduação em: Química Industrial ou Engenharia Química",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Química Industrial",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Química",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "434",
+        "area": "Saúde Coletiva",
+        "campus": "Câmpus Águas Lindas",
+        "vagas": 1,
+        "requisito": "Graduação em Saúde Coletiva ou em Saúde Pública",
+        "nivel_minimo": "graduacao",
+        "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
+        "fonte": "2 (tabela de cargos), p. 2",
+        "formacoes": [
+          {
+            "curso": "Saúde Coletiva",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Saúde Pública",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Engenharias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40h DE",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.19,
+          "rt": 639.72
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 3.5, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "100",
+          "minimo": "60",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "minimo": "60",
+          "peso": "4",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "100",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "100",
+          "peso": "2",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "Nota Final = [(Dissertativa × 3) + (Didática × 4) + (Títulos × 2) + (Projeto × 1)] ÷ 10; a nota do projeto só é computada se o candidato alcançar 60,0 na Prova Didática (14.3)"
+    },
+    "logo": "ifg.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ifg-02-2026"
+      ],
+      "extraido_em": "2026-12-03",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2/2026",
+      "publicacao": "2026-12-03",
+      "alteracoes": 0
+    },
+    "vagas_total": 63
   }
 ];
