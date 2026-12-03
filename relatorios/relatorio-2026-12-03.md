@@ -1,16 +1,16 @@
 # Relatório do compilador do Radar · 03/12/2026
 
-114 concursos no dados.js gerado, 113 no publicado; 116 vieram das extrações.
+117 concursos no dados.js gerado, 114 no publicado; 119 vieram das extrações.
 
 ## O que muda no Radar em relação ao publicado (5 concursos)
 
-**usp-ea-038-2026**
-- inscrição: aberta → encerrada
+**furb-014-2026**
+- concurso novo no Radar
 
-**ufsm-252-2026**
-- inscrição: aberta → encerrada
+**furb-015-2026**
+- concurso novo no Radar
 
-**ifg-02-2026**
+**furb-016-2026**
 - concurso novo no Radar
 
 **furb-07-2026**
