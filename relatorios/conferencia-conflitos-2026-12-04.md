@@ -6,6 +6,8 @@ uerj-255-2026 | PROVA DE AULA | 02/12/2026 | 02/12/2026 a 04/12/2026 | LIBERAR |
 uerj-255-2026 | JULGAMENTO DE TÍTULOS E TRABALHOS | 03/12/2026 | 04/12/2026 | LIBERAR | Mesmo comunicado de 02/12/2026, com o item 11.1 "q" do edital | A entrega de títulos e trabalhos passou de 03/12/2026 para 04/12/2026 às 14h, logo depois do resultado da prova de aula, também adiado para essa data; o resultado final segue em até 7 dias úteis (item 12.1).
 unesp-assistente-2026 | vagas | "1 vaga por edital, em 8 concursos independentes" | 8 | MANTER | extracoes/pacotes.json e quadro de vagas dos 8 editais do pacote (88, 091, 163, 217, 336, 729, 743 e 102/2026), 1 área com 1 vaga em cada | Mesma decisão de 05/11 a 03/12/2026. São concursos independentes e o texto publicado diz mais que a soma.
 
+Rodada de publicação: não disparada, porque a ferramenta do GitHub para acionar o workflow não existe nesta sessão. A publicação fica para a rodada de amanhã, ou para a de hoje se o agendamento atrasado ainda rodar, já com as duas datas da UERJ 255 liberadas.
+
 ## Para o Samuel
 
 A rodada diária do Radar de hoje não tinha rodado até 13h50; vale conferir no GitHub Actions se o agendamento das 12h47 disparou.
