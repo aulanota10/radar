@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 03/12/2026
+//  Última verificação: 04/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "03/12/2026";
+window.RADAR_ATUALIZADO = "04/12/2026";
 
 window.CONCURSOS = [
   {
@@ -1695,7 +1695,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 40 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 42 documentos de alteração publicados depois",
     "vagas": "20 vagas (10 ampla concorrência, 5 pretos, 1 indígena, 4 PcD)",
     "areas": "16 áreas, entre elas Antropologia, Subárea: Teoria Antropológica, Arquitetura e Urbanismo, Subárea: Projeto Arquitetônico: fundamentos e tecnologia, Ciências Agrárias, Subárea: Entomologia Agrícola, Ciências da Saúde/Medicina, Subárea: Anatomia Patológica e Patologia Clínica e Direito, Subárea: Direito Internacional Público",
     "campi": "Instituto de Filosofia e Ciências Humanas - Departamento de Antropologia, Faculdade de Arquitetura - Departamento de Arquitetura, Faculdade de Agronomia - Departamento de Fitossanidade e Faculdade de Medicina - Departamento de Patologia",
@@ -1747,7 +1747,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-09",
           "fim": "2026-12-16",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais): 09/11 a 10/11; 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 11/11 a 13/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 12/11 a 18/11; 1.2.9 (Engenharia, Subárea: Polímeros): 19/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica) e 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11 a 25/11; 1.2.10 (Farmacologia): 25/11 a 27/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 25/11 a 29/11; 1.2.5 (Direito, Subárea: Direito Internacional…) e 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 30/11 a 01/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 09/12 a 10/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…) e 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 11/12 a 12/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 16/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais): 09/11 a 10/11; 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 11/11 a 13/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 12/11 a 18/11; 1.2.9 (Engenharia, Subárea: Polímeros): 19/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica) e 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11 a 25/11; 1.2.10 (Farmacologia): 25/11 a 27/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 25/11 a 29/11; 1.2.5 (Direito, Subárea: Direito Internacional…) e 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 30/11 a 01/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…) e 1.2.16 (Teatro, Subárea: Ensino de Teatro): 09/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 11/12 a 12/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 16/12"
         },
         "detalhe": {
           "duracao": "Aula de 35 a 55 minutos, pela Resolução 93/2021 do CONSUN. Fora do intervalo, desconto de 0,10 ponto por minuto. Passando 10 minutos do teto, a banca interrompe a exposição",
@@ -1781,7 +1781,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-09",
           "fim": "2026-12-14",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 09/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 10/11 a 11/11; 1.2.9 (Engenharia, Subárea: Polímeros): 17/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica), 1.2.8 (Educação, Subárea: Sociologia da Educação) e 1.2.10 (Farmacologia): 23/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11 a 24/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 28/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11 a 02/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 02/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 05/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 08/12 a 09/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 09/12 a 10/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 14/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 09/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 10/11 a 11/11; 1.2.9 (Engenharia, Subárea: Polímeros): 17/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica), 1.2.8 (Educação, Subárea: Sociologia da Educação) e 1.2.10 (Farmacologia): 23/11; 1.2.14 (Medicina Interna, Subárea: Nefrologia): 23/11 a 24/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 24/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 28/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 30/11 a 02/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 02/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 05/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 08/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 08/12 a 09/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 14/12"
         },
         "detalhe": {}
       },
@@ -1793,7 +1793,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-10",
           "fim": "2026-12-15",
-          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 10/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 11/11 a 12/11; 1.2.9 (Engenharia, Subárea: Polímeros): 18/11; 1.2.10 (Farmacologia) e 1.2.14 (Medicina Interna, Subárea: Nefrologia): 24/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 24/11 a 25/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 25/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica): 25/11 a 27/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 01/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 03/12 a 04/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 07/12 a 08/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 09/12 a 10/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 13/12 a 14/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 15/12"
+          "nota": "Datas por área: 1.2.7 (Educação, Subárea: Educação e Artes Visuais) e 1.2.12 (Língua Alemã, Literatura de Língua Alemã e…): 10/11; 1.2.13 (Linguística, Letras e Artes - Teatro…): 11/11 a 12/11; 1.2.9 (Engenharia, Subárea: Polímeros): 18/11; 1.2.10 (Farmacologia) e 1.2.14 (Medicina Interna, Subárea: Nefrologia): 24/11; 1.2.8 (Educação, Subárea: Sociologia da Educação): 24/11 a 25/11; 1.2.4 (Ciências da Saúde/Medicina, Subárea…): 25/11; 1.2.1 (Antropologia, Subárea: Teoria Antropológica): 25/11 a 27/11; 1.2.6 (Ecofisiologia e Manejo de Plantas de Lavoura): 30/11; 1.2.5 (Direito, Subárea: Direito Internacional…): 01/12; 1.2.15 (Odontologia, Subárea: Cariologia ou…): 03/12 a 04/12; 1.2.16 (Teatro, Subárea: Ensino de Teatro): 07/12 a 08/12; 1.2.2 (Arquitetura e Urbanismo, Subárea: Projeto…): 09/12 a 10/12; 1.2.3 (Ciências Agrárias, Subárea: Entomologia…): 10/12; 1.2.11 (Imunologia, Subárea: Imunologia Celular…): 15/12"
         },
         "detalhe": {}
       }
@@ -2738,9 +2738,19 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-02",
+        "documento": "Cronograma Final (Ciências Agrárias, Entomologia Agrícola), SEI 8308195",
+        "muda": "datas da prova de títulos, datas da prova didática, datas e lotações"
+      },
+      {
         "data": "2026-12-01",
         "documento": "Informativo: Retificação do Cronograma Reformulado (Ciências Agrárias, Entomologia…",
         "muda": "datas da prova escrita"
+      },
+      {
+        "data": "2026-12-01",
+        "documento": "Cronograma Final (Teatro, Ensino de Teatro), SEI 8301453",
+        "muda": "datas e datas da prova didática"
       },
       {
         "data": "2026-11-30",
@@ -2786,16 +2796,6 @@ window.CONCURSOS = [
         "data": "2026-11-19",
         "documento": "Cronograma Final (SEI nº 8274559)",
         "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Cronograma Final (SEI nº 8266602)",
-        "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-16",
-        "documento": "Cronograma Reformulado",
-        "muda": "datas da prova escrita, datas da prova didática e datas"
       }
     ],
     "inscritos": {
@@ -2827,7 +2827,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "09/2026",
       "publicacao": "2026-08-19",
-      "alteracoes": 40
+      "alteracoes": 42
     },
     "vagas_total": 20
   },
@@ -47845,7 +47845,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-07-20",
       "fim": "2026-12-03",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "de R$ 276,00 a R$ 286,00"
     },
     "etapas": [
@@ -54501,7 +54501,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 14 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 15 documentos de alteração publicados depois",
     "vagas": "24 vagas",
     "areas": "23 áreas, entre elas Ciência da Computação (ou Informática) OU Engenharias - Subárea: Análise de Algoritmos e Complexidade de Computação ou Metodologia e Técnicas da Computação ou Banco de Dados ou Sistemas de Informação ou Linguagens de Programação ou Inteligência Artificial ou Inteligência Computacional, Ciência da Computação (ou Informática) OU Engenharias - Subárea: Sistemas de Computação OU Arquitetura de Sistemas de Computação OU Hardware OU Linguagens de Programação OU Metodologia e Técnicas da Computação OU Sistemas de Informação OU Inteligência Artificia, Interdisciplinar, Sociologia, Odontologia (4.02.00.00- 0) - Subárea: Clínica Odontológica (4.02.01.00-7) - Especialidade: em Dentística ou Prótese Dentária e Ciências Exatas e da Terra/Química",
     "campi": "Conceição do Mato Dentro, Diamantina, Janaúba, Teófilo Otoni e Unaí",
@@ -56225,6 +56225,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-01",
+        "documento": "Cronograma previsto e Banca Examinadora da Área 101.5, republicado em 01/12/2026 por erro…",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas da projeto"
+      },
+      {
         "data": "2026-10-23",
         "documento": "Edital nº 103/2026 - Retificação do Edital nº 101/2026",
         "muda": "prazo de inscrição, datas e inscrição"
@@ -56246,7 +56251,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "101/2026",
       "publicacao": "2026-09-24",
-      "alteracoes": 14
+      "alteracoes": 15
     },
     "vagas_total": 24
   },
@@ -59401,7 +59406,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 1077/2026, com 5 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 1077/2026, com 6 documentos de alteração publicados depois",
     "vagas": "50 vagas",
     "areas": "22 áreas, entre elas Ciências Biológicas, Educação Física, Enfermagem, Engenharia de Controle e Automação - Automação Industrial e Engenharia de Controle e Automação",
     "campi": "Ibirité e Bom Despacho, Sabará, Congonhas, Piumhi e Betim",
@@ -60280,6 +60285,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-03",
+        "documento": "",
+        "muda": "convocação"
+      },
+      {
         "data": "2026-10-26",
         "documento": "Retificação nº 05",
         "muda": "reserva de vagas e vagas"
@@ -60341,7 +60351,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "1077/2026",
-      "alteracoes": 5
+      "alteracoes": 6
     },
     "vagas_total": 50
   },
@@ -60720,7 +60730,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Federal de Mato Grosso do Sul",
     "nivel": "Magistério Superior",
     "uf": "MS",
-    "numero_edital": "Edital nº 137/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 137/2026, com 2 documentos de alteração publicados depois",
     "vagas": "42 vagas",
     "areas": "35 áreas, entre elas Linguística, Letras e Artes / Artes / Educação Artística, Ciências Sociais Aplicadas / Comunicação, Linguística, Letras e Artes / Artes, Ciências Humanas / Filosofia / História da Filosofia e Ciências Humanas / Psicologia / Processos de Aprendizagem, Memória e Motivação",
     "campi": "Campo Grande, Aquidauana, Corumbá, Três Lagoas, Chapadão do Sul, Nova Andradina e Naviraí",
@@ -62863,6 +62873,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-11-30",
+        "documento": "Edital PROGEP/UFMS nº 173, de 30 de novembro de 2026",
+        "muda": "datas da prova escrita e datas da prova didática"
+      },
+      {
         "data": "2026-10-13",
         "documento": "Edital PROGEP/UFMS nº 140/2026",
         "muda": "prova de títulos, memorial, recursos e banca e outros pontos"
@@ -62878,7 +62893,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "137/2026",
-      "alteracoes": 1
+      "alteracoes": 2
     },
     "vagas_total": 42
   },
@@ -67907,8 +67922,9 @@ window.CONCURSOS = [
         "tipo": "didatica",
         "carater": "Eliminatória",
         "data": {
-          "tipo": "exata",
-          "valor": "2026-12-02"
+          "tipo": "periodo",
+          "valor": "2026-12-02",
+          "fim": "2026-12-04"
         },
         "detalhe": {
           "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
@@ -67923,7 +67939,7 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-03"
+          "valor": "2026-12-04"
         },
         "detalhe": {}
       },
@@ -67940,7 +67956,7 @@ window.CONCURSOS = [
     ],
     "periodo_provas": {
       "inicio": "2026-11-30",
-      "fim": "2026-12-02"
+      "fim": "2026-12-04"
     },
     "logo": "uerj.png",
     "formacoes_status": "edital",
@@ -68062,6 +68078,11 @@ window.CONCURSOS = [
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
+      {
+        "data": "2026-12-02",
+        "documento": "Comunicado (adiamento da prova de aula de um candidato, 02/12/2026)",
+        "muda": "datas da prova didática e datas da prova de títulos"
+      },
       {
         "data": "2026-11-24",
         "documento": "ERRATA Nº 01/2026",
@@ -72026,7 +72047,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Itajubá",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 51/2026, publicado em 09/10/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 51/2026, publicado em 09/10/2026, com 2 documentos de alteração publicados depois",
     "vagas": "5 vagas",
     "areas": "GEOMÁTICA, APRENDIZADO DE MÁQUINA, ENGENHARIA DE SOFTWARE, REDES DE COMPUTADORES e ENGENHARIA ELÉTRICA",
     "campi": "Itajubá e Itabira",
@@ -72049,7 +72070,7 @@ window.CONCURSOS = [
         "data": {
           "tipo": "exata",
           "valor": "2026-12-14",
-          "nota": "Datas por área: GEOMÁTICA e ENGENHARIA ELÉTRICA: 14/12; demais áreas: sem data (data, horário e local no edital de convocação (8.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (9.4.1, I))"
+          "nota": "Datas por área: ENGENHARIA ELÉTRICA: 14/12; demais áreas: sem data (data, horário e local no edital de convocação (8.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (9.4.1, I))"
         },
         "detalhe": {
           "duracao": "3 horas"
@@ -72513,6 +72534,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-01",
+        "documento": "Edital nº 594/2026 - DDP",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova prática e datas da projeto"
+      },
+      {
         "data": "2026-10-15",
         "documento": "Retificação de Edital nº 15/2026 - DDP",
         "muda": "vagas"
@@ -72536,7 +72562,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "51/2026",
       "publicacao": "2026-10-09",
-      "alteracoes": 1
+      "alteracoes": 2
     },
     "vagas_total": 5
   },
@@ -85858,7 +85884,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-04",
       "fim": "2026-12-18",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 180,00. Pedido de isenção de 04/12 a 07/12"
     },
     "etapas": [
@@ -89402,7 +89428,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Lavras",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 144/2026, publicado em 24/11/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 144/2026, publicado em 24/11/2026, com 2 documentos de alteração publicados depois",
     "vagas": "17 vagas",
     "areas": "17 áreas, entre elas Agrometeorologia, Algoritmos, Estruturas de Dados e Programação Orientada a Objetos, Anatomia Patológica, Anatomia Veterinária dos Animais Domésticos e Silvestres e Arquitetura, Redes de Computadores e Sistemas Operacionais",
     "campi": "Lavras/MG, São Sebastião do Paraíso/MG, DEA/EENG - Lavras, DAC/ICET - Lavras, DME/FCS - Lavras e DMV/FZMV - Lavras",
@@ -89414,7 +89440,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-04",
       "fim": "2027-01-04",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 240,00. Pedido de isenção de 04/12 a 10/12"
     },
     "etapas": [
@@ -89508,7 +89534,7 @@ window.CONCURSOS = [
         "area": "Agrometeorologia",
         "campus": "DEA/EENG - Lavras",
         "vagas": 1,
-        "requisito": "Doutorado em Agrometeorologia, Meteorologia Agrícola, Meteorologia, Climatologia, Ciências Atmosféricas, Agronomia, Engenharia Agronômica, Engenharia Agrícola, Engenharia Agrícola e Ambiental, Ciências Agrárias, Sistemas de Produção Agrícola, Produção Vegetal, Fitotecnia, Zootecnia, Recursos Hídricos, Irrigação e Drenagem, Física do Ambiente Agrícola, Engenharia de Sistemas Agrícolas, Engenharia de Biossistemas, Engenharia Florestal, Ciências Florestais, Ciências Ambientais, Sensoriamento Remoto ou Geoprocessamento",
+        "requisito": "Doutorado em Agrometeorologia, Meteorologia Agrícola, Meteorologia, Climatologia, Ciências Atmosféricas, Agronomia, Engenharia Agronômica, Engenharia Ambiental, Engenharia Agrícola, Engenharia Agrícola e Ambiental, Ciências Agrárias, Sistemas de Produção Agrícola, Produção Vegetal, Fitotecnia, Zootecnia, Recursos Hídricos, Irrigação e Drenagem, Física do Ambiente Agrícola, Engenharia de Sistemas Agrícolas, Engenharia de Biossistemas, Engenharia Florestal, Ciências Florestais, Ciências Ambientais, Sensoriamento Remoto ou Geoprocessamento",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 1",
@@ -89573,6 +89599,15 @@ window.CONCURSOS = [
             "area_literal": "Engenharia Agronômica",
             "curso": null,
             "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Ambiental",
+            "curso": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89922,7 +89957,7 @@ window.CONCURSOS = [
         "area": "Anatomia Veterinária dos Animais Domésticos e Silvestres",
         "campus": "DMV/FZMV - Lavras",
         "vagas": 1,
-        "requisito": "Graduação em Medicina Veterinária e Doutorado em uma das seguintes áreas: Medicina Veterinária; Ciências Veterinárias; Ciência Animal / Biociências Animais; Anatomia dos Animais Domésticos e Silvestres; Saúde, Tecnologia e Produção Animal Integrada; Morfologia; Zootecnia; Medicina Veterinária em Ruminantes e Equídeos; Medicina Veterinária Convencional e Integrativa; Ciências Morfológicas; Biologia Celular e Estrutural; Biologia Animal / Biologia Comparada; Biologia Experimental / Biociências; Ciência e Tecnologia de Animais de Laboratório.",
+        "requisito": "Graduação em Medicina Veterinária e Doutorado em uma das seguintes áreas: Medicina Veterinária; Ciências Veterinárias; Ciência Animal / Biociências Animais; Anatomia dos Animais Domésticos e Silvestres; Saúde, Tecnologia e Produção Animal Integrada; Morfologia; Zootecnia; Medicina Veterinária em Ruminantes e Equídeos; Medicina Veterinária Convencional e Integrativa; Ciências Morfológicas; Biologia Celular e Estrutural; Biologia Animal / Biologia Comparada; Biologia Experimental / Biociências; Ciência e Tecnologia de Animais de Laboratório; Animais Selvagens – Área de Anatomia Animal.",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 2",
@@ -90086,6 +90121,15 @@ window.CONCURSOS = [
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Animais Selvagens",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -90197,7 +90241,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação",
         "campus": "ICTIN - São Sebastião do Paraíso",
         "vagas": 1,
-        "requisito": "Doutorado em Computação, Ciência da Computação, Engenharia da Computação, Informática, Computação Aplicada, Engenharia de Software ou Sistemas de Informação.",
+        "requisito": "Doutorado em Computação, Ciência da Computação, Engenharia da Computação, Informática, Computação Aplicada, Engenharia de Software ou Sistemas de Informação, ou em programa de Doutorado na área ou respectivas subáreas na plataforma Sucupira (CAPES): CIÊNCIA DA COMPUTAÇÃO",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 2",
@@ -90265,6 +90309,15 @@ window.CONCURSOS = [
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -90273,7 +90326,7 @@ window.CONCURSOS = [
         "area": "Ciências da Natureza, Educação e Territórios",
         "campus": "DED/FAELCH - Lavras",
         "vagas": 1,
-        "requisito": "Doutorado em Educação; Ciências Ambientais; Ensino de Ciências",
+        "requisito": "Doutorado em Educação; Ciências Ambientais; Ensino de Ciências; ou Educação em Ciências",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 2",
@@ -90302,6 +90355,15 @@ window.CONCURSOS = [
             "area_literal": "Ensino de Ciências",
             "curso": null,
             "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação em Ciências",
+            "curso": null,
+            "familia": null,
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90393,7 +90455,7 @@ window.CONCURSOS = [
         "area": "Estatística Computacional",
         "campus": "DES/ICET - Lavras",
         "vagas": 1,
-        "requisito": "Graduação em Ciência da Computação, Ciência de Dados, Engenharia da Computação, Engenharia de Controle e Automação, Engenharia de Produção, Engenharia de Software, Engenharia Elétrica, Engenharia Industrial, Engenharia Mecatrônica, Estatística, Estatística e Ciência de Dados, Matemática, Matemática Aplicada e Computação Científica, Matemática Aplicada e Computacional, Matemática Computacional ou Sistemas de Informação e Doutorado em qualquer área do conhecimento.",
+        "requisito": "Graduação em Ciência da Computação, Ciência de Dados, Engenharia da Computação, Engenharia de Controle e Automação, Engenharia de Produção, Engenharia de Software, Engenharia Elétrica, Engenharia Industrial, Engenharia Mecatrônica, Estatística, Estatística e Ciência de Dados, Matemática, Matemática Aplicada e Computação Científica, Matemática Aplicada e Computacional, Matemática Computacional, Sistemas de Informação ou Tecnologia em Processamento de Dados e Doutorado em qualquer área do conhecimento.",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 2",
@@ -90477,6 +90539,11 @@ window.CONCURSOS = [
             "curso": "Sistemas de Informação",
             "familia": "Computação",
             "carater": "exigida"
+          },
+          {
+            "curso": "Tecnologia em Processamento de Dados",
+            "familia": "Computação",
+            "carater": "exigida"
           }
         ],
         "titulacoes": []
@@ -90486,7 +90553,7 @@ window.CONCURSOS = [
         "area": "Estatística e Ciência de Dados",
         "campus": "DES/ICET - Lavras",
         "vagas": 1,
-        "requisito": "Doutorado em Estatística, Estatística e Experimentação Agropecuária, Estatística e Experimentação Agronômica, Estatística Aplicada e Biometria, Biometria, Biometria e Estatística Aplicada, Bioestatística, Probabilidade e Estatística, Ciência de Dados, Linguística, Matemática Aplicada, Matemática Aplicada e Computacional, Economia, Bioinformática, Ciência da Computação, Engenharia Agrícola, Engenharia Florestal, Engenharia de Automação e Sistemas, Engenharia de Computação, Engenharia Elétrica, Engenharia de Produção, Genética, Genética e Melhoramento, Genética e Melhoramento de Plantas, Genética e Melhoramento Animal, Sensoriamento Remoto.",
+        "requisito": "Doutorado em Estatística, Estatística e Experimentação Agropecuária, Estatística e Experimentação Agronômica, Estatística Aplicada e Biometria, Biometria, Biometria e Estatística Aplicada, Bioestatística, Probabilidade e Estatística, Ciência de Dados, Linguística, Matemática Aplicada, Matemática Aplicada e Computacional, Economia, Bioinformática, Ciência da Computação, Engenharia Agrícola, Engenharia Florestal, Engenharia de Automação e Sistemas, Engenharia de Computação, Engenharia Elétrica, Engenharia de Produção, Genética, Genética e Melhoramento, Genética e Melhoramento de Plantas, Genética e Melhoramento Animal, Sensoriamento Remoto, Modelagem Computacional",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 2",
@@ -90725,6 +90792,15 @@ window.CONCURSOS = [
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelagem Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -90821,7 +90897,7 @@ window.CONCURSOS = [
         "area": "Sistemas de Computação",
         "campus": "ICTIN - São Sebastião do Paraíso",
         "vagas": 1,
-        "requisito": "Doutorado em Computação, Ciência da Computação, Informática ou Engenharia da Computação",
+        "requisito": "Doutorado em Computação, Ciência da Computação, Informática, Engenharia da Computação ou Tecnologias da Inteligência e Design Digital, ou em programas de Doutorado com uma das seguintes áreas ou respectivas subáreas na plataforma Sucupira (CAPES): CIÊNCIA DA COMPUTAÇÃO ou ENGENHARIAS IV",
         "nivel_minimo": "doutorado",
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 3",
@@ -90862,18 +90938,45 @@ window.CONCURSOS = [
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Tecnologias da Inteligência e Design Digital",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias IV",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
       {
         "codigo": "16",
-        "area": "Zoologia",
+        "area": "Sistemática Molecular em Metazoa",
         "campus": "DBI/ICN - Lavras",
         "vagas": 1,
-        "requisito": "Doutorado em Zoologia, Biologia Animal, Biologia comparada, Entomologia, Genética, Sistemática molecular",
+        "requisito": "Doutorado em Zoologia, Biologia Animal, Biologia Comparada, Entomologia, Genética, Biologia Molecular, Ecologia, Ecologia Aplicada, Sistemática e Taxonomia, Biodiversidade, Paleontologia ou Ecologia e Evolução",
         "nivel_minimo": "doutorado",
         "regime": "DE",
-        "fonte": "1.2 (Tabela 2), p. 3",
+        "fonte": "3), p. 1",
         "formacoes": [],
         "titulacoes": [
           {
@@ -90896,7 +90999,7 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Biologia comparada",
+            "area_literal": "Biologia Comparada",
             "curso": null,
             "familia": null,
             "afins": false,
@@ -90923,7 +91026,61 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Sistemática molecular",
+            "area_literal": "Biologia Molecular",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia Aplicada",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemática e Taxonomia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Paleontologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia e Evolução",
             "curso": null,
             "familia": null,
             "afins": false,
@@ -91031,7 +91188,12 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
-        "data": "2026-11-26",
+        "data": "2026-12-03",
+        "documento": "Edital nº 152/2026",
+        "muda": "vagas e reserva de vagas"
+      },
+      {
+        "data": "2026-11-27",
         "documento": "Edital nº 146/2026",
         "muda": "vagas"
       }
@@ -91047,7 +91209,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "144/2026",
       "publicacao": "2026-11-24",
-      "alteracoes": 1
+      "alteracoes": 2
     },
     "vagas_total": 17
   },
@@ -98748,7 +98910,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 4 documentos de alteração publicados depois",
     "vagas": "25 vagas",
     "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
     "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
@@ -100311,6 +100473,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-01",
+        "documento": "Programas, Disposições e Diretrizes das Provas (Topologia Geral e Geometria Diferencial)…",
+        "muda": "prova escrita"
+      },
+      {
         "data": "2026-11-30",
         "documento": "Edital de Retificação nº 41",
         "muda": "vagas"
@@ -100337,7 +100504,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11/2026",
       "publicacao": "2026-11-25",
-      "alteracoes": 3
+      "alteracoes": 4
     },
     "vagas_total": 25
   },
@@ -108038,7 +108205,15 @@ window.CONCURSOS = [
       "inicio": "2027-04-26",
       "fim": "2027-04-27"
     },
-    "no_radar_desde": "2026-12-03",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Agrárias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -108096,13 +108271,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Agrárias"
-    ],
-    "familias_pos": [
-      "Agrárias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-03",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -108138,9 +108308,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -108234,7 +108401,15 @@ window.CONCURSOS = [
       "inicio": "2027-04-27",
       "fim": "2027-04-28"
     },
-    "no_radar_desde": "2026-12-03",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -108274,13 +108449,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Engenharias"
-    ],
-    "familias_pos": [
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-03",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -108311,9 +108481,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -108400,7 +108567,15 @@ window.CONCURSOS = [
       "inicio": "2027-05-03",
       "fim": "2027-05-04"
     },
-    "no_radar_desde": "2026-12-03",
+    "logo": "furb.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Agrárias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -108458,13 +108633,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Agrárias"
-    ],
-    "familias_pos": [
-      "Agrárias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-03",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -108500,9 +108670,6 @@ window.CONCURSOS = [
       ],
       "formula": "nota final = média ponderada da nota do exame de títulos, com peso 4, e da média aritmética simples das notas das provas escrita de conhecimento e didática, com peso 6"
     },
-    "logo": "furb.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -108524,6 +108691,588 @@ window.CONCURSOS = [
       "numero": "016/2026",
       "publicacao": "2026-10-05",
       "alteracoes": 1
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufv-65-2026",
+    "sigla": "UFV",
+    "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 65/2026",
+    "vagas": "2 vagas",
+    "areas": "Psicologia",
+    "campi": "Departamento de Educação, do Centro de Ciências Humanas, Letras e Artes",
+    "titulacao": "Doutorado",
+    "regime": "Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE)",
+    "banca": "Comissão própria da UFV",
+    "link_oficial": "https://www.ufv.br/soc",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-22"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova de Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-24",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "50 minutos, com tolerância de 10 para mais ou para menos",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: I - Foco no ponto sorteado, aspecto passível de eliminação do…; II - Atualidade e exatidão de conteúdo, conceitos e informações; III - Coerência das estratégias didáticas com os objetivos e…; IV - Domínio do tema, segurança e clareza na apresentação da aula; V - Adequação na distribuição do tempo para abordagem dos tópicos da…; VI - Qualidade e utilização eficiente dos recursos didáticos; VII - Capacidade de análise e síntese do conteúdo tratado; VIII - Utilização de exemplos significativos",
+          "recursos": "Fornecidos: retroprojetor, projetor (tipo data show), quadro de giz ou quadro branco e computador. Proibidos: outro material didático diferente daquele entregue ao presidente da Banca. O candidato pode usar recursos próprios (todos os candidatos entregarão ao presidente da Banca todos os recursos didáticos para uso na prova de didática, inclusive dispositivos eletrônicos ou computador pessoal, se for o caso)"
+        },
+        "temas": {
+          "min": 11,
+          "max": 11
+        }
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-22",
+      "fim": "2027-02-24"
+    },
+    "no_radar_desde": "2026-12-04",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Psicologia",
+        "campus": "Departamento de Educação, do Centro de Ciências Humanas, Letras e Artes",
+        "vagas": 2,
+        "requisito": "Graduação em Psicologia e Doutorado em Educação ou Psicologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva (DE)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Educação"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
+    },
+    "logo": "ufv.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-65-2026"
+      ],
+      "extraido_em": "2026-12-04",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "65/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 2
+  },
+  {
+    "id": "unicamp-fcm-36653-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 02-P-36653/2026, publicado em 17/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Neonatologia",
+    "campi": "Departamento de Pediatria, Faculdade de Ciências Médicas",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-11-23",
+      "fim": "2026-12-23",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 8; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "1 hora",
+          "formato": "Com consulta"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Específica",
+        "tipo": "pratica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "criterios": "I- Aderência ao tempo previsto; II- Aderência da linguagem e do conteúdo ao público-alvo (no caso…; III- Organização da mensagem; IV- Qualidade do material audiovisual; V- Uso adequado de referências; VI- Uso adequado de estratégias complementares de ensino; VII- Capacidade de conciliar aprofundamento e erudição com os…",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição)"
+        },
+        "peso": "1",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 8; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "1º semestre de 2027 (data prevista, Anexo I, item 16; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-04",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Neonatologia",
+        "campus": "Departamento de Pediatria, Faculdade de Ciências Médicas",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I- Ser graduado em Medicina e ter Residência Básica em Pediatria e Residência especializada em Neonatologia; II- Ter experiência de ensino; III- Aptidão para assumir disciplinas de pós-graduação e orientar pesquisas de mestrado e doutorado; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "1.1, quadro, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora em cada uma das provas desta Fase. 11.2.2, II: classificação na Fase I pela média ponderada das notas atribuídas pelos examinadores, sendo a nota final a média das notas finais conferidas por cada examinador. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1, específica 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na prova didática; maior nota na prova de títulos; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-fcm-36653-2026"
+      ],
+      "extraido_em": "2026-12-04",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "02-P-36653/2026",
+      "publicacao": "2026-11-17",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-ia-34683-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 17-P-34683/2026, publicado em 09/10/2026",
+    "vagas": "1 vaga",
+    "areas": "Licenciatura em Artes",
+    "campi": "Departamento de Artes Plásticas, Instituto de Artes",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-10-19",
+      "fim": "2026-11-17",
+      "situacao": "encerrada"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 8)"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11)"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "I- Adequação ao tema da prova; II- Organização e estrutura da aula; III- Consistência e fundamentação teórica; IV- Atualidade da abordagem da proposta; V- Clareza na comunicação; VI- Performance e recursos didáticos",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultandose, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição). Facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição (9.4.2); o edital não diz que recursos a sala oferece"
+        },
+        "peso": "1",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 8)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 16)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-04",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Licenciatura em Artes",
+        "campus": "Departamento de Artes Plásticas, Instituto de Artes",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I. Possuir Doutorado em Artes Visuais ou Educação (com ênfase em Ensino de Arte). O(A) candidato(a) deve apresentar formação em Licenciatura em Artes Visuais, Artes Plásticas, Educação Artística ou Artes. Trajetória como artista-pesquisador(a) e arte-educador(a) [...]; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "1.1, quadro, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora em cada uma das provas desta Fase. 11.2.2, II: classificação na Fase I pela média ponderada das notas atribuídas pelos examinadores, sendo a nota final a média das notas finais conferidas por cada examinador. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática e nos títulos; maior média no Plano de Trabalho; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-ia-34683-2026"
+      ],
+      "extraido_em": "2026-12-04",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "17-P-34683/2026",
+      "publicacao": "2026-10-09",
+      "alteracoes": 0
     },
     "vagas_total": 1
   }
