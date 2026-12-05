@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 04/12/2026
+//  Última verificação: 05/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "04/12/2026";
+window.RADAR_ATUALIZADO = "05/12/2026";
 
 window.CONCURSOS = [
   {
@@ -102111,7 +102111,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -102285,7 +102285,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -102461,7 +102461,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -106000,7 +106000,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -106152,7 +106152,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -106357,7 +106357,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -108154,7 +108154,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -108350,7 +108350,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -108516,7 +108516,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-04",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -108764,7 +108764,16 @@ window.CONCURSOS = [
       "inicio": "2027-02-22",
       "fim": "2027-02-24"
     },
-    "no_radar_desde": "2026-12-04",
+    "logo": "ufv.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Educação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -108804,14 +108813,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Educação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-04",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -108843,9 +108846,6 @@ window.CONCURSOS = [
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
     },
-    "logo": "ufv.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -108971,7 +108971,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-04",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -108992,11 +108998,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-04",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -109057,9 +109060,6 @@ window.CONCURSOS = [
       ],
       "formula": "11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora em cada uma das provas desta Fase. 11.2.2, II: classificação na Fase I pela média ponderada das notas atribuídas pelos examinadores, sendo a nota final a média das notas finais conferidas por cada examinador. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1, específica 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na prova didática; maior nota na prova de títulos; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -109176,7 +109176,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-04",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -109197,11 +109203,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-04",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -109256,9 +109259,6 @@ window.CONCURSOS = [
       ],
       "formula": "11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora em cada uma das provas desta Fase. 11.2.2, II: classificação na Fase I pela média ponderada das notas atribuídas pelos examinadores, sendo a nota final a média das notas finais conferidas por cada examinador. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática e nos títulos; maior média no Plano de Trabalho; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
