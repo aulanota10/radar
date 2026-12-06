@@ -360,5 +360,21 @@
     ],
     "conferido_em": "2026-12-04",
     "evidencia": "Comunicado da Comissão Examinadora de 02/12/2026 (documentos/uerj-255-2026/aviso_1854_1796302529.pdf, mesmo texto em aviso_1854_1796252668.pdf), com base no item 16.12 do edital: a prova de aula do candidato 26.25.500017-8, suspensa pela CI UERJ/GR nº 213, foi remarcada para 04/12/2026 às 11h (as demais em 02/12/2026, item 11.1 'o'), e a entrega de títulos e trabalhos passou de 03/12/2026 para 04/12/2026 às 14h (item 11.1 'q')."
+  },
+  "ufra-10-2026": {
+    "campos": [
+      "vagas",
+      "inscrição inicio",
+      "inscrição fim"
+    ],
+    "conferido_em": "2026-12-06",
+    "evidencia": "Edital nº 11/2026 UFRA, de 02/12/2026 (retificação do Edital nº 10/2026, publicado no DOU): item 1.2.1, onde se lê 57 vagas leia-se 59 vagas (áreas LVIII e LIX incluídas, quadro 1.4 com total 59); Anexo I, cronograma retificado: Período de Inscrição de 09/12/2026 a 23/12/2026."
+  },
+  "ufmt-02-2026": {
+    "campos": [
+      "inscrição inicio"
+    ],
+    "conferido_em": "2026-12-06",
+    "evidencia": "Edital nº 3/PROGEP/UFMT/2026/02, retificação do Anexo II (Cronograma) do Edital nº 2/PROGEP/UFMT/2026, DOU de 02/12/2026, seção 3, p. 121 e 122: Inscrição paga de 03/12/2026 a 22/12/2026; isenção de 03/12/2026 a 07/12/2026. As retificações nº 4 e nº 5 (03 e 04/12/2026) não mudam o cronograma."
   }
 }
