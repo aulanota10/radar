@@ -8,6 +8,8 @@ ufra-10-2026 | inscrição fim | 18/12/2026 | 23/12/2026 | LIBERAR | Edital nº 
 ufmt-02-2026 | inscrição inicio | 30/11/2026 | 03/12/2026 | LIBERAR | Edital nº 3/PROGEP/UFMT/2026/02, retificação do Anexo II, DOU de 02/12/2026, seção 3, p. 121 e 122, linha Inscrição paga | O cronograma retificado dá inscrição de 03/12/2026 a 22/12/2026; as retificações nº 4 e nº 5 (03/12/2026) mexem em vagas, conteúdo e local da prova escrita, não no cronograma.
 unesp-assistente-2026 | vagas | "1 vaga por edital, em 8 concursos independentes" | 8 | MANTER | extracoes/pacotes.json e quadro de vagas dos 8 editais do pacote (88, 091, 163, 217, 336, 729, 743 e 102/2026), 1 área com 1 vaga em cada | Mesma decisão de 05/11 a 05/12/2026. São concursos independentes e o texto publicado diz mais que a soma.
 
+Rodada de publicação: não disparada, porque a ferramenta do GitHub para disparar o workflow não existe nesta sessão. A publicação fica para a próxima Rodada diária do Radar (a de hoje ainda não tinha rodado; se não rodar, a de amanhã), que já lê o liberados.json atualizado.
+
 Para o Samuel
 
 nenhum
