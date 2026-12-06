@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 05/12/2026
+//  Última verificação: 06/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "05/12/2026";
+window.RADAR_ATUALIZADO = "06/12/2026";
 
 window.CONCURSOS = [
   {
@@ -11836,7 +11836,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 19 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 21 documentos de alteração publicados depois",
     "vagas": "19 vagas para Professor EBTT + cadastro de reserva",
     "areas": "15 áreas, entre elas Administração, Português/Espanhol, Zootecnia II - Suinocultura, Nutrição e Produção Animal, Informática e Biologia I",
     "campi": "Pouso Alegre/MG, Carmo de Minas, Inconfidentes, Machado e Muzambinho",
@@ -12668,6 +12668,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-04",
+        "documento": "Convocação para a Prova de Desempenho Didático-Pedagógico e Entrega de Títulos -…",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-12-03",
+        "documento": "5ª Retificação ao Edital 188/2026 (cronogramas unificados)",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-23",
         "documento": "Convocação para a Caracterização de Deficiência - Fase Recursal",
         "muda": "datas"
@@ -12716,16 +12726,6 @@ window.CONCURSOS = [
         "data": "2026-10-15",
         "documento": "Convocação para a Caracterização de Deficiência, retificação em 15/10/2026",
         "muda": "datas"
-      },
-      {
-        "data": "2026-10-15",
-        "documento": "Convocação para a Prova de Desempenho Didático-Pedagógico e Entrega de Títulos…",
-        "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-10-14",
-        "documento": "Convocação para a Caracterização de Deficiência",
-        "muda": "datas"
       }
     ],
     "inscritos": {
@@ -12759,7 +12759,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "188/2026",
       "publicacao": "2026-07-27",
-      "alteracoes": 19
+      "alteracoes": 21
     },
     "vagas_total": 19
   },
@@ -40931,208 +40931,6 @@ window.CONCURSOS = [
     "vagas_total": 2
   },
   {
-    "id": "ufmg-1638-2026",
-    "sigla": "UFMG",
-    "instituicao": "Universidade Federal de Minas Gerais",
-    "nivel": "Magistério Superior",
-    "uf": "MG",
-    "numero_edital": "Edital nº 1638/2026, publicado em 16/07/2026, com 2 documentos de alteração publicados depois",
-    "vagas": "1 vaga, ampla concorrência",
-    "areas": "Geociências: Cartografia e Geodésia",
-    "campi": "DEPARTAMENTO DE CARTOGRAFIA do INSTITUTO DE GEOCIÊNCIAS",
-    "titulacao": "Doutorado",
-    "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
-    "remuneracao": "R$ 6.397,19 de vencimento básico em 40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva, chegando a R$ 13.753,96 com a maior titulação",
-    "banca": "Comissão própria da UFMG",
-    "link_oficial": "https://igc.ufmg.br/editais/editais-de-concursos-abertos/",
-    "inscricao": {
-      "situacao": "encerrada",
-      "taxa": "R$ 215,99",
-      "inicio": "2026-07-29",
-      "fim": "2026-09-11"
-    },
-    "etapas": [
-      {
-        "nome": "Prova Escrita",
-        "tipo": "discursiva",
-        "carater": "Eliminatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-10-27"
-        },
-        "detalhe": {
-          "duracao": "Até 5 horas, com a primeira hora para consulta bibliográfica",
-          "formato": "Com consulta durante 1 hora",
-          "nota_minima": "70%"
-        },
-        "peso": "1"
-      },
-      {
-        "nome": "Prova Didática",
-        "tipo": "didatica",
-        "carater": "Classificatória, junto com o Julgamento de Títulos",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-11-04",
-          "fim": "2026-11-05"
-        },
-        "detalhe": {
-          "duracao": "50 minutos garantidos para a exposição, seguidos de arguição pelo tempo do cronograma. O edital diz expressamente que estourar o prazo NÃO anula a prova nem desclassifica o candidato por si só",
-          "arguicao": "Sim, arguição oral pela Comissão Examinadora logo após a exposição",
-          "sorteio": "Ponto sorteado de lista organizada pela Comissão, com base no programa do concurso, pelo menos 24 horas antes do início da prova. A Comissão pode agrupar candidatos, e aí a ordem de apresentação sai por sorteio na presença de todos, no horário da primeira aula",
-          "nota_minima": "Não há corte próprio da didática. Cada examinador dá nota INTEIRA de 0 a 100, todas as provas têm peso 1 e classifica-se pela média",
-          "modalidade": "Presencial para o candidato, em sessão pública e gravada. Os examinadores da UFMG participam presencialmente; os externos podem entrar por videoconferência, com microfone desligado durante a aula. Se a transmissão falhar, a prova para e recomeça com o tempo restante; passando de 60 minutos de interrupção, pode ser remarcada, inclusive com novo sorteio de ponto",
-          "plano_de_aula": "NÃO HÁ. O edital não exige plano de aula em nenhum momento",
-          "criterios": "A Comissão avalia o domínio do tema sorteado e a capacidade de organizar e expor ideias no tempo garantido, com critérios que ela mesma define. No desempate, a Prova Didática é o PRIMEIRO critério, à frente das demais provas"
-        },
-        "peso": "1"
-      },
-      {
-        "nome": "Julgamento de Títulos",
-        "tipo": "titulos",
-        "carater": "Classificatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-11-03"
-        },
-        "detalhe": {},
-        "peso": "1"
-      },
-      {
-        "nome": "Resultado final",
-        "tipo": "resultado",
-        "carater": "",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-11-05"
-        },
-        "detalhe": {}
-      }
-    ],
-    "periodo_provas": {
-      "inicio": "2026-10-27",
-      "fim": "2026-11-05"
-    },
-    "logo": "ufmg.png",
-    "formacoes_status": "completo",
-    "familias": [
-      "Engenharias"
-    ],
-    "formacoes": [
-      "Engenharia Cartográfica e de Agrimensura",
-      "Engenharia Civil"
-    ],
-    "familias_pos": [
-      "Exatas"
-    ],
-    "areas_formacoes": [
-      {
-        "codigo": "1",
-        "area": "Geociências: Cartografia e Geodésia",
-        "campus": "Departamento de Cartografia do Instituto de Geociências",
-        "vagas": 1,
-        "requisito": "Titulação: Doutorado na área de conhecimento do concurso ou em áreas afins. Perfil desejado do(a) candidato(a): Graduação em Engenharia Cartográfica ou Engenharia de Agrimensura ou Graduação em Engenharia Cartográfica e de Agrimensura ou Graduação em Engenharia de Agrimensura e Cartográfica ou Graduação em Engenharia Civil.",
-        "fonte": "Quadro 1 - Quadro de especificação da(s) vaga(s), p. 1",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Engenharia Cartográfica e de Agrimensura",
-            "familia": "Engenharias",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada"
-          },
-          {
-            "curso": "Engenharia Civil",
-            "familia": "Engenharias",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "doutorado",
-            "area_literal": "área de conhecimento do concurso",
-            "curso": null,
-            "familia": "Exatas",
-            "afins": true,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      }
-    ],
-    "observacao": "A convocação sai com apenas 15 dias de aviso, então a lista de pontos precisa estar estudada antes dela. Três particularidades da UFMG. Não se exige plano de aula: o que a banca julga é a aula e a arguição que vem depois dela. O tempo é de 50 minutos, mas o edital diz que estourar não anula a prova nem desclassifica por si só, o que é raro e tira parte da pressão do relógio. E a nota vai de 0 a 100 em número inteiro, com todas as provas em peso 1, sendo a didática o primeiro critério de desempate. A escrita tem uma hora inicial de consulta bibliográfica: leve o material organizado.",
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77,
-          "total": 13753.96
-        }
-      ],
-      "fonte": "item 3.1, Tabela I, p. 1"
-    },
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "100",
-          "peso": "1",
-          "carater": "Eliminatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "100",
-          "peso": "1"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "100",
-          "peso": "1"
-        }
-      ],
-      "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
-    },
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-11-03",
-        "documento": "Cronograma Atualizado (Anexo da Ata de Atualização do Cronograma)",
-        "muda": "datas da prova de títulos, datas da prova didática e datas"
-      },
-      {
-        "data": "2026-07-28",
-        "documento": "Edital nº 1.706, de 23 de julho de 2026",
-        "muda": "ajustes no edital"
-      }
-    ],
-    "inscritos": {
-      "01": 13
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-1638-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "1638/2026",
-      "publicacao": "2026-07-16",
-      "alteracoes": 2
-    },
-    "vagas_total": 1
-  },
-  {
     "id": "uncisal-01-2026",
     "sigla": "UNCISAL",
     "instituicao": "Universidade Estadual de Ciências da Saúde de Alagoas",
@@ -54501,7 +54299,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 15 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 16 documentos de alteração publicados depois",
     "vagas": "24 vagas",
     "areas": "23 áreas, entre elas Ciência da Computação (ou Informática) OU Engenharias - Subárea: Análise de Algoritmos e Complexidade de Computação ou Metodologia e Técnicas da Computação ou Banco de Dados ou Sistemas de Informação ou Linguagens de Programação ou Inteligência Artificial ou Inteligência Computacional, Ciência da Computação (ou Informática) OU Engenharias - Subárea: Sistemas de Computação OU Arquitetura de Sistemas de Computação OU Hardware OU Linguagens de Programação OU Metodologia e Técnicas da Computação OU Sistemas de Informação OU Inteligência Artificia, Interdisciplinar, Sociologia, Odontologia (4.02.00.00- 0) - Subárea: Clínica Odontológica (4.02.01.00-7) - Especialidade: em Dentística ou Prótese Dentária e Ciências Exatas e da Terra/Química",
     "campi": "Conceição do Mato Dentro, Diamantina, Janaúba, Teófilo Otoni e Unaí",
@@ -54563,7 +54361,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-12-28",
           "fim": "2027-05-05",
-          "nota": "Datas por área: Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
+          "nota": "Datas por área: Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.3 (Interdisciplinar, Sociologia): 30/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos",
@@ -54598,7 +54396,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-12-28",
           "fim": "2027-05-06",
-          "nota": "Datas por área: Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
+          "nota": "Datas por área: Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.3 (Interdisciplinar, Sociologia): 31/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
         },
         "detalhe": {}
       },
@@ -56251,7 +56049,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "101/2026",
       "publicacao": "2026-09-24",
-      "alteracoes": 15
+      "alteracoes": 16
     },
     "vagas_total": 24
   },
@@ -79396,6 +79194,35 @@ window.CONCURSOS = [
         "muda": "prova didática e etapas do concurso"
       }
     ],
+    "inscritos": {
+      "01": 4,
+      "03": 5,
+      "04": 4,
+      "05": 1,
+      "06": 11,
+      "07": 22,
+      "08": 22,
+      "09": 30,
+      "10": 7,
+      "11": 2,
+      "12": 2,
+      "13": 11,
+      "14": 5,
+      "15": 13,
+      "16": 66,
+      "17": 13,
+      "18": 47,
+      "19": 11,
+      "20": 33,
+      "21": 76,
+      "22": 46,
+      "23": 47,
+      "24": 10,
+      "25": 18,
+      "26": 13,
+      "27": 2,
+      "28": 46
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -80582,6 +80409,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-02",
+        "documento": "Edital de alteração do item 11.2",
+        "muda": "datas da prova escrita, datas da prova didática e datas da prova de títulos"
+      },
+      {
         "data": "2026-11-12",
         "documento": "Edital de alteração de item - Novo cronograma",
         "muda": "prazo de inscrição, datas, datas da prova escrita e inscrição"
@@ -80597,6 +80429,9 @@ window.CONCURSOS = [
         "muda": "prazo de inscrição"
       }
     ],
+    "inscritos": {
+      "01": 99
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -85872,9 +85707,9 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal Rural da Amazônia",
     "nivel": "Magistério Superior",
     "uf": "PA",
-    "numero_edital": "Edital nº 10/2026, publicado em 19/11/2026",
-    "vagas": "57 vagas",
-    "areas": "56 áreas, entre elas Clínica Médica de Pequenos Animais - especialidades I, Clínica Médica de Animais de Companhia - especialidades II, Forragicultura, Morfologia Animal e Biologia Molecular e Produção e Nutrição de Ruminantes",
+    "numero_edital": "Edital nº 10/2026, publicado em 19/11/2026, com 1 documento de alteração publicado depois",
+    "vagas": "59 vagas",
+    "areas": "58 áreas, entre elas Clínica Médica de Pequenos Animais - especialidades I, Clínica Médica de Animais de Companhia - especialidades II, Forragicultura, Morfologia Animal e Biologia Molecular e Produção e Nutrição de Ruminantes",
     "campi": "ISPA, CAPANEMA, CAPITÃO POÇO e PARAGOMINAS",
     "titulacao": "Conforme a área",
     "regime": "Dedicação Exclusiva",
@@ -85882,9 +85717,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UFRA",
     "link_oficial": "https://concursopublico.ufra.edu.br/",
     "inscricao": {
-      "inicio": "2026-12-04",
-      "fim": "2026-12-18",
-      "situacao": "aberta",
+      "inicio": "2026-12-09",
+      "fim": "2026-12-23",
+      "situacao": "abre_em_breve",
       "taxa": "R$ 180,00. Pedido de isenção de 04/12 a 07/12"
     },
     "etapas": [
@@ -85959,7 +85794,8 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Letras",
-      "Sociais Aplicadas"
+      "Sociais Aplicadas",
+      "Abrangentes"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -86096,10 +85932,10 @@ window.CONCURSOS = [
         "area": "Morfologia Animal e Biologia Molecular",
         "campus": "ISPA",
         "vagas": 1,
-        "requisito": "Graduação em Medicina Veterinária, Zootecnia, Ciências Biológicas ou áreas afins; Título de doutor, com doutorado na área do concurso ou áreas afins.",
+        "requisito": "Graduação em Medicina Veterinária, Zootecnia, Ciências Biológicas, Ciências Biológicas (Modalidade Médica), Biomedicina ou áreas afins; Título de doutor, com doutorado na área do concurso ou áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. IV, p. 1",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. IV, p. 1",
         "formacoes": [
           {
             "curso": "Medicina Veterinária",
@@ -86113,6 +85949,16 @@ window.CONCURSOS = [
           },
           {
             "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
             "familia": "Biológicas",
             "carater": "exigida"
           }
@@ -86408,10 +86254,10 @@ window.CONCURSOS = [
         "area": "Sociedade, Ambiente e Sustentabilidade",
         "campus": "CAPANEMA",
         "vagas": 1,
-        "requisito": "Graduação em Ciências Sociais, Sociologia, Filosofia, Gestão Ambiental ou Ciências Agrárias, com Doutorado em Ciências Sociais, Desenvolvimento Sustentável, Ciências Ambientais ou Áreas Afins. Docente com capacidade técnico-didática e atuação interdisciplinar para ministrar as disciplinas do concurso e atuar em ensino, pesquisa e extensão na área de Sociedade, Ambiente e Sustentabilidade.",
+        "requisito": "Graduação em Ciências Sociais, Sociologia, Filosofia, Gestão Ambiental, Ciências Agrárias, Ciências Econômicas, Geografia (Licenciatura e Bacharelado), Engenharia Florestal, Engenharia Ambiental, Ciências Biológicas (Licenciatura e Bacharelado), Antropologia, com Doutorado em Ciências Sociais, Desenvolvimento Sustentável, Ciências Ambientais, Extensão Rural, Antropologia/Antropologia Social, Agriculturas Familiares e Desenvolvimento Sustentável ou Áreas Afins. Docente com capacidade técnico-didática e atuação interdisciplinar para ministrar as disciplinas do concurso e atuar em ensino, pesquisa e extensão na área de Sociedade, Ambiente e Sustentabilidade.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XI, p. 2",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. IX, p. 3",
         "formacoes": [
           {
             "curso": "Ciências Sociais",
@@ -86436,6 +86282,36 @@ window.CONCURSOS = [
           {
             "curso": "Ciências Agrárias",
             "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Econômicas",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Florestal",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Ambiental",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Antropologia",
+            "familia": "Humanas",
             "carater": "exigida"
           }
         ],
@@ -86466,6 +86342,33 @@ window.CONCURSOS = [
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Extensão Rural",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia/Antropologia Social",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agriculturas Familiares e Desenvolvimento Sustentável",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -86474,10 +86377,10 @@ window.CONCURSOS = [
         "area": "Agrossilvicultura e Proteção Florestal",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Florestal, com doutorado em Ciência Florestal, Ciências Florestais, Engenharia Florestal ou Recursos Florestais.",
+        "requisito": "Graduação em Engenharia Florestal, com doutorado em Ciência Florestal, Ciências Florestais, Engenharia Florestal, Recursos Florestais ou áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. X, p. 2",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. X, p. 4",
         "formacoes": [
           {
             "curso": "Engenharia Florestal",
@@ -86491,7 +86394,7 @@ window.CONCURSOS = [
             "area_literal": "Ciência Florestal",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -86500,7 +86403,7 @@ window.CONCURSOS = [
             "area_literal": "Ciências Florestais",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -86509,7 +86412,7 @@ window.CONCURSOS = [
             "area_literal": "Engenharia Florestal",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -86518,7 +86421,7 @@ window.CONCURSOS = [
             "area_literal": "Recursos Florestais",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -86618,10 +86521,10 @@ window.CONCURSOS = [
         "area": "Ciências Ambientais",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Ciências Biológicas (Bacharelado e/ou Licenciatura), Ecologia (Bacharelado) ou Engenharia Ambiental (Bacharelado), com Doutorado em Ciências Ambientais, Ecologia, Biologia Ambiental ou áreas afins.",
+        "requisito": "Graduação em Ciências Biológicas (Bacharelado e/ou Licenciatura), Ecologia (Bacharelado), Gestão Ambiental (Bacharelado), ou Engenharia Ambiental (Bacharelado), Engenharia Ambiental e Sanitária (Bacharelado), Engenharia Sanitária e Ambiental (Bacharelado), Engenharia de Pesca (Bacharelado) ou Curso Superior de Tecnologia em Gestão Ambiental, com Doutorado em Ciências Ambientais, Ecologia, Biologia Ambiental, Desenvolvimento e Meio Ambiente, Ciência e Tecnologia Ambiental, Engenharia Ambiental, Engenharia Ambiental e Sanitária ou áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XII, p. 2",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XII, p. 4",
         "formacoes": [
           {
             "curso": "Ciências Biológicas",
@@ -86634,8 +86537,33 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
+            "curso": "Gestão Ambiental",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
             "curso": "Engenharia Ambiental",
             "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Ambiental e Sanitária",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Sanitária e Ambiental",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Pesca",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Gestão Ambiental",
+            "familia": "Biológicas",
             "carater": "exigida"
           }
         ],
@@ -86666,6 +86594,42 @@ window.CONCURSOS = [
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Desenvolvimento e Meio Ambiente",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência e Tecnologia Ambiental",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Ambiental",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Ambiental e Sanitária",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -86674,10 +86638,10 @@ window.CONCURSOS = [
         "area": "Ecologia",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Ciências Biológicas ou Ecologia (Bacharelado e/ou Licenciatura), com Doutorado na área do concurso.",
+        "requisito": "Graduação em Ciências Biológicas ou Ecologia (Bacharelado e/ou Licenciatura) ou Licenciatura em Ciências Naturais com Habilitação em Biologia, com Doutorado na área do concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XIII, p. 2",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XIII, p. 5",
         "formacoes": [
           {
             "curso": "Ciências Biológicas",
@@ -86687,6 +86651,11 @@ window.CONCURSOS = [
           {
             "curso": "Ecologia",
             "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Naturais",
+            "familia": "Educação",
             "carater": "exigida"
           }
         ],
@@ -86767,10 +86736,10 @@ window.CONCURSOS = [
         "area": "Educação Matemática",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Matemática com doutorado em Educação Matemática",
+        "requisito": "Graduação em Matemática com doutorado em Educação Matemática ou áreas afins à área do concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XV, p. 2",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XV, p. 5",
         "formacoes": [
           {
             "curso": "Matemática",
@@ -86784,7 +86753,7 @@ window.CONCURSOS = [
             "area_literal": "Educação Matemática",
             "curso": null,
             "familia": "Educação",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -86894,10 +86863,10 @@ window.CONCURSOS = [
         "area": "Fundamentos da Educação II",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Pedagogia com doutorado em Educação ou Ensino",
+        "requisito": "Graduação em Pedagogia com doutorado em Educação, Ensino ou áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XVIII, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XVIII, p. 6",
         "formacoes": [
           {
             "curso": "Pedagogia",
@@ -86911,7 +86880,7 @@ window.CONCURSOS = [
             "area_literal": "Educação",
             "curso": null,
             "familia": "Educação",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -86920,7 +86889,7 @@ window.CONCURSOS = [
             "area_literal": "Ensino",
             "curso": null,
             "familia": "Educação",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87005,10 +86974,10 @@ window.CONCURSOS = [
         "area": "Produção Vegetal",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Agronômica ou Zootecnia com Doutorado na área do concurso.",
+        "requisito": "Graduação em Engenharia Agronômica ou Zootecnia com Doutorado na área do concurso em Produção Vegetal ou em áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXI, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXI, p. 6",
         "formacoes": [
           {
             "curso": "Engenharia Agronômica",
@@ -87027,7 +86996,7 @@ window.CONCURSOS = [
             "area_literal": "Produção Vegetal",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87038,10 +87007,10 @@ window.CONCURSOS = [
         "area": "Zootecnia",
         "campus": "CAPITÃO POÇO",
         "vagas": 1,
-        "requisito": "Graduação em Agronomia ou Zootecnia com Doutorado na área do concurso.",
+        "requisito": "Graduação em Agronomia ou Zootecnia, com Doutorado na área do concurso ou em áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXII, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXII, p. 6",
         "formacoes": [
           {
             "curso": "Agronomia",
@@ -87060,7 +87029,7 @@ window.CONCURSOS = [
             "area_literal": "Zootecnia",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87156,10 +87125,10 @@ window.CONCURSOS = [
         "area": "Ciências Florestais",
         "campus": "PARAGOMINAS",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Florestal com doutorado em Engenharia Florestal ou Ciências Florestais, com tese defendida na área do concurso.",
+        "requisito": "Graduação em Engenharia Florestal com doutorado em Engenharia Florestal ou Ciências Florestais ou doutorado em áreas afins, com tese defendida na área do concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXV, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXV, p. 7",
         "formacoes": [
           {
             "curso": "Engenharia Florestal",
@@ -87173,7 +87142,7 @@ window.CONCURSOS = [
             "area_literal": "Engenharia Florestal",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -87182,7 +87151,7 @@ window.CONCURSOS = [
             "area_literal": "Ciências Florestais",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87193,10 +87162,10 @@ window.CONCURSOS = [
         "area": "Contabilidade II",
         "campus": "PARAGOMINAS",
         "vagas": 1,
-        "requisito": "Graduação em Ciências Contábeis com doutorado em Ciências Contábeis ou Tese defendida na área do Concurso.",
+        "requisito": "Graduação em Ciências Contábeis com doutorado em Ciências Contábeis ou áreas afins, ou Tese de doutorado defendida na área do Concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXVI, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXVI, p. 7",
         "formacoes": [
           {
             "curso": "Ciências Contábeis",
@@ -87215,7 +87184,7 @@ window.CONCURSOS = [
             "area_literal": "Ciências Contábeis",
             "curso": null,
             "familia": "Sociais Aplicadas",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87226,10 +87195,10 @@ window.CONCURSOS = [
         "area": "Contabilidade Pública, Auditoria e Perícia",
         "campus": "PARAGOMINAS",
         "vagas": 1,
-        "requisito": "Graduação em Ciências Contábeis com doutorado em Ciências Contábeis ou Administração ou Tese defendida na área do Concurso.",
+        "requisito": "Graduação em Ciências Contábeis com doutorado em Ciências Contábeis ou Administração ou áreas afins, ou Tese de doutorado defendida na área do Concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXVII, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXVII, p. 7",
         "formacoes": [
           {
             "curso": "Ciências Contábeis",
@@ -87248,7 +87217,7 @@ window.CONCURSOS = [
             "area_literal": "Ciências Contábeis",
             "curso": null,
             "familia": "Sociais Aplicadas",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -87257,7 +87226,7 @@ window.CONCURSOS = [
             "area_literal": "Administração",
             "curso": null,
             "familia": "Sociais Aplicadas",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87268,10 +87237,10 @@ window.CONCURSOS = [
         "area": "Ecologia",
         "campus": "PARAGOMINAS",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Florestal com doutorado em Ciências Florestais; Ecologia; Engenharia Florestal ou com tese defendida na área do concurso.",
+        "requisito": "Graduação em Engenharia Florestal, ou Agronomia, ou Ciências Biológicas (bacharelado e/ou licenciatura), ou Engenharia Ambiental, com doutorado em Ciências Florestais; Ecologia; Engenharia Florestal ou doutorado em áreas afins, com tese defendida na área do concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXVIII, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXVIII, p. 7",
         "formacoes": [
           {
             "curso": "Engenharia Florestal",
@@ -87279,8 +87248,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Engenharia Florestal",
+            "curso": "Agronomia",
             "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Ambiental",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -87290,7 +87269,7 @@ window.CONCURSOS = [
             "area_literal": "Ciências Florestais",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -87299,7 +87278,7 @@ window.CONCURSOS = [
             "area_literal": "Ecologia",
             "curso": null,
             "familia": "Biológicas",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -87308,7 +87287,7 @@ window.CONCURSOS = [
             "area_literal": "Engenharia Florestal",
             "curso": null,
             "familia": "Agrárias",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -87319,10 +87298,10 @@ window.CONCURSOS = [
         "area": "Melhoramento Genético Animal",
         "campus": "PARAGOMINAS",
         "vagas": 1,
-        "requisito": "Graduação em Medicina Veterinária ou Zootecnia com doutorado em Melhoramento genético Animal ou Tese defendida na área do Concurso.",
+        "requisito": "Graduação em Medicina Veterinária ou Zootecnia com doutorado em Melhoramento genético Animal, Ciência Animal, Produção Animal ou Zootecnia, ou Tese defendida na área do Concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXIX, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXIX, p. 7",
         "formacoes": [
           {
             "curso": "Medicina Veterinária",
@@ -87351,6 +87330,33 @@ window.CONCURSOS = [
             "area_literal": "Melhoramento genético Animal",
             "curso": null,
             "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Produção Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Zootecnia",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -87456,10 +87462,10 @@ window.CONCURSOS = [
         "area": "Engenharia III",
         "campus": "PARAUAPEBAS",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia de Produção. Com Doutorado em Engenharia de Produção, Administração ou áreas afins às disciplinas.",
-        "nivel_minimo": "doutorado",
+        "requisito": "Graduação em Engenharia de Produção, Com Mestrado ou Doutorado em Engenharia de Produção ou Administração ou áreas afins às disciplinas.",
+        "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXXII, p. 3",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXXII, p. 7",
         "formacoes": [
           {
             "curso": "Engenharia de Produção",
@@ -87469,10 +87475,28 @@ window.CONCURSOS = [
         ],
         "titulacoes": [
           {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
             "nivel": "doutorado",
             "area_literal": "Engenharia de Produção",
             "curso": null,
             "familia": "Engenharias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -87530,67 +87554,20 @@ window.CONCURSOS = [
         "area": "Fertilidade e Nutrição Mineral de Plantas",
         "campus": "PARAUAPEBAS",
         "vagas": 1,
-        "requisito": "Graduação em Agronomia ou Engenharia Florestal ou Zootecnia ou Engenharia Agrícola ou Engenharia Ambiental com Mestrado e Doutorado na área do concurso e tese defendida na área do concurso.",
+        "requisito": "Graduação em Agronomia ou Engenharia Florestal ou Zootecnia ou Engenharia Agrícola ou Engenharia Ambiental com Mestrado Doutorado na área do concurso e tese defendida na área do concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXXIV, p. 4",
-        "formacoes": [
-          {
-            "curso": "Agronomia",
-            "familia": "Agrárias",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Engenharia Florestal",
-            "familia": "Agrárias",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Zootecnia",
-            "familia": "Agrárias",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Engenharia Agrícola",
-            "familia": "Agrárias",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Engenharia Ambiental",
-            "familia": "Engenharias",
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "mestrado",
-            "area_literal": "Fertilidade e Nutrição Mineral de Plantas",
-            "curso": null,
-            "familia": null,
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Fertilidade e Nutrição Mineral de Plantas",
-            "curso": null,
-            "familia": null,
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXXIV, p. 8"
       },
       {
         "codigo": "35",
         "area": "Manejo de Florestas Nativas",
         "campus": "PARAUAPEBAS",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Florestal; E Doutorado em Ciência Florestal, ou Ciências Florestais, ou Engenharia Florestal, ou Recursos Florestais, ou Ciências Florestais e Ambientais, ou Ciências de Florestas Tropicais, com tese defendida na área do concurso.",
+        "requisito": "Graduação em Engenharia Florestal e Doutorado em Ciência Florestal ou Ciências Florestais ou Engenharia Florestal ou Recursos Florestais ou Ciências Florestais e Ambientais ou Ciências de Florestas Tropicais ou Ciências Agrárias, com tese defendida na área do concurso.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXXV, p. 4",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXXV, p. 8",
         "formacoes": [
           {
             "curso": "Engenharia Florestal",
@@ -87647,6 +87624,15 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Ciências de Florestas Tropicais",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias",
             "curso": null,
             "familia": "Agrárias",
             "afins": false,
@@ -87711,13 +87697,13 @@ window.CONCURSOS = [
         "area": "Letras/Libras",
         "campus": "PARAUAPEBAS",
         "vagas": 1,
-        "requisito": "Graduação em Letras-LIBRAS ou Pedagogia, com Doutorado em Letras, linguística ou educação. (A Proficiência em Libras será avaliada na prova didática)",
-        "nivel_minimo": "doutorado",
+        "requisito": "Graduação em Letras/Libras ou Pedagogia, com Mestrado ou doutorado em Letras/Libras ou Letras ou Linguística ou Educação, com proficiência em Libras a ser avaliada na prova didática.",
+        "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. XXXVII, p. 4",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXXVII, p. 8",
         "formacoes": [
           {
-            "curso": "Letras-LIBRAS",
+            "curso": "Letras/Libras",
             "familia": "Letras",
             "carater": "exigida"
           },
@@ -87729,7 +87715,25 @@ window.CONCURSOS = [
         ],
         "titulacoes": [
           {
+            "nivel": "mestrado",
+            "area_literal": "Letras/Libras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
             "nivel": "doutorado",
+            "area_literal": "Letras/Libras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
             "area_literal": "Letras",
             "curso": null,
             "familia": "Letras",
@@ -87739,7 +87743,16 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "linguística",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística",
             "curso": null,
             "familia": "Letras",
             "afins": false,
@@ -87748,7 +87761,25 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "educação",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
             "curso": null,
             "familia": "Educação",
             "afins": false,
@@ -88603,10 +88634,10 @@ window.CONCURSOS = [
         "area": "Bases mecânicas e desenvolvimento de máquinas",
         "campus": "TOMÉ-AÇU",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Agrícola ou Graduação em Engenharia Agrícola e Ambiental ou Graduação em Engenharia de Biossistemas ou Graduação em Engenharia Mecânica ou Engenharia Mecatrônica ou Graduação em Engenharia de Produção; e com Doutorado em Engenharia Agrícola ou Doutorado em Engenharia de Biossistemas ou Doutorado em Engenharia de Sistemas Agrícolas ou Doutorado em Engenharia Mecânica ou Doutorado em Mecatrônica ou Doutorado em Engenharia de Produção.",
+        "requisito": "Graduação em Engenharia Agrícola ou Graduação em Engenharia Agrícola e Ambiental ou Graduação em Engenharia de Biossistemas ou Graduação em Engenharia Mecânica ou Engenharia Mecatrônica ou Graduação em Engenharia de Produção; Graduação em Engenharia, Agronomia, ou áreas afins com Doutorado em Engenharia Agrícola ou Doutorado em Engenharia de Biossistemas ou Doutorado em Engenharia de Sistemas Agrícolas ou Doutorado em Engenharia Mecânica ou Doutorado em Mecatrônica ou Doutorado em Engenharia de Produção.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. LI, p. 4",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LI, p. 9",
         "formacoes": [
           {
             "curso": "Engenharia Agrícola",
@@ -88636,6 +88667,16 @@ window.CONCURSOS = [
           {
             "curso": "Engenharia de Produção",
             "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
             "carater": "exigida"
           }
         ],
@@ -88701,10 +88742,10 @@ window.CONCURSOS = [
         "area": "Construções Rurais e Ambiência",
         "campus": "TOMÉ-AÇU",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Agrícola ou Graduação em Engenharia Agrícola e Ambiental ou Graduação em Engenharia de Biossistemas ou Graduação em Engenharia Civil ou Graduação em Engenharia Agronômica ou Graduação em Agronomia ou Graduação em Zootecnia; e com Doutorado em Engenharia Agrícola ou Doutorado em Engenharia de Biossistemas ou Doutorado em Engenharia de Sistemas Agrícolas ou Doutorado em Engenharia Civil ou Doutorado em Agronomia.",
+        "requisito": "Graduação em Engenharia Agrícola ou Graduação em Engenharia Agrícola e Ambiental ou Graduação em Engenharia de Biossistemas ou Graduação em Engenharia Civil ou Graduação em Engenharia Agronômica ou Graduação em Agronomia ou Graduação em Zootecnia; Graduação em Engenharia, Agronomia, Zootecnia ou áreas afins; com Doutorado em Engenharia Agrícola ou Doutorado em Engenharia de Biossistemas ou Doutorado em Engenharia de Sistemas Agrícolas ou Doutorado em Engenharia Civil ou Doutorado em Agronomia.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. LII, p. 5",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LII, p. 9",
         "formacoes": [
           {
             "curso": "Engenharia Agrícola",
@@ -88739,6 +88780,11 @@ window.CONCURSOS = [
           {
             "curso": "Zootecnia",
             "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -88795,10 +88841,10 @@ window.CONCURSOS = [
         "area": "Estudos da Educação",
         "campus": "TOMÉ-AÇU",
         "vagas": 1,
-        "requisito": "Licenciatura em Pedagogia. Doutorado em Educação.",
+        "requisito": "Licenciatura em Pedagogia. Doutorado em Educação ou áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. LIII, p. 5",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LIII, p. 10",
         "formacoes": [
           {
             "curso": "Pedagogia",
@@ -88812,7 +88858,7 @@ window.CONCURSOS = [
             "area_literal": "Educação",
             "curso": null,
             "familia": "Educação",
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -88851,10 +88897,10 @@ window.CONCURSOS = [
         "area": "Estudos Linguísticos com Ênfase em Libras",
         "campus": "TOMÉ-AÇU",
         "vagas": 1,
-        "requisito": "Licenciatura em Letras - LIBRAS. Doutorado em Letras, Educação, Educação Especial ou Especial e Inclusiva.",
-        "nivel_minimo": "doutorado",
+        "requisito": "Licenciatura em Letras - LIBRAS. Mestrado ou Doutorado em Letras, Educação, Educação Especial ou Especial e Inclusiva ou áreas afins.",
+        "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. LV, p. 5",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LV, p. 10",
         "formacoes": [
           {
             "curso": "Letras",
@@ -88864,11 +88910,29 @@ window.CONCURSOS = [
         ],
         "titulacoes": [
           {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
             "nivel": "doutorado",
             "area_literal": "Letras",
             "curso": null,
             "familia": "Letras",
-            "afins": false,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -88877,7 +88941,16 @@ window.CONCURSOS = [
             "area_literal": "Educação",
             "curso": null,
             "familia": "Educação",
-            "afins": false,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -88886,7 +88959,16 @@ window.CONCURSOS = [
             "area_literal": "Educação Especial",
             "curso": null,
             "familia": "Educação",
-            "afins": false,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Especial e Inclusiva",
+            "curso": null,
+            "familia": null,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           },
@@ -88895,7 +88977,7 @@ window.CONCURSOS = [
             "area_literal": "Especial e Inclusiva",
             "curso": null,
             "familia": null,
-            "afins": false,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -88952,10 +89034,10 @@ window.CONCURSOS = [
         "area": "Zoologia de Invertebrados",
         "campus": "TOMÉ-AÇU",
         "vagas": 1,
-        "requisito": "Graduação em Ciências Biológicas com Doutorado em Zoologia.",
+        "requisito": "Graduação em Ciências Biológicas com Doutorado em Zoologia ou áreas afins.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2.1, Quadro 2, Cód. LVII, p. 5",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LVII, p. 10",
         "formacoes": [
           {
             "curso": "Ciências Biológicas",
@@ -88969,7 +89051,113 @@ window.CONCURSOS = [
             "area_literal": "Zoologia",
             "curso": null,
             "familia": "Biológicas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "58",
+        "area": "Clínica médica e cirúrgica de grandes animais",
+        "campus": "ISPA",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária; Título de doutor, com doutorado na área de Medicina Veterinária.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LVIII, p. 11",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "59",
+        "area": "Letras Libras",
+        "campus": "ICIBE",
+        "vagas": 1,
+        "requisito": "Fluente em Língua Brasileira de Sinais – LIBRAS, com Graduação em Letras Libras, ou Letras Libras/Português como L2 para Surdos, com Mestrado em Letras, ou Linguística ou, Linguística Aplicada ou Estudos da tradução ou Educação Bilíngue de Surdos ou Estudos Surdos ou áreas afins.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. LIX, p. 12",
+        "formacoes": [
+          {
+            "curso": "Letras Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos da tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação Bilíngue de Surdos",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos Surdos",
+            "curso": null,
+            "familia": null,
+            "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -89024,6 +89212,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-03",
+        "documento": "Edital nº 11/2026 - UFRA, de 02 de dezembro de 2026 (Retificação do Edital nº 10/2026)",
+        "muda": "vagas, reserva de vagas, datas e prazo de inscrição e outros pontos"
+      }
+    ],
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -89035,9 +89230,9 @@ window.CONCURSOS = [
     "edital": {
       "numero": "10/2026",
       "publicacao": "2026-11-19",
-      "alteracoes": 0
+      "alteracoes": 1
     },
-    "vagas_total": 57
+    "vagas_total": 59
   },
   {
     "id": "ufmg-2257-2026",
@@ -89428,7 +89623,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Lavras",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 144/2026, publicado em 24/11/2026, com 2 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 144/2026, publicado em 24/11/2026, com 3 documentos de alteração publicados depois",
     "vagas": "17 vagas",
     "areas": "17 áreas, entre elas Agrometeorologia, Algoritmos, Estruturas de Dados e Programação Orientada a Objetos, Anatomia Patológica, Anatomia Veterinária dos Animais Domésticos e Silvestres e Arquitetura, Redes de Computadores e Sistemas Operacionais",
     "campi": "Lavras/MG, São Sebastião do Paraíso/MG, DEA/EENG - Lavras, DAC/ICET - Lavras, DME/FCS - Lavras e DMV/FZMV - Lavras",
@@ -91193,6 +91388,11 @@ window.CONCURSOS = [
         "muda": "vagas e reserva de vagas"
       },
       {
+        "data": "2026-12-03",
+        "documento": "Edital nº 144/2026, após retificação (consolidado)",
+        "muda": "datas e inscrição"
+      },
+      {
         "data": "2026-11-27",
         "documento": "Edital nº 146/2026",
         "muda": "vagas"
@@ -91209,7 +91409,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "144/2026",
       "publicacao": "2026-11-24",
-      "alteracoes": 2
+      "alteracoes": 3
     },
     "vagas_total": 17
   },
@@ -91219,17 +91419,17 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Mato Grosso",
     "nivel": "Magistério Superior",
     "uf": "MT",
-    "numero_edital": "Edital nº 2/PROGEP/UFMT, de 17 de novembro de 2026, publicado em 18/11/2026, com 4 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 2/PROGEP/UFMT, de 17 de novembro de 2026, publicado em 18/11/2026, com 8 documentos de alteração publicados depois",
     "vagas": "86 vagas",
-    "areas": "57 áreas, entre elas Direito / Direito Privado; Prática Jurídica Trabalhista e Previdenciária; Direito Processual do Trabalho; Direito Previdenciário, Direito / Direito Público; Prática Jurídica Criminal; Direito Processual Penal; Direito Penal, Educação Física / Treinamento Esportivo e Estágio Supervisionado, Educação Física / Esportes Individuais e Coletivos e Estágio Supervisionado e Agronomia/Fitotecnia",
-    "campi": "Campus Universitário do Araguaia / Instituto de Ciências Humanas e Sociais / Curso de Direito, Campus Universitário do Araguaia / Instituto de Ciências Biológicas e da Saúde / Curso de Graduação em Educação Física - Licenciatura, Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Zootecnia e Extensão Rural e Campus Universitário de Cuiabá / Faculdade de Administração e Ciências Contábeis / Departamento Ciências Contábeis",
+    "areas": "58 áreas, entre elas Direito / Direito Privado; Prática Jurídica Trabalhista e Previdenciária; Direito Processual do Trabalho; Direito Previdenciário, Direito / Direito Público; Prática Jurídica Criminal; Direito Processual Penal; Direito Penal, Educação Física / Treinamento Esportivo e Estágio Supervisionado, Educação Física / Esportes Individuais e Coletivos e Estágio Supervisionado e Agronomia/Fitotecnia",
+    "campi": "Campus Universitário do Araguaia / Instituto de Ciências Humanas e Sociais / Curso de Direito, Campus Universitário do Araguaia / Instituto de Ciências Biológicas e da Saúde / Curso de Graduação em Educação Física - Licenciatura, Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Fitotecnia e Fitossanidade e Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Zootecnia e Extensão Rural",
     "titulacao": "Conforme a área",
     "regime": "40h, Dedicação Exclusiva e 20h",
     "remuneracao": "R$ 6.180,86 de vencimento básico em DE, chegando a R$ 14.288,85 com a maior titulação",
     "banca": "Comissão própria da UFMT",
     "link_oficial": "https://www.concursos.ufmt.br",
     "inscricao": {
-      "inicio": "2026-11-30",
+      "inicio": "2026-12-03",
       "fim": "2026-12-22",
       "situacao": "aberta",
       "taxa": "R$ 200,00. Pedido de isenção de 30/11 a 03/12"
@@ -91396,10 +91596,10 @@ window.CONCURSOS = [
         "area": "Educação Física / Treinamento Esportivo e Estágio Supervisionado",
         "campus": "Campus Universitário do Araguaia / Instituto de Ciências Biológicas e da Saúde / Curso de Graduação em Educação Física - Licenciatura",
         "vagas": 1,
-        "requisito": "Graduação em Educação Física (Licenciatura Plena ou Bacharelado) com doutorado em Educação, doutorado em Educação Física, doutorado em Ciências do movimento humano, doutorado em Ciências do esporte, doutorado em Ciências do movimento, doutorado em Ciências do movimento humano e reabilitação, doutorado em Educação Física e Esporte, doutorado em Ciências do Exercício e do Esporte, doutorado em Exercício Físico na promoção da saúde.",
+        "requisito": "Graduação em Educação Física (Licenciatura Plena ou Bacharelado) com doutorado em Educação, doutorado em Educação Física, doutorado em Ciências do movimento humano, doutorado em Ciências do esporte, doutorado em Ciências do movimento, doutorado em Ciências do movimento humano e reabilitação, doutorado em Educação Física e Esporte, doutorado em Ciências do exercício e do esporte, doutorado em Exercício Físico na promoção da saúde, doutorado em Ciências da Saúde.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 1",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Educação Física",
@@ -91490,6 +91690,15 @@ window.CONCURSOS = [
             "area_literal": "Exercício Físico na promoção da saúde",
             "curso": null,
             "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91501,10 +91710,10 @@ window.CONCURSOS = [
         "area": "Educação Física / Esportes Individuais e Coletivos e Estágio Supervisionado",
         "campus": "Campus Universitário do Araguaia / Instituto de Ciências Biológicas e da Saúde / Curso de Graduação em Educação Física - Licenciatura",
         "vagas": 1,
-        "requisito": "Graduação em Educação Física (Licenciatura Plena ou Bacharelado) com doutorado em Educação, doutorado em Educação Física, doutorado em Ciências do movimento humano, doutorado em Ciências do esporte, doutorado em Ciências do movimento, doutorado em Ciências do movimento humano e reabilitação, doutorado em Educação Física e Esporte, doutorado em Ciências do Exercício e do Esporte, doutorado em Exercício Físico na promoção da saúde.",
+        "requisito": "Graduação em Educação Física (Licenciatura Plena ou Bacharelado) com doutorado em Educação, doutorado em Educação Física, doutorado em Ciências do movimento humano, doutorado em Ciências do esporte, doutorado em Ciências do movimento, doutorado em Ciências do movimento humano e reabilitação, doutorado em Educação Física e Esporte, doutorado em Ciências do exercício e do esporte, doutorado em Exercício Físico na promoção da saúde, doutorado em Ciências da Saúde.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 1",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Educação Física",
@@ -91598,18 +91807,27 @@ window.CONCURSOS = [
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
       {
         "codigo": "05",
         "area": "Agronomia/Fitotecnia",
-        "campus": "Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Zootecnia e Extensão Rural",
+        "campus": "Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Fitotecnia e Fitossanidade",
         "vagas": 1,
-        "requisito": "Graduação em Agronomia ou Engenharia Agronômica e Doutorado em Agronomia, ou Doutorado em Fitotecnia, ou Doutorado em Produção Vegetal, ou Doutorado em Agricultura Tropical, ou Doutorado em Agroquímica, ou Doutorado em Defesa Sanitária Vegetal, ou Doutorado em Manejo e Conservação de Ecossistemas Agrícolas e Naturais, ou Doutorado em Fisiologia Vegetal, ou Doutorado em Proteção de Plantas, ou Doutorado em Grandes Culturas ou Doutorado em Biotecnologia Aplicada à Agricultura.",
+        "requisito": "Graduação em Agronomia, Engenharia Agronômica, Ciências Agrícolas ou Ciências Agrárias e Doutorado em Agronomia, ou Doutorado em Fitotecnia, ou Doutorado em Produção Vegetal, ou Doutorado em Agricultura Tropical, ou Doutorado em Agroquímica, ou Doutorado em Defesa Sanitária Vegetal, ou Doutorado em Manejo e Conservação de Ecossistemas Agrícolas e Naturais, ou Doutorado em Fisiologia Vegetal, ou Doutorado em Proteção de Plantas, ou Doutorado em Grandes Culturas ou Doutorado em Biotecnologia Aplicada à Agricultura.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 2",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Agronomia",
@@ -91618,6 +91836,16 @@ window.CONCURSOS = [
           },
           {
             "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Agrícolas",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Agrárias",
             "familia": "Agrárias",
             "carater": "exigida"
           }
@@ -91729,10 +91957,10 @@ window.CONCURSOS = [
         "area": "Zootecnia / Genética e Melhoramento dos Animais Domésticos",
         "campus": "Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Zootecnia e Extensão Rural",
         "vagas": 1,
-        "requisito": "Graduação em Agronomia, Medicina Veterinária ou Zootecnia; e Doutorado em Ciência Animal, Produção Animal, Melhoramento Genético Animal ou Zootecnia.",
+        "requisito": "Graduação em Agronomia, Medicina Veterinária ou Zootecnia; e Doutorado em Ciência Animal, Produção Animal, Ciências Veterinárias e Melhoramento Genético Animal ou Zootecnia.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 2",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Agronomia",
@@ -91763,6 +91991,15 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Produção Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Veterinárias",
             "curso": null,
             "familia": "Agrárias",
             "afins": false,
@@ -91932,10 +92169,10 @@ window.CONCURSOS = [
         "area": "Recursos Florestais e Engenharia Florestal / Conservação Da Natureza",
         "campus": "Campus Universitário de Cuiabá / Faculdade de Engenharia Florestal / Departamento de Engenharia Florestal",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia Florestal e Doutorado em curso de pós- graduação credenciado pela CAPES, na área de Engenharia Florestal ou Ciência Florestal ou Ciências Florestais ou Ciências Florestais e Ambientais ou Ciências Ambientais e Florestais ou Ciências de Florestas Tropicais ou Recursos Florestais.",
+        "requisito": "Graduação em Engenharia Florestal e Doutorado em curso de pós graduação credenciado pela CAPES, na área de Engenharia Florestal ou Ciência Florestal ou Ciências Florestais ou Ciências Florestais e Ambientais ou Ciências Ambientais e Florestais ou Ciências de Florestas Tropicais ou Recursos Florestais ou Ecologia.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 3",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Engenharia Florestal",
@@ -92003,6 +92240,15 @@ window.CONCURSOS = [
             "area_literal": "Recursos Florestais",
             "curso": null,
             "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92363,10 +92609,10 @@ window.CONCURSOS = [
         "area": "Educação Física/ Educação Física, Saúde, Envelhecimento e Práticas Corporais",
         "campus": "Campus Universitário de Cuiabá / Faculdade de Educação Física",
         "vagas": 1,
-        "requisito": "Graduação em Educação Física e Doutorado em programas da Área 21 da CAPES ou em Ciências da Saúde.",
+        "requisito": "Graduação em Educação Física e Doutorado em programas da Grande Área de Ciências da Saúde ou grande área de Ciências Biológicas.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 3",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Educação Física",
@@ -92377,18 +92623,18 @@ window.CONCURSOS = [
         "titulacoes": [
           {
             "nivel": "doutorado",
-            "area_literal": "Área 21 da CAPES",
+            "area_literal": "Ciências da Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Ciências da Saúde",
+            "area_literal": "Ciências Biológicas",
             "curso": null,
-            "familia": "Saúde",
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92676,10 +92922,10 @@ window.CONCURSOS = [
         "area": "Ensino",
         "campus": "Campus Universitário de Cuiabá / Instituto de Física",
         "vagas": 2,
-        "requisito": "Graduação em Física, com Doutorado em Ensino de Física, ou em Ensino de Ciências, ou em Educação",
+        "requisito": "Graduação em Física, com Doutorado em Ensino de Física, ou em Ensino de Ciências, ou em Educação, ou em Ensino Tecnológico.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 4",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Física",
@@ -92711,6 +92957,15 @@ window.CONCURSOS = [
             "area_literal": "Educação",
             "curso": null,
             "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino Tecnológico",
+            "curso": null,
+            "familia": null,
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93584,10 +93839,10 @@ window.CONCURSOS = [
         "area": "Ciência da Computação / Processamento de Imagens e Visão Computacional",
         "campus": "Campus Universitário de Lucas do Rio Verde / Faculdade de Tecnologia e Humanidades / Curso de Engenharia de Software",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia de Software ou Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Ciência de Dados ou Graduação em Computação ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação ou Graduação em Engenharia de Sistemas. Mestrado ou Doutorado em Engenharia de Software ou Mestrado ou Doutorado em Análise de Sistemas ou Mestrado ou Doutorado em Ciência da Computação ou Mestrado ou Doutorado em Computação ou Mestrado ou Doutorado em Engenharia de Computação ou Mestrado ou Doutorado em Engenharia de Controle e Automação ou Mestrado ou Doutorado em Engenharia de Redes de Comunicações ou Mestrado ou Doutorado em Engenharia de Sistemas ou Mestrado ou Doutorado em Engenharia em Sistemas Digitais ou Mestrado ou Doutorado em Engenharia de Sistemas e Computação ou Mestrado ou Doutorado em Engenharia Elétrica ou Mestrado ou Doutorado em Engenharia Eletrônica ou Mestrado ou Doutorado em Engenharia Mecatrônica ou Mestrado ou Doutorado em Informática ou Mestrado ou Doutorado em Inteligência Artificial ou Mestrado ou Doutorado em Sistemas de Informação.",
+        "requisito": "Graduação em Engenharia de Software ou Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Ciência de Dados ou Graduação em Computação ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação ou Graduação em Engenharia de Sistemas. Mestrado ou Doutorado em Engenharia de Software ou Mestrado ou Doutorado em Análise de Sistemas ou Mestrado ou Doutorado em Ciência da Computação ou Mestrado ou Doutorado em Computação ou Mestrado ou Doutorado em Engenharia de Computação ou Mestrado ou Doutorado em Engenharia de Controle e Automação ou Mestrado ou Doutorado em Engenharia de Redes de Comunicações ou Mestrado ou Doutorado em Engenharia de Sistemas ou Mestrado ou Doutorado em Engenharia em Sistemas Digitais ou Mestrado ou Doutorado em Engenharia de Sistemas e Computação ou Mestrado ou Doutorado em Engenharia Elétrica ou Mestrado ou Doutorado em Engenharia Eletrônica ou Mestrado ou Doutorado em Engenharia Mecatrônica ou Mestrado ou Doutorado em Informática ou Mestrado ou Doutorado em Inteligência Artificial ou Mestrado ou Doutorado em Sistemas de Informação ou Mestrado ou Doutorado em Microeletrônica.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 9",
+        "fonte": "1 (Anexo I), p. 1",
         "formacoes": [
           {
             "curso": "Engenharia de Software",
@@ -93925,6 +94180,24 @@ window.CONCURSOS = [
             "area_literal": "Sistemas de Informação",
             "curso": null,
             "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Microeletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Microeletrônica",
+            "curso": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93936,10 +94209,10 @@ window.CONCURSOS = [
         "area": "Ciência da Computação / Processamento de Imagens e Visão Computacional",
         "campus": "Campus Universitário de Lucas do Rio Verde / Faculdade de Tecnologia e Humanidades / Curso de Inteligência Artificial",
         "vagas": 1,
-        "requisito": "Graduação em Engenharia de Software ou Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Ciência de Dados ou Graduação em Computação ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação ou Graduação em Engenharia de Sistemas. Mestrado ou Doutorado em Engenharia de Software ou Mestrado ou Doutorado em Análise de Sistemas ou Mestrado ou Doutorado em Ciência da Computação ou Mestrado ou Doutorado em Computação ou Mestrado ou Doutorado em Engenharia de Computação ou Mestrado ou Doutorado em Engenharia de Controle e Automação ou Mestrado ou Doutorado em Engenharia de Redes de Comunicações ou Mestrado ou Doutorado em Engenharia de Sistemas ou Mestrado ou Doutorado em Engenharia em Sistemas Digitais ou Mestrado ou Doutorado em Engenharia de Sistemas e Computação ou Mestrado ou Doutorado em Engenharia Elétrica ou Mestrado ou Doutorado em Engenharia Eletrônica ou Mestrado ou Doutorado em Engenharia Mecatrônica ou Mestrado ou Doutorado em Informática ou Mestrado ou Doutorado em Inteligência Artificial ou Mestrado ou Doutorado em Sistemas de Informação.",
+        "requisito": "Graduação em Engenharia de Software ou Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Ciência de Dados ou Graduação em Computação ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação ou Graduação em Engenharia de Sistemas. Mestrado ou Doutorado em Engenharia de Software ou Mestrado ou Doutorado em Análise de Sistemas ou Mestrado ou Doutorado em Ciência da Computação ou Mestrado ou Doutorado em Computação ou Mestrado ou Doutorado em Engenharia de Computação ou Mestrado ou Doutorado em Engenharia de Controle e Automação ou Mestrado ou Doutorado em Engenharia de Redes de Comunicações ou Mestrado ou Doutorado em Engenharia de Sistemas ou Mestrado ou Doutorado em Engenharia em Sistemas Digitais ou Mestrado ou Doutorado em Engenharia de Sistemas e Computação ou Mestrado ou Doutorado em Engenharia Elétrica ou Mestrado ou Doutorado em Engenharia Eletrônica ou Mestrado ou Doutorado em Engenharia Mecatrônica ou Mestrado ou Doutorado em Informática ou Mestrado ou Doutorado em Inteligência Artificial ou Mestrado ou Doutorado em Sistemas de Informação ou Mestrado ou Doutorado em Microeletrônica.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 10",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Engenharia de Software",
@@ -94277,6 +94550,24 @@ window.CONCURSOS = [
             "area_literal": "Sistemas de Informação",
             "curso": null,
             "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Microeletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Microeletrônica",
+            "curso": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96206,10 +96497,10 @@ window.CONCURSOS = [
         "area": "Psicologia / Psicologia do Ensino e da Aprendizagem",
         "campus": "Campus Universitário de Lucas do Rio Verde / Faculdade de Tecnologia e Humanidades/ Curso de Psicologia",
         "vagas": 1,
-        "requisito": "Graduação em Psicologia. Mestrado ou Doutorado em Psicologia, Psicologia Escolar, Psicologia do Desenvolvimento, Educação, Educação Inclusiva, Estudos de Cultura.",
+        "requisito": "Graduação em Psicologia. Mestrado ou Doutorado em Psicologia, Psicologia Escolar, Psicologia do Desenvolvimento, Educação, Educação Inclusiva, Estudos de Cultura, Estudos de Linguagem.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 15",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Psicologia",
@@ -96320,6 +96611,24 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Estudos de Cultura",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos de Linguagem",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos de Linguagem",
             "curso": null,
             "familia": null,
             "afins": false,
@@ -96686,13 +96995,13 @@ window.CONCURSOS = [
       },
       {
         "codigo": "43",
-        "area": "Letras / Língua Portuguesa; Literatura Brasileira",
+        "area": "Letras / Língua Portuguesa",
         "campus": "Campus Universitário de Lucas do Rio Verde / Faculdade de Tecnologia e Humanidades/ Curso de Letras – Português e Inglês",
-        "vagas": 5,
-        "requisito": "Licenciatura em Letras ou Letras Português e Literatura ou Linguística ou Teoria Literária. Mestrado ou Doutorado em Letras ou Linguística ou Estudos de Linguagem ou Língua Portuguesa ou Literatura ou Estudos Literários ou Teoria Literária.",
+        "vagas": 3,
+        "requisito": "Licenciatura em Letras ou Letras Português e Literatura ou Linguística Mestrado ou Doutorado em Letras ou Linguística ou Estudos de Linguagem ou Língua Portuguesa.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 16",
+        "fonte": "1 (Anexo I), p. 1",
         "formacoes": [
           {
             "curso": "Letras",
@@ -96707,11 +97016,6 @@ window.CONCURSOS = [
           {
             "curso": "Linguística",
             "familia": "Letras",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
             "carater": "exigida"
           }
         ],
@@ -96784,60 +97088,6 @@ window.CONCURSOS = [
             "area_literal": "Língua Portuguesa",
             "curso": null,
             "familia": "Letras",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "mestrado",
-            "area_literal": "Literatura",
-            "curso": null,
-            "familia": "Letras",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Literatura",
-            "curso": null,
-            "familia": "Letras",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "mestrado",
-            "area_literal": "Estudos Literários",
-            "curso": null,
-            "familia": "Letras",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Estudos Literários",
-            "curso": null,
-            "familia": "Letras",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "mestrado",
-            "area_literal": "Teoria Literária",
-            "curso": null,
-            "familia": null,
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Teoria Literária",
-            "curso": null,
-            "familia": null,
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96900,10 +97150,10 @@ window.CONCURSOS = [
         "area": "Enfermagem / Enfermagem Médico-Cirúrgica",
         "campus": "Campus Universitário de Sinop / Instituto de Ciências da Saúde / Enfermagem",
         "vagas": 1,
-        "requisito": "Graduação em Enfermagem com Mestrado em Ciências da Saúde ou Mestrado em Ciências em Saúde ou Mestrado em Enfermagem ou Mestrado em Saúde Coletiva ou Mestrado em Saúde da Família ou Mestrado em Ciências Biológicas ou Mestrado Profissional em Ciências Aplicadas à Atenção Hospitalar.",
+        "requisito": "Graduação em Enfermagem e Mestrado e/ou Doutorado em: Ciências, Ciências da Saúde, Ciências em Saúde, Enfermagem, Saúde Coletiva, Saúde da Família, Ciências Biológicas ou Mestrado profissional em Ciências Aplicadas à Atenção Hospitalar.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 17",
+        "fonte": "2 (Anexo I), p. 3",
         "formacoes": [
           {
             "curso": "Enfermagem",
@@ -96914,6 +97164,33 @@ window.CONCURSOS = [
         "titulacoes": [
           {
             "nivel": "mestrado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
@@ -96931,7 +97208,25 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
+            "nivel": "doutorado",
+            "area_literal": "Ciências em Saúde",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
             "nivel": "mestrado",
+            "area_literal": "Enfermagem",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
             "area_literal": "Enfermagem",
             "curso": null,
             "familia": "Saúde",
@@ -96949,7 +97244,25 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
             "nivel": "mestrado",
+            "area_literal": "Saúde da Família",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
             "area_literal": "Saúde da Família",
             "curso": null,
             "familia": "Saúde",
@@ -96967,7 +97280,25 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
             "nivel": "mestrado",
+            "area_literal": "Ciências Aplicadas à Atenção Hospitalar",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
             "area_literal": "Ciências Aplicadas à Atenção Hospitalar",
             "curso": null,
             "familia": null,
@@ -97457,10 +97788,10 @@ window.CONCURSOS = [
         "area": "Medicina Veterinária/ Farmacologia e Terapêutica Animal; Anestesiologia Animal",
         "campus": "Campus Universitário de Sinop / Faculdade de Medicina Veterinária",
         "vagas": 1,
-        "requisito": "Graduação em Medicina Veterinária; Especialização em Anestesiologia Animal; Doutorado em Ciências Veterinárias ou Ciência Animal.",
+        "requisito": "Graduação em Medicina Veterinária; Especialização em Anestesiologia Animal ou Anestesiologia Veterinária; Doutorado em Ciências Veterinárias ou Ciência Animal.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "Anexo I, p. 18",
+        "fonte": "2 (Anexo I), p. 2",
         "formacoes": [
           {
             "curso": "Medicina Veterinária",
@@ -97472,6 +97803,15 @@ window.CONCURSOS = [
           {
             "nivel": "especializacao",
             "area_literal": "Anestesiologia Animal",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Anestesiologia Veterinária",
             "curso": null,
             "familia": null,
             "afins": false,
@@ -98744,6 +99084,102 @@ window.CONCURSOS = [
             "carater": "exigida"
           }
         ]
+      },
+      {
+        "codigo": "61",
+        "area": "Letras / Literatura em língua portuguesa",
+        "campus": "Campus Universitário de Lucas do Rio Verde / Faculdade de Tecnologia e Humanidades/ Curso de Letras – Português e Inglês",
+        "vagas": 2,
+        "requisito": "Licenciatura em Letras ou Letras Português e Literatura ou Teoria Literária. Mestrado ou Doutorado em Letras ou Teoria Literária ou Literatura Brasileira ou Literatura Portuguesa.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "2 (Anexo I, inclusão), p. 2",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Teoria Literária",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Teoria Literária",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Literatura Brasileira",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Literatura Brasileira",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Literatura Portuguesa",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Literatura Portuguesa",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
       }
     ],
     "observacao": "",
@@ -98869,6 +99305,26 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-04",
+        "documento": "Edital de Retificação nº 05/PROGEP/UFMT/2026 ao Edital n.º 02/PROGEP/UFMT/2026",
+        "muda": "vagas, prova escrita, prova didática e datas da prova escrita"
+      },
+      {
+        "data": "2026-12-03",
+        "documento": "Edital de Retificação nº 4/PROGEP/UFMT/2026/02",
+        "muda": "etapas do concurso, vagas, prova escrita e prova objetiva"
+      },
+      {
+        "data": "2026-12-02",
+        "documento": "Edital nº 3/PROGEP/UFMT/2026/02, retificação do Edital nº 2/PROGEP/UFMT/2026",
+        "muda": "datas, prazo de inscrição e inscrição"
+      },
+      {
+        "data": "2026-11-27",
+        "documento": "Edital de 26 de novembro de 2026, Retificação - Edital nº 2/PROGEP/UFMT/2026/02",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-18",
         "documento": "Anexo I – Quadro de Vagas (retificado em 19/11/2026)",
         "muda": "vagas"
@@ -98900,7 +99356,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "2/PROGEP/UFMT, de 17 de novembro de 2026",
       "publicacao": "2026-11-18",
-      "alteracoes": 4
+      "alteracoes": 8
     },
     "vagas_total": 86
   },
@@ -98910,7 +99366,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 4 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 5 documentos de alteração publicados depois",
     "vagas": "25 vagas",
     "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
     "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
@@ -100473,6 +100929,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-04",
+        "documento": "Programas, Disposições e Diretrizes das Provas (Medicina Interna), retificado em…",
+        "muda": "projeto, etapas do concurso, prova escrita e datas da prova didática"
+      },
+      {
         "data": "2026-12-01",
         "documento": "Programas, Disposições e Diretrizes das Provas (Topologia Geral e Geometria Diferencial)…",
         "muda": "prova escrita"
@@ -100504,7 +100965,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11/2026",
       "publicacao": "2026-11-25",
-      "alteracoes": 4
+      "alteracoes": 5
     },
     "vagas_total": 25
   },
@@ -109272,6 +109733,602 @@ window.CONCURSOS = [
     "edital": {
       "numero": "17-P-34683/2026",
       "publicacao": "2026-10-09",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-sei005868-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Cirurgia Ortopédica",
+    "campi": "Rio de Janeiro - RJ e Centro Biomédico; Faculdade de Ciências Médicas; Departamento de Especialidades Cirúrgicas",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2026-12-04",
+      "fim": "2027-01-04",
+      "situacao": "aberta",
+      "taxa": "R$ 347,54"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-25"
+        },
+        "detalhe": {
+          "duracao": "2 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-02"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-02"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-01-25",
+      "fim": "2027-02-02"
+    },
+    "no_radar_desde": "2026-12-06",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Cirurgia Ortopédica",
+        "campus": "Centro Biomédico; Faculdade de Ciências Médicas; Departamento de Especialidades Cirúrgicas",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em Ciências Médicas OU Ciências da Saúde OU Medicina, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Medicina E certificado de residência médica em Ortopedia e Traumatologia E título de especialista em Ortopedia e Traumatologia E certificado de especialização (pós-graduação lato sensu) em Ombro e Cotovelo, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Médicas",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Ortopedia e Traumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Ombro e Cotovelo",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-30",
+        "documento": "EDITAL (alteração dos itens Tabela de área e vagas, 3.1, f e 11.1)",
+        "muda": "remuneração, inscrição, prazo de inscrição e datas e outros pontos"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-sei005868-2026"
+      ],
+      "extraido_em": "2026-12-06",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufv-66-2026",
+    "sigla": "UFV",
+    "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 66/2026",
+    "vagas": "1 vaga",
+    "areas": "Ciência da Computação/Banco de Dados",
+    "campi": "Departamento de Informática, do Centro de Ciências Exatas e Tecnológicas",
+    "titulacao": "Doutorado",
+    "regime": "Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE)",
+    "banca": "Comissão própria da UFV",
+    "link_oficial": "https://www.ufv.br/soc",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,75. Inscrições por 45 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-15"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova de Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-17",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "50 minutos, com tolerância de 10 para mais ou para menos",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: I - Foco no ponto sorteado, aspecto passível de eliminação do…; II - Atualidade e exatidão de conteúdo, conceitos e informações; III - Coerência das estratégias didáticas com os objetivos e…; IV - Domínio do tema, segurança e clareza na apresentação da aula; V - Adequação na distribuição do tempo para abordagem dos tópicos da…; VI - Qualidade e utilização eficiente dos recursos didáticos; VII - Capacidade de análise e síntese do conteúdo tratado; VIII - Utilização de exemplos significativos",
+          "recursos": "Fornecidos: retroprojetor, projetor (tipo data show), quadro de giz ou quadro branco e computador. Proibidos: outro material didático diferente daquele entregue ao presidente da Banca. O candidato pode usar recursos próprios (todos os candidatos entregarão ao presidente da Banca todos os recursos didáticos para uso na prova de didática, inclusive dispositivos eletrônicos ou computador pessoal, se for o caso)"
+        },
+        "temas": {
+          "min": 12,
+          "max": 12
+        }
+      },
+      {
+        "nome": "Prova de Defesa de Projeto em Ensino, Pesquisa e Extensão",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-18",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-15",
+      "fim": "2027-02-17"
+    },
+    "no_radar_desde": "2026-12-06",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ciência da Computação/Banco de Dados",
+        "campus": "Departamento de Informática, do Centro de Ciências Exatas e Tecnológicas",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação ou Engenharia da Computação ou Sistemas de Informação ou Engenharia de Software e Doutorado em Ciência da Computação ou Áreas Afins.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva (DE)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Computação"
+    ],
+    "familias_pos": [
+      "Computação"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
+    },
+    "logo": "ufv.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-66-2026"
+      ],
+      "extraido_em": "2026-12-06",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "66/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unesp-ibb-800-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista “Júlio de Mesquita Filho”",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 800/2026-CSCGP/IBB, publicado em 26/10/2026",
+    "vagas": "1 vaga",
+    "areas": "Anatomia",
+    "campi": "Botucatu e Departamento de Anatomia do Instituto de Biociências do Câmpus de Botucatu",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2026-11-09",
+      "fim": "2027-01-07",
+      "situacao": "aberta",
+      "taxa": "R$ 286,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova prática",
+        "tipo": "pratica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0; c) Domínio teórico e conceitual do assunto 2,0; d) Exatidão e atualidade das informações 1,0; e) Desenvolvimento sequencial do tema em ordem lógica 1,0; f) Clareza e objetividade na exposição do tema 1,0; g) Adequação da linguagem ao contexto de aula de graduação 1,0; h) Capacidade de síntese e abrangência 1,0; i) Utilização adequada dos recursos didáticos disponíveis 1,0",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-06",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Anatomia",
+        "campus": "Departamento de Anatomia do Instituto de Biociências do Câmpus de Botucatu",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária ou Zootecnia ou Ciências Biológicas. Título de Doutor homologado na área de conhecimento objeto do concurso ou em áreas afins.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Zootecnia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Anatomia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Anatomia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Biológicas",
+      "Agrárias"
+    ],
+    "familias_pos": [
+      "Biológicas"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Anatomia Aplicada de Animais Silvestres, do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1), prova prática (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "logo": "unesp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-ibb-800-2026"
+      ],
+      "extraido_em": "2026-12-06",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "800/2026-CSCGP/IBB",
+      "publicacao": "2026-10-26",
       "alteracoes": 0
     },
     "vagas_total": 1
