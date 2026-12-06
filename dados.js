@@ -109812,7 +109812,15 @@ window.CONCURSOS = [
       "inicio": "2027-01-25",
       "fim": "2027-02-02"
     },
-    "no_radar_desde": "2026-12-06",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -109879,13 +109887,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-06",
     "nota_final": {
       "fases": [
         {
@@ -109906,9 +109909,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos, maior MÉDIA POR PROVA na ordem do 10.7.2, maior idade e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -110012,7 +110012,15 @@ window.CONCURSOS = [
       "inicio": "2027-02-15",
       "fim": "2027-02-17"
     },
-    "no_radar_desde": "2026-12-06",
+    "logo": "ufv.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Computação"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Computação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -110058,13 +110066,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Computação"
-    ],
-    "familias_pos": [
-      "Computação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-06",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -110101,9 +110104,6 @@ window.CONCURSOS = [
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
     },
-    "logo": "ufv.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -110219,7 +110219,16 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-06",
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Biológicas",
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Biológicas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -110269,14 +110278,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Biológicas",
-      "Agrárias"
-    ],
-    "familias_pos": [
-      "Biológicas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-06",
     "nota_final": {
       "fases": [
         {
@@ -110313,9 +110316,6 @@ window.CONCURSOS = [
       ],
       "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de Anatomia Aplicada de Animais Silvestres, do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1), prova prática (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
     },
-    "logo": "unesp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
