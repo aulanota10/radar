@@ -1,51 +1,14 @@
 # Relatório do compilador do Radar · 06/12/2026
 
-122 concursos no dados.js gerado, 120 no publicado; 125 vieram das extrações.
+122 concursos no dados.js gerado, 122 no publicado; 125 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (12 concursos)
-
-**ifsuldeminas-188-2026**
-- editais alterado
-
-**ufvjm-101-2026**
-- Prova Didática: nota da data alterada
-- Prova de Títulos: nota da data alterada
-- editais alterado
-
-**ufra-10-2026**
-- inscrição: aberta → abre_em_breve
-- inscrição inicio: 04/12/2026 → 09/12/2026
-- inscrição fim: 18/12/2026 → 23/12/2026
-- editais: "Edital nº 10/2026, publicado em 19/11/2026" → "Edital nº 10/2026, publicado em 19/11/2026, com 1 documento de alteração publicado depois"
-- áreas alterado
-- vagas: "57 vagas" → "59 vagas"
-
-**ufla-144-2026**
-- editais alterado
-
-**ufmt-02-2026**
-- inscrição inicio: 30/11/2026 → 03/12/2026
-- editais alterado
-- áreas alterado
-- locais alterado
-
-**ufrgs-11-2026**
-- editais alterado
-
-**uerj-sei005868-2026**
-- concurso novo no Radar
-
-**ufv-66-2026**
-- concurso novo no Radar
-
-**unesp-ibb-800-2026**
-- concurso novo no Radar
-
-**ufmg-1638-2026**
-- sai do Radar: resultado final em 05/11/2026, há mais de 30 dias (regra de 11/10/2026)
+## O que muda no Radar em relação ao publicado (3 concursos)
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
+
+**ufmg-1638-2026**
+- sai do Radar: resultado final em 05/11/2026, há mais de 30 dias (regra de 11/10/2026)
 
 **ufrgs-08-2026**
 - sai do Radar: resultado final em 13/10/2026, há mais de 30 dias (regra de 11/10/2026)
@@ -92,7 +55,7 @@ A extração deixou área sem total de vagas. Corrigir na extração; até lá o
 - texto corrigido de etapa:Prova didática:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
 - texto corrigido de etapa:Julgamento de títulos:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
 
-## Liberados após conferência (49 concursos)
+## Liberados após conferência (48 concursos)
 
 Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerado publica o valor da extração.
 
@@ -247,20 +210,15 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-15): campi
 
 **ufra-10-2026**
-- vagas: o dados.js anterior dizia "57 vagas", a extração soma 59 (liberado após conferência: publicada a extração)
-- inscrição inicio: dados.js anterior 04/12/2026, extração 09/12/2026 (liberado após conferência: publicada a extração)
-- inscrição fim: dados.js anterior 18/12/2026, extração 23/12/2026 (liberado após conferência: publicada a extração)
+- vagas: o dados.js anterior dizia "59 vagas", a extração soma 59 (liberado após conferência: publicada a extração)
 
 **ufla-144-2026**
 - vagas: o dados.js anterior dizia "17 vagas", a extração soma 17 (liberado após conferência: publicada a extração)
 
-**ufmt-02-2026**
-- inscrição inicio: dados.js anterior 30/11/2026, extração 03/12/2026 (liberado após conferência: publicada a extração)
-
 **ufopa-01-2026**
 - texto corrigido após conferência (2026-12-01): campi
 
-## Mantido do dados.js anterior (26 concursos)
+## Mantido do dados.js anterior (25 concursos)
 
 A extração não trouxe o dado e o Radar já tinha. Vale completar a extração.
 
@@ -296,11 +254,6 @@ A extração não trouxe o dado e o Radar já tinha. Vale completar a extração
 **ufmg-1632-1633-2026**
 - inscrição inicio mantida do dados.js anterior (2026-07-17)
 - inscrição fim mantida do dados.js anterior (2026-08-17)
-
-**ufmg-1638-2026**
-- inscrição inicio mantida do dados.js anterior (2026-07-29)
-- inscrição fim mantida do dados.js anterior (2026-09-11)
-- data de Julgamento de Títulos mantida do dados.js anterior (03/11/2026); a extração não a encontrou
 
 **unifal-002-2026**
 - inscrição taxa mantida do dados.js anterior (R$ 344,00 no Edital 111/2026 (Língua Inglesa). As inscrições já encerraram; cada edital teve prazo próprio)
