@@ -497,5 +497,14 @@
    "evidencia": "Quadro 2 do Edital nº 1 - CESCON/UFOPA (unidades das 47 vagas na extração ufopa-01-2026) e item 1.3 (provas na Unidade Tapajós, Santarém). O compilador mostrava só as 4 primeiras unidades, todas de Santarém, e escondia os 7 campi regionais.",
    "conferido_em": "2026-12-01"
   }
+ ],
+ "ifg-02-2026": [
+  {
+   "campo": "campi",
+   "trocar": "Câmpus Cidade de Goiás, Câmpus Formosa, Câmpus Jataí e Câmpus Uruaçu",
+   "por": "15 câmpus: Águas Lindas, Anápolis, Aparecida de Goiânia, Cidade de Goiás, Formosa, Goiânia, Goiânia Oeste, Inhumas, Itumbiara, Jataí, Luziânia, Quirinópolis, Senador Canedo, Uruaçu e Valparaíso",
+   "evidencia": "Quadro de vagas do Edital 2/2026 do IFG (areas_formacoes do registro ifg-02-2026, 15 câmpus distintos). Correção pedida pelo Samuel em 07/12/2026.",
+   "conferido_em": "2026-12-07"
+  }
  ]
 }
