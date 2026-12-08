@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 06/12/2026
+//  Última verificação: 08/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "06/12/2026";
+window.RADAR_ATUALIZADO = "08/12/2026";
 
 window.CONCURSOS = [
   {
@@ -80884,7 +80884,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-07",
       "fim": "2027-01-29",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 276,52"
     },
     "etapas": [
@@ -83434,7 +83434,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-24",
       "fim": "2026-12-07",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "de R$ 290,00 a R$ 395,00, conforme a área. Pedido de isenção de 17/11 a 18/11"
     },
     "etapas": [
@@ -101571,7 +101571,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-07",
       "fim": "2027-01-05",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 286,00. Pedido de isenção de 07/12 a 11/12"
     },
     "etapas": [
@@ -110329,6 +110329,581 @@ window.CONCURSOS = [
     "edital": {
       "numero": "800/2026-CSCGP/IBB",
       "publicacao": "2026-10-26",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufv-64-2026",
+    "sigla": "UFV",
+    "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 64/2026",
+    "vagas": "1 vaga",
+    "areas": "Inspeção de Produtos de Origem Animal",
+    "campi": "Departamento de Veterinária, do Centro de Ciências Biológicas e da Saúde",
+    "titulacao": "Doutorado",
+    "regime": "Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE)",
+    "banca": "Comissão própria da UFV",
+    "link_oficial": "https://www.ufv.br/soc",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,75. Inscrições por 60 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-15"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova de Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-17",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "50 minutos, com tolerância de 10 para mais ou para menos",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: I - Foco no ponto sorteado, aspecto passível de eliminação do…; II - Atualidade e exatidão de conteúdo, conceitos e informações; III - Coerência das estratégias didáticas com os objetivos e…; IV - Domínio do tema, segurança e clareza na apresentação da aula; V - Adequação na distribuição do tempo para abordagem dos tópicos da…; VI - Qualidade e utilização eficiente dos recursos didáticos; VII - Capacidade de análise e síntese do conteúdo tratado; VIII - Utilização de exemplos significativos",
+          "recursos": "Fornecidos: retroprojetor, projetor (tipo data show), quadro de giz ou quadro branco e computador. Proibidos: outro material didático diferente daquele entregue ao presidente da Banca. O candidato pode usar recursos próprios (todos os candidatos entregarão ao presidente da Banca todos os recursos didáticos para uso na prova de didática, inclusive dispositivos eletrônicos ou computador pessoal, se for o caso)"
+        },
+        "temas": {
+          "min": 12,
+          "max": 12
+        }
+      },
+      {
+        "nome": "Prova de Defesa de Projeto em Ensino, Pesquisa e Extensão",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-19",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-15",
+      "fim": "2027-02-17"
+    },
+    "no_radar_desde": "2026-12-08",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Inspeção de Produtos de Origem Animal",
+        "campus": "Departamento de Veterinária, do Centro de Ciências Biológicas e da Saúde",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina Veterinária, Doutorado em Medicina Veterinária ou áreas afins (Ciência dos Alimentos, Tecnologia de Alimentos, Saúde Pública).",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva (DE)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência dos Alimentos",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Tecnologia de Alimentos",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Agrárias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
+    },
+    "logo": "ufv.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-64-2026"
+      ],
+      "extraido_em": "2026-12-07",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "64/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufv-67-2026",
+    "sigla": "UFV",
+    "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 67/2026",
+    "vagas": "1 vaga",
+    "areas": "Matemática Aplicada/Matemática Computacional",
+    "campi": "Departamento de Matemática, do Centro de Ciências Exatas e Tecnológicas",
+    "titulacao": "Doutorado",
+    "regime": "Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE)",
+    "banca": "Comissão própria da UFV",
+    "link_oficial": "https://www.ufv.br/soc",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,75. Inscrições por 60 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-22"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova de Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-23",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "50 minutos, com tolerância de 10 para mais ou para menos",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: I - Foco no ponto sorteado, aspecto passível de eliminação do…; II - Atualidade e exatidão de conteúdo, conceitos e informações; III - Coerência das estratégias didáticas com os objetivos e…; IV - Domínio do tema, segurança e clareza na apresentação da aula; V - Adequação na distribuição do tempo para abordagem dos tópicos da…; VI - Qualidade e utilização eficiente dos recursos didáticos; VII - Capacidade de análise e síntese do conteúdo tratado; VIII - Utilização de exemplos significativos",
+          "recursos": "Fornecidos: retroprojetor, projetor (tipo data show), quadro de giz ou quadro branco e computador. Proibidos: outro material didático diferente daquele entregue ao presidente da Banca. O candidato pode usar recursos próprios (todos os candidatos entregarão ao presidente da Banca todos os recursos didáticos para uso na prova de didática, inclusive dispositivos eletrônicos ou computador pessoal, se for o caso)"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de Defesa de Memorial",
+        "tipo": "memorial",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-24",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-22",
+      "fim": "2027-02-24"
+    },
+    "no_radar_desde": "2026-12-08",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Matemática Aplicada/Matemática Computacional",
+        "campus": "Departamento de Matemática, do Centro de Ciências Exatas e Tecnológicas",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática ou Matemática Aplicada ou Matemática Computacional com Doutorado em Matemática ou Matemática Computacional ou Matemática Aplicada.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva (DE)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática Aplicada",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática Computacional",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Exatas",
+      "Computação"
+    ],
+    "familias_pos": [
+      "Exatas",
+      "Computação"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6397.19,
+          "rt": 7356.77
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Memorial",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Memorial, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
+    },
+    "logo": "ufv.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-67-2026"
+      ],
+      "extraido_em": "2026-12-07",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "67/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-each-067-2026",
+    "sigla": "USP",
+    "instituicao": "Escola de Artes, Ciências e Humanidades da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº EACH/DVACAD 067/2026, publicado em 26/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Fundamentos de Sistema de Informação",
+    "campi": "Curso de Sistemas de Informação da Escola de Artes, Ciências e Humanidades",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": "https://www5.each.usp.br/concursos-docentes",
+    "inscricao": {
+      "inicio": "2026-11-27",
+      "fim": "2027-01-11",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "recursos": "O candidato pode usar recursos próprios (II - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 14,
+          "max": 14
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Avaliação do projeto acadêmico",
+        "tipo": "projeto",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-08",
+    "areas_formacoes": [
+      {
+        "codigo": "1262645",
+        "area": "Fundamentos de Sistema de Informação",
+        "campus": "Curso de Sistemas de Informação da Escola de Artes, Ciências e Humanidades",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "4"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "3"
+        }
+      ],
+      "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 3, memorial com arguição 4, prova didática 3, projeto acadêmico 3) e a eventual aplicação da pontuação diferenciada do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-each-067-2026"
+      ],
+      "extraido_em": "2026-12-07",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "EACH/DVACAD 067/2026",
+      "publicacao": "2026-11-26",
       "alteracoes": 0
     },
     "vagas_total": 1
