@@ -110414,7 +110414,16 @@ window.CONCURSOS = [
       "inicio": "2027-02-15",
       "fim": "2027-02-17"
     },
-    "no_radar_desde": "2026-12-08",
+    "logo": "ufv.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Agrárias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -110472,14 +110481,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Agrárias"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Agrárias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-08",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -110516,9 +110519,6 @@ window.CONCURSOS = [
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
     },
-    "logo": "ufv.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -110616,7 +110616,17 @@ window.CONCURSOS = [
       "inicio": "2027-02-22",
       "fim": "2027-02-24"
     },
-    "no_radar_desde": "2026-12-08",
+    "logo": "ufv.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Exatas",
+      "Computação"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Exatas",
+      "Computação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -110675,15 +110685,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Exatas",
-      "Computação"
-    ],
-    "familias_pos": [
-      "Exatas",
-      "Computação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-08",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -110720,9 +110723,6 @@ window.CONCURSOS = [
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Memorial, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
     },
-    "logo": "ufv.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -110826,7 +110826,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-08",
+    "logo": "usp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "1262645",
@@ -110847,11 +110853,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-08",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -110888,9 +110891,6 @@ window.CONCURSOS = [
       ],
       "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 3, memorial com arguição 4, prova didática 3, projeto acadêmico 3) e a eventual aplicação da pontuação diferenciada do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
     },
-    "logo": "usp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -110904,6 +110904,519 @@ window.CONCURSOS = [
     "edital": {
       "numero": "EACH/DVACAD 067/2026",
       "publicacao": "2026-11-26",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uenf-lamav-2026",
+    "sigla": "UENF",
+    "instituicao": "Universidade Estadual do Norte Fluminense Darcy Ribeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Metalurgia Física e Soldagem",
+    "campi": "Campos dos Goytacazes/RJ e Centro de Ciência e Tecnologia - CCT / Laboratório LAMAV",
+    "titulacao": "Doutorado",
+    "regime": "estatutário, de 40 (quarenta) horas semanais, em horário entre 07 às 22 horas a ser estabelecido pela Universidade, com Dedicação Exclusiva e Tempo Integral (Art. 24 da Lei nº 4.800/2006)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UENF",
+    "link_oficial": "https://www.uenf.br",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,00. Inscrições por 60 dias corridos a contar da publicação do edital no DOU de 15/10/2026; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data a ser fixada no Cronograma de Concurso, cuja divulgação está marcada para 01/04/2027 (Anexo I, III, e); o candidato deverá se apresentar 30 minutos antes de cada hora marcada no cronograma"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "5"
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data a ser fixada no Cronograma de Concurso, cuja divulgação está marcada para 01/04/2027 (Anexo I, III, e); o candidato deverá se apresentar 30 minutos antes de cada hora marcada no cronograma"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Menos de 40 minutos elimina o candidato",
+          "arguicao": "Sim, por até 60 minutos, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "I. Apresentação – Introdução 0,25; I. Apresentação – Desenvolvimento 0,50; I. Apresentação – Conclusão 0,25; II Conteúdo – Desenvolvimento do tema 4,0; II Conteúdo – Organização 1,0; II Conteúdo – Coerência 1,0; II Conteúdo – Clareza de ideias 1,0; III Linguagem – Uso adequado da terminologia técnica 0,5; III Linguagem – Propriedade 0,5; III Linguagem – Clareza 0,5; III Linguagem – Precisão e correção gramatical 0,5"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Defesa de memorial e plano de ensino, pesquisa e extensão",
+        "tipo": "memorial",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data a ser fixada no Cronograma de Concurso, cuja divulgação está marcada para 01/04/2027 (Anexo I, III, e); o candidato deverá se apresentar 30 minutos antes de cada hora marcada no cronograma"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Plano de Ensino, Pesquisa e Extensão",
+        "tipo": "projeto",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data a ser fixada no Cronograma de Concurso, cuja divulgação está marcada para 01/04/2027 (Anexo I, III, e); o candidato deverá se apresentar 30 minutos antes de cada hora marcada no cronograma"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data a ser fixada no Cronograma de Concurso, cuja divulgação está marcada para 01/04/2027 (Anexo I, III, e); o candidato deverá se apresentar 30 minutos antes de cada hora marcada no cronograma"
+        },
+        "detalhe": {},
+        "peso": "1"
+      }
+    ],
+    "no_radar_desde": "2026-12-08",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Metalurgia Física e Soldagem",
+        "campus": "Centro de Ciência e Tecnologia - CCT / Laboratório LAMAV",
+        "vagas": 1,
+        "requisito": "Graduação em engenharia metalúrgica e/ou de materiais. Doutorado em engenharia e ciência dos materiais ou em engenharia metalúrgica ou em engenharia metalúrgica e de materiais.",
+        "nivel_minimo": "doutorado",
+        "regime": "estatutário, de 40 (quarenta) horas semanais, em horário entre 07 às 22 horas a ser estabelecido pela Universidade, com Dedicação Exclusiva e Tempo Integral (Art. 24 da Lei nº 4.800/2006)",
+        "fonte": "Anexo I, I, p. 13"
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40 horas semanais, Dedicação Exclusiva e Tempo Integral",
+          "total": 10858.66
+        }
+      ],
+      "fonte": "item 9.1, p. 12"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "5.4: A nota final do candidato corresponderá à média das notas de cada prova, ponderada de acordo com os pesos definidos no ANEXO I (escrita 5,0; didática 2,0; defesa de memorial e plano 2,0; títulos 1,0); 5.5: aprovados os candidatos com médias iguais ou superiores a 7,0 (sete); 3.2: eliminado quem obtiver média menor que 7,0, em escala de 0 a 10, em quaisquer das avaliações, exceto nas apenas classificatórias; 5.1: cada examinador atribui nota de 0,0 a 10 a cada avaliação, à exceção da Prova de Títulos, cuja pontuação consta do ANEXO V; 3.5.2: o valor máximo da prova de títulos não ultrapassará 10% do valor total da pontuação"
+    },
+    "logo": "uenf.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uenf-lamav-2026"
+      ],
+      "extraido_em": "2026-12-08",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-iq-39257-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 11-P-39257/2026, publicado em 17/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Química",
+    "campi": "Instituto de Química",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-12-01",
+      "fim": "2027-01-29",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 12; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 12; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "criterios": "I - Desempenho didático-pedagógico: Uso dos recursos disponíveis; II - Capacidade de planejamento de aula: Adequação da aula ao tema; III - Conteúdo e conhecimento na área: Fundamentação teórica e…; IV - Comunicação e síntese do assunto: Adequação e coerência…",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição)"
+        },
+        "peso": "1",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro/segundo semestre de 2027 (data prevista, Anexo I, item 9; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 12; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 12; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 17; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-08",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Química",
+        "campus": "Instituto de Química",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I - Possuir título de Doutor em Química ou em área afim, com formação acadêmica compatível com a área de Química; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; a classificação da Fase I não é considerada na sequência do concurso nem na classificação final (11.2.3.1). 8.3 e 8.4: a Fase II, apenas classificatória, tem escrita, títulos (a primeira, 8.4.1), didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maiores médias na didática, nos títulos, na escrita, na análise do Plano de Trabalho e na arguição; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-iq-39257-2026"
+      ],
+      "extraido_em": "2026-12-08",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "11-P-39257/2026",
+      "publicacao": "2026-11-17",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-poli-210-2026",
+    "sigla": "USP",
+    "instituicao": "Escola Politécnica da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 210-2026, publicado em 02/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Elevação e Processos de Produção",
+    "campi": "Departamento de Engenharia de Minas e de Petróleo (PMI) da Escola Politécnica",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Pesquisa e à Docência (RDIDP)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": null,
+    "inscricao": {
+      "inicio": "2026-12-04",
+      "fim": "2027-02-01",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "1",
+        "temas": {
+          "min": 3,
+          "max": 3
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-08",
+    "areas_formacoes": [
+      {
+        "codigo": "1263692",
+        "area": "Elevação e Processos de Produção",
+        "campus": "Departamento de Engenharia de Minas e de Petróleo (PMI) da Escola Politécnica",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Pesquisa e à Docência (RDIDP)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "1"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "1"
+        }
+      ],
+      "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 1, memorial com arguição 1, prova didática 1) e a eventual aplicação da pontuação diferenciada do item 9. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-poli-210-2026"
+      ],
+      "extraido_em": "2026-12-08",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "210-2026",
+      "publicacao": "2026-12-02",
       "alteracoes": 0
     },
     "vagas_total": 1
