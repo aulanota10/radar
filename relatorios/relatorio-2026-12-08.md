@@ -1,25 +1,16 @@
 # Relatório do compilador do Radar · 08/12/2026
 
-125 concursos no dados.js gerado, 122 no publicado; 128 vieram das extrações.
+128 concursos no dados.js gerado, 125 no publicado; 131 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (9 concursos)
+## O que muda no Radar em relação ao publicado (6 concursos)
 
-**uerj-1860-2026**
-- inscrição: abre_em_breve → aberta
-
-**ufc-52-2026**
-- inscrição: aberta → encerrada
-
-**unesp-ibb-839-2026**
-- inscrição: abre_em_breve → aberta
-
-**ufv-64-2026**
+**uenf-lamav-2026**
 - concurso novo no Radar
 
-**ufv-67-2026**
+**unicamp-iq-39257-2026**
 - concurso novo no Radar
 
-**usp-each-067-2026**
+**usp-poli-210-2026**
 - concurso novo no Radar
 
 **furb-07-2026**
