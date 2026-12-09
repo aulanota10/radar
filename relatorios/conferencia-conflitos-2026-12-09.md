@@ -9,3 +9,5 @@ unesp-assistente-2026 | vagas | "1 vaga por edital, em 8 concursos independentes
 ## Para o Samuel
 
 nenhum
+
+Rodada de publicação: não disparada, porque a ferramenta do GitHub para disparar workflow não existe nesta sessão. A publicação das duas liberações fica para a próxima Rodada diária do Radar (a de hoje, se ainda rodar com atraso, ou a de amanhã), que lê o liberados.json do main.
