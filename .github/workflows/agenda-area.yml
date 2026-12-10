@@ -1,0 +1,80 @@
+# Agenda de datas para a área do aluno (alertas.aulanota10.com).
+#
+# Roda de meia em meia hora, lê as extrações do aulanota10/vigia-documentos e grava
+# alertas/area/agenda-area.json, sem dado pessoal, com os concursos do dados.js, as
+# áreas e as datas que ainda não passaram, no texto que os avisos usam. A área do
+# aluno baixa esse arquivo pelo endereço público do repositório.
+#
+# Não é tarefa de agente e não avisa ninguém: só faz commit quando o conteúdo muda.
+# A pasta alertas/ não dispara a publicação do site (publicar-radar.yml).
+# Se os testes do leitor falham, o arquivo anterior fica como está.
+name: Agenda da área do aluno
+
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'alertas/agenda.py'
+      - 'alertas/exportar_area.py'
+      - 'dados.js'
+      - '.github/workflows/agenda-area.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agenda-area
+  cancel-in-progress: false
+
+jobs:
+  exportar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Baixar o radar
+        uses: actions/checkout@v4
+        with:
+          path: radar
+
+      - name: Baixar só as extrações do vigia-documentos
+        uses: actions/checkout@v4
+        with:
+          repository: aulanota10/vigia-documentos
+          path: vigia
+          ssh-key: ${{ secrets.VIGIA_SSH_KEY }}
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout: |
+            extracoes
+            _vigia
+
+      - name: Testes do leitor e do exportador
+        working-directory: radar/alertas
+        run: python3 -W ignore -m unittest -q test_agenda test_exportar_area
+
+      - name: Gerar a agenda
+        working-directory: radar
+        run: |
+          python3 alertas/exportar_area.py --vigia ../vigia --dados dados.js \
+            --catalogo catalogo/formacoes.json --saida alertas/area/agenda-area.json
+
+      - name: Gravar se mudou
+        working-directory: radar
+        run: |
+          git add alertas/area/agenda-area.json
+          if git diff --cached --quiet; then
+            echo "Sem mudança."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Agenda da área do aluno: $(TZ=America/Fortaleza date '+%d/%m/%Y %H:%M')"
+          for n in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((n * 5))
+          done
+          echo "Não consegui gravar depois de 4 tentativas." >&2
+          exit 1

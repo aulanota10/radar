@@ -1439,6 +1439,21 @@ def referencia_horaria(c):
     return "local" if loc and not bra else "brasilia" if bra and not loc else None
 
 
+def nota_fuso(c, onde="acima"):
+    """Lembrete de fuso para instituição fora do horário de Brasília, ou None. A mesma frase vai na mensagem de
+    datas e na página de datas da área do aluno (exportar_area.py)."""
+    uf = fuso(c)
+    if not uf:
+        return None
+    ref = referencia_horaria(c)
+    if ref == "local":
+        return f"Atenção ao horário: pelo edital, os horários {onde} são os de {FUSO_UF[uf]}, onde o relógio marca {FUSO_DIF[uf]} que o de Brasília."
+    if ref == "brasilia":
+        return f"Atenção ao horário: pelo edital, os horários {onde} são os de Brasília; em {FUSO_UF[uf]} o relógio marca {FUSO_DIF[uf]}."
+    return (f"Atenção ao horário: a instituição fica em {FUSO_UF[uf]}, onde o relógio marca {FUSO_DIF[uf]} que o de Brasília. "
+            f"Confira no edital se os horários {onde} são os locais ou os de Brasília.")
+
+
 def situacao(c):
     """('ativo'|'suspenso'|'cancelado', áreas fora: canceladas ou suspensas).
 
@@ -2218,16 +2233,8 @@ def mensagem(c, area, itens, hoje, cota=False):
             vistos.add(x["texto"])
             out.append("• " + x["texto"])
         out.append("")
-    uf = fuso(c)
-    if uf and any(re.search(r"\b\d{2}:\d{2}\b", x["texto"]) for x in itens):
-        ref = referencia_horaria(c)
-        if ref == "local":
-            out.append(f"Atenção ao horário: pelo edital, os horários acima são os de {FUSO_UF[uf]}, onde o relógio marca {FUSO_DIF[uf]} que o de Brasília.")
-        elif ref == "brasilia":
-            out.append(f"Atenção ao horário: pelo edital, os horários acima são os de Brasília; em {FUSO_UF[uf]} o relógio marca {FUSO_DIF[uf]}.")
-        else:
-            out.append(f"Atenção ao horário: a instituição fica em {FUSO_UF[uf]}, onde o relógio marca {FUSO_DIF[uf]} que o de Brasília. "
-                       "Confira no edital se os horários acima são os locais ou os de Brasília.")
+    if any(re.search(r"\b\d{2}:\d{2}\b", x["texto"]) for x in itens) and nota_fuso(c):
+        out.append(nota_fuso(c))
         out.append("")
     fontes, docs_fonte = [], set()
     for x in itens:
