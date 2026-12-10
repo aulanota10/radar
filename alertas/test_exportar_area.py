@@ -105,13 +105,17 @@ class SemExtracaoEPacote(unittest.TestCase):
         d = montar({"t": ([], EVENTOS), "outro-1-2026": ([], EVENTOS)}, DADOS)
         self.assertEqual([c["id"] for c in d["concursos"]], ["t"])
 
-    def test_pacote_junta_as_areas_dos_membros(self):
+    def test_conjunto_do_radar_vira_um_concurso_por_edital(self):  # decisão do Samuel, 10/12/2026
         d = montar({"m-1-2026": ([vaga("01", "Física")], EVENTOS[1:2]), "m-2-2026": ([], EVENTOS[2:3])},
-                   [{"id": "pac-2026", "sigla": "PAC", "link_oficial": "https://pac.br"}], {"pac-2026": ["m-1-2026", "m-2-2026"]})
-        c = d["concursos"][0]
-        self.assertEqual([a["id"] for a in c["areas"]], ["m-1-2026:01", "m-2-2026:*"])
-        self.assertEqual([e["areas"] for e in c["eventos"]], [["m-1-2026:01"], ["m-2-2026:*"]])
-        self.assertTrue(c["pacote"])
+                   [{"id": "pac-2026", "sigla": "PAC", "instituicao": "Universidade PAC", "uf": "RJ",
+                     "link_oficial": "https://pac.br"}], {"pac-2026": ["m-1-2026", "m-2-2026"]})
+        self.assertEqual([c["id"] for c in d["concursos"]], ["m-1-2026", "m-2-2026"])
+        a, b = d["concursos"]
+        self.assertEqual((a["nome"], a["grupo"], a["instituicao"], a["uf"]), ("TESTE 1/2026", "pac-2026", "Universidade PAC", "RJ"))
+        self.assertEqual([x["id"] for x in a["areas"]], ["01"])
+        self.assertEqual(([e["rotulo"] for e in a["eventos"]], [e["rotulo"] for e in b["eventos"]]),
+                         (["Recurso contra o resultado preliminar"], ["Procedimento de heteroidentificação"]))
+        self.assertNotIn("pacote", a)
 
 
 class Gravacao(unittest.TestCase):

@@ -106,27 +106,16 @@ def areas_do_concurso(c, canceladas):
             for cod, nome in agenda.areas(c).items()]
 
 
-def pacote(membros, hoje):
-    """Concurso do Radar que junta várias extrações (UERJ 2026, UNIFESP 2026): cada área de cada membro vira uma
-    área do pacote, com o id "membro:código" e o nome do edital do membro na frente."""
-    areas, eventos, sits, fuso = [], [], [], None
-    for c in membros:
-        slug, nome = c["_slug"], agenda.nome_concurso(c)
-        sit, canceladas, evs = eventos_do_concurso(c, hoje)
-        sits.append(sit)
-        proprias = areas_do_concurso(c, canceladas) or [{"id": "*", "nome": ""}]
-        u = agenda.link(c)
-        for a in proprias:
-            areas.append(dict(a, id=f"{slug}:{a['id']}", nome=f"{nome}: {a['nome']}".rstrip(": "),
-                              **({"fora": True} if sit != "ativo" else {})))
-        todas = [f"{slug}:{a['id']}" for a in proprias if not a.get("fora")]
-        for x in evs:
-            quais = todas if x["areas"] is None else [f"{slug}:{a}" for a in x["areas"]]
-            if quais:
-                eventos.append(dict(x, id=f"{slug}:{x['id']}", areas=quais, **({"link": u} if u.startswith("http") else {})))
-        fuso = fuso or agenda.nota_fuso(c, onde="desta página")
-    sit = "ativo" if "ativo" in sits else (sits[0] if sits else "ativo")
-    return sit, areas, eventos, fuso
+def do_concurso(c, d, hoje):
+    """Campos de um concurso com extração: nome com o número do edital, link, situação, áreas e datas."""
+    sit, canceladas, evs = eventos_do_concurso(c, hoje)
+    u = agenda.link(c)
+    item = {"nome": agenda.nome_concurso(c), "link": u if u.startswith("http") else d.get("link_oficial"),
+            "situacao": sit, "eventos": sem_repetidas(evs), "areas": areas_do_concurso(c, canceladas)}
+    fuso = agenda.nota_fuso(c, onde="desta página")
+    if fuso:
+        item["fuso"] = fuso
+    return item
 
 
 def montar(vigia, dados, catalogo, hoje):
@@ -137,30 +126,25 @@ def montar(vigia, dados, catalogo, hoje):
     for d in dados["concursos"]:
         slug = d["id"]
         c = concursos.get(slug)
+        base = {"sigla": d.get("sigla"), "instituicao": d.get("instituicao"), "uf": d.get("uf"),
+                "nivel": d.get("nivel"), "inscricao": (d.get("inscricao") or {}).get("situacao")}
         membros = [concursos[m] for m in pacotes.get(slug, []) if m in concursos] if c is None else []
-        item = {"id": slug, "sigla": d.get("sigla"), "instituicao": d.get("instituicao"), "uf": d.get("uf"),
-                "nivel": d.get("nivel"), "edital": d.get("numero_edital"),
-                "inscricao": (d.get("inscricao") or {}).get("situacao")}
         if membros:
-            sit, areas_p, evs, fuso = pacote(membros, hoje)
-            item.update(nome=d.get("sigla") or slug, link=d.get("link_oficial"), situacao=sit,
-                        areas=areas_p, eventos=sem_repetidas(evs), pacote=True)
-            if fuso:
-                item["fuso"] = fuso
+            # Decisão do Samuel de 10/12/2026: o Radar pode mostrar vários editais juntos (UERJ 2026, UNIFESP
+            # 2026), mas a escolha e os alertas são por edital. Cada edital do conjunto entra como um concurso,
+            # com o próprio número no nome, e "grupo" guarda o id do conjunto no Radar.
+            for m in membros:
+                ed = agenda.val(m.get("numero_edital"))
+                lista.append(dict(base, id=m["_slug"], edital=f"Edital {ed}" if ed else None, grupo=slug,
+                                  **do_concurso(m, d, hoje)))
         elif c is None:
             # no Radar e ainda sem extração: o aluno pode acompanhar, e as datas chegam quando a extração existir
             m = re.match(r".*?-(\d+)-(\d{4})$", slug)
-            item.update(nome=f"{d.get('sigla') or slug}" + (f" {m.group(1)}/{m.group(2)}" if m else ""),
-                        link=d.get("link_oficial"), situacao="ativo", sem_extracao=True, areas=[], eventos=[])
+            lista.append(dict(base, id=slug, edital=d.get("numero_edital"),
+                              nome=f"{d.get('sigla') or slug}" + (f" {m.group(1)}/{m.group(2)}" if m else ""),
+                              link=d.get("link_oficial"), situacao="ativo", sem_extracao=True, areas=[], eventos=[]))
         else:
-            sit, canceladas, evs = eventos_do_concurso(c, hoje)
-            u = agenda.link(c)
-            item.update(nome=agenda.nome_concurso(c), link=u if u.startswith("http") else d.get("link_oficial"),
-                        situacao=sit, eventos=sem_repetidas(evs), areas=areas_do_concurso(c, canceladas))
-            fuso = agenda.nota_fuso(c, onde="desta página")
-            if fuso:
-                item["fuso"] = fuso
-        lista.append(item)
+            lista.append(dict(base, id=slug, edital=d.get("numero_edital"), **do_concurso(c, d, hoje)))
     cat = json.load(open(catalogo, encoding="utf-8")) if catalogo else {}
     return {"versao": VERSAO, "hoje": hoje.isoformat(), "radar_atualizado": dados.get("atualizado"),
             "concursos": lista,
