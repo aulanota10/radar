@@ -163,14 +163,54 @@ def interno_da_comissao(e):
     return e.get("tipo_evento") == "outro" and bool(INTERNO_DA_COMISSAO.search(e.get("descricao_literal") or ""))
 
 
+# Pedido do Samuel em 10/12/2026 (seção 16/23): a cota tem modalidade, porque a heteroidentificação e a avaliação
+# da deficiência têm datas diferentes. O aviso "só cota" vai a quem marcou a modalidade que o texto dele cita; o que
+# não cita nenhuma ("procedimento de confirmação complementar à autodeclaração", "verificação documental") vai a
+# todos os cotistas, para ninguém perder prazo eliminatório. Siglas de edital: PP/PPP/PN (pretos e pardos, pessoas
+# negras), PI (indígenas), PQ (quilombolas), PPI e PPIQ (os três grupos). "Autodeclaração" é o procedimento dos três
+# grupos (a pessoa com deficiência comprova por laudo e avaliação), então o texto que fala dela vale para os três:
+# no IFMG 1077, "procedimentos complementares à Autodeclaração (PN, PI, PQ) e Avaliação de Equipe Multidisciplinar
+# (PcD)" ia só a indígenas, quilombolas e PcD, porque "PN" não era reconhecido.
+AUTODECLARACAO = r"|autodeclara"
+MODALIDADES_COTA = {
+    "negros": re.compile(r"heteroidentifica|pret[oa]s|pard[oa]s|negr[oa]s|fenot[íi]p|[ée]tnico-racia|racia(?:l|is)\b"
+                         r"|\bPPP?\b|\bPN\b|\bPPIQ?\b" + AUTODECLARACAO, re.I),
+    "indigenas": re.compile(r"ind[íi]gen|\bPI\b|\bPPIQ?\b" + AUTODECLARACAO, re.I),
+    "quilombolas": re.compile(r"quilombol|\bPQ\b|\bPPIQ\b" + AUTODECLARACAO, re.I),
+    "pcd": re.compile(r"defici[êe]ncia|\bpcd\b|equipe multi(?:disciplinar|profissional)|biopsicossocial|laudo|per[íi]cia", re.I),
+}
+
+
+def modalidades_cota(texto):
+    """Modalidades de cota que o texto cita; vazio quando não cita nenhuma (vale para todos os cotistas)."""
+    return sorted(m for m, r in MODALIDADES_COTA.items() if r.search(texto or ""))
+
+
 def itens_do_publico(itens, cota):
-    """Itens que o destinatário recebe: quem marcou cota recebe todos; os demais, sem os "só cota"."""
-    return list(itens) if cota else [x for x in itens if not x.get("so_cota")]
+    """Itens que o destinatário recebe. cota=True: todos (quem marcou cota sem dizer a modalidade); cota falso: sem
+    os "só cota"; cota como lista de modalidades: os "só cota" que citam uma delas ou que não citam nenhuma."""
+    if cota is True:
+        return list(itens)
+    if not cota:
+        return [x for x in itens if not x.get("so_cota")]
+    minhas = set(cota)
+    out = []
+    for x in itens:
+        if x.get("so_cota"):
+            m = modalidades_cota(x.get("texto"))
+            if m and not minhas & set(m):
+                continue
+        out.append(x)
+    return out
 
 
 def publico_do_perfil(perfil):
-    """O campo "cota" do cadastro do aluno (nos perfis de ensaio, perfis-ensaio.json): verdadeiro se concorre por cota."""
-    return bool((perfil or {}).get("cota"))
+    """O público do aluno: a lista de modalidades ("cotas") se o cadastro a traz; senão o campo "cota" (verdadeiro se
+    concorre por cota, sem dizer a modalidade; nos perfis de ensaio, perfis-ensaio.json)."""
+    p = perfil or {}
+    if p.get("cotas"):
+        return sorted(p["cotas"])
+    return bool(p.get("cota"))
 
 # Etapas em que cada candidato se apresenta sozinho: numa janela de um dia, "das 09:30 às 16:30" junta os
 # horários de vários candidatos (UFRGS 08, área 12: 16:30 é o início do quinto, não o fim da sessão).

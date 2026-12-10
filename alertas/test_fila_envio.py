@@ -43,6 +43,8 @@ VAGAS = [{"codigo": {"numero": "16", "literal": "Letras"}, "area_conhecimento": 
 EVENTOS = [
     {"tipo_evento": "prova", "etapa_ref": "objetiva", "descricao_literal": "Prova objetiva", "data": fixa("2026-12-13", "08:00")},
     {"tipo_evento": "procedimento_cotas", "descricao_literal": "Procedimento de heteroidentificação", "data": fixa("2026-12-13")},
+    {"tipo_evento": "procedimento_cotas", "descricao_literal": "Avaliação biopsicossocial da deficiência", "data": fixa("2026-12-13", "14:00")},
+    {"tipo_evento": "procedimento_cotas", "descricao_literal": "Verificação documental dos candidatos", "data": fixa("2026-12-13", "16:00")},
     {"tipo_evento": "prova", "etapa_ref": "didatica", "escopo": ["16"],
      "descricao_literal": "Realização da Prova de Desempenho Didático (PDD)", "data": fixa("2026-12-18", "09:00")},
 ]
@@ -93,6 +95,16 @@ class Fila(unittest.TestCase):
         self.assertIn("heteroidentificação", g["com_cota"])
         self.assertNotIn("heteroidentificação", g["sem_cota"])
         self.assertIn("Prova objetiva", e["destinos"]["16"]["sem_cota"])  # a área leva também os gerais
+        p = g["por_cota"]
+        self.assertIn("heteroidentificação", p["negros"])
+        self.assertNotIn("biopsicossocial", p["negros"])
+        self.assertIn("biopsicossocial", p["pcd"])
+        self.assertNotIn("heteroidentificação", p["pcd"])
+        for t in (p["negros"], p["pcd"], p["indigenas"]):  # a que não cita modalidade vai a todo cotista
+            self.assertIn("Verificação documental", t)
+        self.assertNotIn("Verificação documental", g["sem_cota"])
+        self.assertIn("biopsicossocial", p["negros,pcd"])
+        self.assertIn("heteroidentificação", p["negros,pcd"])
         self.assertNotIn("PDD", json.dumps(f, ensure_ascii=False))
         self.assertEqual(f["concursos_novos"], [])  # linha de base não tem concurso novo
         self.assertEqual(estado["gerado_em"], H.isoformat())

@@ -75,6 +75,7 @@ def eventos_do_concurso(c, hoje):
             rot = agenda.sem_marca_de_periodo(rot)
         x = {"id": e.get("id") or f"n{n}", "tipo": e["tipo_evento"], "etapa": e.get("etapa_ref"),
              "areas": quais, "publico": "cota" if agenda.so_cota(e) else "todos",
+             **({"cotas": agenda.modalidades_cota(e.get("descricao_literal"))} if agenda.so_cota(e) else {}),
              "ini": i.isoformat() if i else None, "fim": j.isoformat() if j else None, "hora": h,
              "quando": sem_sigla(agenda.texto_data(e["data"], hoje, e["tipo_evento"], e.get("etapa_ref"))),
              "rotulo": sem_sigla(rot)}

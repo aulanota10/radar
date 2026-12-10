@@ -3,7 +3,7 @@
 
 Decisão do Samuel de 10/12/2026 (seção 16/23): a fila do dia nasce aqui, no fluxo fila-envio.yml do GitHub
 Actions, e o servidor da área só baixa, casa com os alunos e envia às 14h. A fila não tem dado pessoal: as
-mensagens são por edital, área e público (quem marcou cota e quem não marcou), no mesmo texto do leitor
+mensagens são por edital, área e público (quem não marcou cota e cada modalidade de cota), no mesmo texto do leitor
 agenda.py, sem a linha de fonte (decisão de 12/10/2026) e sem o "responda SAIR", porque o e-mail leva o link
 de ajuste dos avisos no rodapé. A fila vai cifrada com a chave pública do servidor (cifra.py): o repositório
 é público, e só o servidor lê as mensagens prontas.
@@ -22,7 +22,7 @@ Uso:
       --chave alertas/envio/chave-servidor.txt --saida alertas/envio [--hoje AAAA-MM-DD] [--forcar] [--aberta]
   (--aberta grava também a fila sem cifra, só para teste local; nunca usar no fluxo)
 """
-import argparse, collections, datetime as dt, json, os, re, sys
+import argparse, collections, datetime as dt, itertools, json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
@@ -55,14 +55,28 @@ def texto_do_aluno(msg):
     return re.sub(r"\n{3,}", "\n\n", "\n".join(linhas)).strip()
 
 
+MODALIDADES = sorted(agenda.MODALIDADES_COTA)
+COMBINACOES = [list(c) for n in range(1, len(MODALIDADES) + 1) for c in itertools.combinations(MODALIDADES, n)]
+
+
 def variantes(c, area, itens, hoje):
-    """{"com_cota": texto, "sem_cota": texto ou None}, ou None se não há nada a avisar."""
+    """{"com_cota": texto, "sem_cota": texto ou None, "por_cota": {"modalidade,modalidade": texto ou None}}, ou None se
+    não há nada a avisar. com_cota é para quem marcou cota sem dizer a modalidade; por_cota só traz as combinações de
+    modalidades cuja mensagem difere da sem cota (pedido do Samuel em 10/12/2026: heteroidentificação e avaliação da
+    deficiência têm datas diferentes); a combinação que não aparece recebe a sem cota."""
     com = agenda.podar_hoje(agenda.itens_do_publico(itens, True), hoje)
     if not com:
         return None
     sem = agenda.podar_hoje(agenda.itens_do_publico(itens, False), hoje)
-    return {"com_cota": texto_do_aluno(agenda.mensagem(c, area, itens, hoje, cota=True)),
-            "sem_cota": texto_do_aluno(agenda.mensagem(c, area, itens, hoje, cota=False)) if sem else None}
+    out = {"com_cota": texto_do_aluno(agenda.mensagem(c, area, itens, hoje, cota=True)),
+           "sem_cota": texto_do_aluno(agenda.mensagem(c, area, itens, hoje, cota=False)) if sem else None,
+           "por_cota": {}}
+    if len(com) != len(sem):
+        for mods in COMBINACOES:
+            meus = agenda.podar_hoje(agenda.itens_do_publico(itens, mods), hoje)
+            if len(meus) != len(sem):
+                out["por_cota"][",".join(mods)] = texto_do_aluno(agenda.mensagem(c, area, itens, hoje, cota=mods))
+    return out
 
 
 def editais_do_dia(concursos, avisos, hoje):

@@ -707,6 +707,27 @@ class CotaEComissao(unittest.TestCase):
         self.assertIsNone(A.mensagem_do_perfil(c["t"], None, itens, self.HOJE, {"id": "p2"}))  # sem o campo, conta como sem cota
         self.assertIn("Autodeclaração", A.mensagem_do_perfil(c["t"], None, itens, self.HOJE, {"id": "p3", "cota": True}))
 
+    def test_modalidade_de_cota(self):  # pedido do Samuel em 10/12/2026 (seção 16): heteroidentificação e PcD têm datas próprias
+        self.assertEqual(A.modalidades_cota("Procedimento de Heteroidentificação"), ["negros"])
+        self.assertEqual(A.modalidades_cota("Avaliação biopsicossocial da deficiência"), ["pcd"])
+        self.assertEqual(A.modalidades_cota("convocação de PP, PI e PQ"), ["indigenas", "negros", "quilombolas"])
+        self.assertEqual(A.modalidades_cota("confirmação complementar à autodeclaração"), ["indigenas", "negros", "quilombolas"])
+        self.assertEqual(A.modalidades_cota("procedimentos complementares à Autodeclaração (PN, PI, PQ) e Avaliação de "
+                                            "Equipe Multidisciplinar (PcD)"), ["indigenas", "negros", "pcd", "quilombolas"])  # IFMG 1077
+        self.assertEqual(A.modalidades_cota("Divulgação do resultado preliminar da Verificação Documental."), [])
+        hetero = {"so_cota": True, "texto": "13/12: Procedimento de heteroidentificação"}
+        pcd = {"so_cota": True, "texto": "14/12: Avaliação biopsicossocial"}
+        geral = {"so_cota": True, "texto": "15/12: Verificação documental"}
+        todos = {"texto": "16/12: Prova escrita"}
+        itens = [hetero, pcd, geral, todos]
+        self.assertEqual(A.itens_do_publico(itens, ["pcd"]), [pcd, geral, todos])
+        self.assertEqual(A.itens_do_publico(itens, ["negros"]), [hetero, geral, todos])
+        self.assertEqual(A.itens_do_publico(itens, ["negros", "pcd"]), itens)
+        self.assertEqual(A.itens_do_publico(itens, True), itens)
+        self.assertEqual(A.itens_do_publico(itens, []), [todos])
+        self.assertEqual(A.publico_do_perfil({"cota": True, "cotas": ["pcd"]}), ["pcd"])
+        self.assertIs(A.publico_do_perfil({"cota": True}), True)
+
     def test_perfil_recebe_a_mensagem_do_seu_publico(self):
         c, avisos = rodar_avisos([self.RESULTADO, self.CONVOCACAO], self.HOJE, self.ANTES)
         itens = avisos[("t", None)]

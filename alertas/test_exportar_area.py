@@ -92,7 +92,7 @@ class Exportacao(unittest.TestCase):
 
     def test_sem_dado_pessoal_nem_fonte(self):
         chaves = {k for e in self.c["eventos"] for k in e}
-        self.assertLessEqual(chaves, {"id", "tipo", "etapa", "areas", "publico", "ini", "fim", "hora", "quando", "rotulo", "nota", "link"})
+        self.assertLessEqual(chaves, {"id", "tipo", "etapa", "areas", "publico", "cotas", "ini", "fim", "hora", "quando", "rotulo", "nota", "link"})
 
 
 class SemExtracaoEPacote(unittest.TestCase):
