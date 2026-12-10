@@ -15,8 +15,9 @@ def jan(i, f):
     return {"forma": "janela", "inicio": {"data": i, "hora": None}, "fim": {"data": f, "hora": None}}
 
 
-def vaga(cod, nome):
-    return {"codigo": {"numero": cod, "literal": nome}, "area_conhecimento": nome}
+def vaga(cod, nome, req=None):
+    return {"codigo": {"numero": cod, "literal": nome}, "area_conhecimento": nome,
+            **({"requisito_literal": req} if req else {})}
 
 
 def montar(concursos, dados, pacotes=None):
@@ -130,3 +131,12 @@ class Gravacao(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Requisito(unittest.TestCase):
+    def test_requisito_de_cada_area(self):  # seção 16: lembrar o aluno de conferir a habilitação
+        d = montar({"ifx-1-2026": ([vaga("16", "Letras", "Licenciatura em  Letras (PDD)"), vaga("05", "Química")], EVENTOS)},
+                   [{"id": "ifx-1-2026", "sigla": "IFX"}])
+        areas = {a["id"]: a for a in d["concursos"][0]["areas"]}
+        self.assertEqual(areas["16"]["requisito"], "Licenciatura em Letras")
+        self.assertNotIn("requisito", areas["05"])

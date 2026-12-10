@@ -99,10 +99,33 @@ def sem_repetidas(evs):
     return out
 
 
+REQUISITO_MAX = 700
+
+
+def requisitos(c):
+    """Requisito literal de formação de cada vaga, pelo código da área. Pedido do Samuel em 10/12/2026 (seção 16):
+    ao escolher a área, o aluno vê o requisito e é lembrado de conferir no edital se tem a habilitação exigida.
+    É texto do edital, público; a área não julga se a formação do aluno atende."""
+    out = {}
+    for v in c.get("vagas") or []:
+        lit = v.get("requisito_literal")
+        if not lit:
+            continue
+        cod = v.get("codigo") or {}
+        cod = str(cod.get("numero") or cod.get("literal") or "") if isinstance(cod, dict) else str(cod)
+        t = sem_sigla(" ".join(str(agenda.val(lit)).split()))
+        if len(t) > REQUISITO_MAX:
+            t = t[:REQUISITO_MAX - 1].rsplit(" ", 1)[0] + "…"
+        out.setdefault(cod, t)
+    return out
+
+
 def areas_do_concurso(c, canceladas):
     lot = agenda.lotacoes(c)
+    req = requisitos(c)
     return [{"id": cod, "nome": str(agenda.val(nome) or f"área {cod}"),
              **({"unidade": lot[cod]} if lot.get(cod) else {}),
+             **({"requisito": req[cod]} if req.get(cod) else {}),
              **({"fora": True} if cod in canceladas else {})}
             for cod, nome in agenda.areas(c).items()]
 
@@ -111,7 +134,9 @@ def do_concurso(c, d, hoje):
     """Campos de um concurso com extração: nome com o número do edital, link, situação, áreas e datas."""
     sit, canceladas, evs = eventos_do_concurso(c, hoje)
     u = agenda.link(c)
+    req = requisitos(c)
     item = {"nome": agenda.nome_concurso(c), "link": u if u.startswith("http") else d.get("link_oficial"),
+            **({"requisito": next(iter(req.values()))} if len(set(req.values())) == 1 and req else {}),
             "situacao": sit, "eventos": sem_repetidas(evs), "areas": areas_do_concurso(c, canceladas)}
     fuso = agenda.nota_fuso(c, onde="desta página")
     if fuso:
