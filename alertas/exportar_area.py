@@ -54,10 +54,19 @@ def areas_do_evento(e, nomes_area, canceladas, sombra):
     return [a for a in e["escopo"] if a not in canceladas and a not in fora]
 
 
+def avisos_previstos(e, eventos, tem_res_final):
+    """Antecedência dos avisos agendados do evento, no formato [[marco, [dias]]], pela mesma função que o leitor usa
+    (agenda.regra_agendada). A área do aluno mostra isso como "você é avisado N dias antes". None se não há aviso
+    agendado; o aviso de documento novo não entra aqui, porque não tem data marcada."""
+    regra, _ = agenda.regra_agendada(e, eventos, tem_res_final)
+    return [[marco, sorted(ants, reverse=True)] for marco, ants in regra] if regra else None
+
+
 def eventos_do_concurso(c, hoje):
     sit, canceladas = agenda.situacao(c)
     nomes_area = agenda.areas(c)
     sombra = agenda.sombras(c["eventos"])
+    tem_res_final = agenda.tem_resultado_final(c["eventos"])
     out = []
     for n, e in enumerate(c["eventos"]):
         if e.get("estado") != "vigente" or e["tipo_evento"] in FORA or e.get("_resolvido") \
@@ -83,6 +92,9 @@ def eventos_do_concurso(c, hoje):
             x["nota"] = agenda.AVISO_PERIODO
         if e.get("_conta"):
             x["nota"] = sem_sigla("Data calculada pela regra do edital: " + str(e["_conta"]))
+        previstos = avisos_previstos(e, c["eventos"], tem_res_final)
+        if previstos:
+            x["avisos"] = previstos
         out.append(x)
     return sit, sorted(canceladas), out
 

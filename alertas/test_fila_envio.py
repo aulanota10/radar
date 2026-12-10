@@ -109,6 +109,23 @@ class Fila(unittest.TestCase):
         self.assertEqual(f["concursos_novos"], [])  # linha de base não tem concurso novo
         self.assertEqual(estado["gerado_em"], H.isoformat())
 
+    def test_sabado_tem_rodada_e_a_vespera_de_sexta_continua(self):
+        # Decisão do Samuel de 10/12/2026: o envio aos alunos sai todos os dias. O gatilho que cai no sábado (dois dias
+        # antes de um resultado de segunda) sai no sábado, e não mais no domingo. A regra do leitor não mudou: o
+        # compromisso de sábado continua avisado na sexta, como véspera.
+        with tempfile.TemporaryDirectory() as pasta:
+            v = vigia(pasta, {"ifteste-77-2026": (VAGAS, [
+                {"tipo_evento": "resultado", "descricao_literal": "Resultado da prova objetiva", "data": fixa("2026-12-21")},
+                {"tipo_evento": "procedimento_cotas", "data": fixa("2026-12-19", "08:30"),
+                 "descricao_literal": "Avaliação presencial para caracterização da deficiência; o não comparecimento exclui"}])})
+            _, quinta = F.montar(v, dt.date(2026, 12, 17), None)
+            f, sexta = F.montar(v, dt.date(2026, 12, 18), quinta)
+            g = f["editais"]["ifteste-77-2026"]["destinos"]["geral"]
+            self.assertIn("Avaliação presencial", g["com_cota"])  # véspera do compromisso de sábado
+            self.assertNotIn("Resultado da prova objetiva", g["com_cota"])
+            f, _ = F.montar(v, dt.date(2026, 12, 19), sexta)
+            self.assertIn("Resultado da prova objetiva", f["editais"]["ifteste-77-2026"]["destinos"]["geral"]["sem_cota"])
+
     def test_concurso_novo_com_vagas_e_prazo(self):
         _, estado = F.montar(self.v, H, None)
         vigia(self.v, {"ifnovo-5-2026": (VAGAS, [{"tipo_evento": "inscricao", "descricao_literal": "Inscrições",

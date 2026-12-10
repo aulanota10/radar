@@ -91,9 +91,23 @@ class Exportacao(unittest.TestCase):
     def test_linha_repetida_sai_uma_vez(self):
         self.assertEqual(sum(1 for e in self.c["eventos"] if e["rotulo"] == "Resultado da prova objetiva"), 1)
 
+    def test_avisos_previstos_pela_regra_do_leitor(self):  # seção 17: a área mostra quando o aluno será avisado
+        p = lambda trecho: next(e for r, e in self.por_rotulo.items() if trecho in r)  # noqa: E731
+        self.assertEqual(p("Desempenho Didático")["avisos"], [["ini", [30, 15, 7]]])  # período provável: REGRA_PERIODO
+        self.assertEqual(p("Recurso contra")["avisos"], [["fim", [1, 0]]])  # prazo fixo conta do último dia
+        self.assertEqual(p("heteroidentificação")["avisos"], [["ini", [2, 0]]])
+        self.assertEqual(p("Resultado da prova objetiva")["avisos"], [["ini", [2]]])
+        for e in self.c["eventos"]:  # é a própria regra do leitor, sem cópia
+            self.assertEqual(e.get("avisos"), X.avisos_previstos(*self._origem(e)))
+
+    def _origem(self, x):
+        evs = [dict({"estado": "vigente", "escopo": "geral", "id": f"ev-{k:04d}"}, **e) for k, e in enumerate(EVENTOS, 1)]
+        e = next(e for e in evs if e["id"] == x["id"])
+        return e, evs, X.agenda.tem_resultado_final(evs)
+
     def test_sem_dado_pessoal_nem_fonte(self):
         chaves = {k for e in self.c["eventos"] for k in e}
-        self.assertLessEqual(chaves, {"id", "tipo", "etapa", "areas", "publico", "cotas", "ini", "fim", "hora", "quando", "rotulo", "nota", "link"})
+        self.assertLessEqual(chaves, {"id", "tipo", "etapa", "areas", "publico", "cotas", "ini", "fim", "hora", "quando", "rotulo", "nota", "link", "avisos"})
 
 
 class SemExtracaoEPacote(unittest.TestCase):
