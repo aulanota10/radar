@@ -1,0 +1,81 @@
+# Fila do envio diário dos alertas (área do aluno, alertas.aulanota10.com).
+#
+# Decisão do Samuel de 10/12/2026 (seção 16/23): a fila do dia nasce aqui e o servidor da área só baixa,
+# casa com os alunos e envia às 14h. Roda de domingo a sexta às 13h20 de Fortaleza, depois da cadeia
+# (o extrator grava no vigia-documentos até umas 12h). Sem dado pessoal: mensagens por edital, área e
+# público (cota ou não). A fila vai cifrada com a chave pública do servidor (alertas/envio/chave-servidor.txt),
+# porque este repositório é público; só o servidor abre. O estado de ontem fica em alertas/envio/estado.json,
+# separado do estado do ensaio (alertas/estado/), que a tarefa de agente do ensaio regrava às 13h12.
+#
+# Não é tarefa de agente e não avisa ninguém: se a fila não chegar até as 18h, o servidor avisa o Samuel.
+# Uma rodada por dia: se o estado já é de hoje, nada muda.
+name: Fila do envio
+
+on:
+  schedule:
+    - cron: '20 16 * * 0-5'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'alertas/envio/chave-servidor.txt'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fila-envio
+  cancel-in-progress: false
+
+jobs:
+  fila:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Baixar o radar
+        uses: actions/checkout@v4
+        with:
+          path: radar
+
+      - name: Baixar só as extrações do vigia-documentos
+        uses: actions/checkout@v4
+        with:
+          repository: aulanota10/vigia-documentos
+          path: vigia
+          ssh-key: ${{ secrets.VIGIA_SSH_KEY }}
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout: |
+            extracoes
+            _vigia
+
+      - name: Biblioteca da cifra
+        run: python3 -m pip install --quiet --user "cryptography>=42"
+
+      - name: Testes do leitor, do concurso novo e da fila
+        working-directory: radar/alertas
+        run: python3 -W ignore -m unittest -q test_agenda test_concurso_novo test_modelos test_fila_envio
+
+      - name: Gerar a fila de hoje
+        working-directory: radar
+        run: |
+          python3 alertas/fila_envio.py --vigia ../vigia --estado alertas/envio/estado.json \
+            --chave alertas/envio/chave-servidor.txt --saida alertas/envio
+
+      - name: Gravar
+        working-directory: radar
+        run: |
+          git add alertas/envio/estado.json alertas/envio/fila.cifrada.json alertas/envio/ultima.json
+          if git diff --cached --quiet; then
+            echo "Sem mudança."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Fila do envio: $(TZ=America/Fortaleza date '+%d/%m/%Y %H:%M')"
+          for n in 1 2 3 4; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((n * 5))
+          done
+          echo "Não consegui gravar depois de 4 tentativas." >&2
+          exit 1
