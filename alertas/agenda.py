@@ -80,6 +80,8 @@ DIAS_SEQUENCIA = 7  # compromisso a até 7 dias leva os críticos dos DIAS_ANTES
 # "Comparecimento obrigatório 30 minutos antes da leitura da prova escrita" (UERJ, item 11.2; conferência de 01/11/2026)
 ANTES_DE = re.compile(r"\b\d+\s*(?:[(\[][^)\]]*[)\]]\s*)?minutos?\s+antes\s+d", re.I)
 # A rotina "Alertas do Radar, ensaio diário" roda de domingo a sexta: sábado (weekday 5) não tem rodada.
+# A fila do envio aos alunos (fila_envio.py) roda todos os dias desde 10/12/2026, mas a regra da véspera não mudou:
+# o compromisso de sábado continua avisado na sexta, porque o aviso do dia sairia às 14h, depois do compromisso.
 SEM_RODADA = {5}
 # sessão sem o candidato (UFRGS 08: "Sessão de Avaliação do Exame de Títulos e Trabalhos, sessão não pública")
 SEM_CANDIDATO = re.compile(r"n[ãa]o p[úu]blica|sem (a )?(necessidade d[ae] )?presen[çc]a|presen[çc]a apenas d|presen[çc]a n[ãa]o obrigat|de presen[çc]a n[ãa]o obrigat|presen[çc]a facultativa", re.I)
@@ -883,6 +885,36 @@ def critico(e):
     if t in ("outro", "procedimento_cotas"):
         return bool((f == "fixa" or i == j) and (PRESENCA.search(lit) or (t == "outro" and LEITURA.search(lit))))
     return bool(ELIMINA.search(lit)) and t not in PRAZOS and (f == "fixa" or i == j)
+
+
+def regra_agendada(e, eventos, tem_res_final):
+    """Regra dos avisos agendados de um evento: ([(marco, [dias de antecedência])], período). A regra vem None quando
+    o evento não tem aviso agendado. É a mesma escolha que o laço de executar() fazia em linha; saiu para uma função
+    em 10/12/2026 para a exportação da área do aluno (exportar_area.py) mostrar ao aluno quando ele será avisado sem
+    repetir a regra. O que depende da rodada (leitura pendente, área retida) continua no laço."""
+    f, i, j, _ = intervalo(e.get("data"))
+    regra = REGRAS.get(e["tipo_evento"])
+    presenca = e["tipo_evento"] == "outro" and (f == "fixa" or i == j) and PRESENCA.search(e.get("descricao_literal") or "")
+    if presenca:
+        regra = REGRA_PRESENCA
+    periodo = periodo_da_prova(e) and not prova_com_dia_marcado(e, eventos)
+    if not regra or f not in ("fixa", "janela") or (janela_longa(e) and not periodo):
+        return None, periodo
+    if periodo:
+        regra = REGRA_PERIODO
+    individual = horario_individual(e)
+    if individual or (e["tipo_evento"] == "outro" and f == "janela" and not presenca):
+        regra = [("ini" if individual else "fim", [2])]
+    if prazo_fixo(e["tipo_evento"], e["data"]):  # data fixa de prazo é o último dia: todos os avisos contam do fim (UFRJ 942, recurso "até 31/10")
+        regra = [("fim", sorted({n for _, ants in regra for n in ants}, reverse=True))]
+    if e["tipo_evento"] == "homologacao_resultado" and tem_res_final:
+        return None, periodo
+    return regra, periodo
+
+
+def tem_resultado_final(eventos):
+    return any(e["tipo_evento"] == "resultado_final" and e["estado"] == "vigente" and intervalo(e["data"])[1]
+               for e in eventos)
 
 
 def maior_antecedencia(e):
@@ -1743,8 +1775,7 @@ def executar(vigia, hoje, anterior):
         edital = next((x["caminho"] for x in c["_triagem"] if x.get("tipo") == "edital_abertura"
                        and (x.get("pertence") or {}).get("valor") != "nao"), None)
         ev_estado = {}
-        tem_res_final = any(e["tipo_evento"] == "resultado_final" and e["estado"] == "vigente"
-                            and intervalo(e["data"])[1] for e in c["eventos"])
+        tem_res_final = tem_resultado_final(c["eventos"])
 
         # prazo relativo com âncora datada: a conta do edital vira data (conferência de 27/10/2026)
         derivados, cobre = resolver_relativas(c["eventos"], nomes_area, hoje)
@@ -1866,27 +1897,13 @@ def executar(vigia, hoje, anterior):
                         avisos[(slug, d)].append(doc_da_area(item, d, novos, triagem))
 
             # alerta agendado
-            regra = REGRAS.get(e["tipo_evento"])
-            presenca = e["tipo_evento"] == "outro" and (f == "fixa" or i == j) and PRESENCA.search(e.get("descricao_literal") or "")
-            if presenca:
-                regra = REGRA_PRESENCA
-            periodo = periodo_da_prova(e) and not prova_com_dia_marcado(e, c["eventos"])
-            if not regra or f not in ("fixa", "janela") or (pendentes_leitura and retidas is None) or (janela_longa(e) and not periodo):
+            regra, periodo = regra_agendada(e, c["eventos"], tem_res_final)
+            if not regra or (pendentes_leitura and retidas is None):
                 continue
             if retidas:
                 dest = [x for x in (nomes_area if dest == [None] else dest) if x not in retidas and x not in canceladas]
                 if not dest:
                     continue
-            if periodo:
-                regra = REGRA_PERIODO
-            individual = horario_individual(e)
-            if individual or (e["tipo_evento"] == "outro" and f == "janela" and not presenca):
-                regra = [("ini" if individual else "fim", [2])]
-            prazo = prazo_fixo(e["tipo_evento"], e["data"])
-            if prazo:  # data fixa de prazo é o último dia: todos os avisos contam do fim (UFRJ 942, recurso "até 31/10")
-                regra = [("fim", sorted({n for _, ants in regra for n in ants}, reverse=True))]
-            if e["tipo_evento"] == "homologacao_resultado" and tem_res_final:
-                continue
             disparou, feitos = False, set()
             for marco, ants in regra:
                 ref = i if marco == "ini" else j

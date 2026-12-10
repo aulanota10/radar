@@ -1,7 +1,8 @@
 # Fila do envio diário dos alertas (área do aluno, alertas.aulanota10.com).
 #
 # Decisão do Samuel de 10/12/2026 (seção 16/23): a fila do dia nasce aqui e o servidor da área só baixa,
-# casa com os alunos e envia às 14h. Roda de domingo a sexta às 13h20 de Fortaleza, depois da cadeia
+# casa com os alunos e envia às 14h. Roda todos os dias às 13h20 de Fortaleza (o sábado entrou em 10/12/2026,
+# por decisão do Samuel: só o envio aos alunos; a cadeia de agentes continua sem sábado), depois da cadeia
 # (o extrator grava no vigia-documentos até umas 12h). Sem dado pessoal: mensagens por edital, área e
 # público (cota ou não). A fila vai cifrada com a chave pública do servidor (alertas/envio/chave-servidor.txt),
 # porque este repositório é público; só o servidor abre. O estado de ontem fica em alertas/envio/estado.json,
@@ -13,7 +14,7 @@ name: Fila do envio
 
 on:
   schedule:
-    - cron: '20 16 * * 0-5'
+    - cron: '20 16 * * *'
   workflow_dispatch:
   push:
     branches: [main]

@@ -144,6 +144,11 @@ def concursos_novos(concursos, anterior, hoje, vigia):
 
 def montar(vigia, hoje, anterior):
     agenda.CORTE_HOJE, agenda.HORA_RODADA = CORTE, CORTE
+    # Desde 10/12/2026 a fila roda também no sábado (decisão do Samuel: o envio aos alunos sai todos os dias). A regra
+    # do leitor não mudou: o compromisso de sábado continua avisado na sexta, como véspera (agenda.SEM_RODADA), porque
+    # o aviso do próprio dia sairia às 14h, depois de quase tudo o que acontece de manhã. O que a rodada de sábado
+    # traz é o gatilho que cai no sábado (dois dias antes de um resultado de segunda, prazo que termina no domingo),
+    # que antes só saía no domingo.
     concursos, agenda_, avisos, rel, estado, base = agenda.executar(vigia, hoje, anterior)
     fila = {"versao": VERSAO, "dia": hoje.isoformat(), "base": base,
             "editais": editais_do_dia(concursos, avisos, hoje),
