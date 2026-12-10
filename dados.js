@@ -37963,7 +37963,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-09-13",
           "fim": "2027-04-26",
-          "nota": "Datas por área: 02 (Engenharias/ Engenharia Sanitária): 13/09 a 26/04; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 26/10; 03 (Ciências Exatas e da Terra/ Matemática): 27/10; 05 (Ciências Exatas e da Terra/ Geociências/…): 16/11; 06 (Ciências Exatas e da Terra/ Geociências/…): 27/11; demais áreas: 13/09 a 27/12"
+          "nota": "Datas por área: 02 (Engenharias/ Engenharia Sanitária): 13/09 a 26/04; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 26/10; 03 (Ciências Exatas e da Terra/ Matemática): 27/10; 05 (Ciências Exatas e da Terra/ Geociências/…): 16/11; 06 (Ciências Exatas e da Terra/ Geociências/…): 27/11; 01 (Ciências Agrárias/ Medicina Veterinária/…): 21/12; demais áreas: 13/09 a 27/12"
         },
         "detalhe": {
           "duracao": "5 horas",
@@ -37977,8 +37977,9 @@ window.CONCURSOS = [
         "tipo": "pratica",
         "carater": "",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "O cronograma de cada etapa do certame será publicado e atualizado na página do concurso"
+          "tipo": "exata",
+          "valor": "2027-03-08",
+          "nota": "Datas por área: 01 (Ciências Agrárias/ Medicina Veterinária/…): 08/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {}
       },
@@ -37989,8 +37990,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-19",
-          "fim": "2027-03-02",
-          "nota": "Datas por área: 03 (Ciências Exatas e da Terra/ Matemática): 19/11; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 24/11; 05 (Ciências Exatas e da Terra/ Geociências/…): 01/12; 02 (Engenharias/ Engenharia Sanitária): 26/02; 06 (Ciências Exatas e da Terra/ Geociências/…): 02/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
+          "fim": "2027-03-08",
+          "nota": "Datas por área: 03 (Ciências Exatas e da Terra/ Matemática): 19/11; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 24/11; 05 (Ciências Exatas e da Terra/ Geociências/…): 01/12; 02 (Engenharias/ Engenharia Sanitária): 26/02; 06 (Ciências Exatas e da Terra/ Geociências/…): 02/03; 01 (Ciências Agrárias/ Medicina Veterinária/…): 08/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {
           "duracao": "Aula de no mínimo 40 e no máximo 50 minutos",
@@ -38012,8 +38013,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-17",
-          "fim": "2027-03-02",
-          "nota": "Datas por área: 03 (Ciências Exatas e da Terra/ Matemática): 17/11; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 23/11; 05 (Ciências Exatas e da Terra/ Geociências/…): 30/11; 02 (Engenharias/ Engenharia Sanitária): 26/02; 06 (Ciências Exatas e da Terra/ Geociências/…): 02/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
+          "fim": "2027-03-08",
+          "nota": "Datas por área: 03 (Ciências Exatas e da Terra/ Matemática): 17/11; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 23/11; 05 (Ciências Exatas e da Terra/ Geociências/…): 30/11; 02 (Engenharias/ Engenharia Sanitária): 26/02; 06 (Ciências Exatas e da Terra/ Geociências/…): 02/03; 01 (Ciências Agrárias/ Medicina Veterinária/…): 08/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {},
         "peso": "3"
@@ -54316,7 +54317,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 16 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 17 documentos de alteração publicados depois",
     "vagas": "24 vagas",
     "areas": "23 áreas, entre elas Ciência da Computação (ou Informática) OU Engenharias - Subárea: Análise de Algoritmos e Complexidade de Computação ou Metodologia e Técnicas da Computação ou Banco de Dados ou Sistemas de Informação ou Linguagens de Programação ou Inteligência Artificial ou Inteligência Computacional, Ciência da Computação (ou Informática) OU Engenharias - Subárea: Sistemas de Computação OU Arquitetura de Sistemas de Computação OU Hardware OU Linguagens de Programação OU Metodologia e Técnicas da Computação OU Sistemas de Informação OU Inteligência Artificia, Interdisciplinar, Sociologia, Odontologia (4.02.00.00- 0) - Subárea: Clínica Odontológica (4.02.01.00-7) - Especialidade: em Dentística ou Prótese Dentária e Ciências Exatas e da Terra/Química",
     "campi": "Conceição do Mato Dentro, Diamantina, Janaúba, Teófilo Otoni e Unaí",
@@ -54351,8 +54352,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-12-14",
-          "fim": "2027-04-26",
-          "nota": "Para Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…), o documento traz 15/02/2026 a 26/02/2026, com o ano provavelmente trocado; confira na página do concurso. Datas por área: Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.21 (Educação (70800006) - Subárea: Fundamentos…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12 a 05/02; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 14/12 a 17/02; Área 101.1 (Ciência da Computação (ou Informática) OU…), Área 101.3 (Interdisciplinar, Sociologia) e Área 101.20 (Economia): 28/12 a 15/02; Área 101.2 (Ciência da Computação (ou Informática) OU…): 29/12 a 22/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 22/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 01/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04"
+          "fim": "2027-05-31",
+          "nota": "Datas por área: Área 101.1 (Ciência da Computação (ou Informática) OU…), Área 101.2 (Ciência da Computação (ou Informática) OU…), Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.3 (Interdisciplinar, Sociologia): 15/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 22/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 01/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.20 (Economia): 15/03 a 31/05"
         },
         "detalhe": {
           "duracao": "4 horas"
@@ -54376,9 +54377,9 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2026-12-28",
-          "fim": "2027-05-05",
-          "nota": "Datas por área: Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.3 (Interdisciplinar, Sociologia): 30/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
+          "valor": "2027-01-18",
+          "fim": "2027-05-31",
+          "nota": "Datas por área: Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.20 (Economia): 15/03 a 31/05; Área 101.3 (Interdisciplinar, Sociologia): 30/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos",
@@ -54399,9 +54400,9 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2026-12-28",
-          "fim": "2027-04-16",
-          "nota": "Datas por área: Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 04/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 10/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 08/04"
+          "valor": "2027-01-18",
+          "fim": "2027-05-31",
+          "nota": "Datas por área: Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 04/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 10/03; Área 101.20 (Economia): 15/03 a 31/05; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 08/04"
         },
         "detalhe": {}
       },
@@ -54411,9 +54412,9 @@ window.CONCURSOS = [
         "carater": "Classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2026-12-28",
-          "fim": "2027-05-06",
-          "nota": "Datas por área: Área 101.20 (Economia): 28/12 a 15/02; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.3 (Interdisciplinar, Sociologia): 31/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
+          "valor": "2027-01-18",
+          "fim": "2027-05-31",
+          "nota": "Datas por área: Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.20 (Economia): 15/03 a 31/05; Área 101.3 (Interdisciplinar, Sociologia): 31/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
         },
         "detalhe": {}
       },
@@ -54430,7 +54431,7 @@ window.CONCURSOS = [
     ],
     "periodo_provas": {
       "inicio": "2026-12-14",
-      "fim": "2027-05-05"
+      "fim": "2027-05-31"
     },
     "logo": "ufvjm.png",
     "formacoes_status": "edital",
@@ -56066,7 +56067,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "101/2026",
       "publicacao": "2026-09-24",
-      "alteracoes": 16
+      "alteracoes": 17
     },
     "vagas_total": 24
   },
@@ -72541,6 +72542,9 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "inscritos": {
+      "01": 28
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -99383,7 +99387,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 7 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 9 documentos de alteração publicados depois",
     "vagas": "25 vagas",
     "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
     "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
@@ -99485,6 +99489,7 @@ window.CONCURSOS = [
       "Agrárias",
       "Exatas",
       "Computação",
+      "Engenharias",
       "Humanas",
       "Educação",
       "Letras",
@@ -99940,7 +99945,7 @@ window.CONCURSOS = [
         "area": "Computação Moderna: Algoritmos, Linguagens e Inteligência Artificial",
         "campus": "Instituto de Informática - Departamento de Informática Aplicada",
         "vagas": 2,
-        "requisito": "Doutorado em Computação ou doutorado com outra denominação, desde que o título tenha sido expedido ou reconhecido por programa de pós-graduação vinculado à área de avaliação Ciência da Computação da CAPES",
+        "requisito": "Doutorado em Computação ou doutorado com outra denominação, desde que o título tenha sido expedido ou reconhecido por programa de pós-graduação vinculado à área de avaliação Ciência da Computação da CAPES, ou por programa vinculado à área de avaliação Engenharias IV da CAPES, cujo título (ou histórico/certidão oficial do programa) registre expressamente ênfase ou área de concentração em Engenharia da Computação (ou Engenharia de Computação).",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
         "fonte": "1.2.7, p. 2",
@@ -99966,6 +99971,15 @@ window.CONCURSOS = [
             "area_literal": "Ciência da Computação",
             "curso": null,
             "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias IV",
+            "curso": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100955,6 +100969,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-09",
+        "documento": "Edital de Retificação nº 43",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-12-09",
+        "documento": "Programas, Disposições e Diretrizes das Provas (Computação Moderna: Algoritmos…",
+        "muda": "prova de títulos"
+      },
+      {
         "data": "2026-12-07",
         "documento": "Edital de Retificação nº 42",
         "muda": "vagas"
@@ -101001,7 +101025,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11/2026",
       "publicacao": "2026-11-25",
-      "alteracoes": 7
+      "alteracoes": 9
     },
     "vagas_total": 25
   },
@@ -111549,7 +111573,25 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-10",
+    "logo": "ufca.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Computação",
+      "Educação",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Computação",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -112825,23 +112867,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Computação",
-      "Educação",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Computação",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-10",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -112866,9 +112893,6 @@ window.CONCURSOS = [
       ],
       "fonte": "item 2.1, p. 3"
     },
-    "logo": "ufca.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -112956,7 +112980,18 @@ window.CONCURSOS = [
       "inicio": "2027-01-31",
       "fim": "2027-01-31"
     },
-    "no_radar_desde": "2026-12-10",
+    "logo": "ufdpar.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Computação",
+      "Engenharias",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Computação",
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -113265,16 +113300,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Computação",
-      "Engenharias",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Computação",
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-10",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -113314,9 +113341,6 @@ window.CONCURSOS = [
       ],
       "formula": "A nota final corresponderá à soma das notas das provas escrita, didática e de títulos. Os candidatos serão classificados por área, em ordem decrescente da nota final."
     },
-    "logo": "ufdpar.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -113419,7 +113443,22 @@ window.CONCURSOS = [
       "inicio": "2027-02-21",
       "fim": "2027-04-04"
     },
-    "no_radar_desde": "2026-12-10",
+    "logo": "unifap.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Arquitetura e Design",
+      "Humanas",
+      "Sociais Aplicadas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "1001",
@@ -113865,20 +113904,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Arquitetura e Design",
-      "Humanas",
-      "Sociais Aplicadas"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-10",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -113927,9 +113954,6 @@ window.CONCURSOS = [
       ],
       "formula": "16.1: nota final = soma das notas da Prova Escrita, da Prova Didática e da Prova de Títulos (cada uma de 0 a 10, calculadas na forma dos subitens 10.15.3, 11.24 e 12.13), em escala de 0 a 30 pontos, até a segunda casa decimal, sem arredondamento. Nota mínima 7,0 na escrita e na didática (9.2)."
     },
-    "logo": "unifap.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [
       "Prova didática: os critérios somam 90 pontos, mas o edital declara total de 100. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
@@ -113948,5 +113972,2677 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 11
+  },
+  {
+    "id": "ufma-400-2026",
+    "sigla": "UFMA",
+    "instituicao": "Universidade Federal do Maranhão",
+    "nivel": "Magistério Superior",
+    "uf": "MA",
+    "numero_edital": "Edital nº 400/2026",
+    "vagas": "40 vagas",
+    "areas": "34 áreas, entre elas Ciências Exatas e da Terra / Probabilidade e Estatística, Ciências Exatas e da Terra / Matemática / Geometria e Topologia / Geometria Diferencial, Matemática, Computação / Engenharia e Arquitetura de Software e Computação / Inteligência Artificial",
+    "campi": "São Luís/MA, Bacabal/MA, Balsas/MA, Imperatriz/MA, Pinheiro/MA, Grajaú/MA, São Bernardo/MA, Coordenação do Curso de Matemática - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Ciência e Tecnologia (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Engenharia da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís) e Coordenação do Curso de Ciência da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+    "titulacao": "Conforme a área",
+    "regime": "Dedicação Exclusiva e 20 horas",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFMA",
+    "link_oficial": "https://portais.ufma.br/PortalProReitoria/progep/concursos_docentes/paginas/editais/edital.jsf?id=18311",
+    "inscricao": {
+      "inicio": "2026-12-11",
+      "fim": "2027-01-06",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 300,00. Pedido de isenção de 11/12 a 15/12"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data, horário e local no Edital Próprio do 11.2"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "PROVA PRÁTICA",
+        "tipo": "pratica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data no Edital Próprio do 11.2; realizada depois da didática (12.10)"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "PROVA DIDÁTICA",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "data, horário e local no Edital Próprio do 11.2; horário de cada candidato pela ordem sorteada"
+        },
+        "detalhe": {
+          "duracao": "De 45 a 55 minutos. Menos de 45 minutos tem desconto na nota",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: Plano de Aula; Domínio de conteúdo; Gestão do Tempo de Aula; Relação teoria/prática; Uso de Recursos",
+          "plano_de_aula": "Exigido: entregue em 3 (três) vias, de igual teor e forma, antes do início da aula",
+          "recursos": "Proibidos: gravação ou transmissão da prova didática pelo público presente. A cédula da didática traz o item \"Uso de Recursos\" e o art. 24, § 11, considera a habilidade de utilizar os recursos de comunicação e as técnicas de ensino; o edital não lista recursos da sala"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "PROJETO DE PESQUISA",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a prova didática e a prática (12.10), pela ordem sorteada; data no Edital Próprio do 11.2"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em data posterior às demais provas (12.26)"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "sem data no edital (14.7)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-10",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ciências Exatas e da Terra / Probabilidade e Estatística",
+        "campus": "Coordenação do Curso de Matemática - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Bacharelado em Estatística E Titulação: Doutorado em Ciência de Dados ou Matemática Aplicada e Ciência de Dados ou Ciência da Computação ou Ciência da Computação e Matemática Computacional ou Computação Aplicada ou Engenharia da Computação ou Matemática Computacional ou Matemática Aplicada. OU Formação: Bacharelado em qualquer área do conhecimento E Titulação: Doutorado em Estatística ou Estatística e Ciência de Dados.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 20",
+        "formacoes": [
+          {
+            "curso": "Estatística",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação e Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação Aplicada",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Ciências Exatas e da Terra / Matemática / Geometria e Topologia / Geometria Diferencial",
+        "campus": "Coordenação do Curso de Matemática - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Matemática - Bacharelado ou Física -Bacharelado ou Bacharelado em Ciência da Computação ou Matemática - Licenciatura ou Física - Licenciatura ou Bacharelado em qualquer curso de Engenharia das Ciências Exatas E Titulação: Doutorado em Matemática.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 21",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Matemática",
+        "campus": "Coordenação do Curso de Ciência e Tecnologia (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Matemática ou Matemática Aplicada ou Matemática Computacional ou Engenharia Matemática ou Estatística ou Ciências Exatas ou Ciências Naturais E Titulação: Doutorado em Matemática ou Matemática Aplicada ou Matemática Computacional ou Engenharia Matemática ou Estatística.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 21",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática Aplicada",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática Computacional",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Estatística",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Exatas",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Naturais",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Matemática",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Computação / Engenharia e Arquitetura de Software",
+        "campus": "Coordenação do Curso de Engenharia da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 2,
+        "requisito": "Formação: Graduação em Ciência da Computação ou Engenharia de Software ou Engenharia da Computação ou Sistemas de Informação ou Engenharia Elétrica ou Engenharia de Controle e Automação ou Engenharia eletrônica ou Engenharia Mecatrônica ou Licenciatura em Computação ou Licenciatura em Informática ou Bacharelado em Informática E Titulação: Doutorado em Ciência da Computação ou Engenharia Elétrica com Ênfase em Computação ou Engenharia de Computação ou Computação Aplicada ou Engenharia de Software",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 22",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Controle e Automação",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Informática",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Informática",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação Aplicada",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05",
+        "area": "Computação / Inteligência Artificial",
+        "campus": "Coordenação do Curso de Ciência da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 2,
+        "requisito": "Formação: Licenciatura ou Bacharelado ou Engenharia na Área de Computação OU Licenciatura ou Bacharelado em Matemática OU Engenharia Elétrica. E Titulação: Doutorado em Computação OU Doutorado com outras denominações, desde que tenham sido emitidos ou reconhecidos por Programas cuja \"Área de Avaliação\" na CAPES seja \"Computação\" OU Doutorado emitido ou reconhecido por Programas cuja \"Área de Avaliação\" na CAPES seja diferente da área de \"Computação\", mas obtido na Área de Concentração “Computação”.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 22",
+        "formacoes": [
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia na Área de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06",
+        "area": "Engenharias / Engenharia Química / Modelagem, Simulação, Síntese, Otimização e Controle de Processos",
+        "campus": "Coordenação do Curso de Engenharia Química (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Engenharia Química E Titulação: Doutorado em Engenharia Química ou Química ou Engenharia de Alimentos ou Biotecnologia ou Ciências dos Materiais ou Engenharia de Petróleo.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 23",
+        "formacoes": [
+          {
+            "curso": "Engenharia Química",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Química",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Química",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Alimentos",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biotecnologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências dos Materiais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Petróleo",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Engenharias / Engenharia de Transportes",
+        "campus": "Coordenação do Curso de Engenharia de Transportes (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Engenharia de Transportes ou Engenharia Civil ou Engenharia de Transportes e Logística ou Tecnólogo em Estradas E Titulação: Doutorado em Engenharia de Transportes ou Engenharia Civil, com ênfase em Transportes e Logística aplicada a Transportes ou Logística, com ênfase em Transportes ou Engenharia Portuária, com ênfase em Transportes.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 23",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Transportes",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Transportes e Logística",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Transportes",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Civil",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Logística",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Portuária",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08",
+        "area": "Física da Matéria Condensada (experimental) / Estrutura de Líquidos e Sólidos; Cristalografia/ Difração de raios X de Monocristais",
+        "campus": "Coordenação do Curso de Física - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Física E Titulação: Doutorado em Física.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Exatas e Tecnologia), p. 24",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Física",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09",
+        "area": "Teoria econômica",
+        "campus": "Coordenação do Curso de Ciências Econômicas (Centro de Ciências Sociais – CCSO - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Ciências Econômicas E Titulação: Doutorado em qualquer área de conhecimento das Ciências Sociais.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Sociais), p. 24"
+      },
+      {
+        "codigo": "10",
+        "area": "Educação / Didática e Metodologias de Ensino",
+        "campus": "Coordenação do Curso de Pedagogia (Centro de Ciências Sociais – CCSO - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Pedagogia E Titulação: Doutorado em Educação",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Sociais), p. 24",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Música / Educação Musical / Instrumentos de Teclas",
+        "campus": "Coordenação do Curso de Música (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Música ou Educação Artística - Música E Titulação: Doutorado em Música ou Artes ou Educação (Com tese relacionada à área de Música).",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 25"
+      },
+      {
+        "codigo": "12",
+        "area": "Música / Música Popular",
+        "campus": "Coordenação do Curso de Música (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Música ou Educação Artística - Música E Titulação: Doutorado em Música ou Artes ou Estudos Culturais (Com tese relacionada à área de Música).",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 25"
+      },
+      {
+        "codigo": "13",
+        "area": "Ciência Política",
+        "campus": "Coordenação do Curso de Ciências Sociais - Licenciatura (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Ciências Sociais ou Ciência Política E Titulação: Doutorado em Ciência Política ou Sociologia Política ou Ciências Sociais ou ou Políticas Públicas ou Relações Internacionais",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 26",
+        "formacoes": [
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência Política",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Política",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia Política",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Políticas Públicas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Relações Internacionais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14",
+        "area": "Linguística, Letras e Arte / Letras / Libras",
+        "campus": "Coordenação do Curso de Letras - Língua Portuguesa e Libras (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Letras-Libras ou Letras-Língua Portuguesa e Libras E Titulação: Doutorado em Linguística ou Letras ou Estudos da Tradução ou Educação. Obs: A Prova Didática e a Defesa do Projeto de Pesquisa serão realizadas na Língua Brasileira de Sinais (LIBRAS)",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 26",
+        "formacoes": [
+          {
+            "curso": "Letras-Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15",
+        "area": "Letras / Línguas Estrangeiras Modernas / Ensino e Estágio de Língua Francesa",
+        "campus": "Coordenação do Curso de Letras – Português e Francês (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Letras com habilitacão em língua francesa (Licenciatura em Letras – Francês ou Letras – Português e Francês) E Titulação: Doutorado em Linguística ou Linguística Aplicada ou Estudos da Linguagem ou Estudos Linguísticos ou Letras. Obs: As Provas (Escrita e Didática) serão realizadas em Língua Francesa.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 27",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Linguísticos",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "16",
+        "area": "Psicologia do Trabalho e Organizacional",
+        "campus": "Coordenação do Curso de Psicologia (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 2,
+        "requisito": "Formação: Graduação em Psicologia E Titulação: Doutorado em Psicologia ou Saúde Coletiva ou Ciências da Saúde ou Políticas Públicas ou Ciências Sociais ou Administração ou Cultura e Sociedade.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 27",
+        "formacoes": [
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Políticas Públicas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cultura e Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "17",
+        "area": "História da Filosofia",
+        "campus": "Coordenação do Curso de Filosofia (Centro de Ciências Humanas – CCH - Campus de São Luís)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Filosofia ou Ciências Humanas com habilitação em Filosofia E Titulação: Doutorado em Filosofia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências Humanas), p. 28",
+        "formacoes": [
+          {
+            "curso": "Filosofia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Humanas",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "18",
+        "area": "Letras, Linguística e Artes/ Linguística/Teoria e Análise Linguística",
+        "campus": "Coordenação do Curso de Letras (Centro de Ciências de Bacabal - CCBA - Campus de Bacabal)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Letras-Português E Titulação: Doutorado em Letras ou Linguística ou Estudos da Linguagem ou Estudos Linguísticos",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Bacabal), p. 28",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Linguísticos",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "19",
+        "area": "Administração",
+        "campus": "Coordenação do Curso de Ciência e Tecnologia (Centro de Ciências de Balsas - CCBL - Campus de Balsas)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Administração ou Engenharia de Produção ou Engenharia de Gestão E Titulação: Doutorado em qualquer área do conhecimento",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Balsas), p. 29",
+        "formacoes": [
+          {
+            "curso": "Administração",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "20",
+        "area": "Engenharias / Engenharia Sanitária",
+        "campus": "Coordenação do Curso de Engenharia Ambiental e Sanitária (Centro de Ciências de Balsas - CCBL - Campus de Balsas)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Engenharia Ambiental ou Engenharia Ambiental e Sanitária ou Engenharia Sanitária e Ambiental ou Engenharia Sanitária. E Titulação: Doutorado em Engenharias.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Balsas), p. 29",
+        "formacoes": [
+          {
+            "curso": "Engenharia Ambiental",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Ambiental e Sanitária",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Sanitária e Ambiental",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Sanitária",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "21",
+        "area": "Multimídia e Tecnologias da Comunicação",
+        "campus": "Coordenação do Curso de Jornalismo (Centro de Ciências de Imperatriz – CCIM - Campus de Imperatriz)",
+        "vagas": 1,
+        "requisito": "Formação: Comunicação Social com habilitação em Jornalismo ou Comunicação Social com habilitação em Publicidade e Propaganda ou Comunicação Social com habilitação em Radialismo ou Comunicação Social com habilitação em Midialogia ou Comunicação Social com habilitação em Relações Públicas ou Comunicação Social com habilitação em Comunicação Digital ou Jornalismo ou Publicidade e Propaganda ou Radialismo ou Relações Públicas ou Rádio, TV e Internet ou Cinema ou Cinema e Audiovisual ou Audiovisual ou Produção Audiovisual ou Produção Editorial ou Multimeios ou Estudos de Mídia ou Mídias Audiovisuais ou Comunicação em Mídias Digitais ou Comunicação e Multimeios ou Comunicação Digital ou Produção Multimídia ou Sistemas e Mídias Digitais. E Titulação: Doutorado em Comunicação ou Comunicação Social ou Comunicação e Cultura ou Comunicação e Cultura Contemporâneas ou Comunicação e Informação ou Comunicação e Sociedade ou Comunicação e Territorialidades ou Comunicação e Linguagens ou Comunicação, Linguagens e Cultura ou Comunicação e Práticas de Consumo ou Comunicação e Semiótica ou Inovação na Comunicação ou Inovação em Comunicação ou Inovação em Comunicação e Economia Criativa ou Comunicação e Inovação Social ou Ciências da Comunicação ou Ciência da Informação ou Estudos da Mídia ou Mídia e Cotidiano ou Jornalismo ou Artes Visuais ou Meios e Processos Audiovisuais ou Multimeios ou Cinema e Audiovisual ou Imagem e Som ou Mídia e Tecnologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Imperatriz), p. 30",
+        "formacoes": [
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Jornalismo",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Publicidade e Propaganda",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Cinema",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Cinema e Audiovisual",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Audiovisual",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Multimeios",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Cultura",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Cultura Contemporâneas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Informação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Sociedade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Territorialidades",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Linguagens",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação, Linguagens e Cultura",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Práticas de Consumo",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Semiótica",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Inovação na Comunicação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Inovação em Comunicação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Inovação em Comunicação e Economia Criativa",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação e Inovação Social",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Informação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Mídia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Mídia e Cotidiano",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Meios e Processos Audiovisuais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Multimeios",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema e Audiovisual",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imagem e Som",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Mídia e Tecnologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "22",
+        "area": "Assistência de Enfermagem na Atenção Hospitalar",
+        "campus": "Coordenação do Curso de Enfermagem (Centro de Ciências de Imperatriz – CCIM - Campus de Imperatriz)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Enfermagem E Titulação: Doutorado em qualquer área da Saúde.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Imperatriz), p. 32",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "23",
+        "area": "Ciências da Saúde",
+        "campus": "Coordenação do Curso de Enfermagem (Centro de Ciências de Imperatriz – CCIM - Campus de Imperatriz)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em qualquer curso da área da Saúde E Titulação: Doutorado em qualquer área da Saúde.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Imperatriz), p. 32",
+        "formacoes": [
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "24",
+        "area": "Práticas Médicas V, Atenção Integral à Saúde V, Estágio Curricular (Internato) – Pediatria",
+        "campus": "Coordenação do Curso de Medicina (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
+        "vagas": 2,
+        "requisito": "Formação: Graduação em Medicina E Titulação: Especialização e/ou Residência em Pediatria.",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas",
+        "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 33",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "especializacao",
+            "area_literal": "Pediatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Pediatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "25",
+        "area": "Práticas Médicas V / Atenção Integral à Saúde V e Estágio Curricular (Internato) – Ginecologia Obstetrícia",
+        "campus": "Coordenação do Curso de Medicina (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
+        "vagas": 2,
+        "requisito": "Formação: Graduação em Medicina E Titulação: Especialização e/ou Residência em Ginecologia e Obstetrícia.",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas",
+        "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 33",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "especializacao",
+            "area_literal": "Ginecologia e Obstetrícia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Ginecologia e Obstetrícia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "26",
+        "area": "Clínica Médica",
+        "campus": "Coordenação do Curso de Medicina (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
+        "vagas": 2,
+        "requisito": "Formação: Graduação em Medicina E Titulação: Especialização e/ou Residência em Clínica Médica.",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas",
+        "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 33",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "especializacao",
+            "area_literal": "Clínica Médica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Clínica Médica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "27",
+        "area": "Ciências Humanas / Geografia / Geografia Geral e do Brasil",
+        "campus": "Coordenação do Curso de Ciências Humanas / Geografia (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Geografia E Titulação: Doutorado em Geografia ou Políticas Públicas ou Educação ou Ciências Sociais.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 34",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Políticas Públicas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "28",
+        "area": "Tópicos de Matemática",
+        "campus": "Coordenação do Curso de Licenciatura em Ciências Naturais (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Matemática (Licenciatura ou Bacharelado) E Titulação: Doutorado em Matemática ou Matemática Aplicada ou Ensino ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 34",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "29",
+        "area": "Zoologia",
+        "campus": "Coordenação do Curso de Licenciatura em Ciências Naturais (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Ciências Biológicas (Licenciatura ou Bacharelado) E Titulação: Doutorado em Zoologia ou Ecologia ou Biodiversidade ou Biologia Animal ou Genética Animal ou Biologia Evolutiva ou Evolução e Diversidade.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 34",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Zoologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Animal",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética Animal",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Evolutiva",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Evolução e Diversidade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "30",
+        "area": "História",
+        "campus": "Coordenação do Curso de Licenciaturas em Ciências Humanas (Centro de Ciências de Grajaú - CCGR - Campus de Grajaú)",
+        "vagas": 1,
+        "requisito": "Formação: Licenciatura em História ou Licenciatura em Ciências Humanas / História E Titulação: Doutorado em História ou Políticas Públicas ou Ciências Sociais.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Grajaú), p. 35",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Humanas",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Políticas Públicas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "31",
+        "area": "Geografia",
+        "campus": "Coordenação do Curso de Licenciaturas em Ciências Humanas (Centro de Ciências de Grajaú - CCGR - Campus de Grajaú)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Geografia ou Licenciatura em Ciências Humanas/Geografia E Titulação: Doutorado em Geografia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Grajaú), p. 35",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Humanas",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "32",
+        "area": "Fundamentos da Educação, Diversidade e Diferenças Socioculturais",
+        "campus": "Coordenação do Curso de Licenciaturas em Ciências Humanas (Centro de Ciências de Grajaú - CCGR - Campus de Grajaú)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação (Licenciatura) em Pedagogia E Titulação: Doutorado em Educação",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Grajaú), p. 36",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "33",
+        "area": "Libras / Disciplinas Pedagógicas",
+        "campus": "Coordenação do Curso de Licenciaturas em Ciências Naturais (Centro de Ciências de Grajaú - CCGR - Campus de Grajaú)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Letras-Libras ou Letras com habilitação em Língua Portuguesa com Especialização em Libras ou Graduação em Pedagogia com Especialização em Libras E Titulação: Doutorado em Letras ou Linguística ou Estudos da Tradução ou Educação ou Educação Especial e Inclusiva. Obs: A Prova Didática e a Defesa do Projeto de Pesquisa serão realizadas na Língua Brasileira de Sinais (LIBRAS).",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de Grajaú), p. 36",
+        "formacoes": [
+          {
+            "curso": "Letras-Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial e Inclusiva",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Libras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial e Inclusiva",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Libras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial e Inclusiva",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "34",
+        "area": "Educação Musical",
+        "campus": "Coordenação do curso de Licenciatura em Linguagens e Códigos - Música (Centro de Ciências de São Bernardo - CCSB - Campus de São Bernardo)",
+        "vagas": 1,
+        "requisito": "Formação: Graduação em Linguagens e Códigos - Música ou Licenciatura em Música ou Bacharelado em Música E Titulação: Mestrado em Música ou Artes ou Educação ou Interdisciplinar em Sociais, Culturas e Humanidades.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I (Centro de Ciências de São Bernardo), p. 37",
+        "formacoes": [
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Música",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Música",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Interdisciplinar em Sociais, Culturas e Humanidades",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "20h",
+          "titulacao": "Especialização",
+          "vb": 3198.59,
+          "rt": 319.86,
+          "total": 3518.45
+        },
+        {
+          "regime": "20h",
+          "titulacao": "Mestrado",
+          "vb": 3198.59,
+          "rt": 799.65,
+          "total": 3998.24
+        },
+        {
+          "regime": "20h",
+          "titulacao": "Doutorado",
+          "vb": 3198.59,
+          "rt": 1839.19,
+          "total": 5037.78
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Especialização",
+          "vb": 4478.03,
+          "rt": 671.71,
+          "total": 5149.74
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Mestrado",
+          "vb": 4478.03,
+          "rt": 1679.26,
+          "total": 6157.29
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.33
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.63
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 8.1 (tabela), p. 8"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "A nota final do candidato será obtida pela soma simples das médias finais de cada prova, calculadas conforme o disposto no item 13.17, com a pontuação obtida na prova de títulos, conforme estabelecido no item 13.18."
+    },
+    "logo": "ufma.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufma-400-2026"
+      ],
+      "extraido_em": "2026-12-10",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "400/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 40
+  },
+  {
+    "id": "unicamp-fop-19787-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 06-P-19787/2026, publicado em 17/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Patologia Oral",
+    "campi": "Departamento de Diagnóstico Oral da Faculdade de Odontologia de Piracicaba",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2027-01-04",
+      "fim": "2027-02-02",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-08-03"
+        },
+        "detalhe": {
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "2"
+      },
+      {
+        "nome": "Específica",
+        "tipo": "pratica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-08-16",
+          "fim": "2027-08-20"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-08-16",
+          "fim": "2027-08-20"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "10 pontos: I- Domínio do Conteúdo e Atualização Científica (0 a 2 pontos)… 0 a 2 pontos; II - Clareza e Organização da Exposição (0 a 2 pontos): Considera a… 0 a 2 pontos; III- Didática e Estratégias de Ensino (0 a 2 pontos): Analisa a… 0 a 2 pontos; IV- Capacidade de Comunicação e Postura (0 a 2 pontos): Avalia a… 0 a 2 pontos; V- Adequação ao Tempo e Gestão da Aula (0 a 2 pontos): Considera o… 0 a 2 pontos",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição). Facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição (9.4.2); o edital não diz que recursos a sala oferece"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-08-16",
+          "fim": "2027-08-20"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-08-16",
+          "fim": "2027-08-20"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-08-16",
+          "fim": "2027-08-20"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-09-10"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-08-03",
+      "fim": "2027-08-20"
+    },
+    "no_radar_desde": "2026-12-10",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Patologia Oral",
+        "campus": "Departamento de Diagnóstico Oral da Faculdade de Odontologia de Piracicaba",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). O edital não fixa formação no perfil desejável (1.3), que trata de experiência em pesquisa em Patologia Bucal e Maxilofacial, atuação didática, diagnóstico histopatológico e extensão; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova escrita, que é a primeira a ser realizada (8.2.1). 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; a classificação da Fase I não é considerada na sequência do concurso nem na classificação final (11.2.3.1); eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros (11.2.4). 8.3 e 8.4: a Fase II, apenas classificatória, tem análise do Plano de Trabalho entregue na inscrição, títulos (a primeira, 8.4.1), didática, arguição e específica. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 2, análise do Plano de Trabalho 1, títulos 2, didática 2, arguição 2, específica 2). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; maior nota na específica; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maior média na didática; maior média nos títulos; maior nota na específica; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-fop-19787-2026"
+      ],
+      "extraido_em": "2026-12-10",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "06-P-19787/2026",
+      "publicacao": "2026-11-17",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   }
 ];
