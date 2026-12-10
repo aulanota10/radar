@@ -1,56 +1,29 @@
 # Relatório do compilador do Radar · 10/12/2026
 
-131 concursos no dados.js gerado, 128 no publicado; 134 vieram das extrações.
+133 concursos no dados.js gerado, 131 no publicado; 136 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (18 concursos)
+## O que muda no Radar em relação ao publicado (8 concursos)
 
-**ufrgs-09-2026**
+**ufsm-198-2026**
+- Prova Escrita: nota da data alterada
+- Prova Prática: sem data → 08/03/2027
+- Prova Didática: 19/11/2026 a 02/03/2027 → 19/11/2026 a 08/03/2027
+- Prova de Defesa de Produção Intelectual: 17/11/2026 a 02/03/2027 → 17/11/2026 a 08/03/2027
+
+**ufvjm-101-2026**
+- Prova Escrita: 14/12/2026 a 26/04/2027 → 14/12/2026 a 31/05/2027
+- Prova Didática: 28/12/2026 a 05/05/2027 → 18/01/2027 a 31/05/2027
+- Prova defesa de projeto de atividades acadêmicas: 28/12/2026 a 16/04/2027 → 18/01/2027 a 31/05/2027
+- Prova de Títulos: 28/12/2026 a 06/05/2027 → 18/01/2027 a 31/05/2027
 - editais alterado
-
-**unespar-023-2026**
-- editais alterado
-
-**ifsuldeminas-188-2026**
-- editais alterado
-
-**urca-2026**
-- Resultado final: 16/12/2026 → 22/12/2026 a 07/01/2027
-- editais alterado
-
-**unesp-assistente-2026**
-- inscrição: encerrada → aberta
-- inscrição fim: 03/12/2026 → 02/02/2027
-
-**unilab-14-2026**
-- editais alterado
-
-**uerj-264-2026**
-- inscrição: aberta → encerrada
-
-**unilab-15-2026**
-- inscrição: aberta → encerrada
-
-**ufra-10-2026**
-- inscrição: abre_em_breve → aberta
 
 **ufrgs-11-2026**
 - editais alterado
 
-**ufopa-01-2026**
-- inscrição: abre_em_breve → aberta
-
-**furb-016-2026**
-- inscrição: encerrada → aberta
-- inscrição fim: 04/12/2026 → 17/12/2026
-- editais alterado
-
-**ufca-63-2026**
+**ufma-400-2026**
 - concurso novo no Radar
 
-**ufdpar-29-2026**
-- concurso novo no Radar
-
-**unifap-11-2026**
+**unicamp-fop-19787-2026**
 - concurso novo no Radar
 
 **furb-07-2026**
@@ -105,7 +78,7 @@ A extração deixou área sem total de vagas. Corrigir na extração; até lá o
 - texto corrigido de etapa:Prova didática:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
 - texto corrigido de etapa:Julgamento de títulos:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
 
-## Liberados após conferência (51 concursos)
+## Liberados após conferência (49 concursos)
 
 Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerado publica o valor da extração.
 
@@ -132,9 +105,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - Prova de Títulos: dados.js anterior 31/10/2026 a 13/12/2026, extração 13/12/2026 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-04): etapa:Prova de Títulos:data
 
-**urca-2026**
-- Resultado final: dados.js anterior 16/12/2026, extração 22/12/2026 a 07/01/2027 (liberado após conferência: publicada a extração)
-
 **ifmt-03-2026**
 - texto corrigido após conferência (2026-11-04): etapa:Prova de títulos (PT):data
 
@@ -160,6 +130,8 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-08): campi
 
 **ufsm-198-2026**
+- Prova Didática: dados.js anterior 19/11/2026 a 02/03/2027, extração 19/11/2026 a 08/03/2027 (liberado após conferência: publicada a extração)
+- Prova de Defesa de Produção Intelectual: dados.js anterior 17/11/2026 a 02/03/2027, extração 17/11/2026 a 08/03/2027 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **uema-2026**
@@ -185,7 +157,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - vagas: o dados.js anterior dizia "12 vagas", a extração soma 12 (liberado após conferência: publicada a extração)
 
 **unesp-assistente-2026**
-- inscrição fim: dados.js anterior 03/12/2026, extração 02/02/2027 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **unesp-titular-2026**
@@ -204,6 +175,10 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-08): campi
 
 **ufvjm-101-2026**
+- Prova Escrita: dados.js anterior 14/12/2026 a 26/04/2027, extração 14/12/2026 a 31/05/2027 (liberado após conferência: publicada a extração)
+- Prova Didática: dados.js anterior 28/12/2026 a 05/05/2027, extração 18/01/2027 a 31/05/2027 (liberado após conferência: publicada a extração)
+- Prova defesa de projeto de atividades acadêmicas: dados.js anterior 28/12/2026 a 16/04/2027, extração 18/01/2027 a 31/05/2027 (liberado após conferência: publicada a extração)
+- Prova de Títulos: dados.js anterior 28/12/2026 a 06/05/2027, extração 18/01/2027 a 31/05/2027 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **ufrn-109-2026**
@@ -275,8 +250,12 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 **ifg-02-2026**
 - texto corrigido após conferência (2026-12-07): campi
 
-**furb-016-2026**
-- inscrição fim: dados.js anterior 04/12/2026, extração 17/12/2026 (liberado após conferência: publicada a extração)
+## Dados novos trazidos pela extração (1 concursos)
+
+Etapas que estavam sem data no Radar e agora têm data publicada.
+
+**ufsm-198-2026**
+- Prova Prática agora tem data: 08/03/2027
 
 ## Mantido do dados.js anterior (25 concursos)
 
