@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 08/12/2026
+//  Última verificação: 10/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "08/12/2026";
+window.RADAR_ATUALIZADO = "10/12/2026";
 
 window.CONCURSOS = [
   {
@@ -1695,7 +1695,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 42 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 09/2026, publicado em 19/08/2026, com 44 documentos de alteração publicados depois",
     "vagas": "20 vagas (10 ampla concorrência, 5 pretos, 1 indígena, 4 PcD)",
     "areas": "16 áreas, entre elas Antropologia, Subárea: Teoria Antropológica, Arquitetura e Urbanismo, Subárea: Projeto Arquitetônico: fundamentos e tecnologia, Ciências Agrárias, Subárea: Entomologia Agrícola, Ciências da Saúde/Medicina, Subárea: Anatomia Patológica e Patologia Clínica e Direito, Subárea: Direito Internacional Público",
     "campi": "Instituto de Filosofia e Ciências Humanas - Departamento de Antropologia, Faculdade de Arquitetura - Departamento de Arquitetura, Faculdade de Agronomia - Departamento de Fitossanidade e Faculdade de Medicina - Departamento de Patologia",
@@ -2738,6 +2738,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-08",
+        "documento": "Cronograma Reformulado no Ato de Instalação (Imunologia), SEI 8300835",
+        "muda": "datas da prova escrita, datas da prova de títulos, datas e datas da prova didática"
+      },
+      {
+        "data": "2026-12-07",
+        "documento": "Cronograma Final Retificado (Ciências Agrárias, Entomologia Agrícola), SEI 8316398",
+        "muda": "datas da prova didática, datas e lotações"
+      },
+      {
         "data": "2026-12-02",
         "documento": "Cronograma Final (Ciências Agrárias, Entomologia Agrícola), SEI 8308195",
         "muda": "datas da prova de títulos, datas da prova didática, datas e lotações"
@@ -2786,16 +2796,6 @@ window.CONCURSOS = [
         "data": "2026-11-24",
         "documento": "Cronograma Reformulado (Ecofisiologia e Manejo de Plantas de Lavoura)",
         "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-23",
-        "documento": "Cronograma Reformulado (SEI nº 8280184)",
-        "muda": "datas da prova de títulos, datas e datas da prova didática"
-      },
-      {
-        "data": "2026-11-19",
-        "documento": "Cronograma Final (SEI nº 8274559)",
-        "muda": "datas da prova didática e datas"
       }
     ],
     "inscritos": {
@@ -2827,7 +2827,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "09/2026",
       "publicacao": "2026-08-19",
-      "alteracoes": 42
+      "alteracoes": 44
     },
     "vagas_total": 20
   },
@@ -6936,7 +6936,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Estadual do Paraná",
     "nivel": "Magistério Superior",
     "uf": "PR",
-    "numero_edital": "Edital nº 023/2026 - CPPS, publicado em 24/08/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 023/2026 - CPPS, publicado em 24/08/2026, com 4 documentos de alteração publicados depois",
     "vagas": "26 vagas",
     "areas": "20 áreas, entre elas BIOLOGIA CELULAR, MORFOLOGIA/HISTOLOGIA, SAÚDE COLETIVA, MEDICINA/CLÍNICA MÉDICA e CONTABILIDADE APLICADA",
     "campi": "Campus: Apucarana; Centro de Área: Ciências Humanas e da Educação, Campus: Campo Mourão; Centro de Área: Ciências Sociais Aplicadas, Campus: Campo Mourão; Centro de Área: Ciências Humanas e da Educação e Campus: Curitiba I; Centro de Área: Música",
@@ -8361,6 +8361,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-08",
+        "documento": "RESOLUÇÃO Nº 260/2026 - CAD/UNESPAR",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-04",
         "documento": "Edital nº 023/2026 - CPPS (versão 2 da página)",
         "muda": "prova prática"
@@ -8410,7 +8415,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "023/2026 - CPPS",
       "publicacao": "2026-08-24",
-      "alteracoes": 3
+      "alteracoes": 4
     },
     "vagas_total": 26
   },
@@ -11836,7 +11841,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 21 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 22 documentos de alteração publicados depois",
     "vagas": "19 vagas para Professor EBTT + cadastro de reserva",
     "areas": "15 áreas, entre elas Administração, Português/Espanhol, Zootecnia II - Suinocultura, Nutrição e Produção Animal, Informática e Biologia I",
     "campi": "Pouso Alegre/MG, Carmo de Minas, Inconfidentes, Machado e Muzambinho",
@@ -12668,6 +12673,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-08",
+        "documento": "Convocação para a Prova de Desempenho Didático-Pedagógico e Entrega de Títulos -…",
+        "muda": "datas da prova didática"
+      },
+      {
         "data": "2026-12-04",
         "documento": "Convocação para a Prova de Desempenho Didático-Pedagógico e Entrega de Títulos -…",
         "muda": "datas da prova didática"
@@ -12721,11 +12731,6 @@ window.CONCURSOS = [
         "data": "2026-11-11",
         "documento": "Resultado Preliminar - Prova Didática",
         "muda": "datas da prova didática"
-      },
-      {
-        "data": "2026-10-15",
-        "documento": "Convocação para a Caracterização de Deficiência, retificação em 15/10/2026",
-        "muda": "datas"
       }
     ],
     "inscritos": {
@@ -12759,7 +12764,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "188/2026",
       "publicacao": "2026-07-27",
-      "alteracoes": 21
+      "alteracoes": 22
     },
     "vagas_total": 19
   },
@@ -14566,7 +14571,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Regional do Cariri",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 9 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 11 documentos de alteração publicados depois",
     "vagas": "26 vagas",
     "areas": "18 áreas, entre elas ASSISTÊNCIA EM ENFERMAGEM, CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/ SEMIOLOGIA/ INTERNATO, IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA CLÍNICA / INTERNATO, HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA / ANATOMIA PATOLÓGICA / INTERNATO e CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/ FARMACOLOGIA / INTERNATO",
     "campi": "CCBS - ENFERMAGEM, CCBS - MEDICINA, CH - LÍNGUAS E LITERATURAS e CH - CIÊNCIAS SOCIAIS",
@@ -14640,8 +14645,10 @@ window.CONCURSOS = [
         "tipo": "resultado",
         "carater": "",
         "data": {
-          "tipo": "exata",
-          "valor": "2026-12-16"
+          "tipo": "periodo",
+          "valor": "2026-12-22",
+          "fim": "2027-01-07",
+          "nota": "Datas por área: 01 (ASSISTÊNCIA EM ENFERMAGEM), 02 (CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/…), 03 (CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/…), 04 (IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA…), 05 (HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA /…), 06 (CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/…), 07 (OTORRINOLARINGOLOGIA / SEMIOLOGIA/ ANATOMIA…), 08 (OFTALMOLOGIA / SEMIOLOGIA/ ANATOMIA /…), 09 (PEDIATRIA / SEMIOLOGIA / GENÉTICA CLÍNICA /…), 10 (TRAUMATO ORTOPEDIA / ANATOMIA / INTERNATO), 11 (PEDIATRIA / SEMIOLOGIA / GENÉTICA CLÍNICA /…), 13 (URGÊNCIAS MÉDICAS / MEDICINA INTENSIVA /…), 14 (LIBRAS), 15 (ENSINO E PESQUISA EM SOCIOLOGIA), 16 (PROJETO DE ARQUITETURA), 17 (ECONOMIA REGIONAL E URBANA), 20 (MATEMÁTICA PURA), 21 (TEORIA DA LITERATURA E LITERATURAS DE LÍNGUA…) e 22 (TEORIA DA LITERATURA E LITERATURAS DE LÍNGUA…): 22/12; 12 (RADIOLOGIA / ANATOMIA / INTERNATO), 18 (ASSISTÊNCIA EM ENFERMAGEM) e 19 (TEORIA GERAL DO PROCESSO - TGP): 07/01"
         },
         "detalhe": {}
       }
@@ -15596,6 +15603,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-08",
+        "documento": "Cronograma do Concurso Atualizado",
+        "muda": "datas"
+      },
+      {
+        "data": "2026-12-08",
+        "documento": "Cronograma de Execução dos setores de estudo TGP, Assistência em Enfermagem - Iguatu e…",
+        "muda": "datas da prova de títulos e datas"
+      },
+      {
         "data": "2026-11-11",
         "documento": "Comunicado VI",
         "muda": "datas da prova didática e prova didática"
@@ -15676,7 +15693,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "02/2026",
       "publicacao": "2026-06-22",
-      "alteracoes": 9
+      "alteracoes": 11
     },
     "vagas_total": 26
   },
@@ -47642,8 +47659,8 @@ window.CONCURSOS = [
     "link_oficial": "https://inscricoes.unesp.br/",
     "inscricao": {
       "inicio": "2026-07-20",
-      "fim": "2026-12-03",
-      "situacao": "encerrada",
+      "fim": "2027-02-02",
+      "situacao": "aberta",
       "taxa": "de R$ 276,00 a R$ 286,00"
     },
     "etapas": [
@@ -66547,7 +66564,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE DA INTEGRAÇÃO INTERNACIONAL DA LUSOFONIA AFRO-BRASILEIRA",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 14/2026, publicado em 01/10/2026, com 20 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 14/2026, publicado em 01/10/2026, com 21 documentos de alteração publicados depois",
     "vagas": "15 vagas",
     "areas": "9 áreas, entre elas Avaliação Nutricional e Nutrição Clínica, Fundamentos da Terapia Ocupacional, Atividades e Recursos Terapêuticos Ocupacionais, Práticas em Atenção Primária à Saúde/Semiologia Médica, Anatomia Humana e Cirurgia e Medicina Baseada em Evidências, Epidemiologia e Pesquisa Clínica",
     "campi": "Baturité/CE e São Francisco do Conde/BA",
@@ -67207,6 +67224,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-01",
+        "documento": "Cronograma de Atividades (atualizado) do Setor de Estudo Avaliação Nutricional e Nutrição…",
+        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
         "data": "2026-11-30",
         "documento": "Cronograma (atualizado) do Setor de Estudos Avaliação Nutricional e Nutrição Clínica, SEI…",
         "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
@@ -67260,11 +67282,6 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Cronograma de Atividades – Saúde da Mulher (28/10/2026)",
         "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Cronograma de Atividades – Métodos de Imagem (28/10/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
       }
     ],
     "inscritos": {
@@ -67287,7 +67304,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "14/2026",
       "publicacao": "2026-10-01",
-      "alteracoes": 20
+      "alteracoes": 21
     },
     "vagas_total": 15
   },
@@ -82449,7 +82466,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-09",
       "fim": "2026-12-09",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 347,50"
     },
     "etapas": [
@@ -84266,7 +84283,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-10",
       "fim": "2026-12-09",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 190,00"
     },
     "etapas": [
@@ -85719,7 +85736,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-09",
       "fim": "2026-12-23",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 180,00. Pedido de isenção de 04/12 a 07/12"
     },
     "etapas": [
@@ -99366,7 +99383,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 5 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 7 documentos de alteração publicados depois",
     "vagas": "25 vagas",
     "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
     "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
@@ -100094,7 +100111,7 @@ window.CONCURSOS = [
         "area": "Genética Vegetal Aplicada à Biotecnologia",
         "campus": "Instituto de Biociências - Departamento de Genética",
         "vagas": 1,
-        "requisito": "Doutorado em Genética e/ou Biologia Molecular ou Biologia Celular e Molecular",
+        "requisito": "Doutorado em Genética e/ou Biologia Molecular ou Biologia Celular e Molecular ou Biotecnologia",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
         "fonte": "1.2.11, p. 3",
@@ -100136,6 +100153,15 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Biologia Celular e Molecular",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biotecnologia",
             "curso": null,
             "familia": "Biológicas",
             "afins": false,
@@ -100929,6 +100955,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-07",
+        "documento": "Edital de Retificação nº 42",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-12-07",
+        "documento": "Programas, Disposições e Diretrizes das Provas (Topologia Geral e Geometria Diferencial)…",
+        "muda": "projeto"
+      },
+      {
         "data": "2026-12-04",
         "documento": "Programas, Disposições e Diretrizes das Provas (Medicina Interna), retificado em…",
         "muda": "projeto, etapas do concurso, prova escrita e datas da prova didática"
@@ -100965,7 +101001,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11/2026",
       "publicacao": "2026-11-25",
-      "alteracoes": 5
+      "alteracoes": 7
     },
     "vagas_total": 25
   },
@@ -103074,7 +103110,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-10",
       "fim": "2027-01-10",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 180,00. Pedido de isenção de 10/12 a 16/12"
     },
     "etapas": [
@@ -108965,7 +109001,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Regional de Blumenau",
     "nivel": "Magistério Superior",
     "uf": "SC",
-    "numero_edital": "Edital nº 016/2026, publicado em 05/10/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 016/2026, publicado em 05/10/2026, com 2 documentos de alteração publicados depois",
     "vagas": "1 vaga",
     "areas": "Patologia Veterinária",
     "campi": "Blumenau/SC",
@@ -108976,8 +109012,8 @@ window.CONCURSOS = [
     "link_oficial": "https://concursosdocentes.furb.br",
     "inscricao": {
       "inicio": "2026-10-21",
-      "fim": "2026-12-04",
-      "situacao": "encerrada",
+      "fim": "2026-12-17",
+      "situacao": "aberta",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -109135,6 +109171,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-07",
+        "documento": "Segundo Edital de Retificação do Edital nº 016/2026",
+        "muda": "prazo de inscrição, inscrição, datas e datas da prova de títulos e outros pontos"
+      },
+      {
         "data": "2026-10-07",
         "documento": "Edital de Retificação do Edital nº 016/2026",
         "muda": "datas da prova escrita e datas da prova didática"
@@ -109151,7 +109192,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "016/2026",
       "publicacao": "2026-10-05",
-      "alteracoes": 1
+      "alteracoes": 2
     },
     "vagas_total": 1
   },
@@ -110996,7 +111037,11 @@ window.CONCURSOS = [
         "peso": "1"
       }
     ],
-    "no_radar_desde": "2026-12-08",
+    "logo": "uenf.png",
+    "formacoes_status": "edital",
+    "familias": [],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -111009,9 +111054,8 @@ window.CONCURSOS = [
         "fonte": "Anexo I, I, p. 13"
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-08",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -111052,9 +111096,6 @@ window.CONCURSOS = [
       ],
       "formula": "5.4: A nota final do candidato corresponderá à média das notas de cada prova, ponderada de acordo com os pesos definidos no ANEXO I (escrita 5,0; didática 2,0; defesa de memorial e plano 2,0; títulos 1,0); 5.5: aprovados os candidatos com médias iguais ou superiores a 7,0 (sete); 3.2: eliminado quem obtiver média menor que 7,0, em escala de 0 a 10, em quaisquer das avaliações, exceto nas apenas classificatórias; 5.1: cada examinador atribui nota de 0,0 a 10 a cada avaliação, à exceção da Prova de Títulos, cuja pontuação consta do ANEXO V; 3.5.2: o valor máximo da prova de títulos não ultrapassará 10% do valor total da pontuação"
     },
-    "logo": "uenf.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -111168,7 +111209,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-08",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -111189,11 +111236,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-08",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -111247,9 +111291,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; a classificação da Fase I não é considerada na sequência do concurso nem na classificação final (11.2.3.1). 8.3 e 8.4: a Fase II, apenas classificatória, tem escrita, títulos (a primeira, 8.4.1), didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maiores médias na didática, nos títulos, na escrita, na análise do Plano de Trabalho e na arguição; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -111344,7 +111385,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-08",
+    "logo": "usp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "1263692",
@@ -111365,11 +111412,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-08",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -111401,9 +111445,6 @@ window.CONCURSOS = [
       ],
       "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 1, memorial com arguição 1, prova didática 1) e a eventual aplicação da pontuação diferenciada do item 9. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
     },
-    "logo": "usp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -111420,5 +111461,2492 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 1
+  },
+  {
+    "id": "ufca-63-2026",
+    "sigla": "UFCA",
+    "instituicao": "Universidade Federal do Cariri",
+    "nivel": "Magistério Superior",
+    "uf": "CE",
+    "numero_edital": "Edital nº 63/2026, publicado em 04/12/2026",
+    "vagas": "10 vagas",
+    "areas": "10 áreas, entre elas Aprendizado de Máquina, Arte, Cinema e Educação, Canto Coral e Técnica Vocal, Cinema, Educação e Processos de Criação com Ênfase em Experimentações Sonoras e Cinema, Educação e Processos de Criação com Ênfase em Montagem",
+    "campi": "CCT/ Juazeiro do Norte, IISCA/ Juazeiro do Norte, IFE/Brejo Santo e CCT/Juazeiro do Norte",
+    "titulacao": "Doutorado",
+    "regime": "40h DE",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40h DE, chegando a R$ 14.945,96 com a maior titulação",
+    "banca": "Comissão própria da UFCA",
+    "link_oficial": null,
+    "inscricao": {
+      "inicio": "2026-12-14",
+      "fim": "2026-12-30",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 358,00"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita discursiva",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova prática",
+        "tipo": "pratica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 45 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
+          "arguicao": "Não há arguição",
+          "nota_minima": "7 em 10",
+          "criterios": "Domínio do conteúdo: Coerência entre o tema, os objetivos previstos e… 5,0; Desempenho didático: Comunicação, clareza, pertinência e… 4,0; Plano de aula: Clareza dos objetivos, adequação dos objetivos ao… 1,0",
+          "plano_de_aula": "Exigido: versão impressa, uma a cada membro da Comissão Julgadora, entregues no início da prova didática, com Objetivos, Conteúdo e Material didático",
+          "recursos": "Fornecidos: equipamento de apresentação (datashow), quadro e pincel. O candidato pode usar recursos próprios (Quaisquer outros equipamentos necessários para a aula, como notebook, cabos de conexão com o notebook, deverão ser trazidos pelo próprio candidato. O candidato poderá trazer seu próprio datashow, caso queira)"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Defesa de projeto",
+        "tipo": "projeto",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Avaliação de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-10",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Aprendizado de Máquina",
+        "campus": "CCT/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em qualquer área; e Doutorado em Ciência da Computação, ou Engenharia de Computação, ou Engenharia de Software, ou Licenciatura em Computação, ou Sistemas de Informação, ou Engenharia de Teleinformática, ou Cursos de Tecnologia na área de Computação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 38",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Licenciatura em Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Teleinformática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cursos de Tecnologia na área de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Arte, Cinema e Educação",
+        "campus": "IISCA/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em qualquer área; Mestrado em qualquer área; e Doutorado em Cinema, ou Cinema e Audiovisual, ou Imagem e Som, ou Rádio e TV, ou Comunicação, ou Jornalismo, ou Publicidade e Propaganda, ou Design, ou Multimeios, ou Estudos da Mídia, ou Sistemas e Mídias Digitais, ou Artes, ou Artes Plásticas, ou Artes Visuais, ou Música, ou Teatro, ou Museologia, ou Letras, ou Filosofia, ou Ciências Sociais, ou Sociologia, ou Antropologia, ou História, ou Psicologia, ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 38",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema e Audiovisual",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imagem e Som",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Rádio e TV",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Publicidade e Propaganda",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Multimeios",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Mídia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas e Mídias Digitais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Plásticas",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Teatro",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Museologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Canto Coral e Técnica Vocal",
+        "campus": "IISCA/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em Música; Mestrado em Música; e Doutorado em Música nas áreas de Regência, Canto Coral, Práticas Interpretativas ou Performance Musical, ou Canto, ou Técnica Vocal, ou Educação Musical, ou Etnomusicologia, ou Composição, ou Musicologia, ou Teoria e Análise Musical, ou em Artes, ou Educação, ou áreas afins, desde que a área de concentração, a tese ou a produção acadêmico-profissional apresente vinculação comprovada com a área do concurso (Canto Coral e Técnica Vocal).",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 38"
+      },
+      {
+        "codigo": "04",
+        "area": "Cinema, Educação e Processos de Criação com Ênfase em Experimentações Sonoras",
+        "campus": "IISCA/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em qualquer área; Mestrado em qualquer área; e Doutorado em Cinema, ou Cinema e Audiovisual, ou Imagem e Som, ou Rádio e TV, ou Comunicação, ou Jornalismo, ou Publicidade e Propaganda, ou Design, ou Multimeios, ou Estudos da Mídia, ou Sistemas e Mídias Digitais, ou Artes, ou Artes Plásticas, ou Artes Visuais, ou Música, ou Teatro, ou Museologia, ou Letras, ou Filosofia, ou Ciências Sociais, ou Sociologia, ou Antropologia, ou História, ou Psicologia, ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 38",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema e Audiovisual",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imagem e Som",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Rádio e TV",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Publicidade e Propaganda",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Multimeios",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Mídia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas e Mídias Digitais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Plásticas",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Teatro",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Museologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05",
+        "area": "Cinema, Educação e Processos de Criação com Ênfase em Montagem",
+        "campus": "IISCA/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em qualquer área; Mestrado em qualquer área; e Doutorado em Cinema, ou Cinema e Audiovisual, ou Imagem e Som, ou Rádio e TV, ou Comunicação, ou Jornalismo, ou Publicidade e Propaganda, ou Design, ou Multimeios, ou Estudos da Mídia, ou Sistemas e Mídias Digitais, ou Artes, ou Artes Plásticas, ou Artes Visuais, ou Música, ou Teatro, ou Museologia, ou Letras, ou Filosofia, ou Ciências Sociais, ou Sociologia, ou Antropologia, ou História, ou Psicologia ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 39",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema e Audiovisual",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imagem e Som",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Rádio e TV",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Publicidade e Propaganda",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Multimeios",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Mídia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas e Mídias Digitais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Plásticas",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Teatro",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Museologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06",
+        "area": "Comunicação Pública",
+        "campus": "IISCA/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em Comunicação Social - Jornalismo ou Jornalismo; Mestrado em Comunicação ou Jornalismo; e Doutorado em Comunicação ou Jornalismo.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 39",
+        "formacoes": [
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Jornalismo",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Docência, Prática, Currículo e Pesquisa em Educação",
+        "campus": "IFE/Brejo Santo",
+        "vagas": 1,
+        "requisito": "Graduação em Pedagogia; e Doutorado em Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 39",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08",
+        "area": "Estudos Educacionais Básicos",
+        "campus": "IFE/Brejo Santo",
+        "vagas": 1,
+        "requisito": "Graduação em Pedagogia; e Doutorado em Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 39",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09",
+        "area": "Inteligência Artificial",
+        "campus": "CCT/Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em Ciência da Computação, ou Engenharia de Computação, ou Engenharia de Software, ou Licenciatura em Computação, ou Sistemas de Informação ou Cursos Superiores de Tecnologia na área de Computação; e Doutorado em Ciência da Computação, ou Inteligência Artificial, ou Informática, ou Informática Aplicada, ou Sistemas e Computação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 39",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Cursos Superiores de Tecnologia na área de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Inteligência Artificial",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Informática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Informática Aplicada",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas e Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Processos de Criação em Fotografia e Realização em Cinema e Audiovisual",
+        "campus": "IISCA/ Juazeiro do Norte",
+        "vagas": 1,
+        "requisito": "Graduação em qualquer área; Mestrado em qualquer área; e Doutorado em Cinema, ou Cinema e Audiovisual, ou Imagem e Som, ou Rádio e TV, ou Comunicação, ou Jornalismo, ou Publicidade e Propaganda, ou Design, ou Multimeios, ou Estudos da Mídia, ou Sistemas e Mídias Digitais, ou Artes, ou Artes Plásticas, ou Artes Visuais, ou Música, ou Teatro, ou Museologia, ou Letras, ou Filosofia, ou Ciências Sociais, ou Sociologia, ou Antropologia, ou História, ou Psicologia, ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "Anexo I, p. 39",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema e Audiovisual",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Imagem e Som",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Rádio e TV",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Jornalismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Publicidade e Propaganda",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Multimeios",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Mídia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas e Mídias Digitais",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Plásticas",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Teatro",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Museologia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Computação",
+      "Educação",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Computação",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40h DE",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 10787.78
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 14945.96
+        }
+      ],
+      "total_soma": [
+        "vencimento básico",
+        "retribuição por titulação",
+        "auxílio-alimentação"
+      ],
+      "fonte": "item 2.1, p. 3"
+    },
+    "logo": "ufca.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufca-63-2026"
+      ],
+      "extraido_em": "2026-12-09",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "63/2026",
+      "publicacao": "2026-12-04",
+      "alteracoes": 0
+    },
+    "vagas_total": 10
+  },
+  {
+    "id": "ufdpar-29-2026",
+    "sigla": "UFDPar",
+    "instituicao": "Universidade Federal do Delta do Parnaíba",
+    "nivel": "Magistério Superior",
+    "uf": "PI",
+    "numero_edital": "Edital nº 29/2026, publicado em 04/12/2026",
+    "vagas": "4 vagas",
+    "areas": "Inteligência Artificial, Ciência da Computação, Engenharia Elétrica, com ênfase em Eletrônica, Instrumentação, Sistemas de Controle e Acionamentos Elétricos e Engenharia de Controle, Automação e Robótica",
+    "campi": "Parnaíba-PI",
+    "titulacao": "Doutorado",
+    "regime": "DE",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Assistente/ Dedicação Exclusiva, chegando a R$ 14.945,96 com a maior titulação",
+    "banca": "Comissão própria da UFDPar",
+    "link_oficial": "https://ufdpar.edu.br/ufdpar/UFDPar/editais-progep",
+    "inscricao": {
+      "inicio": "2026-12-07",
+      "fim": "2027-01-06",
+      "situacao": "aberta",
+      "taxa": "R$ 332,22. Pedido de isenção de 07/12 a 11/12"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-01-31"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Cumprir o tempo conta na avaliação da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "Plano de aula - Tema: elaboração e apresentação, formulação e… 2,0; Metodologia e execução do plano de aula (adequação da introdução… 5,0; Recursos didáticos (qualidade dos recursos selecionados, uso dos… 1,5; Verificação da aprendizagem (adequação aos objetivos propostos… 1,5",
+          "plano_de_aula": "Exigido: 4 vias, entregues ao iniciar a prova didática, com tema, objetivos específicos, conteúdo a ser abordado, metodologia, material didático a ser utilizado, avaliação, bibliografia básica consultada e atividades a serem desenvolvidas"
+        },
+        "temas": {
+          "min": 9,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-01-31",
+      "fim": "2027-01-31"
+    },
+    "no_radar_desde": "2026-12-10",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Inteligência Artificial",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em qualquer área do conhecimento, com Doutorado em qualquer área do conhecimento; com Tese em Inteligência Artificial (comprovar com cópia da Tese), e/ou publicações em Inteligência Artificial (pesquisa básica ou aplicada - comprovar com, pelo menos, 2 publicações em conferências/revistas científicas), e/ou experiência como orientador(a) em Programas de Pós-Graduação Stricto Sensu com trabalhos em Inteligência Artificial (comprovar com declaração da Instituição de ensino e com a dissertação, tese e artigos), e/ou experiência mínima de 2 anos como docente em disciplinas relacionadas com os temas do Anexo VII (comprovar com declaração da Instituição de ensino e PPC do curso).",
+        "nivel_minimo": "doutorado",
+        "regime": "DE",
+        "fonte": "2.3, Quadro 1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "02",
+        "area": "Ciência da Computação",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação (Bacharelado ou Licenciatura ou Curso Superior de Tecnologia) em Computação ou Inteligência Artificial ou Sistemas de Informação ou Engenharia de Computação; com Doutorado na área de Ciência da Computação ou Engenharias IV e/ou com Tese de Doutorado relaciona a área de Computação.",
+        "nivel_minimo": "doutorado",
+        "regime": "DE",
+        "fonte": "2.3, Quadro 1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Inteligência Artificial",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Inteligência Artificial",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias IV",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Engenharia Elétrica, com ênfase em Eletrônica, Instrumentação, Sistemas de Controle e Acionamentos Elétricos",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Bacharelado em Engenharia, em qualquer modalidade, com Doutorado em Engenharia Elétrica, Engenharia Eletrônica, Engenharia de Controle e Automação, Engenharia de Computação, Engenharia Mecatrônica ou outra área de Engenharia com aderência comprovada à área do concurso.",
+        "nivel_minimo": "doutorado",
+        "regime": "DE",
+        "fonte": "2.3, Quadro 1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Eletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Controle e Automação",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Engenharia de Controle, Automação e Robótica",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Bacharelado em Engenharia, em qualquer modalidade, com Doutorado em Engenharia de Controle e Automação, Robótica, Mecatrônica, Engenharia Elétrica, Engenharia de Computação, Engenharia Mecânica ou outra área de Engenharia com aderência comprovada à área do concurso",
+        "nivel_minimo": "doutorado",
+        "regime": "DE",
+        "fonte": "2.3, Quadro 1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Controle e Automação",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Robótica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Computação",
+      "Engenharias",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Computação",
+      "Engenharias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Assistente/ Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 14945.96
+        }
+      ],
+      "total_soma": [
+        "vencimento básico",
+        "retribuição por titulação",
+        "auxílio-alimentação"
+      ],
+      "fonte": "item 2.6, Quadro 2, p. 4"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "A nota final corresponderá à soma das notas das provas escrita, didática e de títulos. Os candidatos serão classificados por área, em ordem decrescente da nota final."
+    },
+    "logo": "ufdpar.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufdpar-29-2026"
+      ],
+      "extraido_em": "2026-12-09",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "29/2026",
+      "publicacao": "2026-12-04",
+      "alteracoes": 0
+    },
+    "vagas_total": 4
+  },
+  {
+    "id": "unifap-11-2026",
+    "sigla": "UNIFAP",
+    "instituicao": "Universidade Federal do Amapá",
+    "nivel": "Magistério Superior",
+    "uf": "AP",
+    "numero_edital": "Edital nº 11/2026, publicado em 04/12/2026",
+    "vagas": "11 vagas",
+    "areas": "10 áreas, entre elas Fundamentos Históricos e Teóricos - Metodológicos da Terapia Ocupacional, Terapia Ocupacional no Contexto Escolar, Terapia Ocupacional nas Disfunções Físicas, Terapia Ocupacional no Contexto Social e Serviço Social",
+    "campi": "Macapá/AP e Campus Marco Zero",
+    "titulacao": "Doutorado",
+    "regime": "40 horas DE e 40 h/DE",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em DE*, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UNIFAP",
+    "link_oficial": "https://depsec.unifap.br/concursos/",
+    "inscricao": {
+      "inicio": "2027-01-04",
+      "fim": "2027-01-22",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 200,00. Pedido de isenção de 04/01 a 11/01"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-02-21",
+          "fim": "2027-03-20"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-03-06",
+          "fim": "2027-04-04"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 50 minutos. Menos de 40 minutos elimina o candidato",
+          "arguicao": "Sim, por até 10 minutos",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 100",
+          "criterios": "100 pontos: 1 DOMÍNIO DO CONHECIMENTO NA AULA PROFERIDA: A) Domínio e segurança… 10; 1 DOMÍNIO DO CONHECIMENTO NA AULA PROFERIDA: B) Utilização de base… 10; 1 DOMÍNIO DO CONHECIMENTO NA AULA PROFERIDA: C) Utilização de… 10; 1 DOMÍNIO DO CONHECIMENTO NA AULA PROFERIDA: D) Coerência entre a… 10; 1 DOMÍNIO DO CONHECIMENTO NA AULA PROFERIDA: E) Capacidade de análise… 10; 1 DOMÍNIO DO CONHECIMENTO NA AULA PROFERIDA: F) Aula proferida dentro… 10; 2 ORGANIZAÇÃO E PERTINÊNCIA DO PLANEJAMENTO: A) Coerência entre os… 10; 2 ORGANIZAÇÃO E PERTINÊNCIA DO PLANEJAMENTO: B) Capacidade de análise… 10; 3 APROPRIAÇÃO DA LINGUAGEM DE UMA AULA EM NÍVEL DE GRADUAÇÃO: A)… 05; 3 APROPRIAÇÃO DA LINGUAGEM DE UMA AULA EM NÍVEL DE GRADUAÇÃO: B)… 05",
+          "plano_de_aula": "Exigido: obrigatoriamente impresso em papel, em 3 (três) vias, uma para cada membro, vedada a entrega em meio digital, entregues antes do início da aula, por iniciativa exclusiva do candidato, antes da declaração de início da aula; a Banca não o solicitará nem advertirá o candidato (11.7.1), com identificação da área de conhecimento e do tema sorteado, objetivos, conteúdos, procedimentos metodológicos, recursos didáticos, forma de avaliação da aprendizagem e referências",
+          "recursos": "Fornecidos: sala de prova, cadeiras, mesas, quadro branco e ponto de energia elétrica. O candidato pode usar recursos próprios (O candidato poderá utilizar quaisquer recursos didáticos compatíveis com a aula e consultar, durante a aula, o seu Plano de Aula e o material didático que tiver preparado)"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-15",
+          "fim": "2027-04-16"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-05-21"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-21",
+      "fim": "2027-04-04"
+    },
+    "no_radar_desde": "2026-12-10",
+    "areas_formacoes": [
+      {
+        "codigo": "1001",
+        "area": "Fundamentos Históricos e Teóricos - Metodológicos da Terapia Ocupacional",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Terapia Ocupacional e/ou em áreas afins com graduação em Terapia Ocupacional.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 65",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1002",
+        "area": "Terapia Ocupacional no Contexto Escolar",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Terapia Ocupacional e/ou em áreas afins com graduação em Terapia Ocupacional.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 h/DE",
+        "fonte": "Anexo A, p. 65",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1003",
+        "area": "Terapia Ocupacional nas Disfunções Físicas",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Terapia Ocupacional e/ou em áreas afins com graduação em Terapia Ocupacional.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 65",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1004",
+        "area": "Terapia Ocupacional no Contexto Social",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Terapia Ocupacional e/ou em áreas afins com graduação em Terapia Ocupacional.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 65",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1005A",
+        "area": "Serviço Social",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Serviço Social e/ou áreas afins com graduação em Serviço Social",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 65",
+        "formacoes": [
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1005B",
+        "area": "Serviço Social",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Serviço Social e/ou áreas afins com graduação em Serviço Social",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 65",
+        "formacoes": [
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1006",
+        "area": "Projeto De Arquitetura, Urbanismo E Arquitetura da Paisagem",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Arquitetura e Urbanismo, ou Design, ou Planejamento Urbano e Regional com graduação em Arquitetura e Urbanismo.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 66",
+        "formacoes": [
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Arquitetura e Urbanismo",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Arquitetura e Urbanismo",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Design",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Planejamento Urbano e Regional",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Planejamento Urbano e Regional",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1007",
+        "area": "Ciências Econômicas",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Economia e/ou áreas afins com graduação em Ciências Econômicas",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 66",
+        "formacoes": [
+          {
+            "curso": "Ciências Econômicas",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1008",
+        "area": "Administração",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Administração Organizacional e/ou áreas afins com graduação em Administração",
+        "nivel_minimo": "doutorado",
+        "regime": "40 h/DE",
+        "fonte": "Anexo A, p. 66",
+        "formacoes": [
+          {
+            "curso": "Administração",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração Organizacional",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração Organizacional",
+            "curso": null,
+            "familia": null,
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1009",
+        "area": "Direito Privado",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado nas áreas CAPES em Direito com graduação em Direito",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas DE",
+        "fonte": "Anexo A, p. 66",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "1010",
+        "area": "Ensino de Geografia",
+        "campus": "Campus Marco Zero",
+        "vagas": 1,
+        "requisito": "Doutorado em Geografia e/ou em Educação com graduação em Licenciatura em Geografia",
+        "nivel_minimo": "doutorado",
+        "regime": "40 h/DE",
+        "fonte": "Anexo A, p. 66",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Arquitetura e Design",
+      "Humanas",
+      "Sociais Aplicadas"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "20 h",
+          "titulacao": "Doutorado",
+          "vb": 3198.59,
+          "rt": 1839.19,
+          "total": 5037.78
+        },
+        {
+          "regime": "40 h",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.33
+        },
+        {
+          "regime": "DE*",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 19.1, tabela, p. 50"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "16.1: nota final = soma das notas da Prova Escrita, da Prova Didática e da Prova de Títulos (cada uma de 0 a 10, calculadas na forma dos subitens 10.15.3, 11.24 e 12.13), em escala de 0 a 30 pontos, até a segunda casa decimal, sem arredondamento. Nota mínima 7,0 na escrita e na didática (9.2)."
+    },
+    "logo": "unifap.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Prova didática: os critérios somam 90 pontos, mas o edital declara total de 100. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unifap-11-2026"
+      ],
+      "extraido_em": "2026-12-09",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "11/2026",
+      "publicacao": "2026-12-04",
+      "alteracoes": 0
+    },
+    "vagas_total": 11
   }
 ];
