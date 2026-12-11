@@ -113,6 +113,31 @@ COTA_MISTO = re.compile(r"memorial|prova|t[íi]tulo|did[áa]tica|inscri|pontua|h
 # Conferência de 12/11/2026 (IFSULDEMINAS 188): "candidatos inscritos nas vagas para Pessoas Pretas ou Pardas" e
 # "pelo sistema de inscrição" não misturam outra etapa; só dizem quem recorre e por onde. Saem antes do teste.
 COTA_NAO_MISTO = re.compile(r"inscrit[oa]s?\s+(?:nas|para\s+as|às)\s+vagas|sistema\s+de\s+inscri[çc][ãa]o", re.I)
+# Seção 19/24 (10/12/2026). IFMG 1077: "Publicação da lista referente às inscrições nas modalidades de reserva de vagas
+# (deferimento parcial ou indeferimento do pedido de reserva)" e o recurso contra ela iam a todos, porque o texto não
+# fala de heteroidentificação nem de autodeclaração e porque "inscrições" contava como mistura. O mesmo padrão aparece
+# nas listas de inscritos das vagas reservadas (IFMT 03, UFSCar 004, UNCISAL 01), no prazo para desistir da reserva
+# (UNILAB 14 e 15, UFSJ), no laudo para concorrer à vaga de pessoa com deficiência (IFG 02, UFMA 400) e no recurso de
+# quem se declarou cotista por engano (UFRA 10, UFRN 058). O texto cujo assunto é a própria reserva de vagas também é
+# "só cota", com os tipos de TIPOS_COTA_PELO_TEXTO e a homologação de inscrições. "Cota" sozinha não basta: a cota de
+# hipossuficiência econômica da UERJ não é modalidade do perfil e continua indo a todos.
+COTA_RESERVA = re.compile(r"reserva\s+de\s+vagas?|vagas?\s+reservad|\bcotistas?\b|condi[çc][ãa]o\s+de\s+cotas?"
+                          r"|\bcotas?\s+(?:[ée]tnic|racia|para\s+pessoas|de\s+negr|ind[íi]gen|quilombol|\(?PP)", re.I)
+# O que liga a inscrição à reserva, o momento contado da inscrição e o "concorre só pela ampla concorrência" não
+# misturam outra etapa: dizem quem, quando e o que acontece sem o documento.
+RESERVA_NAO_MISTO = re.compile(
+    r"inscri[çc](?:[õo]es|[ãa]o)\s+(?:deferidas?\s+)?(?:nas\s+modalidades|para\s+(?:concorrer\s+)?[àa]s?\s+vagas?)"
+    r"|(?:no\s+)?ato\s+da\s+inscri[çc][ãa]o"
+    r"|(?:e-mail|sistema|formul[áa]rio|p[áa]gina|link)\b[^.;:]{0,50}?\binscri[çc](?:[ãa]o|[õo]es)"
+    r"|(?:[úu]ltimo\s+dia|encerramento|t[ée]rmino|fim)\s+d[oa]s?\s+(?:per[íi]odo\s+de\s+)?inscri[çc](?:[ãa]o|[õo]es)"
+    r"|(?:as\s+)?inscri[çc][õo]es\s+se\s+encerram"
+    r"|concorre(?:r[áa])?\s+(?:s[óo]|somente|apenas)\s+(?:pel[ao]s?|n[ao]s?|[àa]s?)\s+(?:vagas?\s+d[ae]\s+)?ampla\s+concorr[êe]ncia"
+    r"|aprovad[oa]s?\s+n[ao]\s+(?:prova|etapa)\s+\w+"
+    r"|[\w.+-]+@[\w-]+(?:\.[\w-]+)+", re.I)  # endereço de e-mail (UNILAB: inscricoesics@unilab.edu.br)
+# Na reserva, misturam também o atendimento especial, a ampla concorrência e a distribuição das vagas entre as áreas
+# (UNEB 085, UFRPE 21, IFMT 03 ev-0094, UFCA 63, UFTM 28, UFSCar ev-0017): essas datas valem para todos.
+RESERVA_MISTO = re.compile(r"atendimento|ampla\s+concorr|distribui|sorteio|quadro\s+de\s+vagas|lota[çc]|contemplad", re.I)
+TIPOS_COTA_RESERVA = TIPOS_COTA_PELO_TEXTO | {"homologacao_inscricoes"}
 INTERNO_DA_COMISSAO = re.compile(r"^\W*(?:\(per[ií]odo para\)\s*)?avalia[çc][ãa]o recursal\b", re.I)
 
 
@@ -148,16 +173,28 @@ def so_cota(e):
     lit = e.get("descricao_literal") or ""
     if e.get("tipo_evento") == "procedimento_cotas":
         return True
-    return e.get("tipo_evento") in TIPOS_COTA_PELO_TEXTO and bool(COTA_TEXTO.search(lit)) \
-        and not COTA_MISTO.search(COTA_NAO_MISTO.sub(" ", lit))
+    t = e.get("tipo_evento")
+    if t in TIPOS_COTA_PELO_TEXTO and COTA_TEXTO.search(lit) and not COTA_MISTO.search(COTA_NAO_MISTO.sub(" ", lit)):
+        return True
+    return t in TIPOS_COTA_RESERVA and texto_da_reserva(lit)
+
+
+def texto_da_reserva(texto):
+    """O assunto do texto é a própria reserva de vagas (lista de inscritos nela, pedido, desistência, documento para
+    concorrer a ela), sem outra etapa nem o atendimento especial (seção 19/24, IFMG 1077)."""
+    t = texto or ""
+    if not COTA_RESERVA.search(t):
+        return False
+    resto = RESERVA_NAO_MISTO.sub(" ", COTA_NAO_MISTO.sub(" ", t))
+    return not COTA_MISTO.search(resto) and not RESERVA_MISTO.search(resto)
 
 
 def titulo_so_cota(titulo):
     """Documento que, pelo título, só trata de procedimento de cota (IFSULDEMINAS 188, conferência de 17/11/2026:
     "Heteroidentificação - Edital 188_2026 - Final" e "- Recursos" iam a todos, porque a data já estava no estado
-    por outro documento e o próprio documento não tinha evento para o teste de so_cota)."""
+    por outro documento e o próprio documento não tinha evento para o teste de so_cota) ou da reserva de vagas."""
     t = titulo or ""
-    return bool(COTA_TEXTO.search(t)) and not COTA_MISTO.search(COTA_NAO_MISTO.sub(" ", t))
+    return bool(COTA_TEXTO.search(t)) and not COTA_MISTO.search(COTA_NAO_MISTO.sub(" ", t)) or texto_da_reserva(t)
 
 
 def interno_da_comissao(e):

@@ -62,5 +62,11 @@ class Modelos(unittest.TestCase):
         self.assertEqual(p[4], "site da instituição")
 
 
+class PreliminarNaoEPrioridade(unittest.TestCase):  # seção 19/24: "preliminar" contém "elimina"
+    def test_preliminar_nao_e_prioridade_no_corte(self):
+        self.assertFalse(M.PRIORIDADE.search("• 12/02/2027 (sexta): Divulgação preliminar da classificação (faltam 2 dias)"))
+        self.assertTrue(M.PRIORIDADE.search("• 12/02/2027 (sexta): sessão de resultado; a ausência elimina o candidato"))
+
+
 if __name__ == "__main__":
     unittest.main()

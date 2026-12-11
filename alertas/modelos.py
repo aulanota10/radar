@@ -127,7 +127,8 @@ def _frase(itens):
 
 
 # Datas que não podem sair de uma mensagem cortada: presença, eliminação, prova, sorteio, entrega e prazo final.
-PRIORIDADE = re.compile(r"obrigat|elimina(?!t[óo]ri)|presen[çc]a|comparec|prova|sorteio|entrega|abertura|instala"
+# "\b" antes de "elimina": "preliminar" contém a palavra (o mesmo defeito do ELIMINA de agenda.py, seção 19/24).
+PRIORIDADE = re.compile(r"obrigat|\belimina(?!t[óo]ri)|presen[çc]a|comparec|prova|sorteio|entrega|abertura|instala"
                         r"|confinamento|último dia|fim das inscrições|até \d", re.I)
 
 

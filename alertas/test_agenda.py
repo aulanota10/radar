@@ -1346,6 +1346,14 @@ class Conferencia0111(unittest.TestCase):
         self.assertTrue(A.critico({"tipo_evento": "resultado", "estado": "vigente", "data": fx("2026-11-10"),
                                    "descricao_literal": "Sessão de resultado; a ausência elimina o candidato"}))
 
+    def test_nenhuma_expressao_de_presenca_casa_preliminar(self):  # seção 19/24: confere ELIMINA e PRESENCA juntas
+        for t in ("Resultado Preliminar", "PRELIMINAR", "preliminarmente", "Divulgação preliminar da classificação"):
+            self.assertFalse(A.ELIMINA.search(t), t)
+            self.assertFalse(A.PRESENCA.search(t), t)
+        for t in ("a ausência elimina o candidato", "será eliminado", "Eliminação do candidato ausente"):
+            self.assertTrue(A.ELIMINA.search(t), t)
+        self.assertFalse(A.ELIMINA.search("etapa eliminatória"))
+
     def test_presenca_facultativa_nao_e_compromisso(self):  # UFBA 06, área 22
         self.assertFalse(A.critico({"tipo_evento": "resultado", "estado": "vigente", "data": fx("2026-11-04", "17:00"),
                                     "descricao_literal": "Sessão pública da Congregação para divulgação dos resultados (presença facultativa)"}))
@@ -1665,3 +1673,83 @@ class Conferencia0911(unittest.TestCase):
         ts = [x["texto"] for x in avisos[("t", None)] if x["tipo"] == "agendado"]
         self.assertTrue(any("Prova didática" in x for x in ts), ts)
         self.assertFalse(any("Prova prática" in x for x in ts), ts)  # depois de amanhã: fica para os avisos agendados
+
+
+class ReservaDeVagas(unittest.TestCase):
+    """Seção 19/24 (10/12/2026). IFMG 1077: a lista das inscrições nas modalidades de reserva de vagas e o recurso contra
+    ela iam a todos os alunos. O texto cujo assunto é a própria reserva de vagas é "só cota", com a modalidade quando
+    o texto a cita, e continua indo a todos quando mistura outra etapa, o atendimento especial ou a distribuição das
+    vagas entre as áreas."""
+    LISTA = {"tipo_evento": "outro", "data": fx("2026-11-30"), "descricao_literal":
+             "Publicação da lista referente às inscrições nas modalidades de reserva de vagas (deferimento parcial ou "
+             "indeferimento do pedido de reserva)"}
+    RECURSO = {"tipo_evento": "recurso", "data": jan("2026-12-01", "2026-12-02", "10:00", "18:00"), "descricao_literal":
+               "Recurso contra o resultado da lista de inscrições nas modalidades de reserva de vagas: início em "
+               "01/12/2026, às 10h, e encerramento em 02/12/2026, às 18h"}
+
+    def test_lista_e_recurso_da_reserva_sao_so_cota(self):  # IFMG 1077, ev-0059 e ev-0060
+        self.assertTrue(A.so_cota(self.LISTA))
+        self.assertTrue(A.so_cota(self.RECURSO))
+        self.assertEqual(A.modalidades_cota(self.LISTA["descricao_literal"]), [])  # não cita modalidade: todo cotista
+
+    def test_lista_de_inscritos_nas_vagas_reservadas(self):  # IFMT 03, UNCISAL 01, UFSCar 004
+        h = "homologacao_inscricoes"
+        lit = "LISTAGEM PRELIMINAR DE INSCRITOS NAS VAGAS RESERVADAS DE PESSOAS INDÍGENAS"
+        self.assertTrue(A.so_cota({"tipo_evento": h, "descricao_literal": lit}))
+        self.assertEqual(A.modalidades_cota(lit), ["indigenas"])
+        self.assertTrue(A.so_cota({"tipo_evento": h, "descricao_literal": "relação provisória dos candidatos com a inscrição "
+                                   "deferida para concorrer às vagas reservadas às pessoas com deficiência (data prevista)"}))
+        self.assertTrue(A.so_cota({"tipo_evento": h, "descricao_literal": "As listagens das pessoas que, no ato da inscrição, "
+                                   "optaram por concorrer às vagas reservadas às cotas étnico-raciais"}))
+        self.assertTrue(A.so_cota({"tipo_evento": h, "descricao_literal": "listagem cotas para pessoas com deficiência"}))
+
+    def test_desistencia_laudo_e_declaracao_por_engano(self):  # UNILAB 14 e 15, IFG 02, UFMA 400, UFRA 10, UFRN 058
+        self.assertTrue(A.so_cota({"tipo_evento": "outro", "descricao_literal":
+            "Prazo para desistir de concorrer à reserva de vagas para pessoas pretas, pardas, indígenas e quilombolas: "
+            "requerimento ao e-mail da unidade/subunidade disponibilizado para inscrição (inscricoesics@unilab.edu.br), até "
+            "as 17 (dezessete) horas do último dia do período de inscrição (item 5.17)"}))
+        self.assertTrue(A.so_cota({"tipo_evento": "outro", "descricao_literal":
+            "Período para envio de laudo médico para concorrer à vaga reservada PCD (Anexo I - Cronograma Previsto)"}))
+        self.assertTrue(A.so_cota({"tipo_evento": "outro", "descricao_literal":
+            "Entrega, até o último dia do período de inscrições, da documentação comprobatória da deficiência, para quem "
+            "concorre às vagas reservadas a pessoas com deficiência"}))
+        self.assertTrue(A.so_cota({"tipo_evento": "recurso", "descricao_literal":
+            "Prazo de recurso para os candidatos que se declararam erroneamente na condição de cotista"}))
+
+    def test_reserva_que_mistura_vai_a_todos(self):
+        # UNEB 085 e UFRPE 21: atendimento especial no mesmo aviso
+        self.assertFalse(A.so_cota({"tipo_evento": "recurso", "descricao_literal":
+                                    "Recursos contra o resultado preliminar das inscrições, vagas reservadas e atendimento especial"}))
+        self.assertFalse(A.so_cota({"tipo_evento": "outro", "descricao_literal":
+                                    "Período de solicitação de Cotas (PPPIQ e PCD) e/ou solicitação de Atendimento Especializado"}))
+        # IFMT 03, ev-0094: o indeferimento das inscrições vale para todos
+        self.assertFalse(A.so_cota({"tipo_evento": "recurso", "descricao_literal":
+                                    "Recurso contra o indeferimento das inscrições e contra o indeferimento de pedido para "
+                                    "concorrer na condição de cotista racial, indígena, quilombola, pessoa com deficiência (PcD)"}))
+        # UFCA 63 e UFTM 28: a distribuição das vagas reservadas entre as áreas interessa a todos
+        self.assertFalse(A.so_cota({"tipo_evento": "outro", "descricao_literal":
+                                    "Divulgação da Ata do Sorteio Público e da Nota Informativa com a distribuição das vagas reservadas"}))
+        self.assertFalse(A.so_cota({"tipo_evento": "outro", "descricao_literal": "Publicação das lotações contempladas por cotas no sorteio."}))
+        # UERJ: cota de hipossuficiência econômica não é modalidade do perfil
+        self.assertFalse(A.so_cota({"tipo_evento": "outro", "descricao_literal":
+                                    "Envio da documentação do item 3.7.2 (cota de hipossuficiência econômica)"}))
+        # o tipo decide: inscrição, sorteio da reserva e resultado do concurso não são "só cota"
+        self.assertFalse(A.so_cota({"tipo_evento": "inscricao", "descricao_literal": "Inscrições para as vagas reservadas"}))
+        self.assertFalse(A.so_cota({"tipo_evento": "sorteio_reserva", "descricao_literal": "Sorteio público - Reserva de vagas"}))
+        self.assertFalse(A.so_cota({"tipo_evento": "resultado_final", "descricao_literal":
+                                    "Resultado Final com divulgação da Distribuição da Reserva de Vagas"}))
+
+    def test_titulo_da_lista_da_reserva_e_so_cota(self):
+        self.assertTrue(A.titulo_so_cota("Lista de inscrições nas modalidades de reserva de vagas"))
+        self.assertFalse(A.titulo_so_cota("Lista de inscrições deferidas (ampla concorrência e reserva de vagas)"))
+
+    def test_quem_nao_marcou_cota_nao_recebe(self):  # IFMG 1077: 28/11 (dois dias antes da lista) e 01/12 (recurso)
+        c, avisos = rodar_avisos([self.LISTA], dt.date(2026, 11, 28), dt.date(2026, 11, 27))
+        itens = avisos[("t", None)]
+        self.assertEqual(len(itens), 1)
+        self.assertEqual(A.itens_do_publico(itens, False), [])
+        self.assertEqual(len(A.itens_do_publico(itens, ["pcd"])), 1)  # sem modalidade no texto: todo cotista recebe
+        c, avisos = rodar_avisos([self.RECURSO], dt.date(2026, 12, 1), dt.date(2026, 11, 30))
+        itens = avisos[("t", None)]
+        self.assertTrue(itens and all(x.get("so_cota") for x in itens))
+        self.assertIsNone(A.mensagem_do_perfil(c["t"], None, itens, dt.date(2026, 12, 1), {"id": "p1", "cota": False}))
