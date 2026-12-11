@@ -1,5 +1,5 @@
 {
- "versao": "2026-10-11",
+ "versao": "2026-12-11",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -296,6 +296,32 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Administração / Estudos Organizacionais e Gestão, com interface em Ética, Sustentabilidade, Métodos de Pesquisa e Métodos Quantitativos Aplicados à Tomada de Decisão",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "nome longo com várias interfaces",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Administração Organizacional",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Administração Pública",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -339,6 +365,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Administração e Controladoria",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "nome mistura administração e contabilidade",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Administração e Desenvolvimento Rural",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -355,6 +394,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Agricultura Tropical",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Agricultura e Sociedade",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -369,6 +421,36 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Agriculturas Familiares e Desenvolvimento Sustentável",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Agrimensura",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Geociências"
+   ],
+   "confianca": "media",
+   "obs": "curso tecnológico; Engenharia de Agrimensura está em Engenharias I",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Agrocomputação",
@@ -434,6 +516,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Agrometeorologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Geociências"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Agronegócios",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -464,6 +561,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Agroquímica",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Química"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Alergia e Imunologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -479,6 +591,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Alergologia e Imunologia Clínica",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina I",
+   "areas_alternativas": [
+    "Medicina II"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Alfabetização",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -492,6 +619,50 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Alimentação, Nutrição e Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Nutrição",
+   "areas_alternativas": [
+    "Ciência de Alimentos",
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Alimentos",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciência de Alimentos",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "curso tecnológico",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Alimentos e Nutrição",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Nutrição",
+   "areas_alternativas": [
+    "Ciência de Alimentos"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Alimentos, Nutrição e Saúde",
@@ -548,6 +719,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Anatomia dos Animais Domésticos e Silvestres",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Anestesiologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -559,6 +745,32 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Anestesiologia Animal",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Anestesiologia Veterinária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Angiologia e Cirurgia Vascular",
@@ -574,6 +786,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Animais Selvagens",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [
+    "Biodiversidade",
+    "Zootecnia / Recursos Pesqueiros"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Antropologia",
@@ -989,6 +1217,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Atenção Integral à Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+    "Enfermagem"
+   ],
+   "confianca": "media",
+   "obs": "nome típico de residência multiprofissional",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Atenção Primária à Saúde",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -1003,6 +1247,19 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Audiologia e Estágio Supervisionado",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "nome junta a área e o estágio",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Audiovisual",
@@ -1051,6 +1308,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Automação e Sistemas",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Banco de Dados",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -1062,6 +1334,49 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Bases Biológicas, Neurociências e Linguagem Aplicadas à Fonoaudiologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "media",
+   "obs": "nome junta bases biológicas e fonoaudiologia",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Bases Morfofuncionais e Oncologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Medicina I"
+   ],
+   "confianca": "baixa",
+   "obs": "nome junta duas áreas",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Belas Artes",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Biblioteconomia",
@@ -1123,6 +1438,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Biociências Animais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [
+    "Ciências Biológicas II",
+    "Zootecnia / Recursos Pesqueiros"
+   ],
+   "confianca": "media",
+   "obs": "grafia no singular de Biociências Animais",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Biodiversidade",
    "tipo": "area_capes",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -1134,6 +1465,37 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Biodiversidade e Biotecnologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Biotecnologia"
+   ],
+   "confianca": "media",
+   "obs": "nome junta duas áreas",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Bioengenharia",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Biotecnologia",
+   "areas_alternativas": [
+    "Ciências Biológicas II",
+    "Engenharias III"
+   ],
+   "confianca": "baixa",
+   "obs": "área ambígua entre engenharia biomédica, biotecnologia e biologia",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Bioestatística",
@@ -1178,6 +1540,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Biologia Ambiental",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Biologia Animal",
@@ -1240,6 +1617,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Biologia Celular e Molecular, Histologia e Imunologia Básica",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Ciências Biológicas I",
+    "Ciências Biológicas III"
+   ],
+   "confianca": "media",
+   "obs": "nome junta várias áreas básicas",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Biologia Celular e Tecidual",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -1268,6 +1661,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Biologia Comparada",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Biologia Computacional",
@@ -1330,6 +1738,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Biologia Experimental",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "baixa",
+   "obs": "nome genérico",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Biologia Funcional e Molecular",
@@ -1597,6 +2020,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Biotecnologia Aplicada à Agricultura",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Biotecnologia",
+   "areas_alternativas": [
+    "Ciências Agrárias I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Biotecnologia Industrial",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -1831,6 +2269,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Cirurgia Pediátrica",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina III",
+   "areas_alternativas": [
+    "Medicina II"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Cirurgia Plástica",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -1842,6 +2295,32 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Cirurgia Veterinária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Cirurgia de Grandes Animais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Cirurgia do Aparelho Digestivo",
@@ -2085,6 +2564,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ciência e Tecnologia Ambiental",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ciências Ambientais",
+   "areas_alternativas": [
+    "Engenharias I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ciência e Tecnologia da Computação",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -2124,6 +2618,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ciência e Tecnologia de Animais de Laboratório",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Ciência e Tecnologia de Sementes",
@@ -2239,6 +2748,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ciências Ambientais e Desenvolvimento Socioambiental",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ciências Ambientais",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ciências Ambientais e Florestais",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS AGRÁRIAS",
@@ -2252,6 +2776,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ciências Aplicadas à Atenção Hospitalar",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Enfermagem",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências Atmosféricas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Ciências Atuariais",
@@ -2392,6 +2944,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ciências Computacionais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências Computacionais e Modelagem Computacional",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ciências Computacionais e Modelagem Matemática",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -2433,6 +3015,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ciências Craniofaciais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Odontologia",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Ciências Econômicas",
@@ -2628,6 +3225,19 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ciências Mecânicas",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Ciências Moleculares",
@@ -2917,6 +3527,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ciências da Sociedade",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Direito",
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "nome genérico; contexto da vaga é Direito",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ciências de Computação e Matemática Computacional",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -2947,6 +3573,63 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ciências do Ambiente e Sustentabilidade na Amazônia",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ciências Ambientais",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências do Envelhecimento",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+    "Medicina I"
+   ],
+   "confianca": "baixa",
+   "obs": "área interdisciplinar da saúde (gerontologia)",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências do Esporte",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências do Exercício e do Esporte",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ciências do Movimento",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -2958,6 +3641,78 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ciências do Movimento Humano",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências do Movimento Humano e Reabilitação",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências e Tecnologias em Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ciências em Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Enfermagem",
+    "Medicina I"
+   ],
+   "confianca": "media",
+   "obs": "nome genérico da saúde",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Climatologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Ciências Agrárias I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Clínica Cirúrgica",
@@ -2986,6 +3741,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Clínica Cirúrgica Veterinária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Clínica Médica",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -3012,6 +3780,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Clínica Veterinária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Coloproctologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -3023,6 +3804,19 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Composição",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "composição musical",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Computação",
@@ -3069,6 +3863,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Computação em Nuvem",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "curso tecnológico",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Comunicação",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -3081,6 +3888,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Comunicação Digital",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Comunicação Humana",
@@ -3096,6 +3918,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Comunicação Institucional",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação Organizacional",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Comunicação Social",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -3108,6 +3960,117 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Comunicação Visual",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Artes",
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "media",
+   "obs": "nome com dois sentidos: design gráfico ou comunicação social",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Cultura",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Cultura Contemporâneas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Informação",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Inovação Social",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Linguagens",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Linguística e Literatura"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Multimeios",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Práticas de Consumo",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Comunicação e Semiótica",
@@ -3125,6 +4088,47 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Comunicação e Sociedade",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação e Territorialidades",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Comunicação em Mídias Digitais",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Comunicação, Informação e Museologia",
    "tipo": "area_capes",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -3136,6 +4140,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Comunicação, Linguagens e Cultura",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Interdisciplinar",
+    "Linguística e Literatura"
+   ],
+   "confianca": "media",
+   "obs": "nome junta comunicação, linguagens e cultura",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Comércio Exterior",
@@ -3153,6 +4173,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Conservação",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "baixa",
+   "obs": "nome curto; pode ser conservação de biodiversidade, de patrimônio ou de solo",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Construção Civil",
    "tipo": "area_pos",
    "grande_area": "ENGENHARIAS",
@@ -3164,6 +4199,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Contabilidade e Finanças",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [
+    "Economia"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Controladoria",
@@ -3190,6 +4240,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Controladoria e Finanças",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [
+    "Economia"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Controle e Automação",
@@ -3253,6 +4318,80 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Cultura Surda",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia",
+    "Educação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Cultura e Sociedade",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia",
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "nome amplo; a área depende do programa",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Cultura e Territorialidades",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia",
+    "Geografia"
+   ],
+   "confianca": "baixa",
+   "obs": "nome amplo; a área depende do programa",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Cursos Superiores de Tecnologia na área de Computação",
+   "tipo": "generico",
+   "grande_area": null,
+   "area_avaliacao": null,
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "termo genérico para cursos tecnológicos de computação; vale para vários cursos da área Computação",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Cursos de Tecnologia na área de Computação",
+   "tipo": "generico",
+   "grande_area": null,
+   "area_avaliacao": null,
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "termo genérico para cursos tecnológicos de computação; vale para vários cursos da área Computação",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Dança",
    "tipo": "curso_graduacao",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -3267,6 +4406,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Defesa Cibernética",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Engenharias IV"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Defesa Sanitária Vegetal",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Demografia",
@@ -3323,6 +4490,21 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Desenho de Moda",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Desenho e Plástica",
@@ -3433,6 +4615,37 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Desenvolvimento Socioambiental",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Ciências Ambientais",
+    "Planejamento Urbano e Regional / Demografia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Desenvolvimento Sustentável",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ciências Ambientais",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Desenvolvimento Territorial Sustentável",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -3463,6 +4676,23 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Desenvolvimento Territorial e Políticas Públicas",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+    "Geografia",
+    "Planejamento Urbano e Regional / Demografia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Desenvolvimento Territorial na América Latina e Caribe",
@@ -3524,6 +4754,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Desenvolvimento, Tecnologias e Sociedade",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Sociologia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Design",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -3536,6 +4781,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Design Gráfico",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Artes",
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Design de Moda",
@@ -3551,6 +4812,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Design de Produto",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Engenharias III"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Diagnóstico por Imagem Veterinária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Difusão do Conhecimento",
@@ -3595,6 +4884,47 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Direito Privado",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Direito",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Direito Processual Civil e do Trabalho",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Direito",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Direito Público",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Direito",
+   "areas_alternativas": [
+    "Ciência Política e Relações Internacionais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Direitos Humanos",
@@ -3712,6 +5042,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ecologia Aplicada",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ecologia e Evolução",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ecologia e Recursos Naturais",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -3739,6 +5099,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Economia Agrícola",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Economia",
+   "areas_alternativas": [
+    "Ciências Agrárias I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Economia Aplicada",
@@ -3782,6 +5157,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Economia Pública",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Economia",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Economia Rural",
@@ -3844,6 +5234,51 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Educação Bilíngue de Surdos",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Linguística e Literatura"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Educação Científica e Tecnológica",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Educação Escolar",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Educação Especial",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -3856,6 +5291,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Educação Especial e Inclusiva",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Educação Física",
@@ -3944,6 +5394,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Educação de Surdos",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Linguística e Literatura"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Educação do Campo",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -3960,6 +5425,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Educação em Ciências",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Educação em Ciências e Matemática",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -3973,6 +5453,37 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Educação em Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Educação",
+    "Ensino"
+   ],
+   "confianca": "media",
+   "obs": "pode ser ensino na saúde ou promoção da saúde",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Educação na Amazônia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Educação para as Ciências",
@@ -4285,6 +5796,20 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia Aeronáutica",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia Agrícola",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS AGRÁRIAS",
@@ -4510,6 +6035,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia Elétrica e Informática Industrial",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia Elétrica e de Computação",
    "tipo": "area_pos",
    "grande_area": "ENGENHARIAS",
@@ -4585,6 +6125,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia Hidráulica e Saneamento",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia Hídrica",
    "tipo": "curso_graduacao",
    "grande_area": "ENGENHARIAS",
@@ -4640,6 +6195,23 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia Matemática",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Computação",
+    "Matemática / Probabilidade e Estatística"
+   ],
+   "confianca": "media",
+   "obs": "curso interdisciplinar entre engenharia e matemática aplicada",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia Mecatrônica",
@@ -4729,6 +6301,37 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia Naval",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [
+    "Engenharias I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Engenharia Naval e Oceânica",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [
+    "Engenharias I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia Nuclear",
    "tipo": "curso_graduacao",
    "grande_area": "ENGENHARIAS",
@@ -4740,6 +6343,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia Portuária",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Engenharias III"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia Química",
@@ -4756,6 +6374,38 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia Química e de Materiais",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias II",
+   "areas_alternativas": [
+    "Materiais",
+    "Química"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Engenharia Robótica",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação",
+    "Engenharias III"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia Sanitária",
@@ -4821,6 +6471,35 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia da Mobilidade",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Engenharias III"
+   ],
+   "confianca": "media",
+   "obs": "curso da UFSC (Joinville), ligado a transportes e veículos",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Engenharia das Ciências Exatas (qualquer curso)",
+   "tipo": "generico",
+   "grande_area": null,
+   "area_avaliacao": null,
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "qualquer engenharia ou ciência exata; não identifica uma formação",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia de Agrimensura",
    "tipo": "curso_graduacao",
    "grande_area": "ENGENHARIAS",
@@ -4865,6 +6544,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia de Automação Industrial",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Engenharias III"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia de Automação e Sistemas",
@@ -4976,6 +6670,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia de Computação e Sistemas",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia de Controle e Automação",
    "tipo": "curso_graduacao",
    "grande_area": "ENGENHARIAS",
@@ -5035,6 +6744,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia de Gestão",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia de Informação",
@@ -5110,6 +6834,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia de Materiais e Manufatura",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias II",
+   "areas_alternativas": [
+    "Engenharias III",
+    "Materiais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia de Materiais e Metalúrgica",
    "tipo": "area_capes",
    "grande_area": "ENGENHARIAS",
@@ -5123,6 +6863,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia de Materiais e Nanotecnologia",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias II",
+   "areas_alternativas": [
+    "Materiais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia de Minas",
@@ -5139,6 +6894,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia de Minas, Metalúrgica e de Materiais",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias II",
+   "areas_alternativas": [
+    "Materiais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia de Pesca",
@@ -5187,6 +6957,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia de Processos Químicos e Bioquímicos",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias II",
+   "areas_alternativas": [
+    "Biotecnologia",
+    "Química"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia de Produção",
@@ -5262,6 +7048,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia de Redes de Comunicações",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharia de Saneamento",
    "tipo": "area_pos",
    "grande_area": "ENGENHARIAS",
@@ -5320,6 +7122,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Engenharia de Sistemas Eletrônicos",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Engenharia de Sistemas e Automação",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Engenharias III"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Engenharia de Sistemas e Computação",
@@ -5425,6 +7255,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Engenharia em Sistemas Digitais",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Engenharias I",
    "tipo": "area_capes",
    "grande_area": "ENGENHARIAS",
@@ -5507,6 +7353,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ensino Superior com ênfase em Inteligência Artificial",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "baixa",
+   "obs": "nome atípico, parece misturar ensino superior e IA; conferir no edital",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Ensino Tecnológico",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ensino de Artes",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -5521,6 +7397,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ensino de Biologia",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Ciências Biológicas I",
+    "Educação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Ensino de Ciências",
@@ -5630,6 +7522,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ensino de Química",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Educação",
+    "Química"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Ensino em Saúde e Tecnologia",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -5706,6 +7614,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Envelhecimento Humano",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Epidemiologia",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -5717,6 +7641,45 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Epidemiologia e Vigilância em Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Epidemiologia em Saúde Pública",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Epistemologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Filosofia",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Ergonomia",
@@ -5846,6 +7809,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Estilismo",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Estomaterapia e Feridas",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -5870,6 +7848,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Estradas",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Engenharias III"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome de disciplina/área de Engenharia Civil e Transportes, não de curso.",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Estruturas",
@@ -5913,6 +7906,23 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Estudos Culturais",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia",
+    "Comunicação, Informação e Museologia",
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Programas de Estudos Culturais variam entre Interdisciplinar, Sociologia e Comunicação.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Estudos Linguísticos",
    "tipo": "area_pos",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -5950,6 +7960,36 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Estudos Populacionais e Pesquisas Sociais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Planejamento Urbano e Regional / Demografia",
+   "areas_alternativas": [
+    "Sociologia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Estudos Surdos",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Estudos da Linguagem",
@@ -5991,6 +8031,38 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Estudos de Cultura",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia",
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome genérico, possivelmente truncado.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Estudos de Cultura Contemporânea",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Artes",
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Programa interdisciplinar de cultura e comunicação.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Eventos",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -6017,6 +8089,51 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Evolução e Diversidade",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Exercício Físico na Promoção da Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Existencialismo",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Filosofia",
+   "areas_alternativas": [
+    "Psicologia"
+   ],
+   "confianca": "media",
+   "obs": "Abordagem filosófica usada também em psicologia clínica.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Expressão Gráfica",
@@ -6118,6 +8235,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Fenomenologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Filosofia",
+   "areas_alternativas": [
+    "Psicologia"
+   ],
+   "confianca": "media",
+   "obs": "Abordagem filosófica usada também em psicologia clínica.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Fenômenos de Transporte",
    "tipo": "area_pos",
    "grande_area": "ENGENHARIAS",
@@ -6131,6 +8263,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Fertilidade e Nutrição Mineral de Plantas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Filogenia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Filologia",
@@ -6158,6 +8318,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Filosofia da Ciência",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Filosofia",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Finanças",
@@ -6228,6 +8403,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Fisioterapia Comunitária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "alta",
+   "obs": "Especialidade de fisioterapia.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Fisioterapia e Terapia Ocupacional",
@@ -6324,6 +8514,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Fundamentos Filosóficos da Educação",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Filosofia"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Física",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -6336,6 +8541,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Física Ambiental",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Astronomia / Física",
+   "areas_alternativas": [
+    "Ciências Ambientais",
+    "Geociências"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Física Aplicada à Medicina e Biologia",
@@ -6353,6 +8574,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Física Computacional",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Astronomia / Física",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Física Médica",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -6366,6 +8603,37 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Física da Matéria Condensada Experimental",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Astronomia / Física",
+   "areas_alternativas": [
+    "Materiais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Física do Ambiente Agrícola",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Astronomia / Física",
+    "Geociências"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Físico-Química",
@@ -6438,6 +8706,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Genética Animal",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Zootecnia / Recursos Pesqueiros",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Genética Médica",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -6496,6 +8779,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Genética e Melhoramento Animal",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Zootecnia / Recursos Pesqueiros",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Genética e Melhoramento de Plantas",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS AGRÁRIAS",
@@ -6550,6 +8848,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Geodésia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Engenharias I"
+   ],
+   "confianca": "alta",
+   "obs": "Próxima de Geodésia e Topografia e Cartografia e Geodésia, mantidas distintas.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Geodésia e Topografia",
@@ -6610,6 +8923,23 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Geoprocessamento",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Computação",
+    "Geografia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Geoquímica Marinha",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -6665,6 +8995,35 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Gerontologia Biomédica",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Medicina I",
+    "Saúde Coletiva"
+   ],
+   "confianca": "baixa",
+   "obs": "Vaga de Fonoaudiologia; a área pode ser Medicina I.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Gestalt-Terapia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Psicologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Gestão",
@@ -6726,6 +9085,21 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Gestão Pública",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [
+    "Ciência Política e Relações Internacionais"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Gestão Urbana",
@@ -6803,6 +9177,21 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Gestão de Recursos Naturais e Desenvolvimento Local na Amazônia",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ciências Ambientais",
+   "areas_alternativas": [
+    "Interdisciplinar"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Gestão de Turismo",
@@ -6893,6 +9282,48 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Grandes Culturas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Gravura",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Gênero e Sexualidade",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Sociologia",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia",
+    "Psicologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Campo transversal; vaga ligada à Psicologia.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Hebiatria",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -6938,6 +9369,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Histologia e Embriologia Humana",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "História",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -6981,6 +9427,53 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "História da Matemática",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Matemática / Probabilidade e Estatística",
+   "areas_alternativas": [
+    "Ensino",
+    "História"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "História da Psicologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Psicologia",
+   "areas_alternativas": [
+    "História"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "História das Ciências",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "História",
+   "areas_alternativas": [
+    "Ensino",
+    "Filosofia"
+   ],
+   "confianca": "media",
+   "obs": "Existe Ensino, Filosofia e História das Ciências, mantida distinta.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Horticultura",
@@ -7050,6 +9543,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ilustração",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [
+    "Arquitetura, Urbanismo e Design"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Imagem e Som",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -7106,6 +9614,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Informações Espaciais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Informática",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -7118,6 +9641,19 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Informática Aplicada",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Informática Biomédica",
@@ -7136,6 +9672,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Informática e Gestão do Conhecimento",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Informática na Educação",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -7150,6 +9701,49 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Informática para Negócios",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Inovação em Comunicação",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Inovação em Comunicação e Economia Criativa",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Economia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Inovação em Tecnologias Educacionais",
@@ -7250,6 +9844,49 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Interdisciplinar em Ciências Humanas e Sociais",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Sociologia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Interdisciplinar em Sociais, Culturas e Humanidades",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Sociologia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Interdisciplinar/Multidisciplinar",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "Nome junta duas áreas da Capes.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Interpretação Teatral",
    "tipo": "curso_graduacao",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -7261,6 +9898,21 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Irrigação e Drenagem",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Engenharias I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Jornalismo",
@@ -7412,6 +10064,32 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Letras Português e Libras",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Letras e Linguística",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "Nome junta duas áreas.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Limnologia",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -7441,6 +10119,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Linguagens e Códigos - Música",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [
+    "Educação",
+    "Ensino"
+   ],
+   "confianca": "media",
+   "obs": "Licenciatura em Linguagens e Códigos com habilitação em Música.",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Linguística",
@@ -7563,6 +10257,35 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Literatura em Libras",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Logística",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias I",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+    "Engenharias III"
+   ],
+   "confianca": "baixa",
+   "obs": "Pode ser Engenharia de Produção ou Administração.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Língua Brasileira de Sinais",
    "tipo": "curso_graduacao",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -7644,6 +10367,66 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Manejo Florestal",
+   "tipo": "area_capes",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Manejo e Conservação de Ecossistemas Agrícolas e Naturais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Marketing",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Marketing Digital",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Matemática",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -7700,6 +10483,37 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Matemática Aplicada e Computacional",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Matemática / Probabilidade e Estatística",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Matemática Aplicada e Computação Científica",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Matemática / Probabilidade e Estatística",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Matemática Computacional",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -7729,6 +10543,35 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Matemática Pura e Aplicada",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Matemática / Probabilidade e Estatística",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Matemática e Física",
+   "tipo": "curso_graduacao",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Astronomia / Física",
+    "Educação"
+   ],
+   "confianca": "media",
+   "obs": "Licenciatura integrada; nome do edital começa em \"Integrada\".",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Materiais",
@@ -8009,6 +10852,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Medicina Social",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Medicina I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Medicina Tropical",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -8037,6 +10895,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Medicina Veterinária Convencional e Integrativa",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Medicina Veterinária em Ruminantes e Equídeos",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [
+    "Zootecnia / Recursos Pesqueiros"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Medicina de Emergência",
@@ -8085,6 +10971,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Medicina e Ciências da Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina I",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome amplo de programa de pós.",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Meio Ambiente e Agrárias",
    "tipo": "area_capes",
    "grande_area": "MULTIDISCIPLINAR",
@@ -8131,6 +11032,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Meios e Processos Audiovisuais",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Melhoramento Genético Animal",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Zootecnia / Recursos Pesqueiros",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Melhoramento Genético de Plantas",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS AGRÁRIAS",
@@ -8160,6 +11091,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Meteorologia Agrícola",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Ciências Agrárias I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Meteorologia Aplicada",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Ciências Agrárias I"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Microbiologia",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -8186,6 +11147,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Microbiologia e Imunologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas III",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Microeletrônica",
@@ -8324,6 +11300,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Morfofisiologia, Introdução à Terapia Ocupacional e Estágio Supervisionado",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome de conjunto de disciplinas, não de área; junta morfofisiologia e terapia ocupacional",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Morfofisiologia, Voz e Motricidade Orofacial e Cervical e Estágio Supervisionado",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome de conjunto de disciplinas, não de área; junta morfofisiologia e fonoaudiologia",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Morfologia",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -8335,6 +11341,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Morfologia Animal e Biologia Molecular",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Biodiversidade",
+    "Ciências Biológicas I"
+   ],
+   "confianca": "baixa",
+   "obs": "Junta duas áreas",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Motricidade Orofacial",
@@ -8408,6 +11430,34 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Museologia",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Musicologia",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Musicoterapia",
    "tipo": "curso_graduacao",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -8439,6 +11489,34 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Mídia e Cotidiano",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Mídia e Tecnologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome genérico de pós; sentido incerto",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Mídia, Imagem e Som",
@@ -8501,6 +11579,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Negócios da Moda",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo"
+   ],
+   "confianca": "media",
+   "obs": "Tecnólogo em moda com ênfase em gestão",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Neonatologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -8529,6 +11622,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Neurocirurgia",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina III",
+   "areas_alternativas": [
+    "Medicina II"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Neurociências",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -8544,6 +11652,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Neurociências, Cinesiologia e Biomecânica Aplicadas à Terapia Ocupacional",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Ciências Biológicas II"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome de conjunto de disciplinas; nome pode estar truncado no edital",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Neurologia",
@@ -8599,6 +11722,36 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Nutrição em Saúde Coletiva e Comportamento Alimentar",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Nutrição",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Nutrição em Saúde Pública",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Nutrição",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Obstetrícia",
@@ -8731,6 +11884,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Ombro e Cotovelo",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina III",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "Subespecialidade da ortopedia",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Oncologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -8813,6 +11979,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Paleontologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Geociências",
+   "areas_alternativas": [
+    "Biodiversidade"
+   ],
+   "confianca": "media",
+   "obs": "Tem dois sentidos: geociências ou biologia",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Parasitologia",
@@ -8977,6 +12158,73 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Pediatria e Cirurgia Pediátrica",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina II",
+   "areas_alternativas": [
+    "Medicina III"
+   ],
+   "confianca": "media",
+   "obs": "Nome junta pediatria, cirurgia pediátrica, atenção básica e emergências; reduzido às duas primeiras",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Performance Musical",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Performance de Música Contemporânea",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Performance de Percussão",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Pintura",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Planejamento Territorial e Desenvolvimento Socioambiental",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -9035,6 +12283,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Planejamento de Coleção de Moda",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Plantas Medicinais",
@@ -9258,6 +12521,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Produção Audiovisual",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Produção Cultural",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -9272,6 +12550,37 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Produção Editorial",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Linguística e Literatura"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Produção Multimídia",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes",
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Produção Têxtil",
@@ -9300,6 +12609,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Programação Visual",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": "Ligada a design gráfico",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Promoção da Saúde",
@@ -9331,6 +12655,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+    "Direito"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Proteção de Plantas",
@@ -9431,6 +12771,34 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Psicologia Clínica",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Psicologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Psicologia Escolar",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Psicologia",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Psicologia Experimental",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -9468,6 +12836,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Psicologia da Educação",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Psicologia",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Psicologia do Desenvolvimento Humano",
@@ -9594,6 +12977,32 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Química Inorgânica",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Química",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Química Orgânica",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Química",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Química Tecnológica",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -9622,6 +13031,21 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Radialismo",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Radiologia",
@@ -9692,6 +13116,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Reabilitação e Desempenho Funcional",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Recursos Florestais",
    "tipo": "area_capes",
    "grande_area": "CIÊNCIAS AGRÁRIAS",
@@ -9751,6 +13188,19 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Relações Públicas",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Residência Multiprofissional em Oncologia",
@@ -9823,6 +13273,53 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Robótica",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação",
+    "Engenharias III"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Rádio e TV",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Rádio, TV e Internet",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Saneamento e Recursos Hídricos",
    "tipo": "curso_graduacao",
    "grande_area": "ENGENHARIAS",
@@ -9879,6 +13376,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Saúde Integral",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome genérico",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Saúde Materno Infantil",
@@ -9942,6 +13454,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Saúde Pública e Meio Ambiente",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Saúde da Comunicação Humana",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -9968,6 +13495,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Saúde da Criança",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina II",
+   "areas_alternativas": [
+    "Enfermagem",
+    "Saúde Coletiva"
+   ],
+   "confianca": "baixa",
+   "obs": "Pode ser pediatria ou saúde da criança em outra profissão",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Saúde da Criança e do Adolescente",
@@ -10107,6 +13650,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Saúde e Comunidade",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome genérico",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Saúde e Desenvolvimento Humano",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome genérico",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Saúde, Sociedade e Ambiente",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -10121,6 +13694,38 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Saúde, Tecnologia e Produção Animal Integrada",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [
+    "Zootecnia / Recursos Pesqueiros"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Segurança Pública",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+   "areas_alternativas": [
+    "Direito",
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Área sem correspondência direta na CAPES",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Segurança da Informação",
@@ -10149,6 +13754,22 @@
     "graduacao"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Semiótica",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Filosofia",
+    "Linguística e Literatura"
+   ],
+   "confianca": "baixa",
+   "obs": "Dois sentidos: comunicação ou linguística",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Sensoriamento Remoto",
@@ -10207,6 +13828,36 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Sistemas Embarcados",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Sistemas Mecatrônicos",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [
+    "Engenharias IV"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Sistemas de Computação",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -10250,6 +13901,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Sistemas de Produção Agrícola",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Sistemas de Telecomunicações",
    "tipo": "curso_graduacao",
    "grande_area": "ENGENHARIAS",
@@ -10291,6 +13955,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Sistemas e Mídias Digitais",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome junta computação e mídias",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Sistemas para Internet",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -10317,6 +13997,35 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Sistemática e Taxonomia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Sociedade e Cultura na Amazônia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Antropologia / Arqueologia",
+   "areas_alternativas": [
+    "História",
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome regional multidisciplinar",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Sociedade, Ambiente e Território",
@@ -10350,6 +14059,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Sociologia Política",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Sociologia",
+   "areas_alternativas": [
+    "Ciência Política e Relações Internacionais"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Sociologia Urbana",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -10378,6 +14102,47 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Sociologia e Antropologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Sociologia",
+   "areas_alternativas": [
+    "Antropologia / Arqueologia"
+   ],
+   "confianca": "media",
+   "obs": "Junta duas áreas",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Solos e Nutrição de Plantas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Ciências Agrárias I",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Taxonomia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Teatro",
@@ -10465,6 +14230,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Tecnologia e Sociedade",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Sociologia"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome genérico",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Tecnologias Energéticas e Nucleares",
    "tipo": "area_pos",
    "grande_area": "ENGENHARIAS",
@@ -10480,6 +14260,63 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Tecnologias da Inteligência e Design Digital",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Arquitetura, Urbanismo e Design",
+    "Interdisciplinar"
+   ],
+   "confianca": "baixa",
+   "obs": "Nome de programa interdisciplinar",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Tecnólogos no Eixo Informação e Comunicação",
+   "tipo": "generico",
+   "grande_area": null,
+   "area_avaliacao": null,
+   "areas_alternativas": [],
+   "confianca": "baixa",
+   "obs": "Nome genérico de categoria de cursos de tecnologia (eixo Informação e Comunicação)",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Telecomunicações",
+   "tipo": "curso_graduacao",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias IV",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Teologia",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Ciências da Religião e Teologia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Teoria Econômica",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -10493,6 +14330,19 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Teoria Literária",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Teoria Psicanalítica",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -10504,6 +14354,21 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Teoria da História",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "História",
+   "areas_alternativas": [
+    "Filosofia"
+   ],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Teoria da Literatura",
@@ -10606,6 +14471,34 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Terapia Ocupacional nos Contextos Educacionais, do Trabalho e ao Longo do Ciclo da Vida e Estágio Supervisionado",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "Nome de conjunto de disciplinas de terapia ocupacional",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
+   "nome": "Terapia Ocupacional nos Diferentes Contextos e Níveis de Atenção à Saúde, Vulnerabilidades Sociais e Estágio Supervisionado",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+   "areas_alternativas": [
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": "Nome de conjunto de disciplinas de terapia ocupacional",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Tocoginecologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -10621,6 +14514,22 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Toxicologia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Farmácia",
+   "areas_alternativas": [
+    "Ciências Biológicas II",
+    "Medicina Veterinária"
+   ],
+   "confianca": "media",
+   "obs": "Interdisciplinar entre farmácia, biologia e veterinária",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Tradução",
    "tipo": "curso_graduacao",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -10632,6 +14541,19 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Tradução e Interpretação Libras/Língua Portuguesa",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   },
   {
    "nome": "Transportes",
@@ -10760,6 +14682,21 @@
    "origem": "classificacao-2026-10-11"
   },
   {
+   "nome": "Vigilância Sanitária",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Farmácia"
+   ],
+   "confianca": "media",
+   "obs": "",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
+  },
+  {
    "nome": "Vigilância em Saúde",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -10841,26 +14778,53 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11"
+  },
+  {
+   "nome": "Ética",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Filosofia",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-11"
   }
  ],
  "sinonimos": {
   "abordagem cardiaca transcateter": "Abordagem Cardíaca Transcateter",
   "administracao": "Administração",
+  "administracao de empresas": "Administração",
+  "administracao e controladoria": "Administração e Controladoria",
   "administracao e desenvolvimento rural": "Administração e Desenvolvimento Rural",
+  "administracao estudos organizacionais e gestao com interface em etica sustentabilidade metodos de pesquisa e metodos quantitativos aplicados a tomada de decisao": "Administração / Estudos Organizacionais e Gestão, com interface em Ética, Sustentabilidade, Métodos de Pesquisa e Métodos Quantitativos Aplicados à Tomada de Decisão",
+  "administracao organizacional": "Administração Organizacional",
   "administracao publica": "Administração Pública",
   "administracao publica e de empresas ciencias contabeis e turismo": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
   "administracao rural": "Administração Rural",
   "agricultura e sociedade": "Agricultura e Sociedade",
+  "agricultura tropical": "Agricultura Tropical",
+  "agriculturas familiares e desenvolvimento sustentavel": "Agriculturas Familiares e Desenvolvimento Sustentável",
+  "agrimensura": "Agrimensura",
   "agrocomputacao": "Agrocomputação",
   "agroecologia": "Agroecologia",
   "agroecologia e desenvolvimento territorial": "Agroecologia e Desenvolvimento Territorial",
   "agroecossistemas": "Agroecossistemas",
+  "agrometeorologia": "Agrometeorologia",
+  "agronegocio": "Agronegócios",
   "agronegocios": "Agronegócios",
   "agronomia": "Agronomia",
   "agronomia genetica e melhoramento de plantas": "Genética e Melhoramento de Plantas",
+  "agroquimica": "Agroquímica",
   "alergia e imunologia": "Alergia e Imunologia",
   "alergia e imunologia clinica": "Alergia e Imunologia",
+  "alergologia e imunologia clinica": "Alergologia e Imunologia Clínica",
   "alfabetizacao": "Alfabetização",
+  "alimentacao nutricao e saude": "Alimentação, Nutrição e Saúde",
+  "alimentos": "Alimentos",
+  "alimentos e nutricao": "Alimentos e Nutrição",
   "alimentos nutricao e saude": "Alimentos, Nutrição e Saúde",
   "analise de dados": "Análise de Dados",
   "analise de sistemas": "Análise de Sistemas",
@@ -10869,11 +14833,16 @@
   "analise e modelagem de sistemas ambientais": "Análise e Modelagem de Sistemas Ambientais",
   "analises clinicas": "Análises Clínicas",
   "anatomia": "Anatomia",
+  "anatomia dos animais domesticos e silvestres": "Anatomia dos Animais Domésticos e Silvestres",
   "anatomia humana": "Anatomia Humana",
   "anatomia patologica": "Anatomia Patológica",
   "anestesiologia": "Anestesiologia",
+  "anestesiologia animal": "Anestesiologia Animal",
+  "anestesiologia veterinaria": "Anestesiologia Veterinária",
   "angiologia e cirurgia vascular": "Angiologia e Cirurgia Vascular",
+  "animais selvagens": "Animais Selvagens",
   "antropologia": "Antropologia",
+  "antropologia antropologia social": "Antropologia Social",
   "antropologia social": "Antropologia Social",
   "aquicultura": "Aquicultura",
   "area da saude": "Ciências da Saúde",
@@ -10889,6 +14858,7 @@
   "arte e midia": "Arte e Mídia",
   "arte educacao": "Arte-Educação",
   "arte rupestre": "Arte Rupestre",
+  "arte teatro": "Teatro",
   "artes": "Artes",
   "artes cenicas": "Artes Cênicas",
   "artes culturas e tecnologias": "Artes, Culturas e Tecnologias",
@@ -10900,30 +14870,43 @@
   "astronomia": "Astronomia",
   "atencao basica": "Atenção Básica",
   "atencao hospitalar": "Atenção Hospitalar",
+  "atencao integral a saude": "Atenção Integral à Saúde",
   "atencao primaria": "Atenção Primária à Saúde",
   "atencao primaria a saude": "Atenção Primária à Saúde",
   "atendimento educacional especializado": "Atendimento Educacional Especializado",
   "atendimento educacional especializado aee": "Atendimento Educacional Especializado",
   "atuaria": "Ciências Atuariais",
+  "audiologia e estagio supervisionado": "Audiologia e Estágio Supervisionado",
   "audiovisual": "Audiovisual",
   "automacao": "Automação",
+  "automacao e sistemas": "Automação e Sistemas",
   "automacao industrial": "Automação Industrial",
   "banco de dados": "Banco de Dados",
+  "bases biologicas neurociencias e linguagem aplicadas a fonoaudiologia": "Bases Biológicas, Neurociências e Linguagem Aplicadas à Fonoaudiologia",
+  "bases morfofuncionais e oncologia": "Bases Morfofuncionais e Oncologia",
+  "belas artes": "Belas Artes",
   "biblioteconomia": "Biblioteconomia",
   "bilinguismo para surdos": "Bilinguismo para Surdos",
   "bioarqueologia": "Bioarqueologia",
+  "biociencia animal": "Biociências Animais",
   "biociencias": "Biociências",
+  "biociencias animais": "Biociências Animais",
   "biodiversidade": "Biodiversidade",
+  "biodiversidade e biotecnologia": "Biodiversidade e Biotecnologia",
+  "bioengenharia": "Bioengenharia",
   "bioestatistica": "Bioestatística",
   "biofisica": "Biofísica",
   "bioinformatica": "Bioinformática",
   "biologia": "Ciências Biológicas",
+  "biologia ambiental": "Biologia Ambiental",
   "biologia animal": "Biologia Animal",
   "biologia celular": "Biologia Celular",
   "biologia celular e do desenvolvimento": "Biologia Celular e do Desenvolvimento",
   "biologia celular e estrutural": "Biologia Celular e Estrutural",
   "biologia celular e molecular": "Biologia Celular e Molecular",
+  "biologia celular e molecular histologia e imunologia basica": "Biologia Celular e Molecular, Histologia e Imunologia Básica",
   "biologia celular e tecidual": "Biologia Celular e Tecidual",
+  "biologia comparada": "Biologia Comparada",
   "biologia computacional": "Biologia Computacional",
   "biologia computacional e sistemas": "Biologia Computacional e Sistemas",
   "biologia de agentes infecciosos e parasitarios": "Biologia de Agentes Infecciosos e Parasitários",
@@ -10931,6 +14914,7 @@
   "biologia do desenvolvimento": "Biologia do Desenvolvimento",
   "biologia estrutural e funcional": "Biologia Estrutural e Funcional",
   "biologia evolutiva": "Biologia Evolutiva",
+  "biologia experimental": "Biologia Experimental",
   "biologia funcional e molecular": "Biologia Funcional e Molecular",
   "biologia geral": "Biologia Geral",
   "biologia geral e aplicada": "Biologia Geral e Aplicada",
@@ -10946,9 +14930,11 @@
   "bioquimica": "Bioquímica",
   "biosseguranca": "Biossegurança",
   "biotecnologia": "Biotecnologia",
+  "biotecnologia aplicada a agricultura": "Biotecnologia Aplicada à Agricultura",
   "biotecnologia e bioprocessos": "Biotecnologia e Bioprocessos",
   "biotecnologia industrial": "Biotecnologia Industrial",
   "botanica": "Botânica",
+  "cancerologia": "Oncologia Clínica",
   "cardiologia": "Cardiologia",
   "cardiologia e hemodinamica": "Cardiologia e Hemodinâmica",
   "cardiologia intervencionista": "Cardiologia Intervencionista",
@@ -10961,18 +14947,26 @@
   "ciencia ambiental": "Ciências Ambientais",
   "ciencia animal": "Ciência Animal",
   "ciencia da computacao": "Ciência da Computação",
+  "ciencia da computacao e matematica computacional": "Ciências de Computação e Matemática Computacional",
+  "ciencia da comunicacao": "Ciências da Comunicação",
   "ciencia da informacao": "Ciência da Informação",
   "ciencia da literatura": "Ciência da Literatura",
+  "ciencia da madeira": "Ciência e Tecnologia da Madeira",
+  "ciencia da nutricao": "Ciências da Nutrição",
   "ciencia de alimentos": "Ciência de Alimentos",
   "ciencia de dados": "Ciência de Dados",
   "ciencia de dados e inteligencia artificial": "Ciência de Dados e Inteligência Artificial",
   "ciencia do solo": "Ciência do Solo",
+  "ciencia dos alimentos": "Ciência de Alimentos",
   "ciencia dos materiais": "Ciência dos Materiais",
   "ciencia e engenharia de materiais": "Ciência e Engenharia de Materiais",
   "ciencia e tecnologia": "Ciência e Tecnologia",
+  "ciencia e tecnologia ambiental": "Ciência e Tecnologia Ambiental",
   "ciencia e tecnologia da computacao": "Ciência e Tecnologia da Computação",
   "ciencia e tecnologia da madeira": "Ciência e Tecnologia da Madeira",
   "ciencia e tecnologia de alimentos": "Ciência e Tecnologia de Alimentos",
+  "ciencia e tecnologia de animais de laboratorio": "Ciência e Tecnologia de Animais de Laboratório",
+  "ciencia e tecnologia de materiais": "Ciência dos Materiais",
   "ciencia e tecnologia de sementes": "Ciência e Tecnologia de Sementes",
   "ciencia economica": "Ciências Econômicas",
   "ciencia entomologica": "Entomologia",
@@ -10982,12 +14976,16 @@
   "ciencia s de dos em alimentos": "Ciência de Alimentos",
   "ciencia s e tecnologia de dos em alimentos": "Ciência e Tecnologia de Alimentos",
   "ciencia tecnologia e sociedade": "Ciência, Tecnologia e Sociedade",
+  "ciencia veterinaria": "Ciências Veterinárias",
   "ciencias": "Ciências",
   "ciencias agrarias": "Ciências Agrárias",
   "ciencias agrarias i": "Ciências Agrárias I",
   "ciencias agricolas": "Ciências Agrícolas",
   "ciencias ambientais": "Ciências Ambientais",
+  "ciencias ambientais e desenvolvimento socioambiental": "Ciências Ambientais e Desenvolvimento Socioambiental",
   "ciencias ambientais e florestais": "Ciências Ambientais e Florestais",
+  "ciencias aplicadas a atencao hospitalar": "Ciências Aplicadas à Atenção Hospitalar",
+  "ciencias atmosfericas": "Ciências Atmosféricas",
   "ciencias atuariais": "Ciências Atuariais",
   "ciencias biologicas": "Ciências Biológicas",
   "ciencias biologicas i": "Ciências Biológicas I",
@@ -10997,14 +14995,18 @@
   "ciencias cartograficas": "Ciências Cartográficas",
   "ciencias cartograficas e geodesicas": "Ciências Cartográficas e Geodésicas",
   "ciencias climaticas": "Ciências Climáticas",
+  "ciencias computacionais": "Ciências Computacionais",
+  "ciencias computacionais e modelagem computacional": "Ciências Computacionais e Modelagem Computacional",
   "ciencias computacionais e modelagem matematica": "Ciências Computacionais e Modelagem Matemática",
   "ciencias contabeis": "Ciências Contábeis",
   "ciencias contabeis e administracao": "Ciências Contábeis e Administração",
+  "ciencias craniofaciais": "Ciências Craniofaciais",
   "ciencias da atividade fisica": "Ciências da Atividade Física",
   "ciencias da computacao": "Ciência da Computação",
   "ciencias da computacao e matematica computacional": "Ciências de Computação e Matemática Computacional",
   "ciencias da comunicacao": "Ciências da Comunicação",
   "ciencias da engenharia ambiental": "Ciências da Engenharia Ambiental",
+  "ciencias da informacao": "Ciência da Informação",
   "ciencias da linguagem": "Ciências da Linguagem",
   "ciencias da natureza": "Ciências da Natureza",
   "ciencias da natureza e matematica": "Ciências da Natureza e Matemática",
@@ -11012,10 +15014,20 @@
   "ciencias da reabilitacao": "Ciências da Reabilitação",
   "ciencias da religiao": "Ciências da Religião",
   "ciencias da saude": "Ciências da Saúde",
+  "ciencias da sociedade": "Ciências da Sociedade",
   "ciencias de computacao e matematica computacional": "Ciências de Computação e Matemática Computacional",
   "ciencias de florestas tropicais": "Ciências de Florestas Tropicais",
+  "ciencias do ambiente e sustentabilidade na amazonia": "Ciências do Ambiente e Sustentabilidade na Amazônia",
+  "ciencias do envelhecimento": "Ciências do Envelhecimento",
+  "ciencias do esporte": "Ciências do Esporte",
+  "ciencias do exercicio e do esporte": "Ciências do Exercício e do Esporte",
   "ciencias do movimento": "Ciências do Movimento",
+  "ciencias do movimento humano": "Ciências do Movimento Humano",
+  "ciencias do movimento humano e reabilitacao": "Ciências do Movimento Humano e Reabilitação",
+  "ciencias dos materiais": "Ciência dos Materiais",
+  "ciencias e tecnologias em saude": "Ciências e Tecnologias em Saúde",
   "ciencias economicas": "Ciências Econômicas",
+  "ciencias em saude": "Ciências em Saúde",
   "ciencias exatas": "Ciências Exatas e da Terra",
   "ciencias exatas e da terra": "Ciências Exatas e da Terra",
   "ciencias exatas e engenharias": "Ciências Exatas e Engenharias",
@@ -11031,6 +15043,7 @@
   "ciencias humanas": "Ciências Humanas",
   "ciencias humanas e sociais": "Ciências Humanas e Sociais",
   "ciencias juridicas": "Direito",
+  "ciencias mecanicas": "Ciências Mecânicas",
   "ciencias medicas": "Ciências Médicas",
   "ciencias medico cirurgicas": "Ciências Médico-Cirúrgicas",
   "ciencias moleculares": "Ciências Moleculares",
@@ -11048,46 +15061,85 @@
   "cinema e audiovisual": "Cinema e Audiovisual",
   "cirurgia": "Cirurgia",
   "cirurgia cardiovascular": "Cirurgia Cardiovascular",
+  "cirurgia ciencias medico cirurgicas": "Ciências Médico-Cirúrgicas",
+  "cirurgia de grandes animais": "Cirurgia de Grandes Animais",
   "cirurgia do aparelho digestivo": "Cirurgia do Aparelho Digestivo",
   "cirurgia do trauma": "Cirurgia do Trauma",
+  "cirurgia e traumatologia buco maxilo facial": "Cirurgia e Traumatologia Bucomaxilofacial",
+  "cirurgia e traumatologia bucomaxilofaciais": "Cirurgia e Traumatologia Bucomaxilofacial",
   "cirurgia e traumatologia bucomaxilofacial": "Cirurgia e Traumatologia Bucomaxilofacial",
   "cirurgia experimental": "Cirurgia Experimental",
   "cirurgia geral": "Cirurgia Geral",
   "cirurgia geral avancada": "Cirurgia Geral Avançada",
   "cirurgia hepatica": "Cirurgia Hepática",
   "cirurgia oncologica": "Cirurgia Oncológica",
+  "cirurgia pediatrica": "Cirurgia Pediátrica",
   "cirurgia plastica": "Cirurgia Plástica",
+  "cirurgia veterinaria": "Cirurgia Veterinária",
+  "climatologia": "Climatologia",
   "clinica cirurgica": "Clínica Cirúrgica",
   "clinica cirurgica animal": "Clínica Cirúrgica Animal",
+  "clinica cirurgica veterinaria": "Clínica Cirúrgica Veterinária",
   "clinica medica": "Clínica Médica",
   "clinica medica pneumologia semiologia": "Clínica Médica",
   "clinica odontologica": "Clínica Odontológica",
+  "clinica veterinaria": "Clínica Veterinária",
   "coloproctologia": "Coloproctologia",
   "comercio exterior": "Comércio Exterior",
+  "composicao": "Composição",
   "computacao": "Computação",
   "computacao aplicada": "Computação Aplicada",
   "computacao e matematica computacional": "Computação e Matemática Computacional",
+  "computacao em nuvem": "Computação em Nuvem",
   "comunicacao": "Comunicação",
+  "comunicacao digital": "Comunicação Digital",
+  "comunicacao e cultura": "Comunicação e Cultura",
+  "comunicacao e cultura contemporaneas": "Comunicação e Cultura Contemporâneas",
+  "comunicacao e informacao": "Comunicação e Informação",
   "comunicacao e informacao e museologia": "Comunicação, Informação e Museologia",
+  "comunicacao e inovacao social": "Comunicação e Inovação Social",
+  "comunicacao e linguagens": "Comunicação e Linguagens",
+  "comunicacao e multimeios": "Comunicação e Multimeios",
+  "comunicacao e praticas de consumo": "Comunicação e Práticas de Consumo",
   "comunicacao e semiotica": "Comunicação e Semiótica",
+  "comunicacao e sociedade": "Comunicação e Sociedade",
+  "comunicacao e territorialidades": "Comunicação e Territorialidades",
+  "comunicacao em midias digitais": "Comunicação em Mídias Digitais",
   "comunicacao humana": "Comunicação Humana",
   "comunicacao informacao e museologia": "Comunicação, Informação e Museologia",
+  "comunicacao institucional": "Comunicação Institucional",
+  "comunicacao linguagens e cultura": "Comunicação, Linguagens e Cultura",
+  "comunicacao organizacional": "Comunicação Organizacional",
   "comunicacao social": "Comunicação Social",
+  "comunicacao visual": "Comunicação Visual",
+  "conservacao": "Conservação",
   "construcao civil": "Construção Civil",
   "contabilidade": "Ciências Contábeis",
+  "contabilidade e administracao": "Ciências Contábeis e Administração",
+  "contabilidade e controladoria": "Controladoria e Contabilidade",
+  "contabilidade e financas": "Contabilidade e Finanças",
   "controladoria": "Controladoria",
   "controladoria e contabilidade": "Controladoria e Contabilidade",
+  "controladoria e financas": "Controladoria e Finanças",
   "controle e automacao": "Controle e Automação",
   "criacao e producao de conteudos digitais": "Criação e Produção de Conteúdos Digitais",
   "cuidado primario em saude": "Cuidados Primários em Saúde",
   "cuidados paliativos": "Cuidados Paliativos",
   "cuidados primarios em saude": "Cuidados Primários em Saúde",
+  "cultura e sociedade": "Cultura e Sociedade",
+  "cultura e territorialidades": "Cultura e Territorialidades",
+  "cultura surda": "Cultura Surda",
+  "cursos de tecnologia na area de computacao": "Cursos de Tecnologia na área de Computação",
+  "cursos superiores de tecnologia na area de computacao": "Cursos Superiores de Tecnologia na área de Computação",
   "danca": "Dança",
   "dancas": "Dança",
+  "defesa cibernetica": "Defesa Cibernética",
+  "defesa sanitaria vegetal": "Defesa Sanitária Vegetal",
   "demografia": "Demografia",
   "dentistica": "Dentística",
   "dermatologia": "Dermatologia",
   "desenho": "Desenho",
+  "desenho de moda": "Desenho de Moda",
   "desenho e plastica": "Desenho e Plástica",
   "desenho industrial": "Design",
   "desenvolvimento de software": "Desenvolvimento de Software",
@@ -11098,16 +15150,28 @@
   "desenvolvimento rural": "Desenvolvimento Rural",
   "desenvolvimento rural sustentavel": "Desenvolvimento Rural Sustentável",
   "desenvolvimento social": "Desenvolvimento Social",
+  "desenvolvimento socioambiental": "Desenvolvimento Socioambiental",
+  "desenvolvimento sustentavel": "Desenvolvimento Sustentável",
+  "desenvolvimento tecnologias e sociedade": "Desenvolvimento, Tecnologias e Sociedade",
   "desenvolvimento territorial e meio ambiente": "Desenvolvimento Territorial e Meio Ambiente",
+  "desenvolvimento territorial e politicas publicas": "Desenvolvimento Territorial e Políticas Públicas",
   "desenvolvimento territorial na america latina e caribe": "Desenvolvimento Territorial na América Latina e Caribe",
   "desenvolvimento territorial sustentavel": "Desenvolvimento Territorial Sustentável",
   "desenvolvimento urbano": "Desenvolvimento Urbano",
   "design": "Design",
   "design de moda": "Design de Moda",
+  "design de produto": "Design de Produto",
+  "design e moda": "Design de Moda",
+  "design grafico": "Design Gráfico",
+  "design moda": "Design de Moda",
+  "diagnostico por imagem veterinaria": "Diagnóstico por Imagem Veterinária",
   "difusao do conhecimento": "Difusão do Conhecimento",
   "direcao teatral": "Direção Teatral",
   "direito": "Direito",
   "direito ambiental": "Direito Ambiental",
+  "direito privado": "Direito Privado",
+  "direito processual civil e do trabalho": "Direito Processual Civil e do Trabalho",
+  "direito publico": "Direito Público",
   "direitos humanos": "Direitos Humanos",
   "disfagia": "Disfagia",
   "disfuncao temporomandibular e dor orofacial": "Disfunção Temporomandibular e Dor Orofacial",
@@ -11115,25 +15179,39 @@
   "doencas infecciosas e parasitarias": "Doenças Infecciosas e Parasitárias",
   "doencas parasitarias": "Doenças Parasitárias",
   "ecologia": "Ecologia",
+  "ecologia aplicada": "Ecologia Aplicada",
+  "ecologia e evolucao": "Ecologia e Evolução",
   "ecologia e recursos naturais": "Ecologia e Recursos Naturais",
   "economia": "Economia",
+  "economia agricola": "Economia Agrícola",
   "economia aplicada": "Economia Aplicada",
   "economia do desenvolvimento": "Economia do Desenvolvimento",
   "economia politica": "Economia Política",
   "economia politica internacional": "Economia Política Internacional",
+  "economia publica": "Economia Pública",
   "economia rural": "Economia Rural",
   "economia rural agricola": "Economia Rural",
   "educacao": "Educação",
   "educacao artistica": "Educação Artística",
+  "educacao bilingue de surdos": "Educação Bilíngue de Surdos",
+  "educacao cientifica e tecnologica": "Educação Científica e Tecnológica",
+  "educacao de surdos": "Educação de Surdos",
   "educacao do campo": "Educação do Campo",
+  "educacao em ciencias": "Educação em Ciências",
   "educacao em ciencias e matematica": "Educação em Ciências e Matemática",
+  "educacao em saude": "Educação em Saúde",
+  "educacao escolar": "Educação Escolar",
   "educacao especial": "Educação Especial",
+  "educacao especial e inclusiva": "Educação Especial e Inclusiva",
+  "educacao especial inclusiva": "Educação Especial e Inclusiva",
   "educacao fisica": "Educação Física",
+  "educacao fisica e esporte": "Educação Física",
   "educacao inclusiva": "Educação Inclusiva",
   "educacao infantil": "Educação Infantil",
   "educacao matematica": "Educação Matemática",
   "educacao matematica e tecnologica": "Educação Matemática e Tecnológica",
   "educacao musical": "Educação Musical",
+  "educacao na amazonia": "Educação na Amazônia",
   "educacao para as ciencias": "Educação para as Ciências",
   "eletroeletronica": "Eletroeletrônica",
   "eletromecanica": "Eletromecânica",
@@ -11143,8 +15221,10 @@
   "eletrotecnica industrial": "Eletrotécnica Industrial",
   "emergencia e urgencia": "Urgência e Emergência",
   "endocrinologia": "Endocrinologia",
+  "endocrinologia e metabologia": "Endocrinologia",
   "endodontia": "Endodontia",
   "energia": "Energia",
+  "energias renovaveis": "Engenharia de Energias Renováveis",
   "enfermagem": "Enfermagem",
   "enfermagem clinica medica": "Enfermagem em Clínica Médica",
   "enfermagem do trabalho": "Enfermagem do Trabalho",
@@ -11161,6 +15241,7 @@
   "eng agronomica": "Agronomia",
   "engenharia": "Engenharia",
   "engenharia aeroespacial": "Engenharia Aeroespacial",
+  "engenharia aeronautica": "Engenharia Aeronáutica",
   "engenharia agricola": "Engenharia Agrícola",
   "engenharia agricola e ambiental": "Engenharia Agrícola e Ambiental",
   "engenharia agronomica": "Agronomia",
@@ -11171,49 +15252,65 @@
   "engenharia bioquimica": "Engenharia Bioquímica",
   "engenharia biotecnologica": "Engenharia de Biotecnologia",
   "engenharia cartografica": "Engenharia Cartográfica",
+  "engenharia cartografica e de agrimensura": "Engenharia de Agrimensura e Cartográfica",
   "engenharia civil": "Engenharia Civil",
   "engenharia computacional": "Engenharia Computacional",
   "engenharia da computacao": "Engenharia de Computação",
   "engenharia da computacao e informatica": "Engenharia de Computação e Informática",
+  "engenharia da informacao": "Engenharia de Informação",
+  "engenharia da mobilidade": "Engenharia da Mobilidade",
+  "engenharia das ciencias exatas qualquer curso": "Engenharia das Ciências Exatas (qualquer curso)",
   "engenharia de agrimensura": "Engenharia de Agrimensura",
   "engenharia de agrimensura e cartografia": "Engenharia de Agrimensura e Cartográfica",
   "engenharia de agrimensura e cartografica": "Engenharia de Agrimensura e Cartográfica",
   "engenharia de alimentos": "Engenharia de Alimentos",
   "engenharia de automacao": "Engenharia de Controle e Automação",
+  "engenharia de automacao e controle": "Engenharia de Controle e Automação",
   "engenharia de automacao e sistemas": "Engenharia de Automação e Sistemas",
+  "engenharia de automacao industrial": "Engenharia de Automação Industrial",
   "engenharia de bioprocessos": "Engenharia de Bioprocessos",
   "engenharia de bioprocessos e biotecnologia": "Engenharia de Bioprocessos e Biotecnologia",
   "engenharia de biossistemas": "Engenharia de Biossistemas",
   "engenharia de biotecnologia": "Engenharia de Biotecnologia",
   "engenharia de computacao": "Engenharia de Computação",
   "engenharia de computacao e informatica": "Engenharia de Computação e Informática",
+  "engenharia de computacao e sistemas": "Engenharia de Computação e Sistemas",
   "engenharia de controle e automacao": "Engenharia de Controle e Automação",
   "engenharia de dos alimentos": "Engenharia de Alimentos",
   "engenharia de energia": "Engenharia de Energia",
+  "engenharia de energias": "Engenharia de Energia",
   "engenharia de energias renovaveis": "Engenharia de Energias Renováveis",
   "engenharia de estruturas": "Engenharia de Estruturas",
+  "engenharia de gestao": "Engenharia de Gestão",
   "engenharia de informacao": "Engenharia de Informação",
   "engenharia de infraestrutura": "Engenharia de Infraestrutura",
   "engenharia de manufatura": "Engenharia de Manufatura",
   "engenharia de materiais": "Engenharia de Materiais",
   "engenharia de materiais e componentes de construcao": "Engenharia de Materiais e Componentes de Construção",
+  "engenharia de materiais e manufatura": "Engenharia de Materiais e Manufatura",
   "engenharia de materiais e metalurgica": "Engenharia de Materiais e Metalúrgica",
+  "engenharia de materiais e nanotecnologia": "Engenharia de Materiais e Nanotecnologia",
   "engenharia de mecanica": "Engenharia Mecânica",
   "engenharia de minas": "Engenharia de Minas",
+  "engenharia de minas metalurgica e de materiais": "Engenharia de Minas, Metalúrgica e de Materiais",
   "engenharia de pesca": "Engenharia de Pesca",
   "engenharia de petroleo": "Engenharia de Petróleo",
   "engenharia de petroleo e gas": "Engenharia de Petróleo e Gás",
+  "engenharia de processos quimicos e bioquimicos": "Engenharia de Processos Químicos e Bioquímicos",
   "engenharia de producao": "Engenharia de Produção",
   "engenharia de producao de software": "Engenharia de Produção de Software",
   "engenharia de producao mecanica": "Engenharia de Produção Mecânica",
   "engenharia de recursos hidricos": "Engenharia de Recursos Hídricos",
   "engenharia de recursos hidricos e ambiental": "Engenharia de Recursos Hídricos e do Meio Ambiente",
   "engenharia de recursos hidricos e do meio ambiente": "Engenharia de Recursos Hídricos e do Meio Ambiente",
+  "engenharia de redes de comunicacoes": "Engenharia de Redes de Comunicações",
   "engenharia de saneamento": "Engenharia de Saneamento",
   "engenharia de seguranca do trabalho": "Engenharia de Segurança do Trabalho",
   "engenharia de sistemas": "Engenharia de Sistemas",
   "engenharia de sistemas agricolas": "Engenharia de Sistemas Agrícolas",
+  "engenharia de sistemas e automacao": "Engenharia de Sistemas e Automação",
   "engenharia de sistemas e computacao": "Engenharia de Sistemas e Computação",
+  "engenharia de sistemas eletronicos": "Engenharia de Sistemas Eletrônicos",
   "engenharia de software": "Engenharia de Software",
   "engenharia de telecomunicacoes": "Engenharia de Telecomunicações",
   "engenharia de teleinformatica": "Engenharia de Teleinformática",
@@ -11221,32 +15318,46 @@
   "engenharia de transportes e logistica": "Engenharia de Transportes e Logística",
   "engenharia de transportes planejamento de transportes e engenharia de trafego": "Engenharia de Transportes",
   "engenharia e ciencia de alimentos": "Engenharia e Ciência de Alimentos",
+  "engenharia e ciencia dos materiais": "Ciência e Engenharia de Materiais",
   "engenharia e ciencia s de dos em alimentos": "Engenharia e Ciência de Alimentos",
   "engenharia e ciencias dos materiais": "Ciência e Engenharia de Materiais",
   "engenharia eletrica": "Engenharia Elétrica",
+  "engenharia eletrica e computacao": "Engenharia Elétrica e de Computação",
   "engenharia eletrica e de computacao": "Engenharia Elétrica e de Computação",
+  "engenharia eletrica e informatica industrial": "Engenharia Elétrica e Informática Industrial",
   "engenharia eletronica": "Engenharia Eletrônica",
   "engenharia eletronica e automacao": "Engenharia Eletrônica e Automação",
   "engenharia eletronica e computacao": "Engenharia Eletrônica e de Computação",
   "engenharia eletronica e de computacao": "Engenharia Eletrônica e de Computação",
   "engenharia eletronica e de telecomunicacoes": "Engenharia Eletrônica e de Telecomunicações",
+  "engenharia em sistemas digitais": "Engenharia em Sistemas Digitais",
   "engenharia ferroviaria e metroviaria": "Engenharia Ferroviária e Metroviária",
   "engenharia fisica": "Engenharia Física",
   "engenharia florestal": "Engenharia Florestal",
   "engenharia geologica": "Engenharia Geológica",
+  "engenharia hidraulica e saneamento": "Engenharia Hidráulica e Saneamento",
   "engenharia hidrica": "Engenharia Hídrica",
   "engenharia industrial": "Engenharia Industrial",
   "engenharia industrial madeireira": "Engenharia Industrial Madeireira",
   "engenharia industrial mecanica": "Engenharia Industrial Mecânica",
   "engenharia iv": "Engenharias IV",
+  "engenharia matematica": "Engenharia Matemática",
   "engenharia mecanica": "Engenharia Mecânica",
   "engenharia mecanica aeronautica": "Engenharia Mecânica Aeronáutica",
   "engenharia mecanica automotiva": "Engenharia Mecânica Automotiva",
   "engenharia mecatronica": "Engenharia Mecatrônica",
   "engenharia metalurgica": "Engenharia Metalúrgica",
+  "engenharia metalurgica e de materiais": "Engenharia de Materiais e Metalúrgica",
+  "engenharia metalurgica e materiais": "Engenharia de Materiais e Metalúrgica",
   "engenharia mineral": "Engenharia Mineral",
+  "engenharia na area de computacao": "Engenharia de Computação",
+  "engenharia naval": "Engenharia Naval",
+  "engenharia naval e oceanica": "Engenharia Naval e Oceânica",
   "engenharia nuclear": "Engenharia Nuclear",
+  "engenharia portuaria": "Engenharia Portuária",
   "engenharia quimica": "Engenharia Química",
+  "engenharia quimica e de materiais": "Engenharia Química e de Materiais",
+  "engenharia robotica": "Engenharia Robótica",
   "engenharia sanitaria": "Engenharia Sanitária",
   "engenharia sanitaria e ambiental": "Engenharia Sanitária e Ambiental",
   "engenharia textil": "Engenharia Têxtil",
@@ -11265,6 +15376,7 @@
   "ensino das artes": "Ensino de Artes",
   "ensino das ciencias": "Ensino de Ciências",
   "ensino de artes": "Ensino de Artes",
+  "ensino de biologia": "Ensino de Biologia",
   "ensino de ciencias": "Ensino de Ciências",
   "ensino de ciencias e educacao matematica": "Ensino de Ciências e Educação Matemática",
   "ensino de ciencias e matematica": "Ensino de Ciências e Matemática",
@@ -11272,36 +15384,58 @@
   "ensino de ciencias matematica e tecnologia": "Ensino de Ciências, Matemática e Tecnologia",
   "ensino de fisica": "Ensino de Física",
   "ensino de matematica": "Ensino de Matemática",
+  "ensino de quimica": "Ensino de Química",
   "ensino em saude e tecnologia": "Ensino em Saúde e Tecnologia",
   "ensino filosofia e historia das ciencias": "Ensino, Filosofia e História das Ciências",
   "ensino na saude": "Ensino na Saúde",
   "ensino para ciencias e matematica": "Ensino de Ciências e Matemática",
+  "ensino superior com enfase em inteligencia artificial": "Ensino Superior com ênfase em Inteligência Artificial",
+  "ensino tecnologico": "Ensino Tecnológico",
   "entomologia": "Entomologia",
   "entomologia agricola": "Entomologia Agrícola",
+  "envelhecimento humano": "Envelhecimento Humano",
   "epidemiologia": "Epidemiologia",
+  "epidemiologia e vigilancia em saude": "Epidemiologia e Vigilância em Saúde",
+  "epidemiologia em saude publica": "Epidemiologia em Saúde Pública",
+  "epistemologia": "Epistemologia",
   "ergonomia": "Ergonomia",
+  "especial e inclusiva": "Educação Inclusiva",
   "especialidades clinicas": "Especialidades Clínicas",
   "esporte": "Esporte",
   "esportes": "Esporte",
   "estatistica": "Estatística",
   "estatistica aplicada": "Estatística Aplicada",
+  "estatistica aplicada e biometria": "Biometria e Estatística Aplicada",
   "estatistica e ciencia de dados": "Estatística e Ciência de Dados",
   "estatistica e experimentacao agronomica": "Estatística e Experimentação Agronômica",
   "estatistica e experimentacao agropecuaria": "Estatística e Experimentação Agropecuária",
   "estatistica e matematica aplicada": "Estatística e Matemática Aplicada",
+  "estilismo": "Estilismo",
   "estomaterapia e feridas": "Estomaterapia e Feridas",
   "estomatologia": "Estomatologia",
+  "estradas": "Estradas",
   "estruturas": "Estruturas",
   "estudos classicos": "Estudos Clássicos",
   "estudos contemporaneos das artes": "Estudos Contemporâneos das Artes",
+  "estudos culturais": "Estudos Culturais",
   "estudos da linguagem": "Estudos da Linguagem",
   "estudos da midia": "Estudos da Mídia",
   "estudos da traducao": "Estudos da Tradução",
+  "estudos de cultura": "Estudos de Cultura",
+  "estudos de cultura contemporanea": "Estudos de Cultura Contemporânea",
+  "estudos de linguagem": "Estudos da Linguagem",
+  "estudos de midia": "Estudos da Mídia",
   "estudos linguisticos": "Estudos Linguísticos",
   "estudos linguisticos e literarios em ingles": "Estudos Linguísticos e Literários em Inglês",
   "estudos literarios": "Estudos Literários",
+  "estudos populacionais e pesquisas sociais": "Estudos Populacionais e Pesquisas Sociais",
+  "estudos surdos": "Estudos Surdos",
+  "etica": "Ética",
   "eventos": "Eventos",
   "evolucao": "Evolução",
+  "evolucao e diversidade": "Evolução e Diversidade",
+  "exercicio fisico na promocao da saude": "Exercício Físico na Promoção da Saúde",
+  "existencialismo": "Existencialismo",
   "expressao grafica": "Expressão Gráfica",
   "extensao rural": "Extensão Rural",
   "fabricacao mecanica": "Fabricação Mecânica",
@@ -11311,19 +15445,28 @@
   "farmacia clinica": "Farmácia Clínica",
   "farmacia e bioquimica": "Farmácia e Bioquímica",
   "farmacologia": "Farmacologia",
+  "fenomenologia": "Fenomenologia",
   "fenomenos de transporte": "Fenômenos de Transporte",
+  "fertilidade e nutricao mineral de plantas": "Fertilidade e Nutrição Mineral de Plantas",
+  "filogenia": "Filogenia",
   "filologia": "Filologia",
   "filosofia": "Filosofia",
+  "filosofia da ciencia": "Filosofia da Ciência",
   "financas": "Finanças",
   "fisiatria": "Medicina Física e Reabilitação",
   "fisica": "Física",
+  "fisica ambiental": "Física Ambiental",
   "fisica aplicada a medicina e biologia": "Física Aplicada à Medicina e Biologia",
+  "fisica computacional": "Física Computacional",
+  "fisica da materia condensada experimental": "Física da Matéria Condensada Experimental",
+  "fisica do ambiente agricola": "Física do Ambiente Agrícola",
   "fisica medica": "Física Médica",
   "fisico quimica": "Físico-Química",
   "fisiologia": "Fisiologia",
   "fisiologia humana": "Fisiologia Humana",
   "fisiologia vegetal": "Fisiologia Vegetal",
   "fisioterapia": "Fisioterapia",
+  "fisioterapia comunitaria": "Fisioterapia Comunitária",
   "fisioterapia e terapia ocupacional": "Fisioterapia e Terapia Ocupacional",
   "fitopatologia": "Fitopatologia",
   "fitossanidade": "Fitossanidade",
@@ -11331,14 +15474,18 @@
   "fonoaudiologia": "Fonoaudiologia",
   "fonoaudiologia hospitalar": "Fonoaudiologia Hospitalar",
   "formacao docente": "Formação Docente",
+  "fundamentos filosoficos da educacao": "Fundamentos Filosóficos da Educação",
   "gastroenterologia": "Gastroenterologia",
   "gastroenterologia pediatrica": "Gastroenterologia Pediátrica",
   "gastronomia": "Gastronomia",
+  "genero e sexualidade": "Gênero e Sexualidade",
   "genetica": "Genética",
+  "genetica animal": "Genética Animal",
   "genetica clinica": "Genética Médica",
   "genetica e biologia molecular": "Genética e Biologia Molecular",
   "genetica e evolucao": "Genética e Evolução",
   "genetica e melhoramento": "Genética e Melhoramento",
+  "genetica e melhoramento animal": "Genética e Melhoramento Animal",
   "genetica e melhoramento de plantas": "Genética e Melhoramento de Plantas",
   "genetica e melhoramento plantas": "Genética e Melhoramento de Plantas",
   "genetica e melhoramento vegetal": "Genética e Melhoramento de Plantas",
@@ -11346,16 +15493,20 @@
   "genomica": "Genômica",
   "geociencias": "Geociências",
   "geociencias cartografia e geodesia": "Cartografia e Geodésia",
+  "geodesia": "Geodésia",
   "geodesia e topografia": "Geodésia e Topografia",
   "geodesicas": "Ciências Geodésicas",
   "geodinamica e geofisica": "Geodinâmica e Geofísica",
   "geofisica": "Geofísica",
   "geografia": "Geografia",
   "geologia": "Geologia",
+  "geoprocessamento": "Geoprocessamento",
   "geoquimica marinha": "Geoquímica Marinha",
   "geotecnia": "Geotecnia",
   "geriatria": "Geriatria",
   "gerontologia": "Gerontologia",
+  "gerontologia biomedica": "Gerontologia Biomédica",
+  "gestalt terapia": "Gestalt-Terapia",
   "gestao": "Gestão",
   "gestao ambiental": "Gestão Ambiental",
   "gestao cultural": "Gestão Cultural",
@@ -11364,46 +15515,71 @@
   "gestao da tecnologia da informacao": "Gestão da Tecnologia da Informação",
   "gestao da tecnologia de informacao": "Gestão da Tecnologia da Informação",
   "gestao de politicas publicas": "Gestão de Políticas Públicas",
+  "gestao de recursos naturais e desenvolvimento local na amazonia": "Gestão de Recursos Naturais e Desenvolvimento Local na Amazônia",
   "gestao de turismo": "Gestão de Turismo",
+  "gestao do agronegocio": "Agronegócios",
   "gestao do conhecimento": "Gestão do Conhecimento",
+  "gestao do turismo": "Gestão de Turismo",
   "gestao e informatica em saude": "Gestão e Informática em Saúde",
   "gestao e negocios": "Gestão e Negócios",
   "gestao hospitalar": "Gestão Hospitalar",
+  "gestao publica": "Gestão Pública",
   "gestao urbana": "Gestão Urbana",
   "ginecologia": "Ginecologia",
   "ginecologia e obstetricia": "Ginecologia e Obstetrícia",
+  "grandes culturas": "Grandes Culturas",
+  "gravura": "Gravura",
   "hebiatra": "Hebiatria",
   "hebiatria": "Hebiatria",
   "hematologia": "Hematologia",
   "hematologia e hemoterapia": "Hematologia e Hemoterapia",
+  "histologia e embriologia humana": "Histologia e Embriologia Humana",
   "historia": "História",
   "historia da arte": "História da Arte",
+  "historia da matematica": "História da Matemática",
+  "historia da psicologia": "História da Psicologia",
+  "historia das ciencias": "História das Ciências",
   "historia economica": "História Econômica",
   "horticultura": "Horticultura",
   "hospitalidade": "Hospitalidade",
   "hotelaria": "Hotelaria",
   "humanidades": "Humanidades",
   "humanidades culturas e artes": "Humanidades, Culturas e Artes",
+  "ilustracao": "Ilustração",
   "imagem e som": "Imagem e Som",
   "imunologia": "Imunologia",
   "infectologia": "Infectologia",
   "infectologia pediatrica": "Infectologia Pediátrica",
   "informacao e comunicacao": "Tecnologia da Informação e Comunicação",
+  "informacoes espaciais": "Informações Espaciais",
   "informatica": "Informática",
+  "informatica aplicada": "Informática Aplicada",
   "informatica biomedica": "Informática Biomédica",
+  "informatica e gestao do conhecimento": "Informática e Gestão do Conhecimento",
   "informatica na educacao": "Informática na Educação",
+  "informatica para negocios": "Informática para Negócios",
   "ingles e literaturas correspondentes": "Letras Inglês",
   "ingles portugues": "Letras Português e Inglês",
+  "inovacao em comunicacao": "Inovação em Comunicação",
+  "inovacao em comunicacao e economia criativa": "Inovação em Comunicação e Economia Criativa",
   "inovacao em tecnologias educacionais": "Inovação em Tecnologias Educacionais",
+  "inovacao na comunicacao": "Inovação em Comunicação",
+  "integrada em matematica e fisica": "Matemática e Física",
   "inteligencia artificial": "Inteligência Artificial",
   "interacao humano computador": "Interação Humano-Computador",
   "interacao humano computador ihc": "Interação Humano-Computador",
   "intercultural indigena": "Intercultural Indígena",
   "interdisciplinar": "Interdisciplinar",
+  "interdisciplinar em ciencias humanas e sociais": "Interdisciplinar em Ciências Humanas e Sociais",
+  "interdisciplinar em sociais culturas e humanidades": "Interdisciplinar em Sociais, Culturas e Humanidades",
   "interdisciplinar engenharia tecnologia e gestao": "Interdisciplinar - Engenharia, Tecnologia e Gestão",
+  "interdisciplinar multidisciplinar": "Interdisciplinar/Multidisciplinar",
   "interdisciplinar sociais e humanidades": "Interdisciplinar - Sociais e Humanidades",
   "interdisciplinar sociais humanidades": "Interdisciplinar - Sociais e Humanidades",
+  "interdisciplinares": "Interdisciplinar",
   "interpretacao teatral": "Interpretação Teatral",
+  "introducao a fonoaudiologia linguagem oral e escrita fala e fluencia e estagio supervisionado": "Fonoaudiologia",
+  "irrigacao e drenagem": "Irrigação e Drenagem",
   "jornalismo": "Jornalismo",
   "leitura oralidade e escrita": "Leitura, Oralidade e Escrita",
   "letras": "Letras",
@@ -11413,13 +15589,17 @@
   "letras libras": "Letras Libras",
   "letras libras e lingua portuguesa como segunda lingua": "Letras Libras e Língua Portuguesa como Segunda Língua",
   "letras libras lingua portuguesa como segunda lingua": "Letras Libras e Língua Portuguesa como Segunda Língua",
+  "letras libras portugues como l2 para surdos": "Letras Libras e Língua Portuguesa como Segunda Língua",
   "letras lingua portuguesa e respectivas literaturas": "Letras Português",
   "letras lingua portuguesa e suas literaturas": "Letras Português",
+  "letras linguistica": "Letras e Linguística",
   "letras portugues": "Letras Português",
   "letras portugues e espanhol": "Letras Português e Espanhol",
   "letras portugues e ingles": "Letras Português e Inglês",
+  "letras portugues e literatura": "Letras Português",
   "letras portugues espanhol": "Letras Português e Espanhol",
   "letras portugues ingles": "Letras Português e Inglês",
+  "letras portugues libras": "Letras Português e Libras",
   "libras": "Língua Brasileira de Sinais",
   "limnologia": "Limnologia",
   "lingua brasileira de sinais": "Língua Brasileira de Sinais",
@@ -11427,6 +15607,7 @@
   "lingua inglesa": "Língua Inglesa",
   "lingua portuguesa": "Língua Portuguesa",
   "linguagem": "Linguagem",
+  "linguagens e codigos musica": "Linguagens e Códigos - Música",
   "linguas classicas": "Línguas Clássicas",
   "linguas estrangeiras modernas": "Línguas Estrangeiras Modernas",
   "linguistica": "Linguística",
@@ -11437,13 +15618,22 @@
   "literatura brasileira": "Literatura Brasileira",
   "literatura comparada": "Literatura Comparada",
   "literatura e cultura": "Literatura e Cultura",
+  "literatura em libras": "Literatura em Libras",
   "literatura portuguesa": "Literatura Portuguesa",
+  "logistica": "Logística",
+  "manejo e conservacao de ecossistemas agricolas e naturais": "Manejo e Conservação de Ecossistemas Agrícolas e Naturais",
+  "manejo florestal": "Manejo Florestal",
+  "marketing": "Marketing",
+  "marketing digital": "Marketing Digital",
   "matematica": "Matemática",
   "matematica aplicada": "Matemática Aplicada",
   "matematica aplicada e ciencia de dados": "Matemática Aplicada e Ciência de Dados",
+  "matematica aplicada e computacao cientifica": "Matemática Aplicada e Computação Científica",
+  "matematica aplicada e computacional": "Matemática Aplicada e Computacional",
   "matematica computacional": "Matemática Computacional",
   "matematica industrial": "Matemática Industrial",
   "matematica probabilidade e estatistica": "Matemática / Probabilidade e Estatística",
+  "matematica pura e aplicada": "Matemática Pura e Aplicada",
   "materiais": "Materiais",
   "mecanica dos fluidos": "Mecânica dos Fluidos",
   "mecanica dos fluidos e fenomenos de transporte": "Mecânica dos Fluidos e Fenômenos de Transporte",
@@ -11457,9 +15647,11 @@
   "medicina de emergencia": "Medicina de Emergência",
   "medicina de familia e comunidade": "Medicina de Família e Comunidade",
   "medicina do trabalho": "Medicina do Trabalho",
+  "medicina e ciencias da saude": "Medicina e Ciências da Saúde",
   "medicina fisica e reabilitacao": "Medicina Física e Reabilitação",
   "medicina geral e comunitaria": "Medicina de Família e Comunidade",
   "medicina geral e familiar": "Medicina de Família e Comunidade",
+  "medicina humana": "Medicina",
   "medicina i": "Medicina I",
   "medicina ii": "Medicina II",
   "medicina iii": "Medicina III",
@@ -11471,20 +15663,32 @@
   "medicina paliativa": "Medicina Paliativa",
   "medicina preventiva": "Medicina Preventiva",
   "medicina preventiva e social": "Medicina Preventiva e Social",
+  "medicina preventiva social": "Medicina Preventiva e Social",
+  "medicina social": "Medicina Social",
   "medicina tropical": "Medicina Tropical",
   "medicina veterinaria": "Medicina Veterinária",
+  "medicina veterinaria convencional e integrativa": "Medicina Veterinária Convencional e Integrativa",
+  "medicina veterinaria em ruminantes e equideos": "Medicina Veterinária em Ruminantes e Equídeos",
   "meio ambiente e agrarias": "Meio Ambiente e Agrárias",
   "meio ambiente e desenvolvimento": "Meio Ambiente e Desenvolvimento",
   "meio ambiente e sociedade": "Meio Ambiente e Sociedade",
+  "meios e processos audiovisuais": "Meios e Processos Audiovisuais",
   "melhoramento de plantas": "Melhoramento Genético de Plantas",
+  "melhoramento genetico animal": "Melhoramento Genético Animal",
   "melhoramento genetico de plantas": "Melhoramento Genético de Plantas",
   "melhoramento vegetal": "Melhoramento Genético de Plantas",
   "meteorologia": "Meteorologia",
+  "meteorologia agricola": "Meteorologia Agrícola",
+  "meteorologia aplicada": "Meteorologia Aplicada",
   "metodos numericos em engenharia": "Métodos Numéricos em Engenharia",
   "microbiologia": "Microbiologia",
   "microbiologia agricola": "Microbiologia Agrícola",
+  "microbiologia e imunologia": "Microbiologia e Imunologia",
   "microeletronica": "Microeletrônica",
+  "midia e cotidiano": "Mídia e Cotidiano",
+  "midia e tecnologia": "Mídia e Tecnologia",
   "midia imagem e som": "Mídia, Imagem e Som",
+  "midias audiovisuais": "Audiovisual",
   "midias digitais": "Mídias Digitais",
   "mineralogia": "Mineralogia",
   "moda": "Moda",
@@ -11496,7 +15700,10 @@
   "modelagem e sistemas computacionais": "Modelagem e Sistemas Computacionais",
   "modelagem e sistemas computacionais aplicados a area": "Modelagem e Sistemas Computacionais",
   "modelagem matematica e computacional": "Modelagem Matemática e Computacional",
+  "morfofisiologia introducao a terapia ocupacional e estagio supervisionado": "Morfofisiologia, Introdução à Terapia Ocupacional e Estágio Supervisionado",
+  "morfofisiologia voz e motricidade orofacial e cervical e estagio supervisionado": "Morfofisiologia, Voz e Motricidade Orofacial e Cervical e Estágio Supervisionado",
   "morfologia": "Morfologia",
+  "morfologia animal e biologia molecular": "Morfologia Animal e Biologia Molecular",
   "motricidade orofacial": "Motricidade Orofacial",
   "multidisciplinar": "Multidisciplinar",
   "multidisciplinar associado a biologicas": "Multidisciplinar associado às Ciências Biológicas",
@@ -11508,17 +15715,24 @@
   "multiprofissional em saude": "Residência Multiprofissional em Saúde",
   "multiprofissional em saude da familia": "Residência Multiprofissional em Saúde da Família",
   "multiprofissional em saude da familia e comunidade": "Residência Multiprofissional em Saúde da Família",
+  "museologia": "Museologia",
   "musica": "Música",
+  "musicologia": "Musicologia",
   "musicoterapia": "Musicoterapia",
   "nefrologia": "Nefrologia",
+  "negocios da moda": "Negócios da Moda",
   "neonatologia": "Neonatologia",
   "neuroanatomia": "Neuroanatomia",
   "neurociencia": "Neurociências",
   "neurociencias": "Neurociências",
+  "neurociencias cinesiologia e biomecanica aplicadas a terapia ocupacional": "Neurociências, Cinesiologia e Biomecânica Aplicadas à Terapia Ocupacional",
+  "neurocirurgia": "Neurocirurgia",
   "neurologia": "Neurologia",
   "neuropsicologia": "Neuropsicologia",
   "normal superior": "Normal Superior",
   "nutricao": "Nutrição",
+  "nutricao em saude coletiva e comportamento alimentar": "Nutrição em Saúde Coletiva e Comportamento Alimentar",
+  "nutricao em saude publica": "Nutrição em Saúde Pública",
   "obstetricia": "Obstetrícia",
   "oceanografia": "Oceanografia",
   "oceanologia": "Oceanologia",
@@ -11528,24 +15742,37 @@
   "odontologia social": "Odontologia Social",
   "odontopediatria": "Odontopediatria",
   "oftalmologia": "Oftalmologia",
+  "ombro e cotovelo": "Ombro e Cotovelo",
   "oncologia": "Oncologia",
   "oncologia clinica": "Oncologia Clínica",
   "ortopedia": "Ortopedia e Traumatologia",
   "ortopedia e traumatologia": "Ortopedia e Traumatologia",
+  "ortopedia traumatologia": "Ortopedia e Traumatologia",
   "otorrinolaringologia": "Otorrinolaringologia",
   "otorrinolaringologia e medicina do sono": "Otorrinolaringologia e Medicina do Sono",
+  "outras especialidades clinicas": "Especialidades Clínicas",
   "paisagismo": "Paisagismo",
+  "paleontologia": "Paleontologia",
   "parasitologia": "Parasitologia",
   "patologia": "Patologia",
   "patologia animal": "Patologia Animal",
   "patologia basica": "Patologia Básica",
   "patologia clinica": "Patologia Clínica",
+  "patologia clinica medicina laboratorial": "Patologia Clínica",
   "patologia especial e comparada": "Patologia Especial e Comparada",
   "patologia geral": "Patologia Geral",
   "patologia tropical": "Patologia Tropical",
+  "patologia veterinaria": "Patologia Animal",
   "pedagogia": "Pedagogia",
   "pedagogia bilingue": "Pedagogia Bilíngue",
   "pediatria": "Pediatria",
+  "pediatria e cirurgia pediatrica abs da crianca emergencias pediatricas": "Pediatria e Cirurgia Pediátrica",
+  "performance de musica contemporanea": "Performance de Música Contemporânea",
+  "performance de percussao": "Performance de Percussão",
+  "performance musical": "Performance Musical",
+  "pintura": "Pintura",
+  "planejamento de colecao de moda": "Planejamento de Coleção de Moda",
+  "planejamento de sistemas energeticos": "Sistemas de Energia",
   "planejamento territorial e desenvolvimento socioambiental": "Planejamento Territorial e Desenvolvimento Socioambiental",
   "planejamento urbano": "Planejamento Urbano",
   "planejamento urbano e regional": "Planejamento Urbano e Regional",
@@ -11567,11 +15794,21 @@
   "processos perceptuais e cognitivos desenvolvimento": "Processos Perceptuais e Cognitivos; Desenvolvimento",
   "producao agricola": "Produção Agrícola",
   "producao animal": "Produção Animal",
+  "producao audiovisual": "Produção Audiovisual",
   "producao cultural": "Produção Cultural",
+  "producao de audio e video": "Produção Audiovisual",
+  "producao de audiovisual": "Produção Audiovisual",
+  "producao do vestuario": "Moda",
+  "producao editorial": "Produção Editorial",
+  "producao multimidia": "Produção Multimídia",
+  "producao publicitaria": "Publicidade e Propaganda",
   "producao textil": "Produção Têxtil",
   "producao vegetal": "Produção Vegetal",
+  "produtos da moda": "Moda",
+  "programacao visual": "Programação Visual",
   "promocao da saude": "Promoção da Saúde",
   "propriedade intelectual": "Propriedade Intelectual",
+  "propriedade intelectual e transferencia de tecnologia para a inovacao": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
   "protecao de plantas": "Proteção de Plantas",
   "protese buco maxilofacial": "Prótese Bucomaxilofacial",
   "protese bucomaxilofacial": "Prótese Bucomaxilofacial",
@@ -11580,8 +15817,12 @@
   "psicobiologia": "Psicobiologia",
   "psicolinguistica": "Psicolinguística",
   "psicologia": "Psicologia",
+  "psicologia clinica": "Psicologia Clínica",
+  "psicologia da educacao": "Psicologia da Educação",
+  "psicologia do desenvolvimento": "Psicologia do Desenvolvimento Humano",
   "psicologia do desenvolvimento humano": "Psicologia do Desenvolvimento Humano",
   "psicologia do ensino e da aprendizagem": "Psicologia do Ensino e da Aprendizagem",
+  "psicologia escolar": "Psicologia Escolar",
   "psicologia experimental": "Psicologia Experimental",
   "psicologia social": "Psicologia Social",
   "psicologia social e institucional": "Psicologia Social e Institucional",
@@ -11621,29 +15862,40 @@
   "quimica analitica": "Química Analítica",
   "quimica de alimentos": "Química de Alimentos",
   "quimica industrial": "Química Industrial",
+  "quimica inorganica": "Química Inorgânica",
+  "quimica organica": "Química Orgânica",
   "quimica tecnologica": "Química Tecnológica",
+  "radialismo": "Radialismo",
+  "radio e tv": "Rádio e TV",
+  "radio tv e internet": "Rádio, TV e Internet",
   "radiologia": "Radiologia",
   "radiologia e diagnostico por imagem": "Radiologia e Diagnóstico por Imagem",
   "radiologia odontologica e imaginologia": "Radiologia Odontológica e Imaginologia",
   "reabilitacao": "Reabilitação",
+  "reabilitacao e desempenho funcional": "Reabilitação e Desempenho Funcional",
   "reabilitacao oral": "Reabilitação Oral",
   "recurso florestal": "Recursos Florestais",
   "recursos florestais": "Recursos Florestais",
+  "recursos florestais e engenharia florestal": "Recursos Florestais",
   "recursos hidricos": "Recursos Hídricos",
+  "recursos hidricos e saneamento ambiental": "Saneamento e Recursos Hídricos",
   "recursos hidricos hidrologia e modelagem de recursos hidricos": "Recursos Hídricos",
   "redes de computacao": "Redes de Computadores",
   "redes de computadores": "Redes de Computadores",
   "relacoes internacionais": "Relações Internacionais",
+  "relacoes publicas": "Relações Públicas",
   "residencia multiprofissional em oncologia": "Residência Multiprofissional em Oncologia",
   "residencia multiprofissional em saude": "Residência Multiprofissional em Saúde",
   "residencia multiprofissional em saude da familia": "Residência Multiprofissional em Saúde da Família",
   "reumatologia": "Reumatologia",
+  "robotica": "Robótica",
   "saneamento e recursos hidricos": "Saneamento e Recursos Hídricos",
   "saude": "Saúde",
   "saude bucal coletiva": "Saúde Bucal Coletiva",
   "saude coletiva": "Saúde Coletiva",
   "saude da comunicacao humana": "Saúde da Comunicação Humana",
   "saude da comunidade": "Saúde da Comunidade",
+  "saude da crianca": "Saúde da Criança",
   "saude da crianca e do adolescente": "Saúde da Criança e do Adolescente",
   "saude da familia": "Saúde da Família",
   "saude da mulher": "Saúde da Mulher",
@@ -11653,32 +15905,51 @@
   "saude do trabalhador": "Saúde do Trabalhador",
   "saude e ambiente": "Saúde e Ambiente",
   "saude e biologicas": "Saúde e Biológicas",
+  "saude e comunidade": "Saúde e Comunidade",
+  "saude e desenvolvimento humano": "Saúde e Desenvolvimento Humano",
+  "saude integral": "Saúde Integral",
   "saude materno infantil": "Saúde Materno Infantil",
   "saude mental": "Saúde Mental",
   "saude preventiva": "Saúde Preventiva",
   "saude publica": "Saúde Pública",
+  "saude publica e meio ambiente": "Saúde Pública e Meio Ambiente",
   "saude sociedade e ambiente": "Saúde, Sociedade e Ambiente",
+  "saude tecnologia e producao animal integrada": "Saúde, Tecnologia e Produção Animal Integrada",
   "seguranca da informacao": "Segurança da Informação",
   "seguranca do trabalho": "Segurança do Trabalho",
+  "seguranca publica": "Segurança Pública",
+  "semiotica": "Semiótica",
   "sensoriamento remoto": "Sensoriamento Remoto",
   "servico social": "Serviço Social",
+  "servico social e desenvolvimento regional": "Desenvolvimento Regional e Serviço Social",
   "sistema da informacao": "Sistemas de Informação",
   "sistema de computacao": "Sistemas de Computação",
   "sistema de informacao": "Sistemas de Informação",
   "sistemas de computacao": "Sistemas de Computação",
   "sistemas de energia": "Sistemas de Energia",
   "sistemas de informacao": "Sistemas de Informação",
+  "sistemas de producao agricola": "Sistemas de Produção Agrícola",
   "sistemas de telecomunicacoes": "Sistemas de Telecomunicações",
   "sistemas de telecomunicacoes e redes de computadores": "Sistemas de Telecomunicações e Redes de Computadores",
   "sistemas e computacao": "Sistemas e Computação",
+  "sistemas e midias digitais": "Sistemas e Mídias Digitais",
   "sistemas eletricos": "Sistemas Elétricos",
   "sistemas eletronicos": "Sistemas Eletrônicos",
+  "sistemas embarcados": "Sistemas Embarcados",
+  "sistemas mecatronicos": "Sistemas Mecatrônicos",
   "sistemas para internet": "Sistemas para Internet",
+  "sistematica": "Sistemática e Evolução",
   "sistematica e evolucao": "Sistemática e Evolução",
+  "sistematica e taxonomia": "Sistemática e Taxonomia",
   "sociedade ambiente e territorio": "Sociedade, Ambiente e Território",
+  "sociedade e cultura na amazonia": "Sociedade e Cultura na Amazônia",
   "sociologia": "Sociologia",
   "sociologia da saude": "Sociologia da Saúde",
+  "sociologia e antropologia": "Sociologia e Antropologia",
+  "sociologia politica": "Sociologia Política",
   "sociologia urbana": "Sociologia Urbana",
+  "solos e nutricao de plantas": "Solos e Nutrição de Plantas",
+  "taxonomia": "Taxonomia",
   "teatro": "Teatro",
   "tecnica cirurgica animal": "Técnica Cirúrgica Animal",
   "tecnologia da informacao": "Tecnologia da Informação",
@@ -11686,21 +15957,33 @@
   "tecnologia de alimentos": "Tecnologia de Alimentos",
   "tecnologia de dos em alimentos": "Tecnologia de Alimentos",
   "tecnologia de sistemas de informacao": "Sistemas de Informação",
+  "tecnologia e sociedade": "Tecnologia e Sociedade",
   "tecnologia farmaceutica": "Tecnologia Farmacêutica",
+  "tecnologia mineral": "Engenharia Mineral",
   "tecnologia textil": "Tecnologia Têxtil",
   "tecnologias da informacao": "Tecnologia da Informação",
+  "tecnologias da inteligencia e design digital": "Tecnologias da Inteligência e Design Digital",
   "tecnologias energeticas e nucleares": "Tecnologias Energéticas e Nucleares",
+  "tecnologos no eixo informacao e comunicacao": "Tecnólogos no Eixo Informação e Comunicação",
+  "telecomunicacoes": "Telecomunicações",
+  "teologia": "Teologia",
+  "teoria da historia": "Teoria da História",
   "teoria da literatura": "Teoria da Literatura",
   "teoria e historia da arqueologia": "Teoria e História da Arqueologia",
   "teoria e historia da arte": "Teoria e História da Arte",
   "teoria economica": "Teoria Econômica",
+  "teoria literaria": "Teoria Literária",
   "teoria psicanalitica": "Teoria Psicanalítica",
   "terapia intensiva": "Terapia Intensiva",
   "terapia intensiva neonatal e pediatrica": "Terapia Intensiva Neonatal e Pediátrica",
   "terapia intensiva pediatrica": "Terapia Intensiva Pediátrica",
   "terapia ocupacional": "Terapia Ocupacional",
+  "terapia ocupacional nos contextos educacionais do trabalho e ao longo do ciclo da vida e estagio supervisionado": "Terapia Ocupacional nos Contextos Educacionais, do Trabalho e ao Longo do Ciclo da Vida e Estágio Supervisionado",
+  "terapia ocupacional nos diferentes contextos e niveis de atencao a saude vulnerabilidades sociais e estagio supervisionado": "Terapia Ocupacional nos Diferentes Contextos e Níveis de Atenção à Saúde, Vulnerabilidades Sociais e Estágio Supervisionado",
   "tocoginecologia": "Tocoginecologia",
+  "toxicologia": "Toxicologia",
   "traducao": "Tradução",
+  "traducao e interpretacao libras lingua portuguesa": "Tradução e Interpretação Libras/Língua Portuguesa",
   "transporte infraestrutura de transporte": "Transportes",
   "transportes": "Transportes",
   "traumato ortopedia": "Ortopedia e Traumatologia",
@@ -11710,11 +15993,14 @@
   "turismo e hotelaria": "Turismo e Hotelaria",
   "urbanismo": "Urbanismo",
   "urgencia e emergencia": "Urgência e Emergência",
+  "urgencias emergencias medicas": "Urgência e Emergência",
   "urologia": "Urologia",
   "uti neonatal e pediatrico": "Terapia Intensiva Neonatal e Pediátrica",
+  "vestuario": "Moda",
   "veterinaria": "Medicina Veterinária",
   "vigilancia alimentar e nutricional": "Vigilância Alimentar e Nutricional",
   "vigilancia em saude": "Vigilância em Saúde",
+  "vigilancia sanitaria": "Vigilância Sanitária",
   "viticultura e enologia": "Viticultura e Enologia",
   "voz": "Voz",
   "zoologia": "Zoologia",
