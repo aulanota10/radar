@@ -8,3 +8,5 @@ unesp-assistente-2026 | vagas | "1 vaga por edital, em 8 concursos independentes
 ## Para o Samuel
 
 nenhum
+
+Rodada de publicação: não disparada, porque a ferramenta do GitHub para disparar workflow não existe nesta sessão. A liberação da UNILA 240 já está no main e a publicação fica para a rodada de amanhã.
