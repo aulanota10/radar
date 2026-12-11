@@ -93,6 +93,8 @@ class Graduacao(unittest.TestCase):
     def test_graduacao_afim_depende(self):
         v = vaga(([grad("Ciência da Computação")], [], "afins"))
         self.assertEqual(nivel(v, perfil([("Sistemas de Informação", None)])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Matemática", None)])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Direito", None)])), "nao_serve")
 
 
 class Pos(unittest.TestCase):
@@ -187,6 +189,14 @@ class Pos(unittest.TestCase):
         v = vaga(("qualquer", [exig(["doutorado"], "Química", afins=True)]))
         self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Química")])), "pode_servir")
         self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Físico-Química")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Direito")])), "nao_serve")
+
+    def test_afins_mesma_grande_area_depende(self):
+        # conferência de dezembro/2026: área vizinha da mesma grande área fica a juízo da banca
+        v = vaga(("qualquer", [exig(["doutorado"], "Economia", afins=True)]))
+        self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Direito")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Zootecnia")])), "nao_serve")
+        v = vaga(("qualquer", [exig(["doutorado"], "Economia")]))
         self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Direito")])), "nao_serve")
 
     def test_tese_na_area(self):

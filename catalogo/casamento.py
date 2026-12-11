@@ -207,6 +207,10 @@ def _uma_graduacao(cat, g, cg, afins):
         if areas_c & {x for x in [pv] + alt if x}:
             r = _grau(g, cg)
             return R(min(DEPENDE, r.nivel), f"o edital aceita graduação afim a {nome}", *r.motivos)
+        fc = cat.resolver(curso, "graduacao")
+        if _mesma_grande_area(cat, nome, None, fc):
+            r = _grau(g, cg)
+            return R(min(DEPENDE, r.nivel), f"o edital aceita graduação afim a {nome}, e seu curso é da mesma grande área; a afinidade fica a juízo da banca", *r.motivos)
     return R(NAO)
 
 
@@ -355,7 +359,21 @@ def comparar_area(cat, e, p):
                     rs.append(R(DEPENDE, f"o edital aceita áreas afins a {nome}"))
                 else:
                     rs.append(R(DEPENDE, f"o edital pede a área do concurso ({nome}); confira se seu programa ou sua tese é nela"))
+            elif e.get("afins") and _mesma_grande_area(cat, nome, dec, fp):
+                # conferência de dezembro/2026: com "áreas afins" no edital, programa da mesma
+                # grande área que a área pedida fica a juízo da banca, e não "não serve"
+                rs.append(R(DEPENDE, f"o edital aceita áreas afins a {nome}, e seu programa é da mesma grande área; a afinidade fica a juízo da banca"))
     return melhor(rs)
+
+
+def _mesma_grande_area(cat, nome, dec, fp):
+    """Programa do candidato na mesma grande área da CAPES que o nome pedido. A grande área
+    Multidisciplinar não conta, porque junta áreas sem parentesco."""
+    ga = cat.grande_area_de(nome)
+    if not ga or ga == "Multidisciplinar":
+        return False
+    dele = cat.areas[dec]["grande_area"] if dec else (fp or {}).get("grande_area")
+    return dele == ga
 
 
 def _medicina(areas):

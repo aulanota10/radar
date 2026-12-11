@@ -45,3 +45,10 @@ A primeira, de 11/10/2026, conferiu 89 decisões de seis perfis e está em `conf
 ## Histórico
 
 `medicao-2026-10-05/` guarda a tentativa anterior, `interpretar_requisitos.py`, que lia o requisito literal por regras. A medição sobre 937 vagas mostrou que as regras não tinham precisão para disparar alerta: das 50 vagas claras conferidas, só 35 estavam certas, e em perto de 7% da base o aviso iria para a pessoa errada. A leitura passou para o extrator, e o script fica ali só como registro.
+
+## Mudanças de 11/12/2026 (conferência do requisito, seção 5/29 dos alertas)
+
+O catálogo foi atualizado pelos passos `pendentes` e `aplicar` sobre a base de 11/12 (1.699 vagas): 336 nomes novos, dos quais 67 viraram sinônimo de formação existente e 269 entraram como formação nova, 36 com confiança baixa. O relatório está em `atualizacao-2026-12-11.md`. O catálogo estava parado desde 11/10, e nome que ele não conhece só casa por grafia idêntica, então a atualização precisa entrar na rotina da cadeia.
+
+No `casamento.py`, quando a exigência (ou a graduação) aceita áreas afins e a formação do candidato não tem afinidade pelo catálogo mas é da mesma grande área da CAPES que a área pedida, a resposta passou de "não serve" para "depende da banca". A grande área Multidisciplinar não conta. Nos seis perfis de exemplo sobre as 1.699 vagas, 23 de 10.194 decisões mudaram, todas de "não serve" para "depende da banca". A cópia do casamento na área do aluno (`area/catalogo_radar`) ainda não tem essa mudança.
+
