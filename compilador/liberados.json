@@ -230,10 +230,12 @@
   },
   "unila-240-2026": {
     "campos": [
-      "Prova Escrita"
+      "Prova Escrita",
+      "inscrição inicio",
+      "inscrição fim"
     ],
-    "conferido_em": "2026-11-04",
-    "evidencia": "Editais publicados no DOU edição 181, seção 3, pp. 50, 52 e 53: realização das provas de 25/01 a 29/01/2027; Prova Escrita na segunda, 25/01/2027, das 9h às 13h, nas três áreas."
+    "conferido_em": "2026-12-11",
+    "evidencia": "Editais publicados no DOU edição 181, seção 3, pp. 50, 52 e 53: realização das provas de 25/01 a 29/01/2027; Prova Escrita na segunda, 25/01/2027, das 9h às 13h, nas três áreas. | 11/12/2026: Edital nº 338/2026-DICS (Foz do Iguaçu, 09/12/2026, assinado em 10/12/2026), retificação dos Editais 240 a 243/2026, item 1.1, Anexo I (Cronograma Geral) do Edital 240/2026: Período de Inscrições 14/12/2026 a 14/01/2027; o 28/09 a 27/10/2026 publicado era o cronograma original."
   },
   "ufrn-109-2026": {
     "campos": [
