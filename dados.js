@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 10/12/2026
+//  Última verificação: 11/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "10/12/2026";
+window.RADAR_ATUALIZADO = "11/12/2026";
 
 window.CONCURSOS = [
   {
@@ -101838,7 +101838,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-09",
       "fim": "2026-12-10",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 286,00"
     },
     "etapas": [
@@ -113991,7 +113991,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-11",
       "fim": "2027-01-06",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 300,00. Pedido de isenção de 11/12 a 15/12"
     },
     "etapas": [
@@ -114071,7 +114071,35 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-10",
+    "logo": "ufma.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -116275,33 +116303,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-10",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -116403,9 +116406,6 @@ window.CONCURSOS = [
       ],
       "formula": "A nota final do candidato será obtida pela soma simples das médias finais de cada prova, calculadas conforme o disposto no item 13.17, com a pontuação obtida na prova de títulos, conforme estabelecido no item 13.18."
     },
-    "logo": "ufma.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -116540,7 +116540,13 @@ window.CONCURSOS = [
       "inicio": "2027-08-03",
       "fim": "2027-08-20"
     },
-    "no_radar_desde": "2026-12-10",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -116561,11 +116567,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-10",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -116625,9 +116628,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova escrita, que é a primeira a ser realizada (8.2.1). 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; a classificação da Fase I não é considerada na sequência do concurso nem na classificação final (11.2.3.1); eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros (11.2.4). 8.3 e 8.4: a Fase II, apenas classificatória, tem análise do Plano de Trabalho entregue na inscrição, títulos (a primeira, 8.4.1), didática, arguição e específica. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 2, análise do Plano de Trabalho 1, títulos 2, didática 2, arguição 2, específica 2). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; maior nota na específica; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maior média na didática; maior média nos títulos; maior nota na específica; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
