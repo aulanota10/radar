@@ -1507,6 +1507,13 @@ def nome_concurso(c):
     if not ed:  # rodada 2: UERJ 244 e 255 sem número saíam os dois como "UERJ"
         m = re.match(r".*?-(\d+)-(\d{4})$", c["_slug"])
         ed = f"{m.group(1)}/{m.group(2)}" if m else None
+    if not ed:
+        # Seção 19/24 (10/12/2026): UFSJ ("Edital de 25 de agosto de 2026"), UERJ SEI 005868 e UENF LAMAV não têm número
+        # em nenhum documento, e o nome saía só com a sigla na área do aluno e no e-mail. A data do edital (a do ato, ou a
+        # da publicação) é o que o próprio documento usa para se identificar e distingue os editais da mesma instituição.
+        dia = D(val(c.get("data_ato")) or val(c.get("data_publicacao")))
+        if dia:
+            return f"{sig} (edital de {dia:%d/%m/%Y})"
     return f"{sig} {ed}" if ed else sig
 
 

@@ -1753,3 +1753,23 @@ class ReservaDeVagas(unittest.TestCase):
         itens = avisos[("t", None)]
         self.assertTrue(itens and all(x.get("so_cota") for x in itens))
         self.assertIsNone(A.mensagem_do_perfil(c["t"], None, itens, dt.date(2026, 12, 1), {"id": "p1", "cota": False}))
+
+
+class NomeSemNumero(unittest.TestCase):
+    """Seção 19/24 (10/12/2026): UFSJ, UERJ SEI 005868 e UENF LAMAV não têm número de edital em nenhum documento."""
+
+    def test_sem_numero_usa_a_data_do_edital(self):
+        ufsj = {"_slug": "ufsj-2026", "sigla": {"valor": "UFSJ"}, "numero_edital": None,
+                "data_ato": {"valor": "2026-08-25"}, "data_publicacao": {"valor": "2026-08-26"}}
+        self.assertEqual(A.nome_concurso(ufsj), "UFSJ (edital de 25/08/2026)")
+        uerj = {"_slug": "uerj-sei005868-2026", "sigla": {"valor": "UERJ"}, "numero_edital": None,
+                "data_ato": None, "data_publicacao": {"valor": "2026-09-29"}}
+        self.assertEqual(A.nome_concurso(uerj), "UERJ (edital de 29/09/2026)")
+
+    def test_numero_e_numero_do_slug_continuam_antes_da_data(self):
+        c = {"_slug": "ifmg-1077-2026", "sigla": {"valor": "IFMG"}, "numero_edital": {"valor": "1077/2026"},
+             "data_ato": {"valor": "2026-10-01"}}
+        self.assertEqual(A.nome_concurso(c), "IFMG 1077/2026")
+        c = {"_slug": "uerj-1860-2026", "sigla": {"valor": "UERJ"}, "numero_edital": None, "data_publicacao": {"valor": "2026-11-03"}}
+        self.assertEqual(A.nome_concurso(c), "UERJ 1860/2026")
+        self.assertEqual(A.nome_concurso({"_slug": "x-2026", "sigla": {"valor": "X"}}), "X")  # sem data: só a sigla
