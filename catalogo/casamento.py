@@ -42,7 +42,7 @@ AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
 sys.path.insert(0, os.path.join(AQUI, "..", "alertas"))
 
-from catalogo import Catalogo, chave, NIVEIS_ACADEMICOS  # noqa: E402
+from catalogo import Catalogo, chave, chave_larga, NIVEIS_ACADEMICOS  # noqa: E402
 import agenda  # noqa: E402  (leitura das extrações e situação do concurso)
 
 NAO, DEPENDE, PODE = 0, 1, 2
@@ -100,7 +100,12 @@ def mesmo_nome(cat, a, b, contexto):
     ca, cb = cat.nome_canonico(a, contexto), cat.nome_canonico(b, contexto)
     if ca and cb:
         return ca == cb
-    return chave(a) == chave(b)
+    return chave(a) == chave(b) or (not ca and not cb and chave_larga(a) == chave_larga(b))
+
+
+def _nao_sei_ler(nome):
+    return (f"o edital cita \"{nome}\", que o sistema ainda não sabe ler como formação; "
+            "confira no edital se a sua formação atende")
 
 
 def areas_do_candidato(cat, nome, declarada, contexto):
@@ -135,7 +140,14 @@ def comparar_graduacao(cat, cam, perfil):
             g = dict(g, grau=None)
         for cg in grads:
             rs.append(_uma_graduacao(cat, g, cg, cam.get("graduacao_afins")))
-    return melhor(rs)
+    m = melhor(rs)
+    if m.nivel == NAO:
+        # decisão de 12/12/2026 ("na dúvida, mostrar"): nome que o catálogo não sabe ler, ou que
+        # espera decisão, não pode valer "não serve"; fica para o candidato conferir
+        for g in lista:
+            if g.get("nome") and cat.incerto(g["nome"], "graduacao") and any(_grau(g, cg).nivel > NAO for cg in grads):
+                return R(DEPENDE, _nao_sei_ler(g["nome"]))
+    return m
 
 
 def _grau(g, cg):
@@ -184,6 +196,9 @@ def _uma_graduacao(cat, g, cg, afins):
         resto = cat.resto_do_nome(original, nome) or cat.resto_do_nome(curso, nome)
         r = junta(_grau(g, cg), _habilitacao(g, cg, resto))
         return R(r.nivel, f"graduação em {nome}", *r.motivos) if r.nivel else r
+    if cat.sao_proximos(nome, curso, "graduacao"):
+        r = _grau(g, cg)
+        return R(min(DEPENDE, r.nivel), f"o edital pede {nome}, nome próximo do seu curso ({curso}) mas não igual; confira se a banca aceita", *r.motivos)
     esc = g.get("escala") or "curso"
     areas_c, _ = areas_do_candidato(cat, curso, None, "graduacao")
     if esc == "area_capes":
@@ -363,7 +378,15 @@ def comparar_area(cat, e, p):
                 # conferência de dezembro/2026: com "áreas afins" no edital, programa da mesma
                 # grande área que a área pedida fica a juízo da banca, e não "não serve"
                 rs.append(R(DEPENDE, f"o edital aceita áreas afins a {nome}, e seu programa é da mesma grande área; a afinidade fica a juízo da banca"))
-    return melhor(rs)
+    m = melhor(rs)
+    if m.nivel == NAO:
+        for a in areas:
+            if a.get("nome") and cat.sao_proximos(a["nome"], prog, "pos"):
+                return R(DEPENDE, f"o edital pede {a['nome']}, nome próximo do seu programa ({prog}) mas não igual; confira se a banca aceita")
+        for a in areas:  # mesma regra da graduação: nome que o catálogo não sabe ler não vale "não serve"
+            if a.get("nome") and cat.incerto(a["nome"], "pos"):
+                return R(DEPENDE, _nao_sei_ler(a["nome"]))
+    return m
 
 
 def _mesma_grande_area(cat, nome, dec, fp):

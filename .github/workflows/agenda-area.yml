@@ -5,6 +5,9 @@
 # áreas e as datas que ainda não passaram, no texto que os avisos usam. A área do
 # aluno baixa esse arquivo pelo endereço público do repositório.
 #
+# No mesmo passo, grava em catalogo/pendentes.json os nomes de formação das extrações que
+# o catálogo ainda não sabe ler (12/12/2026). Esse passo nunca para a agenda.
+#
 # Não é tarefa de agente e não avisa ninguém: só faz commit quando o conteúdo muda.
 # A pasta alertas/ não dispara a publicação do site (publicar-radar.yml).
 # Se os testes do leitor falham, o arquivo anterior fica como está.
@@ -20,6 +23,9 @@ on:
       - 'alertas/agenda.py'
       - 'alertas/exportar_area.py'
       - 'dados.js'
+      - 'catalogo/formacoes.json'
+      - 'catalogo/catalogo.py'
+      - 'catalogo/atualizar_catalogo.py'
       - '.github/workflows/agenda-area.yml'
 
 permissions:
@@ -61,10 +67,15 @@ jobs:
           python3 alertas/exportar_area.py --vigia ../vigia --dados dados.js \
             --catalogo catalogo/formacoes.json --saida alertas/area/agenda-area.json
 
+      - name: Nomes de formação que o catálogo não sabe ler
+        working-directory: radar
+        continue-on-error: true
+        run: python3 catalogo/atualizar_catalogo.py rotina --vigia ../vigia
+
       - name: Gravar se mudou
         working-directory: radar
         run: |
-          git add alertas/area/agenda-area.json
+          git add alertas/area/agenda-area.json catalogo/pendentes.json
           if git diff --cached --quiet; then
             echo "Sem mudança."
             exit 0
