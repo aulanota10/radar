@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 11/12/2026
+//  Última verificação: 12/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "11/12/2026";
+window.RADAR_ATUALIZADO = "12/12/2026";
 
 window.CONCURSOS = [
   {
@@ -9941,10 +9941,9 @@ window.CONCURSOS = [
         "tipo": "resultado",
         "carater": "",
         "data": {
-          "tipo": "periodo",
-          "valor": "2026-11-05",
-          "fim": "2026-11-16",
-          "nota": "Datas por área: GINECOLOGIA E OBSTETRÍCIA (Área: CIÊNCIAS DA SAÚDE; Subárea…): 05/11; COMUNICAÇÃO OU MEDIAÇÃO CULTURAL OU LETRAS OU ARTES (Área: HUMANIDADES /CIÊNCIAS SOCIAIS…): 16/11; demais áreas: sem data"
+          "tipo": "exata",
+          "valor": "2026-12-10",
+          "nota": "Datas por área: MEDICINA DE FAMÍLIA E COMUNIDADE (Área: CIÊNCIAS DA SAÚDE; Subárea: MEDICINA…): 10/12; demais áreas: sem data"
         },
         "detalhe": {}
       }
@@ -14571,7 +14570,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Regional do Cariri",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 11 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 12 documentos de alteração publicados depois",
     "vagas": "26 vagas",
     "areas": "18 áreas, entre elas ASSISTÊNCIA EM ENFERMAGEM, CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/ SEMIOLOGIA/ INTERNATO, IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA CLÍNICA / INTERNATO, HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA / ANATOMIA PATOLÓGICA / INTERNATO e CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/ FARMACOLOGIA / INTERNATO",
     "campi": "CCBS - ENFERMAGEM, CCBS - MEDICINA, CH - LÍNGUAS E LITERATURAS e CH - CIÊNCIAS SOCIAIS",
@@ -14647,8 +14646,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-12-22",
-          "fim": "2027-01-07",
-          "nota": "Datas por área: 01 (ASSISTÊNCIA EM ENFERMAGEM), 02 (CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/…), 03 (CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/…), 04 (IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA…), 05 (HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA /…), 06 (CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/…), 07 (OTORRINOLARINGOLOGIA / SEMIOLOGIA/ ANATOMIA…), 08 (OFTALMOLOGIA / SEMIOLOGIA/ ANATOMIA /…), 09 (PEDIATRIA / SEMIOLOGIA / GENÉTICA CLÍNICA /…), 10 (TRAUMATO ORTOPEDIA / ANATOMIA / INTERNATO), 11 (PEDIATRIA / SEMIOLOGIA / GENÉTICA CLÍNICA /…), 13 (URGÊNCIAS MÉDICAS / MEDICINA INTENSIVA /…), 14 (LIBRAS), 15 (ENSINO E PESQUISA EM SOCIOLOGIA), 16 (PROJETO DE ARQUITETURA), 17 (ECONOMIA REGIONAL E URBANA), 20 (MATEMÁTICA PURA), 21 (TEORIA DA LITERATURA E LITERATURAS DE LÍNGUA…) e 22 (TEORIA DA LITERATURA E LITERATURAS DE LÍNGUA…): 22/12; 12 (RADIOLOGIA / ANATOMIA / INTERNATO), 18 (ASSISTÊNCIA EM ENFERMAGEM) e 19 (TEORIA GERAL DO PROCESSO - TGP): 07/01"
+          "fim": "2027-01-14",
+          "nota": "Datas por área: 01 (ASSISTÊNCIA EM ENFERMAGEM), 02 (CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/…), 03 (CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/…), 04 (IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA…), 05 (HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA /…), 06 (CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/…), 07 (OTORRINOLARINGOLOGIA / SEMIOLOGIA/ ANATOMIA…), 08 (OFTALMOLOGIA / SEMIOLOGIA/ ANATOMIA /…), 09 (PEDIATRIA / SEMIOLOGIA / GENÉTICA CLÍNICA /…), 10 (TRAUMATO ORTOPEDIA / ANATOMIA / INTERNATO), 11 (PEDIATRIA / SEMIOLOGIA / GENÉTICA CLÍNICA /…), 13 (URGÊNCIAS MÉDICAS / MEDICINA INTENSIVA /…), 14 (LIBRAS), 15 (ENSINO E PESQUISA EM SOCIOLOGIA), 16 (PROJETO DE ARQUITETURA), 17 (ECONOMIA REGIONAL E URBANA), 20 (MATEMÁTICA PURA), 21 (TEORIA DA LITERATURA E LITERATURAS DE LÍNGUA…) e 22 (TEORIA DA LITERATURA E LITERATURAS DE LÍNGUA…): 22/12; 12 (RADIOLOGIA / ANATOMIA / INTERNATO), 18 (ASSISTÊNCIA EM ENFERMAGEM) e 19 (TEORIA GERAL DO PROCESSO - TGP): 14/01"
         },
         "detalhe": {}
       }
@@ -15603,6 +15602,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-10",
+        "documento": "Anexo II, Cronograma de Execução do Concurso (Retificado), setores TGP, Assistência em…",
+        "muda": "datas da prova de títulos e datas"
+      },
+      {
         "data": "2026-12-08",
         "documento": "Cronograma do Concurso Atualizado",
         "muda": "datas"
@@ -15693,7 +15697,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "02/2026",
       "publicacao": "2026-06-22",
-      "alteracoes": 11
+      "alteracoes": 12
     },
     "vagas_total": 26
   },
@@ -23308,7 +23312,7 @@ window.CONCURSOS = [
         "edital": "377/2026",
         "formacoes": [
           {
-            "curso": "Saúde",
+            "curso": "Ciências da Saúde",
             "familia": "Saúde",
             "carater": "exigida"
           },
@@ -23340,6 +23344,26 @@ window.CONCURSOS = [
           {
             "curso": "Medicina",
             "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
             "carater": "exigida"
           }
         ],
@@ -43517,7 +43541,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Pelotas",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 35 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 36 documentos de alteração publicados depois",
     "vagas": "32 vagas, com 40% reservadas a negros, indígenas e quilombolas e 5% a pessoas com deficiência",
     "areas": "28 áreas, entre elas Mercadologia, Teoria da Computação, Ciência da Computação, Processamento de Sinais e Eletrônica e Irrigação e Drenagem",
     "campi": "Pelotas e/ou proximidades",
@@ -45105,6 +45129,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-10",
+        "documento": "Edital CPP nº 028/2026 Convocação, Procedimento de Confirmação Complementar à…",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-30",
         "documento": "EDITAL CPP Nº 028/2026 RETIFICAÇÕES ÁREA: Terapia Ocupacional Social",
         "muda": "inscritos homologados"
@@ -45158,11 +45187,6 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Formulário de homologação, banca e cronograma, área 18 (SEI nº 4379847)",
         "muda": "datas, datas da prova escrita e datas da prova didática"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Formulário de homologação, banca e cronograma, área 19 (SEI nº 4379841)",
-        "muda": "datas, datas da prova escrita e datas da prova didática"
       }
     ],
     "inscritos": {
@@ -45206,7 +45230,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "028/2026",
       "publicacao": "2026-09-14",
-      "alteracoes": 35
+      "alteracoes": 36
     },
     "vagas_total": 32
   },
@@ -48685,6 +48709,9 @@ window.CONCURSOS = [
     "formacoes_status": "edital",
     "familias": [
       "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Sociais Aplicadas",
       "Abrangentes"
     ],
     "formacoes": [],
@@ -48905,8 +48932,33 @@ window.CONCURSOS = [
         "edital": "DVACAD/FM/168/2026",
         "formacoes": [
           {
-            "curso": "Saúde",
+            "curso": "Ciências da Saúde",
             "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
             "carater": "exigida"
           }
         ],
@@ -51858,12 +51910,12 @@ window.CONCURSOS = [
         "fonte": "3.3, p. 3",
         "formacoes": [
           {
-            "curso": "Letras-Inglês",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
           {
-            "curso": "Letras-Português e Inglês",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           }
@@ -52729,12 +52781,12 @@ window.CONCURSOS = [
         "fonte": "3.3, p. 5",
         "formacoes": [
           {
-            "curso": "Letras-Libras",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
           {
-            "curso": "Letras-Libras/Língua Portuguesa como Segunda Língua",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           }
@@ -56856,8 +56908,7 @@ window.CONCURSOS = [
       "Arquitetura e Design",
       "Educação",
       "Artes",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [],
@@ -56893,8 +56944,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Arte-Teatro",
+            "familia": "Artes",
             "carater": "exigida"
           }
         ],
@@ -56921,17 +56972,12 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Design Gráfico",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Desenho Industrial",
+            "curso": "Design Gráfico",
             "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
@@ -56951,13 +56997,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Desenho Industrial",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Visual",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Visual",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           }
         ],
@@ -56984,17 +57035,12 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Design Gráfico",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "carater": "exigida"
-          },
-          {
-            "curso": "Desenho Industrial",
+            "curso": "Design Gráfico",
             "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
@@ -57014,13 +57060,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Desenho Industrial",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Visual",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Visual",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           }
         ],
@@ -57042,8 +57093,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Educação Especial Inclusiva",
+            "familia": "Educação",
             "carater": "exigida"
           }
         ],
@@ -57292,8 +57343,8 @@ window.CONCURSOS = [
         "fonte": "3.3, Quadro 1, p. 2",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Energias",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -57307,8 +57358,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Energias Renováveis",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -57388,7 +57439,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -57403,8 +57454,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -57418,8 +57469,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -57496,7 +57547,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -57511,8 +57562,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -57526,8 +57577,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -57604,7 +57655,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -57619,8 +57670,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -57634,8 +57685,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -57712,7 +57763,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -57727,8 +57778,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -57742,8 +57793,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -57820,7 +57871,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -57835,8 +57886,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -57850,8 +57901,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -57928,7 +57979,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -57943,8 +57994,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -57958,8 +58009,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58036,7 +58087,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -58051,8 +58102,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -58066,8 +58117,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58144,7 +58195,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -58159,8 +58210,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -58174,8 +58225,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58252,7 +58303,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -58267,8 +58318,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -58282,8 +58333,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58360,7 +58411,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -58375,8 +58426,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -58390,8 +58441,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58468,7 +58519,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -58483,8 +58534,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -58498,8 +58549,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58576,7 +58627,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -58591,8 +58642,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -58606,8 +58657,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -58800,13 +58851,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção de Áudio e Vídeo",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção de Audiovisual",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           }
         ],
@@ -58858,13 +58909,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção de Áudio e Vídeo",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção de Audiovisual",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           }
         ],
@@ -59050,7 +59101,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Rede de Computadores",
+            "curso": "Redes de Computadores",
             "familia": "Computação",
             "carater": "exigida"
           },
@@ -59065,8 +59116,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Defesa Cibernética",
+            "familia": "Computação",
             "carater": "exigida"
           },
           {
@@ -59080,8 +59131,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas Embarcados",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -59319,8 +59370,7 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Letras",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -59735,7 +59785,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Letras - Língua Portuguesa e suas Literaturas",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           }
@@ -59758,7 +59808,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Letras - Português/Espanhol",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           }
@@ -59781,7 +59831,7 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Letras - Português/Inglês",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           }
@@ -59889,8 +59939,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Geoprocessamento",
+            "familia": "Exatas",
             "carater": "exigida"
           }
         ],
@@ -59925,13 +59975,13 @@ window.CONCURSOS = [
         "fonte": "Anexo II, item 23 (Retificação nº 02), p. 9",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Marketing",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Marketing Digital",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -59940,8 +59990,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção Publicitária",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -62844,8 +62894,7 @@ window.CONCURSOS = [
       "Engenharias",
       "Humanas",
       "Educação",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "areas_formacoes": [
       {
@@ -63785,6 +63834,11 @@ window.CONCURSOS = [
             "curso": "Terapia Ocupacional",
             "familia": "Saúde",
             "carater": "exigida"
+          },
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -63835,15 +63889,6 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Ciências Humanas e Sociais",
-            "curso": null,
-            "familia": "Abrangentes",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
             "area_literal": "Educação Física",
             "curso": null,
             "familia": "Saúde",
@@ -63853,9 +63898,36 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Ciências Exatas e Engenharias",
+            "area_literal": "Ciências Humanas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais Aplicadas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Exatas e da Terra",
             "curso": null,
             "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias",
+            "curso": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -66207,7 +66279,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal da Integração Latino-Americana",
     "nivel": "Magistério Superior",
     "uf": "PR",
-    "numero_edital": "Edital nº 240/2026, publicado em 24/09/2026",
+    "numero_edital": "Edital nº 240/2026, publicado em 24/09/2026, com 1 documento de alteração publicado depois",
     "vagas": "3 vagas",
     "areas": "Área: Ciências Biológicas; Subárea: Morfologia/ Anatomia humana, Área: Ciências Biológicas; Subárea: Farmacologia/ Farmacologia clínica e Área: Ciências Da Saúde; Subárea: Saúde coletiva/ Saúde da família",
     "campi": "Foz do Iguaçu/PR",
@@ -66217,9 +66289,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UNILA",
     "link_oficial": "https://documentos.unila.edu.br/concursos",
     "inscricao": {
-      "inicio": "2026-09-28",
-      "fim": "2026-10-27",
-      "situacao": "encerrada",
+      "inicio": "2026-12-14",
+      "fim": "2027-01-14",
+      "situacao": "abre_em_breve",
       "taxa": "R$ 215,00"
     },
     "etapas": [
@@ -66229,8 +66301,8 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "exata",
-          "valor": "2027-01-25",
-          "nota": "Datas por área: Morfologia/ Anatomia humana (Área: Ciências Biológicas; Subárea…), Farmacologia/ Farmacologia clínica (Área: Ciências Biológicas; Subárea…) e Saúde coletiva/ Saúde da família (Área: Ciências Da Saúde; Subárea: Saúde…): 25/01; demais áreas: sem data (no primeiro dia do concurso)"
+          "valor": "2027-02-22",
+          "nota": "Datas por área: Morfologia/ Anatomia humana (Área: Ciências Biológicas; Subárea…), Farmacologia/ Farmacologia clínica (Área: Ciências Biológicas; Subárea…) e Saúde coletiva/ Saúde da família (Área: Ciências Da Saúde; Subárea: Saúde…): 22/02; demais áreas: sem data (no primeiro dia do concurso)"
         },
         "detalhe": {
           "duracao": "4 horas",
@@ -66285,23 +66357,26 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "nao_divulgada",
-          "nota": "a partir de 11/02/2027"
+          "nota": "a partir de 10/03/2027"
         },
         "detalhe": {}
       }
     ],
     "periodo_provas": {
       "inicio": "2027-01-25",
-      "fim": "2027-01-29"
+      "fim": "2027-02-22"
     },
     "logo": "unila.png",
     "formacoes_status": "edital",
     "familias": [
       "Saúde",
-      "Biológicas"
+      "Biológicas",
+      "Agrárias",
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
+      "Saúde",
       "Biológicas"
     ],
     "areas_formacoes": [
@@ -66316,7 +66391,7 @@ window.CONCURSOS = [
         "fonte": "2.1, quadro de vagas, p. 1",
         "formacoes": [
           {
-            "curso": "Saúde",
+            "curso": "Ciências da Saúde",
             "familia": "Saúde",
             "carater": "exigida"
           },
@@ -66329,9 +66404,109 @@ window.CONCURSOS = [
             "curso": "Ciências Biológicas",
             "familia": "Biológicas",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Anatomia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Morfologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Morfológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Morfofuncionais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biociências",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
           {
             "nivel": "doutorado",
             "area_literal": "Anatomia",
@@ -66412,10 +66587,90 @@ window.CONCURSOS = [
         "area": "Área: Ciências Da Saúde; Subárea: Saúde coletiva/ Saúde da família",
         "campus": "",
         "vagas": 1,
-        "requisito": "Graduação na área da saúde (Enfermagem, Fisioterapia, Nutrição, Psicologia) e Doutorado em Saúde Pública/ Ciências da Saúde, ou áreas afins com ênfase em Saúde da Família/Atenção Primária à Saúde.",
+        "requisito": "Graduação em Enfermagem, Fisioterapia, Nutrição ou Psicologia e Inscrição/registro no respectivo conselho profissional no Paraná (COREN/PR, CREFITO/PR, CRN/PR ou CRP/PR) e/ou Protocolo de Solicitação de Transferência para o conselho no Paraná, doutorado em Saúde Pública/Ciências da Saúde ou áreas afins com ênfase em Saúde da Família/Atenção Primária à Saúde.",
         "nivel_minimo": "doutorado",
         "regime": "40h com Dedicação Exclusiva",
-        "fonte": "2.1, quadro de vagas, p. 1"
+        "fonte": "2.1, quadro de vagas, p. 1",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Nutrição",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Nutrição",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
       }
     ],
     "observacao": "Três vagas de doutorado na UNILA, em Foz do Iguaçu: Anatomia humana, Farmacologia clínica e Saúde da família. Inscrição de 28/09 a 27/10/2026, com as provas marcadas para a semana de 25 a 29/01/2027. O detalhe que muda o preparo é o ritmo: a escrita é na segunda de manhã, o ponto da aula é sorteado logo depois dela, sem repetir o ponto da escrita, e a didática vem na terça à tarde ou na quarta de manhã. A aula tem 45 minutos, em sessão fechada, com plano entregue à banca antes de começar, e as provas podem ser feitas em português ou espanhol.",
@@ -66539,6 +66794,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-10",
+        "documento": "Edital nº 338/2026/DICS (1ª Retificação do Edital de Abertura)",
+        "muda": "prazo de inscrição, inscrição, datas e datas da prova escrita e outros pontos"
+      }
+    ],
     "inscritos": {
       "01": 10,
       "02": 13,
@@ -66555,7 +66817,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "240/2026",
       "publicacao": "2026-09-24",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 3
   },
@@ -67589,7 +67851,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Alimentos e Nutrição",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -67598,7 +67860,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Alimentação, Nutrição e Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -67607,7 +67869,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência da Nutrição",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -67842,7 +68104,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Gestalt-Terapia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -67851,7 +68113,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Existencialismo",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -67860,7 +68122,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Fenomenologia",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -68275,7 +68537,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-06",
       "fim": "2026-12-11",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 347,54"
     },
     "etapas": [
@@ -68766,13 +69028,13 @@ window.CONCURSOS = [
         "fonte": "2, p. 1",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Agronegócio",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Gestão do Agronegócio",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -68800,7 +69062,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Economia Agrícola",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -68827,7 +69089,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Agronegócio",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -69115,7 +69377,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Escolar",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -69343,7 +69605,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências da Informação",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -69454,7 +69716,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "outras Especialidades Clínicas",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -69739,8 +70001,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Segurança Pública",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           }
         ],
@@ -69776,7 +70038,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Segurança Pública",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -69896,7 +70158,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Científica e Tecnológica",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -70188,8 +70450,7 @@ window.CONCURSOS = [
     "logo": "ufrb.png",
     "formacoes_status": "edital",
     "familias": [
-      "Agrárias",
-      "Abrangentes"
+      "Agrárias"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -70217,8 +70478,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Ciência dos Alimentos",
+            "familia": "Agrárias",
             "carater": "exigida"
           },
           {
@@ -70227,8 +70488,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Alimentos",
+            "familia": "Agrárias",
             "carater": "exigida"
           }
         ],
@@ -70523,7 +70784,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas Mecatrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -71521,7 +71782,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Neurocirurgia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -71530,7 +71791,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Ortopedia-Traumatologia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -72002,8 +72263,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Cartográfica e de Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -73564,6 +73825,7 @@ window.CONCURSOS = [
       "Engenharias",
       "Humanas",
       "Educação",
+      "Letras",
       "Sociais Aplicadas",
       "Abrangentes"
     ],
@@ -73834,7 +74096,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências Craniofaciais",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -73861,7 +74123,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Gerontologia Biomédica",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -73870,7 +74132,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Letras/Linguística",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -73879,7 +74141,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Envelhecimento",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -73888,7 +74150,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde da Criança",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74042,7 +74304,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Letras/Linguística",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74114,7 +74376,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Gerontologia Biomédica",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74243,7 +74505,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Fisioterapia Comunitária",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74261,7 +74523,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Atenção Integral à Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74297,7 +74559,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde e Comunidade",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74306,7 +74568,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde Integral",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74315,7 +74577,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde e Desenvolvimento Humano",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74333,7 +74595,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Medicina Social",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74369,7 +74631,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Vigilância Sanitária",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74396,7 +74658,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Reabilitação e Desempenho Funcional",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74405,7 +74667,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Movimento Humano",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74414,7 +74676,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Movimento Humano e Reabilitação",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74441,7 +74703,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Medicina e Ciências da Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74486,7 +74748,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências e Tecnologias em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74513,7 +74775,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Envelhecimento Humano",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74531,7 +74793,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Gerontologia Biomédica",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74540,7 +74802,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74678,7 +74940,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Toxicologia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -74819,6 +75081,17 @@ window.CONCURSOS = [
         "muda": "vagas, remuneração e inscrição"
       }
     ],
+    "inscritos": {
+      "01": 26,
+      "02": 37,
+      "03": 7,
+      "04": 10,
+      "05": 6,
+      "06": 20,
+      "07": 21,
+      "08": 9,
+      "09": 17
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -75181,7 +75454,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75199,7 +75472,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Clínica Cirúrgica Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75208,7 +75481,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Clínica Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75217,7 +75490,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Cirurgia Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75235,7 +75508,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biociência Animal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75469,8 +75742,8 @@ window.CONCURSOS = [
         "fonte": "Quadro I, p. 2",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Administração de Empresas",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -75484,7 +75757,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Administração de Empresas",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75526,8 +75799,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Cartográfica e de Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -75573,7 +75846,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Geodésia",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75582,7 +75855,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Informações Espaciais",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75702,18 +75975,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Metalúrgica e de Materiais",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Materiais e Nanotecnologia",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Materiais e Manufatura",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -75722,7 +75995,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências dos Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75749,7 +76022,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia Metalúrgica e de Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75758,7 +76031,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Minas, Metalúrgica e de Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75767,7 +76040,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência e Tecnologia de Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75776,7 +76049,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia Química e de Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75785,7 +76058,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia e Ciência dos Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75813,7 +76086,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino de Química",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75887,7 +76160,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Química Inorgânica",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75896,7 +76169,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Processos Químicos e Bioquímicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75905,7 +76178,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia Metalúrgica e de Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -75961,8 +76234,8 @@ window.CONCURSOS = [
         "fonte": "Quadro I, p. 3",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Ilustração",
+            "familia": "Artes",
             "carater": "exigida"
           },
           {
@@ -75971,18 +76244,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Visual",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Programação Visual",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Belas Artes",
+            "familia": "Artes",
             "carater": "exigida"
           },
           {
@@ -76006,13 +76279,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Pintura",
+            "familia": "Artes",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Gravura",
+            "familia": "Artes",
             "carater": "exigida"
           }
         ],
@@ -76186,7 +76459,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Psicologia Clínica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -76476,7 +76749,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Itajubá",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 59/2026, publicado em 23/10/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 59/2026, publicado em 23/10/2026, com 4 documentos de alteração publicados depois",
     "vagas": "29 vagas",
     "areas": "28 áreas, entre elas DESENVOLVIMENTO WEB, CLOUD COMPUTING, BANCO DE DADOS E SISTEMAS COMPUTACIONAIS, ENGENHARIA DE SOFTWARE, IHM, ARQUITETURA E CONFIABILIDADE, PROGRAMAÇÃO, ALGORITMOS, MODELAGEM E VERIFICAÇÃO DE SOFTWARE, REDES DE COMPUTADORES, CRIPTOGRAFIA E PROTOCOLOS SEGUROS e SEGURANÇA DA INFORMAÇÃO",
     "campi": "Pouso Alegre, Itabira e Itajubá",
@@ -77640,8 +77913,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia da Mobilidade",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -77664,7 +77937,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia da Mobilidade",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -78731,7 +79004,7 @@ window.CONCURSOS = [
         "fonte": "Anexo, Língua Inglesa E Ensino De Língua Inglesa, p. 37",
         "formacoes": [
           {
-            "curso": "Letras-Inglês",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
@@ -78827,7 +79100,7 @@ window.CONCURSOS = [
         "fonte": "Anexo, Língua Inglesa E Literaturas De Língua Inglesa, p. 38",
         "formacoes": [
           {
-            "curso": "Letras-Inglês",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
@@ -79200,6 +79473,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-10",
+        "documento": "Comunicação nº 452/2026 - DDP, Informações sobre o sorteio de reserva de vagas",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-05",
         "documento": "Retificação de Edital nº 18/2026 - DDP",
         "muda": "reserva de vagas e vagas"
@@ -79255,7 +79533,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "59/2026",
       "publicacao": "2026-10-23",
-      "alteracoes": 3
+      "alteracoes": 4
     },
     "vagas_total": 29
   },
@@ -79500,11 +79778,11 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Artes",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
+      "Saúde",
       "Exatas",
       "Computação",
       "Engenharias",
@@ -79922,18 +80200,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Institucional",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Organizacional",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Relações Públicas",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -79975,13 +80253,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Institucional",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Organizacional",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -79995,8 +80273,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Rádio e TV",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -80048,7 +80326,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Audiologia e Estágio Supervisionado",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -80076,7 +80354,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Introdução a Fonoaudiologia, Linguagem oral e escrita, fala e fluência e Estágio Supervisionado",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -80104,7 +80382,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Morfofisiologia, Introdução à Terapia Ocupacional e Estágio Supervisionado",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -80132,7 +80410,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Morfofisiologia, Voz e Motricidade orofacial e cervical e Estágio Supervisionado",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -80160,7 +80438,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Terapia Ocupacional nos Contextos Educacionais, do Trabalho e ao Longo do Ciclo da Vida e Estágio Supervisionado",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -80188,7 +80466,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Terapia Ocupacional nos Diferentes Contextos e Níveis de Atenção à Saúde, Vulnerabilidades Sociais e Estágio Supervisionado",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -82776,7 +83054,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Educação Especial Inclusiva",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83124,7 +83402,8 @@ window.CONCURSOS = [
       "Biológicas",
       "Exatas",
       "Computação",
-      "Engenharias"
+      "Engenharias",
+      "Sociais Aplicadas"
     ],
     "areas_formacoes": [
       {
@@ -83210,7 +83489,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos Populacionais e Pesquisas Sociais",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83273,7 +83552,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Medicina Preventiva/Social",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83282,7 +83561,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Epidemiologia em Saúde Pública",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83291,7 +83570,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Epidemiologia e Vigilância em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83300,7 +83579,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde Pública e Meio Ambiente",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83309,7 +83588,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Nutrição em Saúde Pública",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83636,7 +83915,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Pediatria e Cirurgia Pediátrica; ABS da Criança; Emergências Pediátricas",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83770,7 +84049,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Psicologia da Educação",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83913,7 +84192,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Cirurgia e Traumatologia Bucomaxilofaciais",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83922,7 +84201,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Cirurgia e Traumatologia Bucomaxilofaciais",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83968,7 +84247,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Urgências/Emergências Médicas",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83977,7 +84256,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Cirurgia/Ciências Médico-Cirúrgicas",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84375,8 +84654,7 @@ window.CONCURSOS = [
       "Exatas",
       "Computação",
       "Engenharias",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -84428,8 +84706,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Automação e Controle",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -84492,7 +84770,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Automação e Controle",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84529,7 +84807,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Contabilidade e Finanças",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84538,7 +84816,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Administração e Controladoria",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84584,7 +84862,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Finanças",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84593,7 +84871,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Administração e Controladoria",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84661,6 +84939,21 @@ window.CONCURSOS = [
             "curso": "Medicina Veterinária",
             "familia": "Agrárias",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84669,6 +84962,15 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fisiologia Humana",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84699,6 +85001,21 @@ window.CONCURSOS = [
             "curso": "Medicina Veterinária",
             "familia": "Agrárias",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84707,6 +85024,15 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Anatomia Humana",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84774,6 +85100,21 @@ window.CONCURSOS = [
             "curso": "Medicina Veterinária",
             "familia": "Agrárias",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84782,6 +85123,15 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Histologia e Embriologia Humana",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84835,6 +85185,15 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Neurociências, Cinesiologia e Biomecânica Aplicadas à Terapia Ocupacional",
             "curso": null,
             "familia": "Saúde",
             "afins": true,
@@ -84904,6 +85263,15 @@ window.CONCURSOS = [
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Nutrição em Saúde Coletiva e Comportamento Alimentar",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -84931,6 +85299,21 @@ window.CONCURSOS = [
             "curso": "Medicina Veterinária",
             "familia": "Agrárias",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84939,6 +85322,15 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Celular e Molecular, Histologia e Imunologia Básica",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84974,6 +85366,21 @@ window.CONCURSOS = [
             "curso": "Química",
             "familia": "Exatas",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84982,6 +85389,15 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bioquímica",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -85040,6 +85456,15 @@ window.CONCURSOS = [
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bases Biológicas, Neurociências e Linguagem Aplicadas à Fonoaudiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -85067,6 +85492,21 @@ window.CONCURSOS = [
             "curso": "Medicina Veterinária",
             "familia": "Agrárias",
             "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -85075,6 +85515,15 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bases Morfofuncionais e Oncologia",
+            "curso": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -85815,8 +86264,7 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Letras",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -85989,7 +86437,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Morfologia Animal e Biologia Molecular",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86086,7 +86534,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino de Biologia",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86350,7 +86798,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Desenvolvimento Sustentável",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86377,7 +86825,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Antropologia/Antropologia Social",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86386,7 +86834,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Agriculturas Familiares e Desenvolvimento Sustentável",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86611,7 +87059,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biologia Ambiental",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86629,7 +87077,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência e Tecnologia Ambiental",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -86727,7 +87175,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biologia Ambiental",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -87350,7 +87798,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Melhoramento genético Animal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -87724,7 +88172,7 @@ window.CONCURSOS = [
         "fonte": "Edital nº 11/2026, 1.2.2, Quadro 2, Cód. XXXVII, p. 8",
         "formacoes": [
           {
-            "curso": "Letras/Libras",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
@@ -88643,7 +89091,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Administração / Estudos Organizacionais e Gestão, com interface em Ética, Sustentabilidade, Métodos de Pesquisa e Métodos Quantitativos aplicados à tomada de decisão",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -88988,7 +89436,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Especial e Inclusiva",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -88997,7 +89445,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Especial e Inclusiva",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89122,8 +89570,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Letras Libras/Português como L2 para Surdos",
+            "familia": "Letras",
             "carater": "exigida"
           }
         ],
@@ -89168,7 +89616,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Educação Bilíngue de Surdos",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89177,7 +89625,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos Surdos",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89549,7 +89997,9 @@ window.CONCURSOS = [
       "Agrárias"
     ],
     "formacoes": [],
-    "familias_pos": [],
+    "familias_pos": [
+      "Agrárias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -89572,7 +90022,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Manejo Florestal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89581,7 +90031,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Manejo Florestal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89760,7 +90210,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Agrometeorologia",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89769,7 +90219,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Meteorologia Agrícola",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89787,7 +90237,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Climatologia",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89796,7 +90246,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências Atmosféricas",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89859,7 +90309,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas de Produção Agrícola",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89904,7 +90354,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Irrigação e Drenagem",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89913,7 +90363,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Física do Ambiente Agrícola",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -89976,7 +90426,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Geoprocessamento",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90216,7 +90666,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biociências Animais",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90225,7 +90675,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Anatomia dos Animais Domésticos e Silvestres",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90234,7 +90684,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde, Tecnologia e Produção Animal Integrada",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90261,7 +90711,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Medicina Veterinária em Ruminantes e Equídeos",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90270,7 +90720,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Medicina Veterinária Convencional e Integrativa",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90306,7 +90756,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biologia Comparada",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90315,7 +90765,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biologia Experimental",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90333,7 +90783,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência e Tecnologia de Animais de Laboratório",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90342,7 +90792,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Animais Selvagens",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90579,7 +91029,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação em Ciências",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90806,7 +91256,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estatística Aplicada e Biometria",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -90995,7 +91445,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Genética e Melhoramento Animal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91159,7 +91609,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Tecnologias da Inteligência e Design Digital",
             "curso": null,
-            "familia": null,
+            "familia": "Computação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91217,7 +91667,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biologia Comparada",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91262,7 +91712,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ecologia Aplicada",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91271,7 +91721,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemática e Taxonomia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91289,7 +91739,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Paleontologia",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91298,7 +91748,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ecologia e Evolução",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91315,6 +91765,11 @@ window.CONCURSOS = [
         "regime": "DE",
         "fonte": "1.2 (Tabela 2), p. 1",
         "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
           {
             "curso": "Direito",
             "familia": "Sociais Aplicadas",
@@ -91342,9 +91797,9 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Interdisciplinar em Sociais e Humanidades",
+            "area_literal": "Interdisciplinar",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91553,7 +92008,8 @@ window.CONCURSOS = [
       "Educação",
       "Letras",
       "Artes",
-      "Sociais Aplicadas"
+      "Sociais Aplicadas",
+      "Abrangentes"
     ],
     "areas_formacoes": [
       {
@@ -91656,7 +92112,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do movimento humano",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91665,7 +92121,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91683,7 +92139,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do movimento humano e reabilitação",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91692,7 +92148,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Física e Esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91701,7 +92157,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Exercício e do Esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91710,7 +92166,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Exercício Físico na promoção da saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91770,7 +92226,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do movimento humano",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91779,7 +92235,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91797,7 +92253,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do movimento humano e reabilitação",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91806,7 +92262,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Física e Esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91815,7 +92271,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Exercício e do Esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91824,7 +92280,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Exercício Físico na promoção da saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91903,7 +92359,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Agricultura Tropical",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91912,7 +92368,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Agroquímica",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91921,7 +92377,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Defesa Sanitária Vegetal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91930,7 +92386,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Manejo e Conservação de Ecossistemas Agrícolas e Naturais",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91957,7 +92413,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Grandes Culturas",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -91966,7 +92422,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biotecnologia Aplicada à Agricultura",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92031,7 +92487,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Melhoramento Genético Animal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92450,7 +92906,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Planejamento de Sistemas Energéticos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92516,8 +92972,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Radialismo",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -92581,7 +93037,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Interdisciplinar em Ciências Humanas e Sociais",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92590,7 +93046,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos de Cultura Contemporânea",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92830,7 +93286,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Conservação",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -92986,7 +93442,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino Tecnológico",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93042,7 +93498,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Física da matéria condensada experimental",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93133,7 +93589,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Física Ambiental",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93213,8 +93669,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -93298,7 +93754,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93316,7 +93772,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93406,7 +93862,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Sistemas Mecatrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93458,8 +93914,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -93538,7 +93994,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93626,8 +94082,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -93656,8 +94112,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia em Sistemas Digitais",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -93731,7 +94187,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93749,7 +94205,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -93839,7 +94295,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas Mecatrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94029,7 +94485,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94038,7 +94494,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94065,7 +94521,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94074,7 +94530,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94399,7 +94855,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94408,7 +94864,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94435,7 +94891,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94444,7 +94900,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94631,8 +95087,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -94711,7 +95167,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94932,7 +95388,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94941,7 +95397,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94968,7 +95424,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -94977,7 +95433,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95284,7 +95740,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95293,7 +95749,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95320,7 +95776,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95329,7 +95785,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95631,7 +96087,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95640,7 +96096,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95667,7 +96123,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95676,7 +96132,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95983,7 +96439,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -95992,7 +96448,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96019,7 +96475,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96028,7 +96484,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96335,7 +96791,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96344,7 +96800,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96371,7 +96827,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96380,7 +96836,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96552,7 +97008,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Psicologia Escolar",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96561,7 +97017,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Psicologia Escolar",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96570,7 +97026,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Psicologia do Desenvolvimento",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96579,7 +97035,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Psicologia do Desenvolvimento",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96624,7 +97080,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos de Cultura",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96633,7 +97089,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos de Cultura",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96642,7 +97098,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96651,7 +97107,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96697,7 +97153,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "História da Psicologia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96706,7 +97162,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "História das Ciências",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96724,7 +97180,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ética",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96742,7 +97198,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Gênero e Sexualidade",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96751,7 +97207,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Epistemologia",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96760,7 +97216,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Filosofia da Ciência",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96769,7 +97225,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos de Cultura",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96856,7 +97312,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96865,7 +97321,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96893,13 +97349,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Letras Português Libras",
+            "familia": "Letras",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Letras Português Libras",
+            "familia": "Letras",
             "carater": "exigida"
           }
         ],
@@ -96962,7 +97418,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -96971,7 +97427,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97030,8 +97486,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Letras Português e Literatura",
+            "familia": "Letras",
             "carater": "exigida"
           },
           {
@@ -97081,7 +97537,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97090,7 +97546,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos de Linguagem",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97159,7 +97615,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Química Orgânica",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97223,7 +97679,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97232,7 +97688,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97313,7 +97769,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências Aplicadas à Atenção Hospitalar",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97322,7 +97778,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências Aplicadas à Atenção Hospitalar",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97476,7 +97932,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Alergologia e Imunologia Clínica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97485,7 +97941,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Alergologia e Imunologia Clínica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97530,7 +97986,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Cancerologia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97539,7 +97995,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Cancerologia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97567,7 +98023,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Neurocirurgia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97576,7 +98032,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Neurocirurgia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97825,7 +98281,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Anestesiologia Animal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97834,7 +98290,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Anestesiologia Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -97976,7 +98432,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98021,7 +98477,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências Aplicadas à Atenção Hospitalar",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98101,8 +98557,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -98131,8 +98587,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia em Sistemas Digitais",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -98206,7 +98662,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98224,7 +98680,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98314,7 +98770,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas Mecatrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98366,8 +98822,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -98396,8 +98852,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia em Sistemas Digitais",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -98481,7 +98937,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98499,7 +98955,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98607,7 +99063,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Sistemas Mecatrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98654,8 +99110,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -98739,7 +99195,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Redes de Comunicações",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98757,7 +99213,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia em Sistemas Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -98847,7 +99303,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Sistemas Mecatrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99036,7 +99492,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Automação e Sistemas",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99054,7 +99510,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia da Informação",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99072,7 +99528,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Sistemas e Automação",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99081,7 +99537,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia de Sistemas Eletrônicos",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99122,8 +99578,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Letras Português e Literatura",
+            "familia": "Letras",
             "carater": "exigida"
           }
         ],
@@ -99150,7 +99606,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Teoria Literária",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99159,7 +99615,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Teoria Literária",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99387,7 +99843,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Sul",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 9 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 11/2026, publicado em 25/11/2026, com 10 documentos de alteração publicados depois",
     "vagas": "25 vagas",
     "areas": "21 áreas, entre elas Botânica, Subárea: Fisiologia Vegetal, Ciências Agrárias, Subárea Agrometeorologia, Ciências Biológicas, Subárea Biofísica, Ciências Biológicas, Subárea Ecologia e Ciências Econômicas, Subárea Macroeconomia",
     "campi": "Instituto de Biociências - Departamento de Botânica, Faculdade de Agronomia - Departamento de Plantas Forrageiras e Agrometeorologia, Instituto de Biociências - Departamento de Biofísica e Instituto de Biociências - Departamento de Ecologia",
@@ -99554,7 +100010,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Recursos Florestais e Engenharia Florestal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99563,7 +100019,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Recursos Florestais e Engenharia Florestal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99681,7 +100137,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Meteorologia Aplicada",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99864,7 +100320,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Economia Pública",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100113,7 +100569,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Esporte",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100425,7 +100881,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Endocrinologia e Metabologia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100624,7 +101080,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Semiótica",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100633,7 +101089,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Performance Musical",
             "curso": null,
-            "familia": null,
+            "familia": "Artes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100642,7 +101098,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Performance de Música Contemporânea",
             "curso": null,
-            "familia": null,
+            "familia": "Artes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100651,7 +101107,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Performance de Percussão",
             "curso": null,
-            "familia": null,
+            "familia": "Artes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100660,7 +101116,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Composição",
             "curso": null,
-            "familia": null,
+            "familia": "Artes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100678,7 +101134,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Musicologia",
             "curso": null,
-            "familia": null,
+            "familia": "Artes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -100969,6 +101425,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-10",
+        "documento": "Programas, Disposições e Diretrizes das Provas (Ciências Biológicas, Ecologia)…",
+        "muda": "prova de títulos"
+      },
+      {
         "data": "2026-12-09",
         "documento": "Edital de Retificação nº 43",
         "muda": "vagas"
@@ -101025,7 +101486,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11/2026",
       "publicacao": "2026-11-25",
-      "alteracoes": 9
+      "alteracoes": 10
     },
     "vagas_total": 25
   },
@@ -101704,9 +102165,9 @@ window.CONCURSOS = [
     "logo": "unesp.png",
     "formacoes_status": "edital",
     "familias": [
+      "Saúde",
       "Biológicas",
-      "Agrárias",
-      "Abrangentes"
+      "Agrárias"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -101729,8 +102190,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Medicina Humana",
+            "familia": "Saúde",
             "carater": "exigida"
           },
           {
@@ -102318,7 +102779,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Cirurgia Pediátrica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103225,8 +103686,7 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Letras",
-      "Sociais Aplicadas",
-      "Abrangentes"
+      "Sociais Aplicadas"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -103240,7 +103700,8 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Artes",
-      "Sociais Aplicadas"
+      "Sociais Aplicadas",
+      "Abrangentes"
     ],
     "areas_formacoes": [
       {
@@ -103307,7 +103768,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Microbiologia e Imunologia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103316,7 +103777,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biodiversidade e Biotecnologia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103367,7 +103828,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Cultura",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103376,7 +103837,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência da Comunicação",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103421,7 +103882,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Meios e Processos Audiovisuais",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103475,7 +103936,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sociologia e Antropologia",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103576,7 +104037,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia Hidráulica e Saneamento",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103585,7 +104046,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Recursos Hídricos e Saneamento Ambiental",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103618,13 +104079,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Naval",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Aeronáutica",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -103666,7 +104127,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia Naval",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103684,7 +104145,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia Aeronáutica",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103702,7 +104163,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências Mecânicas",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103735,13 +104196,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Naval",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Aeronáutica",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -103783,7 +104244,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia Naval",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103801,7 +104262,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia Aeronáutica",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103819,7 +104280,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências Mecânicas",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103909,8 +104370,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Gestão do Turismo",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -103919,8 +104380,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Gestão do Turismo",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           }
         ],
@@ -103965,7 +104426,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Gestão de Recursos Naturais e Desenvolvimento Local na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103974,7 +104435,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Desenvolvimento Socioambiental",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103983,7 +104444,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências do Ambiente e Sustentabilidade na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103992,7 +104453,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sociedade e Cultura na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104010,7 +104471,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Desenvolvimento, Tecnologias e Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104019,7 +104480,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Tecnologia e Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104231,7 +104692,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Controladoria",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104240,7 +104701,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Controladoria e Finanças",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104249,7 +104710,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Administração",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104286,7 +104747,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Controladoria",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104295,7 +104756,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Controladoria e Finanças",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104304,7 +104765,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Administração",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104322,7 +104783,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências da Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104359,7 +104820,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Controladoria",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104368,7 +104829,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Controladoria e Finanças",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104377,7 +104838,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Contabilidade e Administração",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104395,7 +104856,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências da Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104488,7 +104949,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Administração de Empresas",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104506,7 +104967,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Gestão Pública",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104515,7 +104976,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências da Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104606,7 +105067,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Matemática Pura e Aplicada",
             "curso": null,
-            "familia": null,
+            "familia": "Exatas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104675,7 +105136,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia Naval e Oceânica",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104767,7 +105228,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Solos e Nutrição de Plantas",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104813,7 +105274,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência da Madeira",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104923,7 +105384,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Tecnologia Mineral",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104932,7 +105393,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Engenharia Metalúrgica e Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -104964,8 +105425,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Licenciatura Integrada em Matemática e Física",
+            "familia": "Educação",
             "carater": "exigida"
           }
         ],
@@ -105073,7 +105534,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105114,8 +105575,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Licenciatura Integrada em Matemática e Física",
+            "familia": "Educação",
             "carater": "exigida"
           }
         ],
@@ -105223,7 +105684,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105337,7 +105798,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biodiversidade e Biotecnologia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105433,7 +105894,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biodiversidade e Biotecnologia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105685,7 +106146,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemática",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105694,7 +106155,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Taxonomia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105703,7 +106164,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Filogenia",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105749,7 +106210,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Público",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105758,7 +106219,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Privado",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105767,7 +106228,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Processual Civil e do Trabalho",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105785,7 +106246,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências da Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105831,7 +106292,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Público",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105840,7 +106301,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Privado",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105849,7 +106310,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Processual Civil e do Trabalho",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105867,7 +106328,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências da Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -105974,7 +106435,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106156,7 +106617,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106258,7 +106719,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106295,7 +106756,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106337,7 +106798,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106374,7 +106835,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Público",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106383,7 +106844,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Privado",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106392,7 +106853,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Direito Processual Civil e do Trabalho",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106410,7 +106871,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Ciências da Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106755,7 +107216,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Diagnóstico por Imagem Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -106764,7 +107225,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Diagnóstico por Imagem Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -107145,8 +107606,7 @@ window.CONCURSOS = [
       "Humanas",
       "Educação",
       "Letras",
-      "Artes",
-      "Abrangentes"
+      "Artes"
     ],
     "formacoes": [],
     "familias_pos": [
@@ -107968,8 +108428,8 @@ window.CONCURSOS = [
         "fonte": "2 (tabela de cargos), p. 2",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Cartográfica e de Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -107988,13 +108448,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Geoprocessamento",
+            "familia": "Exatas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -108070,8 +108530,8 @@ window.CONCURSOS = [
         "fonte": "2 (tabela de cargos), p. 2",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Cartográfica e de Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -108090,13 +108550,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Geoprocessamento",
+            "familia": "Exatas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -108133,8 +108593,8 @@ window.CONCURSOS = [
         "fonte": "2 (tabela de cargos), p. 2",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Cartográfica e de Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -108153,13 +108613,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Geoprocessamento",
+            "familia": "Exatas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Agrimensura",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -108398,8 +108858,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Automação Industrial",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -108408,8 +108868,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Robótica",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -108436,18 +108896,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Desenho de Moda",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Design e Moda",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Estilismo",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
@@ -108456,8 +108916,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção do Vestuário",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
@@ -108471,28 +108931,28 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Design de Produto",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Design - Moda",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Negócios da Moda",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produtos da Moda",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Planejamento de Coleção de Moda",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           },
           {
@@ -108501,8 +108961,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Vestuário",
+            "familia": "Arquitetura e Design",
             "carater": "exigida"
           }
         ],
@@ -108757,7 +109217,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Cirurgia de Grandes Animais",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -109119,7 +109579,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Patologia Veterinária",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -109944,7 +110404,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Ombro e Cotovelo",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -110520,7 +110980,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciência dos Alimentos",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -111723,7 +112183,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Rádio e TV",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -111786,7 +112246,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas e Mídias Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Computação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -111840,7 +112300,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Museologia",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -111977,7 +112437,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Rádio e TV",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112040,7 +112500,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas e Mídias Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Computação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112094,7 +112554,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Museologia",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112221,7 +112681,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Rádio e TV",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112284,7 +112744,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas e Mídias Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Computação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112338,7 +112798,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Museologia",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112670,7 +113130,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Rádio e TV",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112733,7 +113193,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sistemas e Mídias Digitais",
             "curso": null,
-            "familia": null,
+            "familia": "Computação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -112787,7 +113247,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Museologia",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -113229,7 +113689,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Robótica",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -113813,7 +114273,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Administração Organizacional",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -113822,7 +114282,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Administração Organizacional",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
@@ -113979,7 +114439,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Maranhão",
     "nivel": "Magistério Superior",
     "uf": "MA",
-    "numero_edital": "Edital nº 400/2026",
+    "numero_edital": "Edital nº 400/2026, publicado em 10/12/2026, com 1 documento de alteração publicado depois",
     "vagas": "40 vagas",
     "areas": "34 áreas, entre elas Ciências Exatas e da Terra / Probabilidade e Estatística, Ciências Exatas e da Terra / Matemática / Geometria e Topologia / Geometria Diferencial, Matemática, Computação / Engenharia e Arquitetura de Software e Computação / Inteligência Artificial",
     "campi": "São Luís/MA, Bacabal/MA, Balsas/MA, Imperatriz/MA, Pinheiro/MA, Grajaú/MA, São Bernardo/MA, Coordenação do Curso de Matemática - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Ciência e Tecnologia (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Engenharia da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís) e Coordenação do Curso de Ciência da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
@@ -114076,6 +114536,7 @@ window.CONCURSOS = [
     "familias": [
       "Saúde",
       "Biológicas",
+      "Agrárias",
       "Exatas",
       "Computação",
       "Engenharias",
@@ -114098,7 +114559,8 @@ window.CONCURSOS = [
       "Educação",
       "Letras",
       "Artes",
-      "Sociais Aplicadas"
+      "Sociais Aplicadas",
+      "Abrangentes"
     ],
     "areas_formacoes": [
       {
@@ -114294,8 +114756,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia Matemática",
+            "familia": "Engenharias",
             "carater": "exigida"
           },
           {
@@ -114346,7 +114808,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia Matemática",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -114595,7 +115057,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ciências dos Materiais",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -114637,8 +115099,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Estradas",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -114665,7 +115127,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Logística",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -114674,7 +115136,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Engenharia Portuária",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -114802,7 +115264,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Sociologia Política",
             "curso": null,
-            "familia": null,
+            "familia": "Humanas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -114847,13 +115309,13 @@ window.CONCURSOS = [
         "fonte": "Anexo I (Centro de Ciências Humanas), p. 26",
         "formacoes": [
           {
-            "curso": "Letras-Libras",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Letras",
+            "familia": "Letras",
             "carater": "exigida"
           }
         ],
@@ -115040,7 +115502,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Cultura e Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115156,8 +115618,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Engenharia de Gestão",
+            "familia": "Engenharias",
             "carater": "exigida"
           }
         ],
@@ -115257,18 +115719,18 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Radialismo",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Relações Públicas",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Rádio, TV e Internet",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -115287,13 +115749,13 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção Audiovisual",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção Editorial",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
@@ -115302,38 +115764,38 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Estudos de Mídia",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Mídias Audiovisuais",
+            "familia": "Artes",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação em Mídias Digitais",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação e Multimeios",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Comunicação Digital",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Produção Multimídia",
+            "familia": "Sociais Aplicadas",
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Sistemas e Mídias Digitais",
+            "familia": "Computação",
             "carater": "exigida"
           }
         ],
@@ -115360,7 +115822,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Cultura",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115369,7 +115831,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Cultura Contemporâneas",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115378,7 +115840,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Informação",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115387,7 +115849,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Sociedade",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115396,7 +115858,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Territorialidades",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115405,7 +115867,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Linguagens",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115414,7 +115876,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação, Linguagens e Cultura",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115423,7 +115885,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Práticas de Consumo",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115441,7 +115903,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Inovação na Comunicação",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115450,7 +115912,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Inovação em Comunicação",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115459,7 +115921,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Inovação em Comunicação e Economia Criativa",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115468,7 +115930,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Comunicação e Inovação Social",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115504,7 +115966,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Mídia e Cotidiano",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115531,7 +115993,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Meios e Processos Audiovisuais",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115567,7 +116029,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Mídia e Tecnologia",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115615,6 +116077,31 @@ window.CONCURSOS = [
           {
             "curso": "Ciências da Saúde",
             "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
             "carater": "exigida"
           }
         ],
@@ -115918,7 +116405,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Genética Animal",
             "curso": null,
-            "familia": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115936,7 +116423,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Evolução e Diversidade",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -116066,7 +116553,7 @@ window.CONCURSOS = [
         "fonte": "Anexo I (Centro de Ciências de Grajaú), p. 36",
         "formacoes": [
           {
-            "curso": "Letras-Libras",
+            "curso": "Letras",
             "familia": "Letras",
             "carater": "exigida"
           },
@@ -116122,7 +116609,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Especial e Inclusiva",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -116176,7 +116663,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Especial e Inclusiva",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -116230,7 +116717,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Especial e Inclusiva",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -116248,8 +116735,8 @@ window.CONCURSOS = [
         "fonte": "Anexo I (Centro de Ciências de São Bernardo), p. 37",
         "formacoes": [
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Linguagens e Códigos - Música",
+            "familia": "Artes",
             "carater": "exigida"
           },
           {
@@ -116295,7 +116782,7 @@ window.CONCURSOS = [
             "nivel": "mestrado",
             "area_literal": "Interdisciplinar em Sociais, Culturas e Humanidades",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -116408,6 +116895,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-10",
+        "documento": "Edital nº 402/2026-PROGEP",
+        "muda": "reserva de vagas"
+      }
+    ],
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -116418,7 +116912,8 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "400/2026",
-      "alteracoes": 0
+      "publicacao": "2026-12-10",
+      "alteracoes": 1
     },
     "vagas_total": 40
   },
