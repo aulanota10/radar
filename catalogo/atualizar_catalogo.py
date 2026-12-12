@@ -1,6 +1,12 @@
 """Manutenção do catálogo de formações: nomes novos que chegam pelas extrações.
 
-Dois passos, com a classificação feita por um agente entre eles:
+Na rotina (fluxo agenda-area.yml, sem agente), o passo `rotina` grava em
+catalogo/pendentes.json os nomes que o catálogo ainda não sabe ler. Ele nunca falha a
+rodada: enquanto um nome está pendente, o casamento responde "depende da banca" para a
+exigência que o cita, nunca "não serve".
+     python3 catalogo/atualizar_catalogo.py rotina --vigia ../vigia
+
+A classificação dos pendentes é de agente, em dois passos:
 
 1. pendentes: varre vagas[].requisito_interpretado de todas as extrações e lista os
    nomes de formação que o catálogo ainda não conhece.
@@ -20,7 +26,9 @@ import argparse, collections, datetime as dt, glob, json, os, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from catalogo import ARQUIVO, Catalogo, chave  # noqa: E402
+from catalogo import ARQUIVO, Catalogo, chave, chave_larga  # noqa: E402
+
+PENDENTES = os.path.join(AQUI, "pendentes.json")
 
 TIPOS = {"curso_graduacao", "area_pos", "especialidade_medica", "area_capes", "grande_area", "generico"}
 CONFIANCAS = {"alta", "media", "baixa"}
@@ -49,7 +57,7 @@ def pendentes(cat, vigia):
     grupos = collections.defaultdict(lambda: dict(grafias=collections.Counter(), tipos=set(),
                                                   escalas=set(), vagas=set(), areas=collections.Counter()))
     for nome, ctx, esc, slug, cod, av in nomes_das_extracoes(vigia):
-        if cat.nome_canonico(nome, ctx):
+        if cat.conhece(nome, ctx):
             continue
         g = grupos[chave(nome)]
         g["grafias"][nome] += 1
@@ -64,6 +72,49 @@ def pendentes(cat, vigia):
                     "n_vagas": len(g["vagas"]), "vagas": sorted(f"{s} {c}" for s, c in g["vagas"])[:5],
                     "ex_area_vaga": [a for a, _ in g["areas"].most_common(2)]})
     return out
+
+
+def fonte_da_area(cat, reg):
+    """Marca de onde vem a área da formação. Se o nome está na tabela do CNPq, na mesma grande
+    área, grava o caminho da tabela. Se não está, a área é leitura nossa e a confiança não passa
+    de média: área que não vem de tabela oficial não sustenta "pode servir" por área."""
+    if reg["tipo"] in ("grande_area", "generico"):
+        return
+    if reg["tipo"] == "area_capes":
+        reg["fonte_area"] = "tabela de áreas de avaliação da CAPES"
+        return
+    ga = {chave(g): g for g in cat.grandes_areas}
+    kl = chave_larga(reg["nome"])
+    for k, acima in cat.dados.get("hierarquia_cnpq", {}).items():
+        if chave_larga(k) == kl and ga.get((acima or [k])[-1]) == reg["grande_area"]:
+            reg["area_cnpq"] = [k] + list(acima)
+            reg["fonte_area"] = "tabela do CNPq (grande área)"
+            return
+    reg["fonte_area"] = "leitura"
+    if reg["confianca"] == "alta":
+        reg["confianca"], reg["confianca_leitura"] = "media", "alta"
+
+
+def rotina(cat, vigia, saida=PENDENTES):
+    """Passo sem agente da rotina: grava os nomes que o catálogo não sabe ler. O arquivo não
+    leva data, para só mudar quando a lista muda. Devolve (lista, mudou)."""
+    nomes = pendentes(cat, vigia)
+    novo = {"descricao": "Nomes de formação das extrações que o catálogo ainda não sabe ler. Enquanto estão aqui, "
+                         "a exigência que os cita vale \"depende da banca\". Classificar com catalogo/CLASSIFICAR.md.",
+            "catalogo_versao": cat.dados.get("versao"), "nomes": nomes}
+    antigo = None
+    if os.path.exists(saida):
+        try:
+            antigo = json.load(open(saida, encoding="utf-8"))
+        except ValueError:
+            antigo = None
+    if antigo == novo:
+        return nomes, False
+    with open(saida + ".tmp", "w", encoding="utf-8") as f:
+        json.dump(novo, f, ensure_ascii=False, indent=1)
+        f.write("\n")
+    os.replace(saida + ".tmp", saida)
+    return nomes, True
 
 
 def validar(item, cat):
@@ -81,7 +132,7 @@ def validar(item, cat):
     aa = item.get("area_avaliacao")
     if aa is not None and aa not in cat.areas:
         erros.append(f"área de avaliação inválida: {aa}")
-    if aa and ga and cat.areas[aa]["grande_area"] != ga and ga != "MULTIDISCIPLINAR":
+    if aa in cat.areas and ga and cat.areas[aa]["grande_area"] != ga and ga != "MULTIDISCIPLINAR":
         erros.append(f"área {aa} não pertence à grande área {ga}")
     for x in item.get("areas_alternativas") or []:
         if x not in cat.areas:
@@ -100,6 +151,9 @@ def aplicar(cat, itens, hoje):
             rel["rejeitados"].append((it.get("chave"), "; ".join(erros)))
             continue
         k, nome = it["chave"], it["formacao"].strip()
+        # formação "nova" que só difere de uma existente por plural, de/da/do ou abreviação
+        # é a mesma formação: vira sinônimo, para o catálogo não ter duas entradas do mesmo curso
+        nome = cat.nome_canonico(nome) or nome
         existente = cat.formacoes.get(nome)
         if existente:
             if existente.get("area_avaliacao") != it.get("area_avaliacao"):
@@ -112,10 +166,12 @@ def aplicar(cat, itens, hoje):
                    "confianca": it["confianca"], "obs": it.get("obs"),
                    "aparece_como": sorted({"graduacao" if t == "graduacao" else "pos" for t in it.get("tipos", [])}),
                    "origem": f"classificacao-{hoje}"}
+            fonte_da_area(cat, reg)
             dados["formacoes"].append(reg)
             cat.formacoes[nome] = reg
             rel["novas"].append((k, nome, it.get("area_avaliacao") or it.get("grande_area")))
         dados["sinonimos"][k] = nome
+        dados.get("incertos", {}).pop(k, None)
         if it["confianca"] == "baixa":
             rel["conferir"].append((k, nome, it.get("obs") or ""))
     dados["formacoes"].sort(key=lambda f: f["nome"])
@@ -146,13 +202,26 @@ def main():
     p1 = sub.add_parser("pendentes")
     p1.add_argument("--vigia", required=True)
     p1.add_argument("--saida", required=True)
+    p0 = sub.add_parser("rotina")
+    p0.add_argument("--vigia", required=True)
+    p0.add_argument("--saida", default=PENDENTES)
     p2 = sub.add_parser("aplicar")
     p2.add_argument("--classificacao", required=True)
     p2.add_argument("--relatorio")
     p2.add_argument("--catalogo", default=ARQUIVO)
     p2.add_argument("--hoje", default=dt.date.today().isoformat())
     a = ap.parse_args()
-    if a.cmd == "pendentes":
+    if a.cmd == "rotina":
+        try:
+            nomes, mudou = rotina(Catalogo.carregar(), a.vigia, a.saida)
+        except Exception as e:  # a rotina não pode parar a agenda por causa do catálogo
+            print(f"catálogo: a lista de pendentes não foi atualizada ({type(e).__name__}: {e})")
+            return
+        vagas = sum(n["n_vagas"] for n in nomes)
+        print(f"nomes pendentes: {len(nomes)} (em até {vagas} vagas); {'lista gravada' if mudou else 'sem mudança'}")
+        for n in nomes[:20]:
+            print(f"  {n['grafias'][0]} ({n['n_vagas']} vaga(s): {', '.join(n['vagas'][:2])})")
+    elif a.cmd == "pendentes":
         cat = Catalogo.carregar()
         out = pendentes(cat, a.vigia)
         json.dump(out, open(a.saida, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
