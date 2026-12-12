@@ -2,37 +2,12 @@
 
 133 concursos no dados.js gerado, 133 no publicado; 136 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (11 concursos)
+## O que muda no Radar em relação ao publicado (4 concursos)
 
-**unila-204-2026**
-- Resultado final: 05/11/2026 a 16/11/2026 → 10/12/2026
-
-**urca-2026**
-- Resultado final: 22/12/2026 a 07/01/2027 → 22/12/2026 a 14/01/2027
-- editais alterado
-
-**ufpel-028-2026**
-- editais alterado
-
-**unila-240-2026**
-- inscrição: encerrada → abre_em_breve
-- inscrição inicio: 28/09/2026 → 14/12/2026
-- inscrição fim: 27/10/2026 → 14/01/2027
-- Prova Escrita: 25/01/2027 → 22/02/2027
-- Resultado final: nota da data alterada
-- editais: "Edital nº 240/2026, publicado em 24/09/2026" → "Edital nº 240/2026, publicado em 24/09/2026, com 1 documento de alteração publicado depois"
-
-**uerj-254-2026**
-- inscrição: aberta → encerrada
-
-**unifei-59-2026**
-- editais alterado
-
-**ufrgs-11-2026**
-- editais alterado
-
-**ufma-400-2026**
-- editais: "Edital nº 400/2026" → "Edital nº 400/2026, publicado em 10/12/2026, com 1 documento de alteração publicado depois"
+**uema-2026**
+- Prova escrita, com leitura pública: nota da data alterada
+- Prova didática: nota da data alterada
+- Julgamento de títulos: nota da data alterada
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
@@ -82,16 +57,7 @@ Já estavam no relatório anterior e seguem sem conferência.
 **unesp-assistente-2026**
 - vagas: o dados.js anterior dizia "1 vaga por edital, em 8 concursos independentes", a extração soma 8 (publicado o anterior)
 
-## Extração incompleta (1 concursos)
-
-A extração deixou área sem total de vagas. Corrigir na extração; até lá o Radar mantém o texto anterior.
-
-**uema-2026**
-- texto corrigido de etapa:Prova escrita, com leitura pública:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
-- texto corrigido de etapa:Prova didática:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
-- texto corrigido de etapa:Julgamento de títulos:data venceu em 05/12/2026 e não foi aplicado; reveja a entrada
-
-## Liberados após conferência (51 concursos)
+## Liberados após conferência (49 concursos)
 
 Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerado publica o valor da extração.
 
@@ -107,7 +73,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **unila-204-2026**
 - vagas: o dados.js anterior dizia "6 vagas", a extração soma 6 (liberado após conferência: publicada a extração)
-- Resultado final: dados.js anterior 05/11/2026 a 16/11/2026, extração 10/12/2026 (liberado após conferência: publicada a extração)
 
 **ufsm-221-2026**
 - texto corrigido após conferência (2026-11-08): campi
@@ -118,9 +83,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 **ifsuldeminas-188-2026**
 - Prova de Títulos: dados.js anterior 31/10/2026 a 13/12/2026, extração 13/12/2026 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-04): etapa:Prova de Títulos:data
-
-**urca-2026**
-- Resultado final: dados.js anterior 22/12/2026 a 07/01/2027, extração 22/12/2026 a 14/01/2027 (liberado após conferência: publicada a extração)
 
 **ifmt-03-2026**
 - texto corrigido após conferência (2026-11-04): etapa:Prova de títulos (PT):data
@@ -151,6 +113,9 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **uema-2026**
 - vagas: o dados.js anterior dizia "34 vagas nos editais em andamento; mais 20 vagas em 5 editais suspensos desde 23/07/2026", a extração soma 34 (liberado após conferência: publicada a extração)
+- texto corrigido após conferência (2026-12-12): etapa:Prova escrita, com leitura pública:data
+- texto corrigido após conferência (2026-12-12): etapa:Prova didática:data
+- texto corrigido após conferência (2026-12-12): etapa:Julgamento de títulos:data
 
 **ufu-118-2026**
 - texto corrigido após conferência (2026-11-08): campi
@@ -209,11 +174,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **ufv-48-49-2026**
 - texto corrigido após conferência (2026-11-08): campi
-
-**unila-240-2026**
-- Prova Escrita: dados.js anterior 25/01/2027, extração 22/02/2027 (liberado após conferência: publicada a extração)
-- inscrição inicio: dados.js anterior 28/09/2026, extração 14/12/2026 (liberado após conferência: publicada a extração)
-- inscrição fim: dados.js anterior 27/10/2026, extração 14/01/2027 (liberado após conferência: publicada a extração)
 
 **unilab-14-2026**
 - texto corrigido após conferência (2026-11-08): campi
