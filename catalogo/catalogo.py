@@ -112,6 +112,10 @@ class Catalogo:
         self._ga_largas = self._unicos((chave_larga(g), g) for g in self.grandes_areas)
         # nomes que esperam decisão: valem "depende da banca", nunca "não serve" (ver casamento)
         self.incertos = set(dados.get("incertos", {}))
+        self.incertos_info = dados.get("incertos", {})
+        # categoria de cursos escrita como curso ("Tecnólogos no eixo Informação e Comunicação"):
+        # vale "depende da banca" só para quem tem curso da área indicada (decisão de 12/12/2026)
+        self.categorias = dados.get("categorias", {})
         # nomes próximos, que não são a mesma formação: valem "depende da banca" entre si
         self.proximos = {}
         for a, b in dados.get("proximos", []):
@@ -162,6 +166,11 @@ class Catalogo:
             return True
         c = self.nome_canonico(nome, contexto)
         return chave(nome) in self.incertos or (c is not None and chave(c) in self.incertos)
+
+    def categoria(self, nome, contexto=None):
+        """Registro da categoria de cursos que o nome designa, ou None."""
+        c = self.nome_canonico(nome, contexto)
+        return self.categorias.get(chave(nome or "")) or (self.categorias.get(chave(c)) if c else None)
 
     def sao_proximos(self, a, b, contexto=None):
         ca, cb = self.nome_canonico(a, contexto), self.nome_canonico(b, contexto)

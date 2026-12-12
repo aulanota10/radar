@@ -24465,32 +24465,15 @@
   "cursos de tecnologia na area de computacao": {
    "desde": "2026-12-12",
    "edital": "UFCA 63",
-   "motivo": "categoria de cursos, não nome de curso"
-  },
-  "cursos superiores de tecnologia na area de computacao": {
-   "desde": "2026-12-12",
-   "edital": "UFCA 63",
-   "motivo": "categoria de cursos, não nome de curso"
-  },
-  "tecnologos no eixo informacao e comunicacao": {
-   "desde": "2026-12-12",
-   "edital": "UNIFEI 51",
-   "motivo": "categoria de cursos (eixo do catálogo de tecnólogos), não nome de curso"
-  },
-  "engenharia das ciencias exatas qualquer curso": {
-   "desde": "2026-12-12",
-   "edital": "UFMA 400",
-   "motivo": "categoria de cursos, não nome de curso"
-  },
-  "engenharia na area de computacao": {
-   "desde": "2026-12-12",
-   "edital": "UFMA 400",
-   "motivo": "categoria de cursos, não nome de curso"
+   "motivo": "categoria de cursos, não nome de curso",
+   "decisao": "2026-12-12: fica como depende da banca; o edital pôs curso de graduação na lista do doutorado"
   },
   "ensino superior com enfase em inteligencia artificial": {
    "desde": "2026-12-12",
    "edital": "IFG 02",
-   "motivo": "expressão do edital que não é nome de curso"
+   "motivo": "expressão do edital que não é nome de curso",
+   "decisao": "2026-12-12: fica como depende da banca para qualquer graduado",
+   "motivo_aluno": "o edital aceita também \"Ensino Superior com ênfase em Inteligência Artificial\"; confira se a sua formação tem essa ênfase"
   }
  },
  "proximos": [
@@ -24568,5 +24551,44 @@
   ]
  ],
  "fonte_proximos": "Pares de nomes parecidos que não são a mesma formação (tecnólogo e bacharelado de mesmo tema, programa e área vizinha). Entre eles o casamento responde \"depende da banca\"; mantido à mão.",
- "fonte_incertos": "Nomes do edital que o catálogo não sabe ler como formação e que esperam decisão do Samuel. Enquanto estiverem aqui, a exigência que os cita vale \"depende da banca\", nunca \"não serve\"."
+ "fonte_incertos": "Nomes do edital que o catálogo não sabe ler como formação e que esperam decisão do Samuel. Enquanto estiverem aqui, a exigência que os cita vale \"depende da banca\", nunca \"não serve\".",
+ "categorias": {
+  "cursos superiores de tecnologia na area de computacao": {
+   "descricao": "cursos superiores de tecnologia da área de Computação",
+   "areas": [
+    "Computação"
+   ],
+   "graus": [
+    "tecnologo"
+   ],
+   "edital": "UFCA 63"
+  },
+  "tecnologos no eixo informacao e comunicacao": {
+   "descricao": "tecnólogos do eixo Informação e Comunicação",
+   "areas": [
+    "Computação"
+   ],
+   "graus": [
+    "tecnologo"
+   ],
+   "edital": "UNIFEI 51"
+  },
+  "engenharia na area de computacao": {
+   "descricao": "cursos da área de Computação",
+   "areas": [
+    "Computação"
+   ],
+   "graus": null,
+   "edital": "UFMA 400"
+  },
+  "engenharia das ciencias exatas qualquer curso": {
+   "descricao": "qualquer bacharelado em Engenharia",
+   "grande_area": "ENGENHARIAS",
+   "graus": [
+    "bacharelado"
+   ],
+   "edital": "UFMA 400"
+  }
+ },
+ "fonte_categorias": "Categorias de cursos que os editais escrevem no lugar de um nome de curso. Decisão do Samuel de 12/12/2026: valem \"depende da banca\" só para quem tem curso da área (ou grande área) indicada, no grau indicado; mantido à mão."
 }

@@ -128,10 +128,38 @@ class Casamento(unittest.TestCase):
         self.assertEqual(nivel(v, perfil([("História", "licenciatura")])), "depende_da_banca")
 
     def test_incerto_listado_vale_depende(self):
-        self.assertIn("tecnologos no eixo informacao e comunicacao", cat.incertos)
+        nome = "Ensino Superior com ênfase em Inteligência Artificial"
+        self.assertIn(chave(nome), cat.incertos)
+        v = vaga(([grad("Ciência da Computação"), grad(nome)], []))
+        r = C.avaliar_vaga(cat, v, perfil([("Pedagogia", "licenciatura")]))[0]
+        self.assertEqual(C.NOME_NIVEL[r.nivel], "depende_da_banca")
+        self.assertIn("ênfase", r.motivos[0])
+        self.assertEqual(nivel(v, perfil([("Ciência da Computação", "bacharelado")])), "pode_servir")
+
+    def test_categoria_vale_so_para_quem_e_da_area(self):
+        # decisão de 12/12/2026: categoria de cursos não é "depende" para todo mundo
         v = vaga(([grad("Ciência da Computação"), grad("Tecnólogos no eixo Informação e Comunicação")], []))
         self.assertEqual(nivel(v, perfil([("Redes de Computadores", "tecnologo")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Análise e Desenvolvimento de Sistemas", "tecnologo")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Pedagogia", "licenciatura")])), "nao_serve")
+        self.assertEqual(nivel(v, perfil([("Gestão Ambiental", "tecnologo")])), "nao_serve")
+        self.assertEqual(nivel(v, perfil([("Sistemas de Informação", "bacharelado")])), "nao_serve")  # não é tecnólogo
         self.assertEqual(nivel(v, perfil([("Ciência da Computação", "bacharelado")])), "pode_servir")
+        v = vaga(([grad("qualquer curso de Engenharia das Ciências Exatas", "bacharelado")], []))
+        self.assertEqual(nivel(v, perfil([("Engenharia Civil", "bacharelado")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Matemática", "licenciatura")])), "nao_serve")
+        v = vaga(([grad("Engenharia na Área de Computação")], []))
+        self.assertEqual(nivel(v, perfil([("Engenharia de Software", "bacharelado")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("História", "licenciatura")])), "nao_serve")
+
+    def test_categorias_usam_areas_do_catalogo(self):
+        for k, c in cat.categorias.items():
+            self.assertEqual(k, chave(k))
+            self.assertFalse(k in cat.incertos)
+            for a in c.get("areas") or []:
+                self.assertIn(a, cat.areas)
+            if c.get("grande_area"):
+                self.assertIn(c["grande_area"], cat.grandes_areas)
 
     def test_incertos_e_proximos_existem_no_catalogo(self):
         for a, bs in cat.proximos.items():
