@@ -38673,7 +38673,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "nao_divulgada",
-          "nota": "Os editais da UEMA já publicaram, em outubro, os editais de realização com as datas, que o Radar ainda não leu por completo. Já conhecidas: Edital 139 (Caxias): leitura pública, prova escrita e sorteio do tema da didática em 09/11/2026. Nos demais editais, confira a data no edital de realização da sua área, na página do concurso."
+          "nota": "A UEMA publica as datas de cada edital no respectivo edital de realização, que o Radar não acompanha. Confira a data da sua área na página do concurso."
         },
         "detalhe": {
           "duracao": "4 horas"
@@ -38685,7 +38685,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "nao_divulgada",
-          "nota": "Os editais da UEMA já publicaram, em outubro, os editais de realização com as datas, que o Radar ainda não leu por completo. Já conhecidas: Edital 134 (CECEN), Psicologia do Ensino e da Aprendizagem: 06/11/2026 às 8h, prédio do CECEN, Curso de Pedagogia, sala 1 (tema retificado em 04/11); Edital 139 (Caxias): 12/11/2026. Nos demais editais, confira a data no edital de realização da sua área, na página do concurso."
+          "nota": "A UEMA publica as datas de cada edital no respectivo edital de realização, que o Radar não acompanha. Confira a data da sua área na página do concurso."
         },
         "detalhe": {
           "duracao": "Aula de 45 a 55 minutos",
@@ -38708,7 +38708,7 @@ window.CONCURSOS = [
         "carater": "Classificatória",
         "data": {
           "tipo": "nao_divulgada",
-          "nota": "Os editais da UEMA já publicaram, em outubro, os editais de realização com as datas, que o Radar ainda não leu por completo. Já conhecidas: Edital 139 (Caxias): anexação da documentação do currículo de 06 a 08/11/2026. Nos demais editais, confira no edital de realização da sua área."
+          "nota": "A UEMA publica as datas de cada edital no respectivo edital de realização, que o Radar não acompanha. Confira a data da sua área na página do concurso."
         },
         "detalhe": {}
       }
