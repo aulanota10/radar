@@ -103,9 +103,33 @@ def mesmo_nome(cat, a, b, contexto):
     return chave(a) == chave(b) or (not ca and not cb and chave_larga(a) == chave_larga(b))
 
 
-def _nao_sei_ler(nome):
-    return (f"o edital cita \"{nome}\", que o sistema ainda não sabe ler como formação; "
-            "confira no edital se a sua formação atende")
+def _nao_sei_ler(cat, nome):
+    info = cat.incertos_info.get(chave(nome)) or cat.incertos_info.get(chave(cat.nome_canonico(nome) or "")) or {}
+    return info.get("motivo_aluno") or (f"o edital cita \"{nome}\", que o sistema ainda não sabe ler como formação; "
+                                        "confira no edital se a sua formação atende")
+
+
+def _na_categoria(cat, nome, g, cg, curso):
+    """O edital aceita uma categoria de cursos, e não um curso. Vale "depende da banca" para
+    quem tem curso da área (ou da grande área) da categoria, no grau que ela pede; a área do
+    curso vem do catálogo, por isso nunca passa de "depende"."""
+    k = cat.categoria(nome, "graduacao")
+    if not k:
+        return None
+    f = cat.resolver(curso, "graduacao")
+    if not f:
+        return None
+    dentro = (k.get("grande_area") and f.get("grande_area") == k["grande_area"]) or \
+        bool(set(k.get("areas") or []) & ({f.get("area_avaliacao")} | set(f.get("areas_alternativas") or [])))
+    if not dentro:
+        return None
+    r = _grau(g, cg)
+    graus = k.get("graus")
+    if graus and cg.get("grau") and cg["grau"] not in graus:
+        return None
+    if r.nivel == NAO:
+        return None
+    return R(DEPENDE, f"o edital aceita {k['descricao']}, e pelo catálogo o seu curso ({curso}) é dessa categoria; confira se a banca aceita", *r.motivos)
 
 
 def areas_do_candidato(cat, nome, declarada, contexto):
@@ -146,7 +170,7 @@ def comparar_graduacao(cat, cam, perfil):
         # espera decisão, não pode valer "não serve"; fica para o candidato conferir
         for g in lista:
             if g.get("nome") and cat.incerto(g["nome"], "graduacao") and any(_grau(g, cg).nivel > NAO for cg in grads):
-                return R(DEPENDE, _nao_sei_ler(g["nome"]))
+                return R(DEPENDE, _nao_sei_ler(cat, g["nome"]))
     return m
 
 
@@ -196,6 +220,9 @@ def _uma_graduacao(cat, g, cg, afins):
         resto = cat.resto_do_nome(original, nome) or cat.resto_do_nome(curso, nome)
         r = junta(_grau(g, cg), _habilitacao(g, cg, resto))
         return R(r.nivel, f"graduação em {nome}", *r.motivos) if r.nivel else r
+    rc = _na_categoria(cat, nome, g, cg, curso)
+    if rc:
+        return rc
     if cat.sao_proximos(nome, curso, "graduacao"):
         r = _grau(g, cg)
         return R(min(DEPENDE, r.nivel), f"o edital pede {nome}, nome próximo do seu curso ({curso}) mas não igual; confira se a banca aceita", *r.motivos)
@@ -385,7 +412,7 @@ def comparar_area(cat, e, p):
                 return R(DEPENDE, f"o edital pede {a['nome']}, nome próximo do seu programa ({prog}) mas não igual; confira se a banca aceita")
         for a in areas:  # mesma regra da graduação: nome que o catálogo não sabe ler não vale "não serve"
             if a.get("nome") and cat.incerto(a["nome"], "pos"):
-                return R(DEPENDE, _nao_sei_ler(a["nome"]))
+                return R(DEPENDE, _nao_sei_ler(cat, a["nome"]))
     return m
 
 
