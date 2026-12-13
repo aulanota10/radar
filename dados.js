@@ -81528,7 +81528,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Federal do ABC",
     "nivel": "Magistério Superior",
     "uf": "SP",
-    "numero_edital": "Edital nº 53/2026, com 2 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 53/2026, com 3 documentos de alteração publicados depois",
     "vagas": "79 vagas",
     "areas": "58 áreas, entre elas Ciência da Computação / Computação Gráfica, Ciência da Computação / Engenharia de Software, Ciência de Dados / Ciência de Dados Computacional, Economia / Macroeconomia e Educação Especial e Inclusiva / Educação Especial, Educação Inclusiva, Educação, Educação Matemática, Psicologia, Pedagogia",
     "campi": "",
@@ -82711,6 +82711,11 @@ window.CONCURSOS = [
         "muda": "datas da prova didática"
       },
       {
+        "data": "2026-11-25",
+        "documento": "Relatório nº 65/2026 - PROGEPE-DCON",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-23",
         "documento": "Edital nº 54/2026 (Primeiro Termo de Retificação)",
         "muda": "datas"
@@ -82726,7 +82731,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "53/2026",
-      "alteracoes": 2
+      "alteracoes": 3
     },
     "vagas_total": 79
   },
@@ -82913,7 +82918,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Ceará",
     "nivel": "EBTT",
     "uf": "CE",
-    "numero_edital": "Edital nº 50/2026/CCV/UFC",
+    "numero_edital": "Edital nº 50/2026/CCV/UFC, com 1 documento de alteração publicado depois",
     "vagas": "5 vagas",
     "areas": "Educação Infantil, Atendimento Educacional Especializado, Língua e Cultura Alemã, Língua e Cultura Italiana e Língua e Cultura Espanhola",
     "campi": "Município de Fortaleza - Ceará, FACULDADE DE EDUCAÇÃO/CAMPUS DE FORTALEZA; Núcleo de Desenvolvimento da Criança (NDC CAp), CENTRO DE HUMANIDADES/CAMPUS DE FORTALEZA; Casa de Cultura Alemã, CENTRO DE HUMANIDADES/CAMPUS DE FORTALEZA; Casa de Cultura Italiana e CENTRO DE HUMANIDADES/CAMPUS DE FORTALEZA; Casa de Cultura Hispânica",
@@ -83151,6 +83156,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-06",
+        "documento": "Ata de sorteio dos pontos da prova escrita dissertativa",
+        "muda": "datas da prova escrita"
+      }
+    ],
     "inscritos": {
       "01": 48,
       "02": 28,
@@ -83168,7 +83180,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "50/2026/CCV/UFC",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 5
   },
@@ -117201,5 +117213,340 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 1
+  },
+  {
+    "id": "udesc-08-2026",
+    "sigla": "UDESC",
+    "instituicao": "Fundação Universidade do Estado de Santa Catarina",
+    "nivel": "Magistério Superior",
+    "uf": "SC",
+    "numero_edital": "Edital nº 08/2026, publicado em 04/12/2026",
+    "vagas": "6 vagas",
+    "areas": "Clínica Médica de Cães e Gatos, Matemática, Engenharias / Engenharia de Produção / Gerência de Produção e Administração / Gestão de Pessoas no Setor Público",
+    "campi": "Lages/SC, São Bento do Sul/SC, Balneário Camboriú/SC, Centro de Ciências Agroveterinárias - CAV, Centro de Educação Superior do Planalto Norte - CEPLAN e Centro de Educação Superior da Foz do Itajaí - CESFI",
+    "titulacao": "Doutorado",
+    "regime": "40 horas semanais",
+    "remuneracao": "R$ 14.232,25 de vencimento básico em 40 horas semanais",
+    "banca": "Comissão própria da UDESC",
+    "link_oficial": "https://www.udesc.br/concursopublico/082026",
+    "inscricao": {
+      "inicio": "2027-01-04",
+      "fim": "2027-02-02",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 250,00. Pedido de isenção de 04/01 a 15/01"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-05"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        },
+        "peso": "2"
+      },
+      {
+        "nome": "Prova prática",
+        "tipo": "pratica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-09",
+          "fim": "2027-04-10"
+        },
+        "detalhe": {
+          "arguicao": "Sim, por até 30 minutos, a critério da banca",
+          "nota_minima": "7 em 10",
+          "plano_de_aula": "Exigido: 03 vias, entregues antes do início da prova, com objetivos, conteúdos, estratégia, avaliação e bibliografia",
+          "recursos": "Fornecidos: computador, projetor multimídia e quadro branco ou de giz"
+        },
+        "peso": "2"
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-05",
+          "fim": "2027-04-07"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-25"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-05",
+      "fim": "2027-04-10"
+    },
+    "no_radar_desde": "2026-12-13",
+    "areas_formacoes": [
+      {
+        "codigo": "1",
+        "area": "Clínica Médica de Cães e Gatos",
+        "campus": "Centro de Ciências Agroveterinárias - CAV",
+        "vagas": 2,
+        "requisito": "Para a área de Clínica Médica de Cães e Gatos é obrigatório ter Graduação em Medicina Veterinária com Doutorado em Clínica Veterinária ou Clínica e Cirurgia Veterinárias ou Ciência Animal ou Ciências Veterinárias ou Medicina Veterinária ou Ciências.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais",
+        "fonte": "3.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Clínica Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Clínica e Cirurgia Veterinárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Animal",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Veterinárias",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "2",
+        "area": "Matemática",
+        "campus": "Centro de Ciências Agroveterinárias - CAV",
+        "vagas": 1,
+        "requisito": "Para a área de Matemática é obrigatório ter Graduação em Matemática ou Física ou Engenharia, com Doutorado na área de Ciências Ambientais ou Ciências Exatas e da Terra ou Engenharias.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais",
+        "fonte": "3.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Ambientais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Exatas e da Terra",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "3",
+        "area": "Engenharias / Engenharia de Produção / Gerência de Produção",
+        "campus": "Centro de Educação Superior do Planalto Norte - CEPLAN",
+        "vagas": 2,
+        "requisito": "Para a área de Engenharias/ Engenharia de Produção/ Gerência de Produção é obrigatório ter Graduação em Engenharia de Produção ou Engenharia Industrial ou Engenharia Mecânica, com Doutorado em Engenharia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais",
+        "fonte": "3.2.2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Industrial",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "4",
+        "area": "Administração / Gestão de Pessoas no Setor Público",
+        "campus": "Centro de Educação Superior da Foz do Itajaí - CESFI",
+        "vagas": 1,
+        "requisito": "Para a área de Administração / Gestão de Pessoas no Setor Público é obrigatório ter Graduação em Administração ou Administração Pública, com Doutorado em Administração ou Administração Pública.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais",
+        "fonte": "3.2.3, p. 2",
+        "formacoes": [
+          {
+            "curso": "Administração",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Administração Pública",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração Pública",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias",
+      "Exatas",
+      "Engenharias",
+      "Sociais Aplicadas"
+    ],
+    "familias_pos": [
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Engenharias",
+      "Sociais Aplicadas"
+    ],
+    "logo": "udesc.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "udesc-08-2026"
+      ],
+      "extraido_em": "2026-12-13",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "08/2026",
+      "publicacao": "2026-12-04",
+      "alteracoes": 0
+    },
+    "vagas_total": 6
   }
 ];
