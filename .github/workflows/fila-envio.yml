@@ -10,12 +10,22 @@
 #
 # Não é tarefa de agente e não avisa ninguém: se a fila não chegar até as 18h, o servidor avisa o Samuel.
 # Uma rodada por dia: se o estado já é de hoje, nada muda.
+#
+# Trava de horário (13/12/2026): o agendamento do GitHub atrasa muitas horas e chegou a gerar a fila do dia
+# de madrugada (05h17 em 12/12, 03h31 em 13/12), antes de o extrator ler os documentos da manhã; como só há
+# uma fila por dia, a rodada das 13h20 pedida pelo servidor da área não a refazia. Por isso nenhuma rodada
+# gera fila antes das 13h de Fortaleza. Quem dispara à mão pode marcar "forcar" para passar por cima.
 name: Fila do envio
 
 on:
   schedule:
     - cron: '20 16 * * *'
   workflow_dispatch:
+    inputs:
+      forcar:
+        description: 'Gerar a fila mesmo antes das 13h de Fortaleza'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -33,12 +43,25 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
+      - name: Conferir a hora de Fortaleza
+        id: hora
+        run: |
+          h=$(TZ=America/Fortaleza date +%-H)
+          if [ "$h" -ge 13 ] || [ "${{ inputs.forcar }}" = "true" ]; then
+            echo "gerar=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "gerar=false" >> "$GITHUB_OUTPUT"
+            echo "São ${h}h em Fortaleza: antes das 13h a fila não é gerada."
+          fi
+
       - name: Baixar o radar
+        if: steps.hora.outputs.gerar == 'true'
         uses: actions/checkout@v4
         with:
           path: radar
 
       - name: Baixar só as extrações do vigia-documentos
+        if: steps.hora.outputs.gerar == 'true'
         uses: actions/checkout@v4
         with:
           repository: aulanota10/vigia-documentos
@@ -51,19 +74,23 @@ jobs:
             _vigia
 
       - name: Biblioteca da cifra
+        if: steps.hora.outputs.gerar == 'true'
         run: python3 -m pip install --quiet --user "cryptography>=42"
 
       - name: Testes do leitor, do concurso novo e da fila
+        if: steps.hora.outputs.gerar == 'true'
         working-directory: radar/alertas
         run: python3 -W ignore -m unittest -q test_agenda test_concurso_novo test_modelos test_fila_envio
 
       - name: Gerar a fila de hoje
+        if: steps.hora.outputs.gerar == 'true'
         working-directory: radar
         run: |
           python3 alertas/fila_envio.py --vigia ../vigia --estado alertas/envio/estado.json \
             --chave alertas/envio/chave-servidor.txt --saida alertas/envio
 
       - name: Gravar
+        if: steps.hora.outputs.gerar == 'true'
         working-directory: radar
         run: |
           git add alertas/envio/estado.json alertas/envio/fila.cifrada.json alertas/envio/ultima.json
