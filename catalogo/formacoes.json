@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-12",
+ "versao": "2026-12-13",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -4297,6 +4297,21 @@
     "ciencias agrarias"
    ],
    "fonte_area": "tabela do CNPq (grande área)"
+  },
+  {
+   "nome": "Clínica e Cirurgia Veterinárias",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS AGRÁRIAS",
+   "area_avaliacao": "Medicina Veterinária",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "nome de programa de pós que junta clínica e cirurgia; corresponde à subárea Clínica e Cirurgia Animal da tabela do CNPq, mas com outro nome",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-13",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
   },
   {
    "nome": "Coloproctologia",
@@ -17324,6 +17339,7 @@
   "clinica cirurgica": "Clínica Cirúrgica",
   "clinica cirurgica animal": "Clínica Cirúrgica Animal",
   "clinica cirurgica veterinaria": "Clínica Cirúrgica Veterinária",
+  "clinica e cirurgia veterinarias": "Clínica e Cirurgia Veterinárias",
   "clinica medica": "Clínica Médica",
   "clinica medica pneumologia semiologia": "Clínica Médica",
   "clinica odontologica": "Clínica Odontológica",
@@ -24494,12 +24510,24 @@
    "Oncologia Clínica"
   ],
   [
+   "Cirurgia Veterinária",
+   "Clínica e Cirurgia Veterinárias"
+  ],
+  [
    "Ciência dos Materiais",
    "Ciência e Tecnologia de Materiais"
   ],
   [
    "Ciência e Engenharia de Materiais",
    "Ciência e Tecnologia de Materiais"
+  ],
+  [
+   "Clínica Cirúrgica Veterinária",
+   "Clínica e Cirurgia Veterinárias"
+  ],
+  [
+   "Clínica Veterinária",
+   "Clínica e Cirurgia Veterinárias"
   ],
   [
    "Design de Moda",
