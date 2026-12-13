@@ -1382,7 +1382,8 @@ class Conferencia0111(unittest.TestCase):
                "pontual; a ausência ou atraso implicará na eliminação do(a) candidato(a) no concurso (item 6.5 do edital)")
         r = A.rotulo({"tipo_evento": "outro", "descricao_literal": lit})
         self.assertIn("Instalação da Banca às 08:30 horas", r)
-        self.assertTrue(r.endswith("..."))
+        # conferência de 13/12/2026: a eliminação cortada volta como marca no fim
+        self.assertTrue(r.endswith("... (sob pena de eliminação)"))
         self.assertEqual(A.corta("a " * 50 + "b" * 200), ("a " * 50 + "b" * 200)[:180].rsplit(" ", 1)[0] + "...")  # frase sem fim perto
 
     def test_cartao_do_portal_vira_titulo(self):  # UFERSA 030
@@ -1615,6 +1616,16 @@ class Conferencia0411b(unittest.TestCase):
         self.assertFalse(A.sorteio_ja_datado(dict(geral, estado="vigente"), [datado], "07"))
         relativo = dict(geral, estado="vigente", data={"forma": "relativa", "quantidade": 2, "unidade": "horas", "sentido": "antes"})
         self.assertFalse(A.sorteio_ja_datado(relativo, [datado], "06"))  # UFBA 06: "2 horas antes da sua apresentação" fica
+        # conferência de 13/12/2026, UFG 22, área 07: a regra geral de um sorteio só, antes do primeiro candidato, sai
+        # quando a área já tem o sorteio datado; a de outra área, sem sorteio datado, fica
+        unico = dict(geral, estado="vigente", descricao_literal="Sorteio do ponto da prova didática pela Banca Examinadora, "
+                     "com a antecedência mínima de 24 horas do início da prova pelo primeiro candidato",
+                     data={"forma": "relativa", "quantidade": 24, "unidade": "horas", "sentido": "antes",
+                           "evento_ancora": "início da prova didática pelo primeiro candidato"})
+        self.assertTrue(A.sorteio_ja_datado(unico, [datado], "06"))
+        self.assertFalse(A.sorteio_ja_datado(unico, [datado], "07"))
+        por_candidato = dict(unico, descricao_literal="Sorteio do ponto 24 horas antes do início da prova de cada candidato")
+        self.assertFalse(A.sorteio_ja_datado(por_candidato, [datado], "06"))
 
     def test_aviso_geral_nao_vai_a_area_suspensa(self):  # UFBA 06, MED D99 (área 18), suspensa em 26/10
         c = {"sigla": "TESTE", "numero_edital": "1/2026", "_areas": {"01": "Área 01", "18": "Área 18"}, "_triagem": [], "_titulos": {},
@@ -1773,3 +1784,43 @@ class NomeSemNumero(unittest.TestCase):
         c = {"_slug": "uerj-1860-2026", "sigla": {"valor": "UERJ"}, "numero_edital": None, "data_publicacao": {"valor": "2026-11-03"}}
         self.assertEqual(A.nome_concurso(c), "UERJ 1860/2026")
         self.assertEqual(A.nome_concurso({"_slug": "x-2026", "sigla": {"valor": "X"}}), "X")  # sem data: só a sigla
+
+
+class Conferencia1312(unittest.TestCase):
+    """Conferência dos avisos de 13/12/2026."""
+
+    def test_corte_nao_deixa_parentese_aberto(self):  # USP RH 038
+        t = ("Realização da prova prática, em data a ser definida entre os dias 12/01 e 15/01/2027, em horário a ser previamente "
+             "anunciado na Área do Candidato (local, data e horário a definir), exclusivamente na cidade de São Paulo")
+        for n in (70, 180):
+            r = A.corta(t, n)
+            self.assertEqual(r.count("("), r.count(")"), r)
+
+    def test_eliminacao_cortada_vira_marca(self):  # UFG 22, Ato de Instalação
+        lit = ("Sessão Pública do Ato de Instalação do Concurso (14/12/2026, Das 08h às 08:30h); presença obrigatória: o candidato "
+               "ou seu representante legal, com procuração pública, que não comparecer ao Ato de Instalação e/ou não entregar a Ficha "
+               "de Inscrição e o Termo de Compromisso estará eliminado do concurso")
+        self.assertTrue(A.rotulo({"tipo_evento": "outro", "descricao_literal": lit}).endswith("(sob pena de eliminação)"))
+        self.assertNotIn("sob pena", A.rotulo({"tipo_evento": "resultado", "descricao_literal": "Resultado preliminar da prova escrita"}))
+
+    def test_codigo_interno_sai(self):  # UFV 57 e 59
+        r = A.rotulo({"tipo_evento": "resultado", "descricao_literal": "Resultado; cabe recurso em 24 horas da divulgação (ev-0015)"})
+        self.assertNotIn("ev-0015", r)
+
+    def test_recurso_vencido(self):  # UFV 57 e 59
+        q = {"data": fx("2026-12-08")}
+        r = "Prova de Didática - Resultado (quatro aprovados); cabe recurso em 24 horas da divulgação no sítio"
+        self.assertEqual(A.sem_recurso_vencido(r, q, dt.date(2026, 12, 13)),
+                         "Prova de Didática - Resultado (quatro aprovados); o prazo de recurso (24 horas) já terminou")
+        self.assertEqual(A.sem_recurso_vencido(r, q, dt.date(2026, 12, 9)), r)
+        u = "Resultado; cabe recurso em 2 dias úteis"
+        self.assertEqual(A.sem_recurso_vencido(u, {"data": fx("2026-12-11")}, dt.date(2026, 12, 15)), u)  # sexta + 2 úteis = terça
+        self.assertIn("já terminou", A.sem_recurso_vencido(u, {"data": fx("2026-12-11")}, dt.date(2026, 12, 16)))
+
+    def test_linha_gemea(self):  # UFRPE 21
+        d = dt.date(2026, 12, 14)
+        a = {"data": d, "hora": "08:00", "texto": "14/12/2026 (segunda), às 08:00: FECHAMENTO DO ACESSO AO LOCAL DO SORTEIO às 8 horas. Sorteio dos Turnos"}
+        b = {"data": d, "hora": "08:00", "texto": "14/12/2026 (segunda), às 08:00: Fechamento do acesso ao local do sorteio às 8 horas (Sorteio); será eliminado..."}
+        c = {"data": d, "hora": "08:00", "texto": "14/12/2026 (segunda), às 08:00: Comparecimento obrigatório antes da prova objetiva"}
+        e = {"data": d, "hora": "08:00", "texto": "14/12/2026 (segunda), às 08:00: Comparecimento obrigatório antes da prova dissertativa"}
+        self.assertEqual(A.sem_linha_gemea([a, b, c, e]), [b, c, e])
