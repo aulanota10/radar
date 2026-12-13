@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 12/12/2026
+//  Última verificação: 13/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "12/12/2026";
+window.RADAR_ATUALIZADO = "13/12/2026";
 
 window.CONCURSOS = [
   {
@@ -74940,7 +74940,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Toxicologia",
             "curso": null,
-            "familia": "Saúde",
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -103496,9 +103496,13 @@ window.CONCURSOS = [
     },
     "logo": "furb.png",
     "formacoes_status": "edital",
-    "familias": [],
+    "familias": [
+      "Saúde"
+    ],
     "formacoes": [],
-    "familias_pos": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -103508,7 +103512,34 @@ window.CONCURSOS = [
         "requisito": "Graduação em Medicina e, no mínimo, Residência Médica ou Pós-Graduação em nível de Especialização em Otorrinolaringologia, conforme item 3.5e).",
         "nivel_minimo": "especializacao",
         "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
-        "fonte": "2, p. 1"
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Otorrinolaringologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Otorrinolaringologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
       }
     ],
     "observacao": "",
@@ -107035,9 +107066,13 @@ window.CONCURSOS = [
     },
     "logo": "furb.png",
     "formacoes_status": "edital",
-    "familias": [],
+    "familias": [
+      "Saúde"
+    ],
     "formacoes": [],
-    "familias_pos": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -107047,7 +107082,34 @@ window.CONCURSOS = [
         "requisito": "Graduação em Medicina e, no mínimo, Residência Médica ou Pós-Graduação em nível de Especialização em Urologia, conforme item 3.5e).",
         "nivel_minimo": "especializacao",
         "regime": "Tempo Parcial Horista - TPH; carga horária semanal mínima: 08 (oito) horas",
-        "fonte": "2, p. 1"
+        "fonte": "2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Urologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Urologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
       }
     ],
     "observacao": "",
@@ -116405,7 +116467,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Genética Animal",
             "curso": null,
-            "familia": "Agrárias",
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
