@@ -1,26 +1,20 @@
 # Relatório do compilador do Radar · 14/12/2026
 
-132 concursos no dados.js gerado, 134 no publicado; 137 vieram das extrações.
+133 concursos no dados.js gerado, 132 no publicado; 138 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (8 concursos)
+## O que muda no Radar em relação ao publicado (6 concursos)
 
-**unila-240-2026**
-- inscrição: abre_em_breve → aberta
+**iff-52-2026**
+- concurso novo no Radar
 
-**uerj-1861-2026**
-- inscrição: abre_em_breve → aberta
-
-**ufca-63-2026**
-- inscrição: abre_em_breve → aberta
+**furb-07-2026**
+- sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
 
 **ufla-127-2026**
 - sai do Radar: resultado final em 13/11/2026, há mais de 30 dias (regra de 11/10/2026)
 
 **ufmg-1632-1633-2026**
 - sai do Radar: resultado final em 13/11/2026, há mais de 30 dias (regra de 11/10/2026)
-
-**furb-07-2026**
-- sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
 
 **ufmg-1638-2026**
 - sai do Radar: resultado final em 05/11/2026, há mais de 30 dias (regra de 11/10/2026)
@@ -236,7 +230,7 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 **ifg-02-2026**
 - texto corrigido após conferência (2026-12-07): campi
 
-## Mantido do dados.js anterior (25 concursos)
+## Mantido do dados.js anterior (23 concursos)
 
 A extração não trouxe o dado e o Radar já tinha. Vale completar a extração.
 
@@ -255,10 +249,6 @@ A extração não trouxe o dado e o Radar já tinha. Vale completar a extração
 **ufsj-2026**
 - inscrição taxa mantida do dados.js anterior (R$ 128,74 a R$ 343,85, conforme a vaga. Pedido de isenção até 13/09, prazo prorrogado pela retificação do cronograma de 09/09)
 
-**ufla-127-2026**
-- data de Prova didática mantida do dados.js anterior (28/09/2026); a extração não a encontrou
-- data de Prova de títulos mantida do dados.js anterior (26/09/2026); a extração não a encontrou
-
 **ifmt-03-2026**
 - data de Prova de títulos (PT) mantida do dados.js anterior (04/12/2026); a extração não a encontrou
 
@@ -267,10 +257,6 @@ A extração não trouxe o dado e o Radar já tinha. Vale completar a extração
 
 **ufs-08-2026**
 - inscrição taxa mantida do dados.js anterior (R$ 100,00 (graduação) a R$ 200,00 (doutorado))
-
-**ufmg-1632-1633-2026**
-- inscrição inicio mantida do dados.js anterior (2026-07-17)
-- inscrição fim mantida do dados.js anterior (2026-08-17)
 
 **unifal-002-2026**
 - inscrição taxa mantida do dados.js anterior (R$ 344,00 no Edital 111/2026 (Língua Inglesa). As inscrições já encerraram; cada edital teve prazo próprio)
