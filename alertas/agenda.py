@@ -478,7 +478,9 @@ def corta(t, n=180):
     t = re.sub(r"\s+", " ", t or "").strip().rstrip(".;:,")
     if len(t) <= n:
         return t
-    m = max(t.rfind(s, 0, n) for s in ("; ", ", ", " - ", ": "))
+    # Conferência de 13/12/2026, USP RH 038: o corte caía na vírgula de dentro de "(local, data e horário a definir)"
+    # e a linha saía com um parêntese aberto que não fechava. O corte por oração só vale fora de parênteses.
+    m = max((k for s in ("; ", ", ", " - ", ": ") for k in posicoes(t, s, n) if fora_de_parenteses(t, k)), default=-1)
     if m > n // 2:
         return t[:m] + "..."
     # Conferência de 01/11/2026, UFPel 028: sem fim de oração na segunda metade, o corte por palavra caía no meio do
@@ -487,11 +489,31 @@ def corta(t, n=180):
     fim = t.find(". ", n)
     fim = len(t) if fim < 0 and len(t) <= n + FRASE_EXTRA else fim
     if 0 <= fim <= n + FRASE_EXTRA:
-        return t[:fim].rstrip(".;:,") + ("..." if fim < len(t) else "")
-    return t[:n].rsplit(" ", 1)[0] + "..."
+        return sem_parentese_aberto(t[:fim].rstrip(".;:,"), fim < len(t))
+    return sem_parentese_aberto(t[:n].rsplit(" ", 1)[0], True)
 
 
 FRASE_EXTRA = 100
+
+
+def posicoes(t, s, n):
+    """Posições de s em t antes de n."""
+    k = t.find(s)
+    while 0 <= k < n:
+        yield k
+        k = t.find(s, k + 1)
+
+
+def fora_de_parenteses(t, k):
+    return t.count("(", 0, k) <= t.count(")", 0, k)
+
+
+def sem_parentese_aberto(t, cortado):
+    """Texto cortado dentro de um parêntese perde o parêntese inteiro, para não sair "(local" sem fechar."""
+    if cortado:
+        while t.count("(") > t.count(")"):
+            t = t[:t.rfind("(")].rstrip(" ,;:-")
+    return t + ("..." if cortado else "")
 
 
 # Fragmentos de rótulo que o edital deixa soltos entre parênteses: "(período para) Realização da Prova" e
@@ -553,12 +575,18 @@ def rotulo(e):
     "homologação" para a lista de inscritos, "Outro", "Impugnacao banca"), enquanto o texto literal
     traz o que importa ("horário de fechamento das salas", "previsão")."""
     lit = re.sub(r"\s*\((?:Edital\b|item\b|itens\b|faixa\b|ver\b|cf\.)[^)]*\)", "", e.get("descricao_literal") or "", flags=re.I)
+    # Conferência de 13/12/2026, UFV 57 e 59: o código interno "(ev-0015)" do extrator chegava ao aluno
+    lit = CODIGO_INTERNO.sub("", lit)
     lit = ROTULO_SOLTO_FIM.sub("", ROTULO_SOLTO_INI.sub("", lit)).strip()
     lit = sem_campus_de_lotacao(lit, e.get("_lotacao"))
     lit = resumo_dos_portoes(lit)
     # a marca de previsão que o extrator põe no fim do literal (regra de 12/10) não pode sumir no corte
     marca = re.search(r"\s*\((?:previs|prov[áa]vel|data prev|datas prov|data prov|cronograma previsto)[^)]*\)\s*$", lit, re.I)
-    lit = corta(lit)
+    inteiro, lit = lit, corta(lit)
+    if ELIMINA_NO_CORTE.search(inteiro) and not ELIMINA_NO_CORTE.search(lit):
+        # Conferência de 13/12/2026, UFG 22: o corte tirava "...estará eliminado do concurso" do Ato de Instalação e
+        # deixava só a presença obrigatória; a consequência eliminatória não pode sumir da linha
+        lit += " (sob pena de eliminação)"
     if marca and marca.group(0).strip() not in lit:
         lit = corta(lit[: -len(marca.group(0))] if lit.endswith(marca.group(0)) else lit, 180 - len(marca.group(0))) + " " + marca.group(0).strip()
     if len(lit) >= 8:
@@ -567,7 +595,40 @@ def rotulo(e):
     return n[0].upper() + n[1:]
 
 
+CODIGO_INTERNO = re.compile(r"\s*\((?:ev|pd|pe)-\d{3,4}\)", re.I)
+# "eliminado", "eliminação", "será eliminado", "desclassificado"; não casa com "preliminar" (ver ELIMINA)
+ELIMINA_NO_CORTE = re.compile(r"\belimina(?:d[oa]s?|[çc][ãa]o)\b|\bdesclassificad[oa]s?\b", re.I)
+
+
 SORTEIOS = {"sorteio_tema", "sorteio_ordem", "sorteio_turma"}
+SORTEIO_UNICO = re.compile(r"primeir[oa]s?\s+candidat|in[íi]cio\s+d[ao]s?\s+(?:prova|apresenta)", re.I)
+SORTEIO_POR_CANDIDATO = re.compile(r"\bsua\b|\bseu\b|cada candidat|de cada|respectiv|individual", re.I)
+
+
+RECURSO_NO_TEXTO = re.compile(r"[;,]?\s*cabe recurso (?:em|no prazo de) (\d+) (horas?|dias?)( [úu]teis)?[^;]*", re.I)
+
+
+def sem_recurso_vencido(rot, q, hoje):
+    """Conferência de 13/12/2026, UFV 57 e 59: o resultado de 08/12, lido pelo extrator em 13/12, chegava dizendo "cabe
+    recurso em 24 horas da divulgação", quando o prazo tinha acabado em 09/12. Contado da data do evento do documento,
+    o prazo vencido vira "o prazo de recurso já terminou"."""
+    m = RECURSO_NO_TEXTO.search(rot or "")
+    i = intervalo(q.get("data") or {})[1] if m else None
+    if not i:
+        return rot
+    n = int(m.group(1))
+    if m.group(2).lower().startswith("hora"):
+        fim = i + dt.timedelta(days=-(-n // 24))
+    elif m.group(3):
+        fim, k = i, n
+        while k:
+            fim += dt.timedelta(days=1)
+            k -= fim.weekday() < 5
+    else:
+        fim = i + dt.timedelta(days=n)
+    if fim >= hoje:
+        return rot
+    return rot[:m.start()] + f"; o prazo de recurso ({n} {m.group(2)}{m.group(3) or ''}) já terminou" + rot[m.end():]
 
 
 def sorteio_ja_datado(e, eventos, d):
@@ -577,8 +638,16 @@ def sorteio_ja_datado(e, eventos, d):
     linha sem data sugeria um sorteio ainda por marcar)."""
     # Só a condicionada ("após a divulgação de..."): a relativa diz quando é para cada candidato ("2 horas antes da sua
     # apresentação", UFBA 06), o que o sorteio datado do cronograma, uma janela de vários candidatos, não diz
-    if e["tipo_evento"] not in SORTEIOS or (e.get("data") or {}).get("forma") != "condicionada":
+    # Conferência de 13/12/2026, UFG 22, área 07: a regra geral relativa ("24 horas antes de início da prova didática
+    # pelo primeiro candidato") vinha logo abaixo do sorteio datado do Anexo I da área (14/12, 9h), e parecia um segundo
+    # sorteio. A relativa também sai quando é um sorteio só para todos, e não um por candidato.
+    forma = (e.get("data") or {}).get("forma")
+    if e["tipo_evento"] not in SORTEIOS or forma not in ("condicionada", "relativa"):
         return False
+    if forma == "relativa":
+        txt = f"{e.get('descricao_literal') or ''} {limpa_ancora(e['data'].get('evento_ancora'))}"
+        if not SORTEIO_UNICO.search(txt) or SORTEIO_POR_CANDIDATO.search(txt):
+            return False
     for x in eventos:
         if x is e or x.get("estado") != "vigente" or x["tipo_evento"] not in SORTEIOS or x.get("etapa_ref") != e.get("etapa_ref"):
             continue
@@ -2056,7 +2125,7 @@ def executar(vigia, hoje, anterior):
             if frase:
                 base_frase = frase
                 for d, q in itens_doc_por_area(quais if qual is not None else [], destinos(esc), canceladas):
-                    rot = None if q is None else rotulo(q)
+                    rot = None if q is None else sem_recurso_vencido(rotulo(q), q, hoje)
                     if rot and q["tipo_evento"] == "procedimento_cotas":
                         # UNILA 204: o literal do resultado da banca segue com o nome e a situação de cada candidato,
                         # que não vão à mensagem (a fila não leva dado pessoal)
@@ -2286,6 +2355,31 @@ def montar_fila(concursos, avisos, hoje, base):
     return "\n".join(linhas), total
 
 
+def chave_gemea(x):
+    """Mesmo dia, mesma hora e a mesma primeira oração do rótulo (até o ponto, o parêntese ou o ponto e vírgula), sem
+    caixa nem acento. "Comparecimento ... da prova objetiva" e "... da prova dissertativa" não são gêmeas (USP RH 038)."""
+    t = re.split(r"[.;(]", x["texto"].split(": ", 1)[-1])[0]
+    t = unicodedata.normalize("NFKD", t).encode("ascii", "ignore").decode().lower()
+    return (x["data"], (x.get("hora") or "")[:5], " ".join(re.findall(r"\w+", t)))
+
+
+def sem_linha_gemea(ag):
+    """Conferência de 13/12/2026, UFRPE 21: o fechamento do acesso de cada turno saía duas vezes, uma pelo Anexo I
+    ("FECHAMENTO DO ACESSO AO LOCAL DO SORTEIO às 8 horas. Sorteio dos Turnos...") e outra pelo evento que o extrator
+    criou para levar a eliminação ("Fechamento do acesso ao local do sorteio às 8 horas (...); será eliminado...").
+    Das linhas gêmeas fica uma: a que fala da eliminação, ou a mais longa."""
+    grupos = collections.defaultdict(list)
+    for x in ag:
+        if x.get("hora"):
+            grupos[chave_gemea(x)].append(x)
+    fora = set()
+    for xs in grupos.values():
+        if len(xs) > 1:
+            fica = max(xs, key=lambda x: (bool(ELIMINA_NO_CORTE.search(x["texto"])), len(x["texto"])))
+            fora.update(id(x) for x in xs if x is not fica)
+    return [x for x in ag if id(x) not in fora]
+
+
 def mensagem(c, area, itens, hoje, cota=False):
     """Mensagem de datas de um destinatário. cota=True é quem marcou cota no cadastro e recebe também os avisos
     "só cota"; os demais recebem a mesma mensagem sem eles (quem chama confere antes se sobrou algum item)."""
@@ -2326,6 +2420,7 @@ def mensagem(c, area, itens, hoje, cota=False):
     # evento sem hora vai depois dos que têm hora no mesmo dia (UESC 050: "14/10 (08h): Sorteio; Prova Didática")
     ag = sorted((x for x in itens if x["tipo"] == "agendado"),
                 key=lambda x: (x["data"], 0 if x.get("antes") else 1, (x.get("hora") or "99:99")[:5], x.get("ordem", 0)))
+    ag = sem_linha_gemea(ag)
     if ag:
         out.append("Datas que se aproximam:")
         for x in ag:
