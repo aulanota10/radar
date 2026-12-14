@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 13/12/2026
+//  Última verificação: 14/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "13/12/2026";
+window.RADAR_ATUALIZADO = "14/12/2026";
 
 window.CONCURSOS = [
   {
@@ -11612,227 +11612,6 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 12
-  },
-  {
-    "id": "ufla-127-2026",
-    "sigla": "UFLA",
-    "instituicao": "Universidade Federal de Lavras",
-    "nivel": "EBTT",
-    "uf": "MG",
-    "numero_edital": "Edital nº 127/2026, publicado em 29/06/2026, com 2 documentos de alteração publicados depois",
-    "vagas": "8 vagas (5 ampla concorrência, 2 pretos e pardos, 1 indígena, 1 quilombola, 1 PcD)",
-    "areas": "Educação Básica",
-    "campi": "Lavras-MG e Colégio de Aplicação - Núcleo de Educação da Infância",
-    "titulacao": "Mestrado",
-    "regime": "40h em Dedicação exclusiva",
-    "remuneracao": "R$ 6.180,85 de vencimento básico em 40 horas com Dedicação exclusiva, chegando a R$ 13.288,83 com a maior titulação",
-    "banca": "Comissão própria da UFLA",
-    "link_oficial": "https://progepe.ufla.br/index.php/concursos/concurso-docente/257-26/16941-ebtt",
-    "inscricao": {
-      "inicio": "2026-07-10",
-      "fim": "2026-08-10",
-      "situacao": "encerrada",
-      "taxa": "R$ 200,00"
-    },
-    "etapas": [
-      {
-        "nome": "Prova escrita",
-        "tipo": "discursiva",
-        "carater": "Eliminatória e classificatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-08-30",
-          "nota": "Já realizada. Resultado publicado em 15/09"
-        },
-        "detalhe": {
-          "duracao": "3 horas",
-          "formato": "Dissertativa, de 3 a 4 páginas",
-          "nota_minima": "70 de 100 pontos"
-        }
-      },
-      {
-        "nome": "Prova didática",
-        "tipo": "didatica",
-        "carater": "Eliminatória e classificatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-09-28",
-          "nota": "A partir de 28/09, no mínimo 24 horas após o sorteio. Continua nos dias seguintes se o número de aprovados na escrita exigir"
-        },
-        "detalhe": {
-          "duracao": "Aula de 50 minutos sobre tema sorteado",
-          "arguicao": "Sim, a critério da banca",
-          "sorteio": "Sim. Temas e bibliografia já foram publicados na página do edital",
-          "criterios": "100 pontos: I- plano de aula (5 pontos); 5 pontos; II- sequência e articulação das ideias (introdução, desenvolvimento e… 20 pontos; III- domínio do conteúdo (25 pontos); 25 pontos; IV- uso de linguagem técnico-científica adequada ao tema (10 pontos); 10 pontos; V- utilização de recursos disponibilizados e adequação ao plano de… 10 pontos; VI- criatividade, assertividade, postura e capacidade de comunicação… 20 pontos; VII- adequação da exposição do conteúdo ao tempo de 50 (cinquenta)… 10 pontos",
-          "plano_de_aula": "Exigido: entregue impresso, no início da sessão de apresentação das provas didáticas; havendo mais de um dia, antes do início das provas a cada dia",
-          "recursos": "Fornecidos: recursos audiovisuais disponíveis na UFLA",
-          "nota_minima": "70 de 100 pontos"
-        },
-        "temas": {
-          "min": 10,
-          "max": 10
-        }
-      },
-      {
-        "nome": "Prova de títulos",
-        "tipo": "titulos",
-        "carater": "Classificatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-09-26",
-          "nota": "Envio do currículo pelo sistema até 23h59 do dia anterior ao sorteio"
-        },
-        "detalhe": {}
-      },
-      {
-        "nome": "Resultado final",
-        "tipo": "resultado",
-        "carater": "",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-11-13"
-        },
-        "detalhe": {}
-      }
-    ],
-    "periodo_provas": {
-      "inicio": "2026-08-30",
-      "fim": "2026-09-28"
-    },
-    "logo": "ufla.png",
-    "formacoes_status": "completo",
-    "familias": [
-      "Educação",
-      "Abrangentes"
-    ],
-    "formacoes": [
-      "Outra graduação (fora do vocabulário)",
-      "Pedagogia"
-    ],
-    "familias_pos": [
-      "Educação"
-    ],
-    "areas_formacoes": [
-      {
-        "codigo": "1",
-        "area": "Educação Básica",
-        "campus": "Colégio de Aplicação - Núcleo de Educação da Infância",
-        "vagas": 8,
-        "requisito": "Graduação em Pedagogia, Normal Superior ou Educação Infantil e Mestrado em Educação.",
-        "fonte": "1.2, Tabela 2 – Lotação, área, titulação, regime de trabalho e número de vagas",
-        "nivel_minimo": "mestrado",
-        "formacoes": [
-          {
-            "curso": "Pedagogia",
-            "familia": "Educação",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida",
-            "curso_literal": "Normal Superior"
-          },
-          {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida",
-            "curso_literal": "Educação Infantil"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "mestrado",
-            "area_literal": "Educação",
-            "curso": null,
-            "familia": "Educação",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      }
-    ],
-    "observacao": "O sorteio do tema está previsto para 27/09, às 8h, e a aula acontece a partir de 28/09. O currículo vai pelo sistema até 26/09. Os temas e a bibliografia já estão publicados, então quem fez a escrita de 30/08 deve montar os planos agora, sem esperar o resultado.",
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "40 horas com Dedicação exclusiva",
-          "titulacao": "Mestrado",
-          "vb": 6180.85,
-          "rt": 3090.43,
-          "total": 9271.28
-        },
-        {
-          "regime": "40 horas com Dedicação exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6180.85,
-          "rt": 7107.98,
-          "total": 13288.83
-        }
-      ],
-      "fonte": "item Tabela 3 (1.6), p. 2"
-    },
-    "nota_final": {
-      "fases": [
-        {
-          "etapa": "Prova escrita",
-          "vale": "100",
-          "minimo": "70",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova didática",
-          "vale": "100",
-          "minimo": "70",
-          "carater": "Eliminatória e classificatória"
-        },
-        {
-          "etapa": "Prova de títulos",
-          "vale": "100",
-          "carater": "Classificatória"
-        }
-      ],
-      "formula": "A nota final de cada pessoa candidata será a soma das notas obtidas em todas as provas (escrita, didática e títulos), com uma casa decimal, sem arredondamento."
-    },
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-08-24",
-        "documento": "Edital nº 136/2026",
-        "muda": "prova escrita"
-      },
-      {
-        "data": "2026-08-21",
-        "documento": "Edital PROGEPE nº 136, de 21 de agosto de 2026",
-        "muda": "datas da prova escrita e prova escrita"
-      }
-    ],
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufla-127-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "127/2026",
-      "publicacao": "2026-06-29",
-      "alteracoes": 2
-    },
-    "vagas_total": 8
   },
   {
     "id": "ifsuldeminas-188-2026",
@@ -40744,235 +40523,6 @@ window.CONCURSOS = [
     "vagas_total": 10
   },
   {
-    "id": "ufmg-1632-1633-2026",
-    "sigla": "UFMG",
-    "instituicao": "Universidade Federal de Minas Gerais",
-    "nivel": "Magistério Superior",
-    "uf": "MG",
-    "numero_edital": "2 editais: 1632/2026 e 1633/2026",
-    "vagas": "2 vagas, uma por edital",
-    "areas": "Desenho e Artes Visuais e Experimentação e Produção em Moda/Design de Moda: Criação e Pesquisa em Moda; História, Materiais e Processos de Fabricação; Design de Superfícies; Estamparia",
-    "campi": "DEPARTAMENTO DE DESENHO da ESCOLA DE BELAS ARTES",
-    "titulacao": "Conforme a área",
-    "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
-    "remuneracao": "R$ 6.180,86 de vencimento básico em 40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva, chegando a R$ 13.288,85 com a maior titulação",
-    "banca": "Comissão própria da UFMG",
-    "link_oficial": "https://www.eba.ufmg.br/index.php/concurso-publico-para-professor-assistente-classe-a-nivel-1-departamento-de-desenho-area-de-conhecimento-desenho-e-artes-visuais/2026/07/",
-    "inscricao": {
-      "situacao": "encerrada",
-      "taxa": "R$ 215,99",
-      "inicio": "2026-07-17",
-      "fim": "2026-08-17"
-    },
-    "etapas": [
-      {
-        "nome": "Prova Escrita",
-        "tipo": "discursiva",
-        "carater": "Eliminatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-10-05",
-          "nota": "Das 13h30 às 18h30, sala D206, 2º andar do prédio sede da Escola de Belas Artes, campus Pampulha. A comissão se instala às 10h do mesmo dia. Edital de Convocação nº 2050/2026, de 04/09"
-        },
-        "detalhe": {
-          "duracao": "Até 5 horas",
-          "nota_minima": "70%"
-        }
-      },
-      {
-        "nome": "Prova Prática",
-        "tipo": "pratica",
-        "carater": "Classificatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-11-03",
-          "nota": "Só no edital 1632/2026"
-        },
-        "detalhe": {
-          "duracao": "Até 4 horas"
-        }
-      },
-      {
-        "nome": "Prova Didática",
-        "tipo": "didatica",
-        "carater": "Classificatória",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-10-08",
-          "fim": "2026-11-11",
-          "nota": "Datas por edital: 1633/2026: 08/10; 1632/2026: 05/11 a 11/11"
-        },
-        "detalhe": {
-          "duracao": "50 minutos para a exposição do tema, seguidos de arguição pelo tempo do cronograma",
-          "arguicao": "Sim, arguição oral pela Comissão logo após a exposição",
-          "sorteio": "Ponto sorteado de lista organizada pela Comissão Examinadora, com base no programa do concurso, pelo menos 24 horas antes do início da prova",
-          "nota_minima": "Média de 70 pontos no Edital 1.632. Cada examinador dá nota INTEIRA de 0 a 100. Confira o Edital 1.633",
-          "modalidade": "Presencial, em sessão pública e gravada. O candidato assina termo de consentimento para a gravação",
-          "plano_de_aula": "NÃO HÁ. O edital não exige plano de aula, igual ao Edital 1638/2026 da UFMG",
-          "criterios": "No desempate, a ordem é Prova Didática, depois Prova Prática e por fim Títulos. A didática é o primeiro critério"
-        },
-        "peso": "1"
-      },
-      {
-        "nome": "Julgamento de Títulos",
-        "tipo": "titulos",
-        "carater": "Classificatória",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-10-07",
-          "nota": "Datas por edital: 1633/2026: 07/10; demais editais: sem data"
-        },
-        "detalhe": {},
-        "peso": "1"
-      },
-      {
-        "nome": "Resultado final",
-        "tipo": "resultado",
-        "carater": "",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-10-09",
-          "fim": "2026-11-13"
-        },
-        "detalhe": {}
-      }
-    ],
-    "periodo_provas": {
-      "inicio": "2026-10-05",
-      "fim": "2026-11-11"
-    },
-    "logo": "ufmg.png",
-    "formacoes_status": "parcial",
-    "familias": [
-      "Artes",
-      "Abrangentes"
-    ],
-    "formacoes": [
-      "Artes (genérico)",
-      "Artes Visuais",
-      "Educação Artística",
-      "Outra graduação (fora do vocabulário)"
-    ],
-    "familias_pos": [
-      "Artes"
-    ],
-    "areas_formacoes": [
-      {
-        "codigo": "1",
-        "area": "Desenho e Artes Visuais",
-        "campus": "Departamento de Desenho da Escola de Belas Artes",
-        "vagas": 1,
-        "requisito": "Titulação: Doutorado em Artes, Artes Visuais, Artes Plásticas ou Educação Artística ou em áreas afins. Perfil desejado do(a) candidato(a): Professor, artista plástico/visual e pesquisador com graduação em Artes, Artes Visuais, Artes Plásticas, Educação Artística ou Ensino da Arte, com ênfase em Desenho e atuação prática e teórica em Artes. É desejável amplo domínio nas seguintes modalidades: Desenho de Observação e de Criação; Técnicas e Materiais de Desenho; Fundamentos da Forma e da Composição; Análise Crítica e Acompanhamento de Processos Artísticos.",
-        "fonte": "Quadro 1 - Quadro de especificação da(s) vaga(s), p. 2",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Artes (genérico)",
-            "familia": "Artes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada"
-          },
-          {
-            "curso": "Artes Visuais",
-            "familia": "Artes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada"
-          },
-          {
-            "curso": "Educação Artística",
-            "familia": "Artes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada"
-          },
-          {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada",
-            "curso_literal": "Artes Plásticas"
-          },
-          {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "desejada",
-            "curso_literal": "Ensino da Arte"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "doutorado",
-            "area_literal": "Artes",
-            "curso": null,
-            "familia": "Artes",
-            "afins": true,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Artes Visuais",
-            "curso": "Artes Visuais",
-            "familia": "Artes",
-            "afins": true,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Artes Plásticas",
-            "curso": null,
-            "familia": "Artes",
-            "afins": true,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Educação Artística",
-            "curso": "Educação Artística",
-            "familia": "Artes",
-            "afins": true,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      }
-    ],
-    "formacoes_nota": "Extraído o Edital 1.632/2026. Falta o 1.633/2026.",
-    "observacao": "Pelo edital, as provas caem entre 16/09 e 15/11/2026, e a convocação sai com só 15 dias de aviso: a lista de pontos precisa estar estudada antes dela. No Edital 1.632 NÃO há prova escrita, só Títulos, Prova Didática e Prova Prática de desenho de observação, então a aula de 50 minutos decide de verdade, e ela é ainda o primeiro critério de desempate. Como no 1638, a UFMG não pede plano de aula: o que a banca julga é a aula e a arguição que vem depois. A nota vai de 0 a 100 em número inteiro. O Edital 1.633 tem página própria no site da Escola de Belas Artes.",
-    "no_radar_desde": "2026-09-15",
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "inscritos": {
-      "1632/2026|01": 38,
-      "1633/2026|01": 46
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufmg-1632-2026",
-        "ufmg-1633-2026"
-      ],
-      "extraido_em": "2026-10-03",
-      "em_conferencia": true
-    },
-    "edital": {
-      "editais": 2
-    },
-    "vagas_total": 2
-  },
-  {
     "id": "uncisal-01-2026",
     "sigla": "UNCISAL",
     "instituicao": "Universidade Estadual de Ciências da Saúde de Alagoas",
@@ -66291,7 +65841,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-14",
       "fim": "2027-01-14",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 215,00"
     },
     "etapas": [
@@ -81404,7 +80954,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-14",
       "fim": "2027-01-11",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 276,52"
     },
     "etapas": [
@@ -112038,7 +111588,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-14",
       "fim": "2026-12-30",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 358,00"
     },
     "etapas": [
@@ -117303,7 +116853,22 @@ window.CONCURSOS = [
       "inicio": "2027-04-05",
       "fim": "2027-04-10"
     },
-    "no_radar_desde": "2026-12-13",
+    "logo": "udesc.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Agrárias",
+      "Exatas",
+      "Engenharias",
+      "Sociais Aplicadas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Engenharias",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "1",
@@ -117515,23 +117080,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Agrárias",
-      "Exatas",
-      "Engenharias",
-      "Sociais Aplicadas"
-    ],
-    "familias_pos": [
-      "Biológicas",
-      "Agrárias",
-      "Exatas",
-      "Engenharias",
-      "Sociais Aplicadas"
-    ],
-    "logo": "udesc.png",
-    "formacoes": [],
     "observacao": "",
+    "no_radar_desde": "2026-12-13",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
