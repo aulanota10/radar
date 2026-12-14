@@ -1,5 +1,88 @@
 {
  "descricao": "Nomes de formação das extrações que o catálogo ainda não sabe ler. Enquanto estão aqui, a exigência que os cita vale \"depende da banca\". Classificar com catalogo/CLASSIFICAR.md.",
  "catalogo_versao": "2026-12-13",
- "nomes": []
+ "nomes": [
+  {
+   "id": 1,
+   "chave": "ciencias da educacao",
+   "grafias": [
+    "Ciências da Educação"
+   ],
+   "tipos": [
+    "graduacao"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "iff-52-2026 418"
+   ],
+   "ex_area_vaga": [
+    "Educação"
+   ]
+  },
+  {
+   "id": 2,
+   "chave": "design de games",
+   "grafias": [
+    "Design de Games"
+   ],
+   "tipos": [
+    "graduacao",
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "iff-52-2026 429"
+   ],
+   "ex_area_vaga": [
+    "Jogos Digitais"
+   ]
+  },
+  {
+   "id": 3,
+   "chave": "jogos digitais",
+   "grafias": [
+    "Jogos Digitais"
+   ],
+   "tipos": [
+    "graduacao",
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "iff-52-2026 429"
+   ],
+   "ex_area_vaga": [
+    "Jogos Digitais"
+   ]
+  },
+  {
+   "id": 4,
+   "chave": "programacao de jogos digitais",
+   "grafias": [
+    "Programação de Jogos Digitais"
+   ],
+   "tipos": [
+    "graduacao"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "iff-52-2026 429"
+   ],
+   "ex_area_vaga": [
+    "Jogos Digitais"
+   ]
+  }
+ ]
 }
