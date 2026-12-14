@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-13",
+ "versao": "2026-12-14",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -3861,6 +3861,21 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Ciências da Educação",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "bacharelado que o edital lista ao lado de Pedagogia como curso distinto",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-14",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Ciências da Engenharia Ambiental",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -5428,6 +5443,23 @@
    "origem": "classificacao-2026-12-11",
    "fonte_area": "leitura",
    "confianca_leitura": "alta"
+  },
+  {
+   "nome": "Design de Games",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Arquitetura, Urbanismo e Design",
+   "areas_alternativas": [
+    "Computação"
+   ],
+   "confianca": "media",
+   "obs": "curso de Design voltado a jogos, na fronteira com Computação; o edital o lista ao lado de Jogos Digitais como curso distinto",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-14",
+   "fonte_area": "leitura"
   },
   {
    "nome": "Design de Moda",
@@ -11340,6 +11372,23 @@
    "fonte_area": "tabela do CNPq (grande área)"
   },
   {
+   "nome": "Jogos Digitais",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [
+    "Arquitetura, Urbanismo e Design"
+   ],
+   "confianca": "media",
+   "obs": "curso de tecnologia do eixo Informação e Comunicação, com parte de design",
+   "aparece_como": [
+    "graduacao",
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-14",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Jornalismo",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -14519,6 +14568,21 @@
    "fonte_area": "tabela do CNPq (grande área)"
   },
   {
+   "nome": "Programação de Jogos Digitais",
+   "tipo": "curso_graduacao",
+   "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
+   "area_avaliacao": "Computação",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "o edital o lista ao lado de Jogos Digitais como curso distinto",
+   "aparece_como": [
+    "graduacao"
+   ],
+   "origem": "classificacao-2026-12-14",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Promoção da Saúde",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -17264,6 +17328,7 @@
   "ciencias da computacao": "Ciência da Computação",
   "ciencias da computacao e matematica computacional": "Ciências de Computação e Matemática Computacional",
   "ciencias da comunicacao": "Ciências da Comunicação",
+  "ciencias da educacao": "Ciências da Educação",
   "ciencias da engenharia ambiental": "Ciências da Engenharia Ambiental",
   "ciencias da informacao": "Ciência da Informação",
   "ciencias da linguagem": "Ciências da Linguagem",
@@ -17419,6 +17484,7 @@
   "desenvolvimento territorial sustentavel": "Desenvolvimento Territorial Sustentável",
   "desenvolvimento urbano": "Desenvolvimento Urbano",
   "design": "Design",
+  "design de games": "Design de Games",
   "design de moda": "Design de Moda",
   "design de produto": "Design de Produto",
   "design e moda": "Design de Moda",
@@ -17841,6 +17907,7 @@
   "interpretacao teatral": "Interpretação Teatral",
   "introducao a fonoaudiologia linguagem oral e escrita fala e fluencia e estagio supervisionado": "Fonoaudiologia",
   "irrigacao e drenagem": "Irrigação e Drenagem",
+  "jogos digitais": "Jogos Digitais",
   "jornalismo": "Jornalismo",
   "leitura oralidade e escrita": "Leitura, Oralidade e Escrita",
   "letras": "Letras",
@@ -18066,6 +18133,7 @@
   "producao textil": "Produção Têxtil",
   "producao vegetal": "Produção Vegetal",
   "produtos da moda": "Produtos da Moda",
+  "programacao de jogos digitais": "Programação de Jogos Digitais",
   "programacao visual": "Programação Visual",
   "promocao da saude": "Promoção da Saúde",
   "propriedade intelectual": "Propriedade Intelectual",
@@ -24522,12 +24590,20 @@
    "Ciência e Tecnologia de Materiais"
   ],
   [
+   "Ciências da Educação",
+   "Educação"
+  ],
+  [
    "Clínica Cirúrgica Veterinária",
    "Clínica e Cirurgia Veterinárias"
   ],
   [
    "Clínica Veterinária",
    "Clínica e Cirurgia Veterinárias"
+  ],
+  [
+   "Design de Games",
+   "Jogos Digitais"
   ],
   [
    "Design de Moda",
@@ -24548,6 +24624,10 @@
   [
    "Engenharia Mineral",
    "Tecnologia Mineral"
+  ],
+  [
+   "Jogos Digitais",
+   "Programação de Jogos Digitais"
   ],
   [
    "Moda",
