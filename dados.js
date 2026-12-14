@@ -117098,5 +117098,716 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 6
+  },
+  {
+    "id": "iff-52-2026",
+    "sigla": "IFFluminense",
+    "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia Fluminense",
+    "nivel": "EBTT",
+    "uf": "RJ",
+    "numero_edital": "Edital nº 52/2026, publicado em 14/12/2026",
+    "vagas": "40 vagas",
+    "areas": "22 áreas, entre elas Administração, Artes - Música, Artes - Teatro, Artes Visuais e Biologia",
+    "campi": "Campos dos Goytacazes/RJ",
+    "titulacao": "Graduação",
+    "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40h DE, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Instituto AOCP",
+    "link_oficial": "https://www.institutoaocp.org.br",
+    "inscricao": {
+      "inicio": "2026-12-15",
+      "fim": "2027-01-18",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 170,00. Pedido de isenção de 15/12 a 18/12"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Objetiva",
+        "tipo": "objetiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-14"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Desempenho Didático",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-13",
+          "fim": "2027-04-16"
+        },
+        "detalhe": {
+          "duracao": "50 minutos",
+          "sorteio": "Tema sorteado com 2 nao_informada de antecedência",
+          "nota_minima": "15 em 30",
+          "criterios": "30 pontos: Domínio dos conteúdos - Domínio dos conteúdos, com demonstração de… 8; Desenvoltura e mediação pedagógica - Desenvoltura e segurança na… 4; Organização e sequência didática dos conteúdos - Seleção e… 4; Contextualização - Conexão entre o tema apresentado, sua… 4; Interdisciplinaridade - Estabelecimento de conexões entre o tema… 3; Plano de Aula - Elaboração e organização técnica e didática do Plano… 7",
+          "plano_de_aula": "Exigido: entregue impresso, em 03 (três) vias, em língua portuguesa para todas as áreas (13.6.4), no início da Prova de Desempenho Didático, à Banca Examinadora, com Nível de ensino da aula (Ensino Médio ou graduação), Objetivos, Conteúdos, Procedimentos metodológicos, Recursos didáticos, Avaliação da aprendizagem e Referências",
+          "recursos": "Fornecidos: quadro e pincel para quadro branco. Proibidos: arma de fogo ou qualquer outro tipo de arma. O candidato pode usar recursos próprios (É de inteira responsabilidade do candidato levar qualquer equipamento de apoio didático, tais como data-show, flipchart, entre outros). É de inteira responsabilidade do candidato providenciar e operar qualquer recurso instrumental (13.6.2) e levar equipamentos de apoio como data-show e flipchart (13.6.3); o candidato pode usar notebook próprio (13.6.5); não será disponibilizado acesso à internet (13.6.7); não há tempo extra para instalação de…"
+        },
+        "temas": {
+          "min": 10,
+          "max": 33
+        }
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-07",
+          "fim": "2027-04-12"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-18"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-14",
+      "fim": "2027-04-16"
+    },
+    "no_radar_desde": "2026-12-14",
+    "areas_formacoes": [
+      {
+        "codigo": "412",
+        "area": "Administração",
+        "campus": "",
+        "vagas": 2,
+        "requisito": "Bacharelado em Administração ou em Administração Pública ou em Administração de Empresas",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Administração",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Administração Pública",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Administração de Empresas",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "413",
+        "area": "Artes - Música",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em Música ou em Educação Artística com habilitação em Música",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Música",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Artística",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "414",
+        "area": "Artes - Teatro",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em Artes Cênicas ou Licenciatura em Teatro",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Artes Cênicas",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Teatro",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "415",
+        "area": "Artes Visuais",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em Artes Visuais, ou Licenciatura em Artes Plásticas, ou Licenciatura em Educação Artística com Habilitação em Artes Plásticas ou Licenciatura em Educação Artística com Habilitação em Desenho.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Artes Visuais",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Artes Plásticas",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Artística",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Artística",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "416",
+        "area": "Biologia",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em Ciências Biológicas; ou em Biologia; ou em Ciências da Natureza com Habilitação em Biologia; ou em Ciências com Habilitação em Biologia.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Natureza",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "417",
+        "area": "Construção Civil",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Bacharelado em Arquitetura e Urbanismo ou em Engenharia Civil",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "418",
+        "area": "Educação",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em Pedagogia ou Bacharelado em Ciências da Educação",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "419",
+        "area": "Educação Física",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura e Bacharelado em Educação Física",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2"
+      },
+      {
+        "codigo": "420",
+        "area": "Eletrônica",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Elétrica; ou Engenharia Eletrônica; ou Engenharia de Controle e Automação; ou Engenharia Mecatrônica; ou em Eletrônica; ou em Telecomunicações.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Controle e Automação",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Telecomunicações",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "421",
+        "area": "Eletrotécnica",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Elétrica; ou Engenharia Eletrônica; ou em Eletrônica; ou em Sistemas Elétricos",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas Elétricos",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "422",
+        "area": "Engenharia da Computação",
+        "campus": "",
+        "vagas": 2,
+        "requisito": "Bacharelado em Engenharia da Computação",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "423",
+        "area": "Engenharia de Produção",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Bacharelado em Engenharia de Produção",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "424",
+        "area": "Engenharia Mecânica",
+        "campus": "",
+        "vagas": 3,
+        "requisito": "Bacharelado em Engenharia Mecânica",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Mecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "425",
+        "area": "Física",
+        "campus": "",
+        "vagas": 2,
+        "requisito": "Licenciatura em Física; ou em Ciências com habilitação em Física; ou em Ciências da Natureza com habilitação em Física",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Natureza",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "426",
+        "area": "Geografia",
+        "campus": "",
+        "vagas": 3,
+        "requisito": "Licenciatura em Geografia",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Geografia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "427",
+        "area": "História",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em História",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "428",
+        "area": "Informática",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Sistemas de Informação; ou em Ciência da Computação; ou em Processamento de Dados; ou Engenharia de Computação; ou em Computação; ou em Informática; ou em Sistemas para Internet; ou em Sistemas de Informação; ou em Análise e Desenvolvimento de Sistemas.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Processamento de Dados",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Informática",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas para Internet",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise e Desenvolvimento de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "429",
+        "area": "Jogos Digitais",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Graduação em Jogos Digitais; ou em Programação de Jogos Digitais; ou em Design de Games; ou Graduação na área de Informática com especialização lato sensu em Jogos Digitais ou Design de Games.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2"
+      },
+      {
+        "codigo": "430",
+        "area": "Letras - Inglês/Português",
+        "campus": "",
+        "vagas": 4,
+        "requisito": "Licenciatura em Letras com habilitação em Português e Inglês.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "431",
+        "area": "Matemática",
+        "campus": "",
+        "vagas": 7,
+        "requisito": "Licenciatura em Matemática.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "432",
+        "area": "Química",
+        "campus": "",
+        "vagas": 1,
+        "requisito": "Licenciatura em Química",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "433",
+        "area": "Sociologia",
+        "campus": "",
+        "vagas": 3,
+        "requisito": "Licenciatura em Sociologia ou Ciências Sociais.",
+        "nivel_minimo": "graduacao",
+        "regime": "40 (quarenta) horas semanais com Dedicação Exclusiva (DE)",
+        "fonte": "2.3 (Tabela 2.1), p. 2",
+        "formacoes": [
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40h DE",
+          "titulacao": "Graduação",
+          "vb": 6397.19,
+          "total": 6397.19
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.19,
+          "rt": 639.72,
+          "total": 7036.91
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Especialização (ou RSC I)",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.63
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Mestrado (ou RSC II)",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "40h DE",
+          "titulacao": "Doutorado (RSC III)",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 2.7.4 (Tabela 2.2), p. 2"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova objetiva",
+          "vale": "50",
+          "minimo": "25",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "30",
+          "minimo": "15",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "20",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "Nota Final = soma das pontuações obtidas nas Provas Objetiva (até 50), de Desempenho Didático (até 30) e de Títulos (até 20), total máximo de 100 pontos (15.2 e Tabela 10.1)"
+    },
+    "logo": "iffluminense.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Prova objetiva: as partes somam 70 questões, mas o total declarado é 60. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "iff-52-2026"
+      ],
+      "extraido_em": "2026-12-14",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "52/2026",
+      "publicacao": "2026-12-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 40
   }
 ];
