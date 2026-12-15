@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 14/12/2026
+//  Última verificação: 15/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "14/12/2026";
+window.RADAR_ATUALIZADO = "15/12/2026";
 
 window.CONCURSOS = [
   {
@@ -19244,7 +19244,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal da Bahia",
     "nivel": "Magistério Superior",
     "uf": "BA",
-    "numero_edital": "Edital nº 06/2026, publicado em 25/06/2026, com 24 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 06/2026, publicado em 25/06/2026, com 25 documentos de alteração publicados depois",
     "vagas": "35 vagas",
     "areas": "34 áreas, entre elas Gestão da Produção e Métodos Quantitativos, Enfermagem no Cuidado à Saúde da Mulher na Atenção Básica, Parto e Puerpério, Fundamentos de Enfermagem no Cuidado Individual e Cuidado em Enfermagem à Pessoa no Contexto Hospitalar, Gestão e Educação Permanente em Saúde e Enfermagem e Extensão Rural",
     "campi": "Salvador e Vitória da Conquista",
@@ -21310,6 +21310,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-11",
+        "documento": "Retificação nº 4",
+        "muda": "datas"
+      },
+      {
         "data": "2026-10-27",
         "documento": "Cronograma final das provas, Geodésia e Topografia (retificado em 27/10/2026)",
         "muda": "datas, datas da prova didática e datas da memorial"
@@ -21363,11 +21368,6 @@ window.CONCURSOS = [
         "data": "2026-10-16",
         "documento": "Cronograma de realização atualizado, Fundamentos de Enfermagem no Cuidado Individual e…",
         "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-10-16",
-        "documento": "Cronograma de realização atualizado, Enfermagem no Cuidado à Saúde da Mulher na Atenção…",
-        "muda": "datas da prova didática e datas"
       }
     ],
     "inscritos": {
@@ -21412,7 +21412,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "06/2026",
       "publicacao": "2026-06-25",
-      "alteracoes": 24
+      "alteracoes": 25
     },
     "vagas_total": 35
   },
@@ -68026,6 +68026,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-12",
+        "documento": "Lista dos Candidatos Inscritos (aviso de adiamento da composição da banca)",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-27",
         "documento": "ERRATA IV (item 2, letra g)",
         "muda": "vagas"
@@ -68056,6 +68061,9 @@ window.CONCURSOS = [
         "muda": "vagas e inscrição"
       }
     ],
+    "inscritos": {
+      "01": 82
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -72737,7 +72745,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 59/2026, publicado em 15/10/2026, com 2 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 59/2026, publicado em 15/10/2026, com 3 documentos de alteração publicados depois",
     "vagas": "1 vaga",
     "areas": "Jornalismo Audiovisual e Jornalismo de Dados",
     "campi": "Departamento de Comunicação Social, do Centro de Ciências Humanas, Letras e Artes",
@@ -72893,6 +72901,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-11",
+        "documento": "Resultado Final do Concurso",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-12",
         "documento": "Edital de 11 de novembro de 2026, Retificação do Edital nº 59/2026",
         "muda": "prova escrita e prova didática"
@@ -72914,7 +72927,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "59/2026",
       "publicacao": "2026-10-15",
-      "alteracoes": 2
+      "alteracoes": 3
     },
     "vagas_total": 1
   },
@@ -101262,7 +101275,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-13",
       "fim": "2026-12-14",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 286,00"
     },
     "etapas": [
@@ -117117,7 +117130,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-15",
       "fim": "2027-01-18",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 170,00. Pedido de isenção de 15/12 a 18/12"
     },
     "etapas": [
@@ -117179,7 +117192,22 @@ window.CONCURSOS = [
       "inicio": "2027-03-14",
       "fim": "2027-04-16"
     },
-    "no_radar_desde": "2026-12-14",
+    "logo": "iffluminense.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "412",
@@ -117360,8 +117388,8 @@ window.CONCURSOS = [
             "carater": "exigida"
           },
           {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
+            "curso": "Ciências da Educação",
+            "familia": "Educação",
             "carater": "exigida"
           }
         ],
@@ -117712,21 +117740,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Biológicas",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-14",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -117788,9 +117803,6 @@ window.CONCURSOS = [
       ],
       "formula": "Nota Final = soma das pontuações obtidas nas Provas Objetiva (até 50), de Desempenho Didático (até 30) e de Títulos (até 20), total máximo de 100 pontos (15.2 e Tabela 10.1)"
     },
-    "logo": "iffluminense.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [
       "Prova objetiva: as partes somam 70 questões, mas o total declarado é 60. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
@@ -117809,5 +117821,353 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 40
+  },
+  {
+    "id": "uerj-1881-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "História/História Antiga e Medieval",
+    "campi": "Duque de Caxias - RJ e Centro de Educação e Humanidades; Faculdade de Educação da Baixada Fluminense; Departamento de História",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2026-12-14",
+      "fim": "2027-01-20",
+      "situacao": "aberta",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-01"
+        },
+        "detalhe": {
+          "duracao": "6 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-07"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-08"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-01",
+      "fim": "2027-04-07"
+    },
+    "no_radar_desde": "2026-12-15",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "História/História Antiga e Medieval",
+        "campus": "Centro de Educação e Humanidades; Faculdade de Educação da Baixada Fluminense; Departamento de História",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de mestre/doutor em História OU Arqueologia OU Ciências Sociais, obtido em curso de pósgraduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em História, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1"
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [],
+    "familias_pos": [],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos e, por fim, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1881-2026"
+      ],
+      "extraido_em": "2026-12-14",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufv-68-2026",
+    "sigla": "UFV",
+    "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 68/2026",
+    "vagas": "1 vaga",
+    "areas": "Algoritmos, Estruturas de Dados e Fundamentos de Computação",
+    "campi": "Instituto de Ciências Exatas e Tecnológicas, do Campus Rio Paranaíba",
+    "titulacao": "Mestrado",
+    "regime": "Dedicação Exclusiva (DE)",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva (DE)",
+    "banca": "Comissão própria da UFV",
+    "link_oficial": "https://www.ufv.br/soc",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova de Conhecimento",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-15"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova de Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-17",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "50 minutos, com tolerância de 10 para mais ou para menos",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: I - Foco no ponto sorteado, aspecto passível de eliminação do…; II - Atualidade e exatidão de conteúdo, conceitos e informações; III - Coerência das estratégias didáticas com os objetivos e…; IV - Domínio do tema, segurança e clareza na apresentação da aula; V - Adequação na distribuição do tempo para abordagem dos tópicos da…; VI - Qualidade e utilização eficiente dos recursos didáticos; VII - Capacidade de análise e síntese do conteúdo tratado; VIII - Utilização de exemplos significativos",
+          "recursos": "Fornecidos: retroprojetor, projetor (tipo data show), quadro de giz ou quadro branco e computador. Proibidos: outro material didático diferente daquele entregue ao presidente da Banca. O candidato pode usar recursos próprios (todos os candidatos entregarão ao presidente da Banca todos os recursos didáticos para uso na prova de didática, inclusive dispositivos eletrônicos ou computador pessoal, se for o caso)"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de Defesa de Projeto em Pesquisa",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-18",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-15",
+      "fim": "2027-02-17"
+    },
+    "no_radar_desde": "2026-12-15",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Algoritmos, Estruturas de Dados e Fundamentos de Computação",
+        "campus": "Instituto de Ciências Exatas e Tecnológicas, do Campus Rio Paranaíba",
+        "vagas": 1,
+        "requisito": "Mestrado ou Doutorado em Ciência da Computação, Sistemas de Informação, ou Engenharia da Computação.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva (DE)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Computação"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "vb": 6397.19,
+          "rt": 3198.59
+        }
+      ],
+      "fonte": "item 2.2, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "minimo": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
+    },
+    "logo": "ufv.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufv-68-2026"
+      ],
+      "extraido_em": "2026-12-14",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "68/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   }
 ];
