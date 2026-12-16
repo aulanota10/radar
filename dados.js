@@ -14359,7 +14359,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Regional do Cariri",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 12 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 13 documentos de alteração publicados depois",
     "vagas": "26 vagas",
     "areas": "18 áreas, entre elas ASSISTÊNCIA EM ENFERMAGEM, CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/ SEMIOLOGIA/ INTERNATO, IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA CLÍNICA / INTERNATO, HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA / ANATOMIA PATOLÓGICA / INTERNATO e CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/ FARMACOLOGIA / INTERNATO",
     "campi": "CCBS - ENFERMAGEM, CCBS - MEDICINA, CH - LÍNGUAS E LITERATURAS e CH - CIÊNCIAS SOCIAIS",
@@ -15391,6 +15391,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-15",
+        "documento": "Ordem de Serviço nº 077/2026",
+        "muda": "datas"
+      },
+      {
         "data": "2026-12-10",
         "documento": "Anexo II, Cronograma de Execução do Concurso (Retificado), setores TGP, Assistência em…",
         "muda": "datas da prova de títulos e datas"
@@ -15444,11 +15449,6 @@ window.CONCURSOS = [
         "data": "2026-08-05",
         "documento": "Corrigenda nº 01 do Edital nº 02/2026-GR/URCA",
         "muda": "vagas, prova escrita, prova de títulos e banca e outros pontos"
-      },
-      {
-        "data": "2026-07-14",
-        "documento": "Comunicado I",
-        "muda": "datas e inscrição"
       }
     ],
     "inscritos": {
@@ -15486,7 +15486,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "02/2026",
       "publicacao": "2026-06-22",
-      "alteracoes": 12
+      "alteracoes": 13
     },
     "vagas_total": 26
   },
@@ -44255,6 +44255,11 @@ window.CONCURSOS = [
             "curso": "Medicina",
             "familia": "Saúde",
             "carater": "exigida"
+          },
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -44278,7 +44283,7 @@ window.CONCURSOS = [
           },
           {
             "nivel": "mestrado",
-            "area_literal": "Saúde",
+            "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
             "afins": false,
@@ -44290,6 +44295,69 @@ window.CONCURSOS = [
             "area_literal": "Pedagogia",
             "curso": null,
             "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -53302,6 +53370,11 @@ window.CONCURSOS = [
             "curso": "Odontologia",
             "familia": "Saúde",
             "carater": "exigida"
+          },
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -53316,9 +53389,72 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Saúde",
+            "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Endodontia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83418,9 +83554,12 @@ window.CONCURSOS = [
     "formacoes": [],
     "familias_pos": [
       "Saúde",
+      "Biológicas",
+      "Agrárias",
       "Exatas",
       "Educação",
-      "Letras"
+      "Letras",
+      "Sociais Aplicadas"
     ],
     "areas_formacoes": [
       {
@@ -83742,14 +83881,73 @@ window.CONCURSOS = [
             "curso": "Odontologia",
             "familia": "Saúde",
             "carater": "exigida"
+          },
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
           {
             "nivel": "doutorado",
-            "area_literal": "Saúde",
+            "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -83766,6 +83964,11 @@ window.CONCURSOS = [
         "regime": "40 horas semanais com regime de dedicação exclusiva",
         "fonte": "3.3, p. 4",
         "formacoes": [
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
           {
             "curso": "Odontologia",
             "familia": "Saúde",
@@ -83793,9 +83996,81 @@ window.CONCURSOS = [
           },
           {
             "nivel": "doutorado",
-            "area_literal": "Saúde",
+            "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Cirurgia e Traumatologia Bucomaxilofaciais",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Cirurgia e Traumatologia Bucomaxilofaciais",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -84245,6 +84520,7 @@ window.CONCURSOS = [
     "familias_pos": [
       "Saúde",
       "Biológicas",
+      "Agrárias",
       "Computação",
       "Engenharias",
       "Sociais Aplicadas"
@@ -84539,6 +84815,36 @@ window.CONCURSOS = [
             "curso": "Serviço Social",
             "familia": "Sociais Aplicadas",
             "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84559,6 +84865,60 @@ window.CONCURSOS = [
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -84572,6 +84932,36 @@ window.CONCURSOS = [
         "regime": "40 horas com dedicação exclusiva",
         "fonte": "Quadro de especificação de vagas, p. 1",
         "formacoes": [
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
           {
             "curso": "Ciências da Saúde",
             "familia": "Saúde",
@@ -84619,6 +85009,60 @@ window.CONCURSOS = [
             "curso": null,
             "familia": "Biológicas",
             "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -84700,6 +85144,36 @@ window.CONCURSOS = [
             "curso": "Serviço Social",
             "familia": "Sociais Aplicadas",
             "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84718,6 +85192,60 @@ window.CONCURSOS = [
             "curso": null,
             "familia": "Biológicas",
             "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -84899,6 +85427,36 @@ window.CONCURSOS = [
             "curso": "Serviço Social",
             "familia": "Sociais Aplicadas",
             "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -84919,6 +85477,60 @@ window.CONCURSOS = [
             "afins": true,
             "qualquer_area": false,
             "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
           }
         ]
       },
@@ -84932,6 +85544,41 @@ window.CONCURSOS = [
         "regime": "40 horas com dedicação exclusiva",
         "fonte": "Quadro de especificação de vagas, p. 2",
         "formacoes": [
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
           {
             "curso": "Ciências da Saúde",
             "familia": "Saúde",
@@ -84984,6 +85631,60 @@ window.CONCURSOS = [
             "curso": null,
             "familia": "Biológicas",
             "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -85092,6 +85793,36 @@ window.CONCURSOS = [
             "curso": "Serviço Social",
             "familia": "Sociais Aplicadas",
             "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -85110,6 +85841,60 @@ window.CONCURSOS = [
             "curso": null,
             "familia": "Biológicas",
             "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
           }
@@ -115697,6 +116482,11 @@ window.CONCURSOS = [
             "curso": "Enfermagem",
             "familia": "Saúde",
             "carater": "exigida"
+          },
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -115705,6 +116495,60 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -115750,6 +116594,36 @@ window.CONCURSOS = [
             "curso": "Medicina Veterinária",
             "familia": "Agrárias",
             "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Serviço Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
           }
         ],
         "titulacoes": [
@@ -115758,6 +116632,60 @@ window.CONCURSOS = [
             "area_literal": "Ciências da Saúde",
             "curso": null,
             "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas III",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina Veterinária",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -118255,7 +119183,16 @@ window.CONCURSOS = [
       "inicio": "2027-02-25",
       "fim": "2027-03-03"
     },
-    "no_radar_desde": "2026-12-16",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Humanas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Humanas",
+      "Educação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -118295,14 +119232,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Humanas"
-    ],
-    "familias_pos": [
-      "Humanas",
-      "Educação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-16",
     "nota_final": {
       "fases": [
         {
@@ -118323,9 +119254,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos e, por fim, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -118415,7 +119343,17 @@ window.CONCURSOS = [
       "inicio": "2027-03-22",
       "fim": "2027-03-25"
     },
-    "no_radar_desde": "2026-12-16",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Exatas",
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Computação",
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -118530,15 +119468,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Exatas",
-      "Engenharias"
-    ],
-    "familias_pos": [
-      "Computação",
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-16",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -118570,9 +119501,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -118670,7 +119598,15 @@ window.CONCURSOS = [
       "inicio": "2027-03-08",
       "fim": "2027-03-11"
     },
-    "no_radar_desde": "2026-12-16",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -118701,13 +119637,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-16",
     "nota_final": {
       "fases": [
         {
@@ -118728,9 +119659,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, sucessivamente, maior idade a partir dos 60 (sessenta) anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com idade inferior a 60 (sessenta) anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -118739,6 +119667,368 @@ window.CONCURSOS = [
         "uerj-1886-2026"
       ],
       "extraido_em": "2026-12-15",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1883-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Teleinformática",
+    "campi": "Rio de Janeiro-RJ e Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Eletrônica e de Telecomunicações",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 6.950,85 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-19",
+      "fim": "2027-02-22",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-07"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-09"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-10"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-06-07",
+      "fim": "2027-06-09"
+    },
+    "no_radar_desde": "2026-12-16",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Teleinformática",
+        "campus": "Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Eletrônica e de Telecomunicações",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em Engenharia ou Ciência da Computação ou Informática ou Matemática, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Engenharia ou Ciência da Computação ou Informática ou Matemática, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Informática",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Informática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Exatas",
+      "Computação",
+      "Engenharias"
+    ],
+    "familias_pos": [
+      "Exatas",
+      "Computação",
+      "Engenharias"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-27",
+        "documento": "AVISO DE ALTERAÇÃO DE ITEM DO EDITAL REFERENTE AO VALOR DA TAXA DE INSCRIÇÃO DO CERTAME",
+        "muda": "inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1883-2026"
+      ],
+      "extraido_em": "2026-12-16",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1884-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Sistemas Eletrônicos de Medida e de Controle, Subárea: Controle, Instrumentação e Robótica (código CNPq: 3.04.02.05-0)",
+    "campi": "Rio de Janeiro-RJ e Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Eletrônica e Telecomunicações",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 6.950,85 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-19",
+      "fim": "2027-02-22",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-07"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-09"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-10"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-06-07",
+      "fim": "2027-06-09"
+    },
+    "no_radar_desde": "2026-12-16",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Sistemas Eletrônicos de Medida e de Controle, Subárea: Controle, Instrumentação e Robótica (código CNPq: 3.04.02.05-0)",
+        "campus": "Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Eletrônica e Telecomunicações",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em Engenharia, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Engenharia, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "familias_pos": [
+      "Engenharias"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-27",
+        "documento": "AVISO DE ALTERAÇÃO DE ITEM DO EDITAL REFERENTE AO VALOR DA TAXA DE INSCRIÇÃO DO CERTAME",
+        "muda": "inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1884-2026"
+      ],
+      "extraido_em": "2026-12-16",
       "em_conferencia": true
     },
     "edital": {
