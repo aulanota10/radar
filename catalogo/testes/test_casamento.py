@@ -418,6 +418,19 @@ class NomesDaConfirmacao(unittest.TestCase):
         self.assertEqual(nivel(vaga(([grad("Análise de Sistemas")], [])), perfil([("Análise e Desenvolvimento de Sistemas", "tecnologo")])), "depende_da_banca")
 
 
+class CondicaoSemTese(unittest.TestCase):  # UFABC 53, vaga 52
+    def test_qualquer_doutor_com_condicao_que_nao_e_tese(self):
+        e = exig(["doutorado"], tese=True)
+        e["nota"] = "além do título de doutor, o edital exige formação comprovada em Libras"
+        v = vaga(("qualquer", [e]))
+        v["area_conhecimento"] = "Libras"
+        r, _ = C.avaliar_vaga(cat, v, perfil([("Física", None)], [pos("doutorado", "Física")]))
+        self.assertEqual(C.NOME_NIVEL[r.nivel], "depende_da_banca")
+        self.assertIn("depende da banca: além do título de doutor", " ".join(r.motivos))
+        e["nota"] = "tese em Libras"
+        self.assertEqual(nivel(v, perfil([("Física", None)], [pos("doutorado", "Física")])), "nao_serve")
+
+
 class Vaga(unittest.TestCase):
     def test_ambiguo_rebaixa(self):
         v = vaga(([grad("Química")], []), ambiguo=True, nota="duas leituras")

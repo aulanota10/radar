@@ -528,8 +528,9 @@ def comparar_exigencia(cat, e, p, area_vaga=None, graduacoes=()):
     if r.nivel == PODE and not e.get("tese_na_area") and "nfase" in (e.get("nota") or ""):
         r = R(DEPENDE, *r.motivos, "o edital pede ênfase num tema: " + e["nota"])
     if r.nivel > NAO and e.get("tese_na_area") and e.get("nota"):
-        if not e.get("areas") and area_vaga:
-            # qualquer doutorado, desde que com tese num tema: o tema tem de ter relação com o programa
+        if not e.get("areas") and area_vaga and {"tese", "teses", "dissertacao", "dissertacoes"} & set(chave(e["nota"]).split()):
+            # qualquer doutorado, desde que com tese num tema: o tema tem de ter relação com o programa. Não vale para
+            # condição que não é tese (UFABC 53, vaga 52: doutor de qualquer área com formação em Libras)
             alvo = cat.areas_do_tema(area_vaga, "pos")
             areas_c, dec = areas_do_candidato(cat, p.get("programa"), p.get("area_capes"), "pos")
             tema, prog = chave(area_vaga), chave(p.get("programa") or "")
