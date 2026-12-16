@@ -7,6 +7,9 @@ A página de datas da área segue assim a mesma regra dos avisos por construçã
 de evento pontual sai como "período provável", evento só de cota vem marcado para a área mostrar só a quem
 marcou cota, e etapa interna da comissão não sai.
 
+Desde 16/12/2026 cada vaga de edital com inscrição aberta ou por abrir leva também a leitura do requisito
+(requisito_interpretado) e as datas de inscrição da própria vaga, para o botão "Buscar concursos para mim" da área.
+
 A execução é sempre linha de base (sem estado anterior): não gera aviso e não toca em alertas/estado.
 
 Uso:
@@ -19,6 +22,8 @@ import argparse, datetime as dt, json, os, re, subprocess, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import agenda  # noqa: E402
+import concurso_novo  # noqa: E402  (põe catalogo/ no caminho; daqui vêm as datas de inscrição de cada vaga)
+from casamento import codigo_vaga, fim_inscricao  # noqa: E402
 
 VERSAO = 1
 FORA = {"suspensao", "retomada", "cancelamento", "publicacao_edital"}
@@ -132,13 +137,52 @@ def requisitos(c):
     return out
 
 
-def areas_do_concurso(c, canceladas):
+NA_BUSCA_SEM_DATA = {"aberta", "abre_em_breve"}
+
+
+def _sem_sigla_na_leitura(x):
+    """Só as notas e as outras exigências da leitura do requisito são texto para o aluno; nomes de área ficam."""
+    if isinstance(x, dict):
+        return {k: (sem_sigla(w) if k == "nota" and isinstance(w, str)
+                    else [sem_sigla(i) if isinstance(i, str) else i for i in w] if k == "outras_exigencias" and isinstance(w, list)
+                    else _sem_sigla_na_leitura(w)) for k, w in x.items()}
+    if isinstance(x, list):
+        return [_sem_sigla_na_leitura(i) for i in x]
+    return x
+
+
+def vagas_da_busca(c, situacao_radar, canceladas, hoje):
+    """{código: campos} das vagas que entram em "Buscar concursos para mim" (decisão do Samuel de 16/12/2026: só
+    edital com inscrição aberta ou por abrir). Vale a data da própria vaga na extração, porque a situação do Radar
+    é a do conjunto (UERJ 2026 aberta com cada edital já encerrado); sem data na extração, vale a do Radar. Leva a
+    leitura do requisito, que a área casa com o Perfil, e as datas de inscrição da vaga."""
+    if agenda.situacao(c)[0] != "ativo":
+        return {}
+    out = {}
+    for v in c.get("vagas") or []:
+        cod = codigo_vaga(v)
+        if cod in out or cod in canceladas or not v.get("requisito_interpretado") \
+                or (v.get("vagas_imediatas") == 0 and not v.get("limite_aprovados")):
+            continue
+        fim = fim_inscricao(c, cod)
+        fim = str(fim)[:10] if fim else None
+        if not (fim >= hoje.isoformat() if fim else situacao_radar in NA_BUSCA_SEM_DATA):
+            continue
+        ini, hora = concurso_novo.inscricao(c, cod, fim)
+        out[cod] = {"inscricao_fim": fim, "inscricao_inicio": ini.isoformat() if ini else None, "hora_fim": hora,
+                    "requisito_interpretado": _sem_sigla_na_leitura(v["requisito_interpretado"])}
+    return out
+
+
+def areas_do_concurso(c, canceladas, situacao_radar=None, hoje=None):
     lot = agenda.lotacoes(c)
     req = requisitos(c)
+    busca = vagas_da_busca(c, situacao_radar, canceladas, hoje) if hoje else {}
     return [{"id": cod, "nome": str(agenda.val(nome) or f"área {cod}"),
              **({"unidade": lot[cod]} if lot.get(cod) else {}),
              **({"requisito": req[cod]} if req.get(cod) else {}),
-             **({"fora": True} if cod in canceladas else {})}
+             **({"fora": True} if cod in canceladas else {}),
+             **busca.get(cod, {})}
             for cod, nome in agenda.areas(c).items()]
 
 
@@ -149,7 +193,8 @@ def do_concurso(c, d, hoje):
     req = requisitos(c)
     item = {"nome": agenda.nome_concurso(c), "link": u if u.startswith("http") else d.get("link_oficial"),
             **({"requisito": next(iter(req.values()))} if len(set(req.values())) == 1 and req else {}),
-            "situacao": sit, "eventos": sem_repetidas(evs), "areas": areas_do_concurso(c, canceladas)}
+            "situacao": sit, "eventos": sem_repetidas(evs),
+            "areas": areas_do_concurso(c, canceladas, (d.get("inscricao") or {}).get("situacao"), hoje)}
     fuso = agenda.nota_fuso(c, onde="desta página")
     if fuso:
         item["fuso"] = fuso

@@ -23,12 +23,12 @@ def vaga(cod, nome, req=None):
 def montar(concursos, dados, pacotes=None):
     """concursos: {slug: (vagas, eventos)}; devolve a exportação sobre um vigia falso."""
     with tempfile.TemporaryDirectory() as v:
-        for slug, (vagas, eventos) in concursos.items():
+        for slug, (vagas, eventos, *extra) in concursos.items():
             os.makedirs(os.path.join(v, "extracoes", slug))
             evs = [dict({"estado": "vigente", "escopo": "geral", "id": f"ev-{k:04d}"}, **e) for k, e in enumerate(eventos, 1)]
             with open(os.path.join(v, "extracoes", slug, f"concurso-{slug}.json"), "w") as fh:
                 json.dump({"sigla": "TESTE", "numero_edital": "1/2026", "url_oficial": "https://exemplo.edu.br/c",
-                           "vagas": vagas, "eventos": evs}, fh)
+                           "vagas": vagas, "eventos": evs, **(extra[0] if extra else {})}, fh)
         if pacotes:
             with open(os.path.join(v, "extracoes", "pacotes.json"), "w") as fh:
                 json.dump(pacotes, fh)
@@ -154,3 +154,34 @@ class Requisito(unittest.TestCase):
         areas = {a["id"]: a for a in d["concursos"][0]["areas"]}
         self.assertEqual(areas["16"]["requisito"], "Licenciatura em Letras")
         self.assertNotIn("requisito", areas["05"])
+
+
+def ri(curso):
+    return {"caminhos": [{"graduacao": [{"nome": curso, "grau": None, "habilitacao": None, "escala": "curso"}],
+                          "graduacao_qualquer": False, "graduacao_afins": False, "exigencias": [],
+                          "outras_exigencias": ["prova de desempenho didático (PDD) eliminatória"]}],
+            "ambiguo": False, "nota": None}
+
+
+class Busca(unittest.TestCase):  # "Buscar concursos para mim", decisão do Samuel de 16/12/2026
+    def areas(self, fim, situacao):
+        vagas = [dict(vaga("01", "Letras"), requisito_interpretado=ri("Letras")), vaga("02", "Química")]
+        insc = {"inscricao": {"padrao": {"inscricao_inicio": {"valor": "2026-11-01"}, "inscricao_fim": {"valor": fim}}}} if fim else {}
+        d = montar({"ifx-1-2026": (vagas, [], insc)}, [{"id": "ifx-1-2026", "sigla": "IFX", "inscricao": {"situacao": situacao}}])
+        return {a["id"]: a for a in d["concursos"][0]["areas"]}
+
+    def test_vaga_com_inscricao_aberta_leva_a_leitura_e_as_datas(self):
+        a = self.areas("2026-12-20", "encerrada")
+        self.assertEqual((a["01"]["inscricao_inicio"], a["01"]["inscricao_fim"]), ("2026-11-01", "2026-12-20"))
+        self.assertEqual(a["01"]["requisito_interpretado"]["caminhos"][0]["graduacao"][0]["nome"], "Letras")
+        self.assertEqual(a["01"]["requisito_interpretado"]["caminhos"][0]["outras_exigencias"], ["prova de desempenho didático eliminatória"])
+        self.assertNotIn("requisito_interpretado", a["02"])  # vaga sem leitura não entra
+
+    def test_vale_a_data_da_vaga_e_nao_a_situacao_do_radar(self):  # UERJ 2026: o conjunto aberto, o edital encerrado
+        a = self.areas("2026-12-09", "aberta")
+        self.assertNotIn("requisito_interpretado", a["01"])
+
+    def test_sem_data_vale_a_situacao_do_radar(self):
+        self.assertIn("requisito_interpretado", self.areas(None, "abre_em_breve")["01"])
+        self.assertNotIn("requisito_interpretado", self.areas(None, "consultar")["01"])
+        self.assertNotIn("requisito_interpretado", self.areas(None, "encerrada")["01"])
