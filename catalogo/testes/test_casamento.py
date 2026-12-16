@@ -189,7 +189,7 @@ class Pos(unittest.TestCase):
         v = vaga(("qualquer", [exig(["doutorado"], "Química", afins=True)]))
         self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Química")])), "pode_servir")
         self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Físico-Química")])), "depende_da_banca")
-        self.assertEqual(nivel(v, perfil(self.P, [pos("doutorado", "Direito")])), "nao_serve")
+        self.assertEqual(nivel(v, perfil([("Direito", "bacharelado")], [pos("doutorado", "Direito")])), "nao_serve")
 
     def test_afins_mesma_grande_area_depende(self):
         # conferência de dezembro/2026: área vizinha da mesma grande área fica a juízo da banca
@@ -289,6 +289,84 @@ class Rodada6(unittest.TestCase):
         self.assertEqual(nivel(v, p), "depende_da_banca")
         sem_mestrado = perfil([("Enfermagem", "bacharelado")], [])
         self.assertEqual(nivel(v, sem_mestrado), "nao_serve")
+
+
+class Decisoes16Dez(unittest.TestCase):
+    """Decisões do Samuel de 16/12/2026, etapa 1 da liberação do alerta de concurso novo."""
+
+    def afins(self, pedida, curso, programa, n="doutorado", niveis=("doutorado",), **k):
+        v = vaga(("qualquer", [exig(list(niveis), pedida, afins=k.pop("afins", True))]))
+        return nivel(v, perfil([(curso, None)], [pos(n, programa, **k)]))
+
+    def test_grande_area_vizinha_depende(self):
+        self.assertEqual(self.afins("Ciência Política", "Direito", "Direito"), "depende_da_banca")  # UFG 22, vaga 11
+        self.assertEqual(self.afins("Farmacologia", "Enfermagem", "Enfermagem"), "depende_da_banca")
+        self.assertEqual(self.afins("Engenharia de Bioprocessos", "Farmácia", "Ciências Farmacêuticas"), "depende_da_banca")
+        self.assertEqual(self.afins("Ciência Política", "Direito", "Direito", afins=False), "nao_serve")
+
+    def test_grande_area_distante_nao_serve(self):
+        self.assertEqual(self.afins("Zoologia", "Letras", "Linguística"), "nao_serve")
+        self.assertEqual(self.afins("Letras", "Engenharia Mecânica", "Engenharia Mecânica"), "nao_serve")
+        self.assertEqual(self.afins("Educação", "Física", "Física"), "nao_serve")  # custo conhecido: Exatas e Humanas ficou fora
+
+    def test_multidisciplinar_e_vizinha_de_todas(self):
+        self.assertEqual(self.afins("Física", "Pedagogia", "Ensino de Ciências e Matemática"), "depende_da_banca")
+
+    def test_graduacao_na_grande_area_pedida_depende(self):
+        self.assertEqual(self.afins("Física", "Física", "Educação"), "depende_da_banca")
+        self.assertEqual(self.afins("Física", "Pedagogia", "Educação"), "nao_serve")
+
+    def test_afinidade_nao_dispensa_o_nivel_nem_alcanca_a_residencia(self):
+        self.assertEqual(self.afins("Ciência Política", "Direito", "Direito", n="mestrado"), "nao_serve")
+        self.assertEqual(self.afins("Farmacologia", "Medicina", "Cardiologia", n="residencia"), "nao_serve")
+        self.assertEqual(self.afins("Cardiologia", "Ciências Biológicas", "Genética", niveis=("residencia",)), "nao_serve")
+
+    def test_area_declarada_decide_a_vizinhanca(self):
+        self.assertEqual(self.afins("Zoologia", "Letras", "Estudos de Linguagens", area_capes="Linguística e Literatura"), "nao_serve")
+
+    def test_pares_usam_as_grandes_areas_do_catalogo(self):
+        do_catalogo = {C.chave(a["grande_area"]) for a in cat.areas.values()}
+        self.assertEqual(len(C.VIZINHAS), 13)
+        self.assertTrue({x for par in C.VIZINHAS for x in par} <= do_catalogo)
+        self.assertIn(C.MULTIDISCIPLINAR, do_catalogo)
+
+    def test_nome_de_grande_area_como_curso(self):
+        eng = vaga(([grad("Engenharia")], []))
+        self.assertEqual(nivel(eng, perfil([("Engenharia Civil", "bacharelado")])), "pode_servir")
+        self.assertEqual(nivel(eng, perfil([("Mecatrônica", "bacharelado")])), "depende_da_banca")
+        self.assertEqual(nivel(eng, perfil([("Mecatrônica", "tecnologo")])), "nao_serve")
+        self.assertEqual(nivel(eng, perfil([("Direito", "bacharelado")])), "nao_serve")
+        hum = vaga(([grad("Ciências Humanas", "licenciatura")], []))  # IFSP 183, vaga 11
+        self.assertEqual(nivel(hum, perfil([("História", "licenciatura")])), "depende_da_banca")
+        self.assertEqual(nivel(hum, perfil([("História", "bacharelado")])), "nao_serve")
+        hab = vaga(([grad("Ciências Humanas", "licenciatura", habilitacao="História")], []))  # UFMA 400, vaga 30
+        self.assertEqual(nivel(hab, perfil([("Filosofia", "licenciatura")])), "nao_serve")
+
+    def test_motivo_so_fala_em_tese_quando_o_edital_fala(self):
+        def motivos(nota):
+            e = exig(["doutorado"], area("Psicologia"), tese=True)
+            e["nota"] = nota
+            r, _ = C.avaliar_vaga(cat, vaga(("qualquer", [e])), perfil([("Psicologia", None)], [pos("doutorado", "Psicologia")]))
+            self.assertEqual(C.NOME_NIVEL[r.nivel], "depende_da_banca")
+            return " ".join(r.motivos)
+        self.assertNotIn("tese", motivos("a afinidade com a área da vaga é julgada pela banca"))
+        self.assertIn("depende da banca: a afinidade", motivos("a afinidade com a área da vaga é julgada pela banca"))
+        self.assertIn("tese ou dissertação", motivos("tese na área de Psicologia Hospitalar"))
+
+
+    def test_titulo_na_area_da_saude(self):  # UFMA 400, vaga 23
+        saude = exig(["doutorado"], area("Ciências da Saúde", "grande_area_capes"))
+        viz = exig(["doutorado"], area("Ciências Biológicas I", "area_capes"), area("Psicologia", "area_capes"), tese=True)
+        viz["nota"] = "o edital pede título na área da Saúde e não remete à tabela da CAPES; se o programa, de área vizinha, conta como da Saúde fica a juízo da banca"
+        v = vaga(("qualquer", [saude]), ("qualquer", [viz]))
+        bio = [("Biomedicina", None)]
+        self.assertEqual(nivel(v, perfil(bio, [pos("doutorado", "Enfermagem")])), "pode_servir")
+        self.assertEqual(nivel(v, perfil(bio, [pos("doutorado", "Genética", area_capes="Ciências Biológicas I")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil(bio, [pos("doutorado", "História")])), "nao_serve")
+        r, _ = C.avaliar_vaga(cat, v, perfil(bio, [pos("doutorado", "Genética")]))
+        self.assertEqual(C.NOME_NIVEL[r.nivel], "depende_da_banca")
+        self.assertNotIn("o edital pede a área", " ".join(r.motivos))
+        self.assertIn("não remete à tabela da CAPES", " ".join(r.motivos))
 
 
 class Vaga(unittest.TestCase):

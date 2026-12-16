@@ -50,6 +50,22 @@ NOME_NIVEL = {PODE: "pode_servir", DEPENDE: "depende_da_banca", NAO: "nao_serve"
 NIVEIS_POS = {"especializacao", "residencia", "certificacao", "mestrado", "doutorado", "livre_docencia"}
 GRAUS = {"licenciatura", "bacharelado", "tecnologo", None}
 
+# Grandes áreas vizinhas (decisão do Samuel de 16/12/2026). Quando o edital aceita "áreas afins" e o programa
+# do candidato é de uma grande área vizinha da pedida, a afinidade fica a juízo da banca. A lista é mantida à
+# mão e só muda com decisão dele. O par Exatas e Humanas foi medido e ficou fora: quase tudo o que trazia não
+# tinha sentido (Filosofia em Geodésia). Multidisciplinar não está aqui porque é vizinha de todas.
+_PARES_VIZINHOS = (
+    ("Ciências Humanas", "Ciências Sociais Aplicadas"), ("Ciências Humanas", "Linguística, Letras e Artes"),
+    ("Ciências Humanas", "Ciências da Saúde"), ("Ciências Sociais Aplicadas", "Linguística, Letras e Artes"),
+    ("Ciências Sociais Aplicadas", "Engenharias"), ("Ciências Sociais Aplicadas", "Ciências da Saúde"),
+    ("Ciências Biológicas", "Ciências da Saúde"), ("Ciências Biológicas", "Ciências Agrárias"),
+    ("Ciências Biológicas", "Ciências Exatas e da Terra"), ("Engenharias", "Ciências Exatas e da Terra"),
+    ("Engenharias", "Ciências Agrárias"), ("Engenharias", "Ciências da Saúde"),
+    ("Ciências da Saúde", "Ciências Agrárias"),
+)
+VIZINHAS = {frozenset((chave(a), chave(b))) for a, b in _PARES_VIZINHOS}
+MULTIDISCIPLINAR = chave("Multidisciplinar")
+
 
 class R:
     """Resultado de uma comparação: nível e motivos."""
@@ -253,6 +269,14 @@ def _uma_graduacao(cat, g, cg, afins):
         if _mesma_grande_area(cat, nome, None, fc):
             r = _grau(g, cg)
             return R(min(DEPENDE, r.nivel), f"o edital aceita graduação afim a {nome}, e seu curso é da mesma grande área; a afinidade fica a juízo da banca", *r.motivos)
+    if esc == "curso" and not g.get("habilitacao") and cg.get("grau") != "tecnologo" \
+            and (cat.resolver(nome, "graduacao") or {}).get("tipo") == "grande_area":
+        # decisão de 16/12/2026: "Graduação em Engenharia" ou "Licenciatura em Ciências Humanas" pode ser o curso com
+        # esse nome ou qualquer curso da área; com habilitação ("Ciências Humanas com habilitação em História") é o curso
+        fc = cat.resolver(curso, "graduacao") or {}
+        r = _grau(g, cg)
+        if r.nivel > NAO and fc.get("grande_area") and fc["grande_area"] == cat.grande_area_de(nome):
+            return R(DEPENDE, f"o edital cita {nome}, que pode ser um curso ou a área toda, e {curso} é dessa área; confira se a banca aceita", *r.motivos)
     return R(NAO)
 
 
@@ -295,7 +319,7 @@ def _area_exata(cat, nome, dec, areas_c, prog):
     return None
 
 
-def comparar_area(cat, e, p):
+def comparar_area(cat, e, p, graduacoes=()):
     """Compara as áreas de uma exigência com um título do candidato. As aproximações
     (recorte do nome, tabela do CNPq, área do concurso) valem só para mestrado e
     doutorado: residência e especialização exigem a especialidade pelo nome."""
@@ -413,7 +437,36 @@ def comparar_area(cat, e, p):
         for a in areas:  # mesma regra da graduação: nome que o catálogo não sabe ler não vale "não serve"
             if a.get("nome") and cat.incerto(a["nome"], "pos"):
                 return R(DEPENDE, _nao_sei_ler(cat, a["nome"]))
+        return _area_vizinha(cat, e, p, graduacoes) or m
     return m
+
+
+def _area_vizinha(cat, e, p, graduacoes):
+    """Decisão do Samuel de 16/12/2026: o edital aceita áreas afins, o candidato tem mestrado ou doutorado no nível
+    pedido e o programa dele é de outra grande área. Fica a juízo da banca quando as duas grandes áreas são vizinhas,
+    quando uma delas é a Multidisciplinar ou quando a graduação dele é da grande área pedida (o físico com doutorado
+    em Educação numa vaga de Física Médica). Fora disso continua "não serve"."""
+    niveis = set(e.get("niveis") or [])
+    if not e.get("afins") or p.get("nivel") not in ("mestrado", "doutorado") or not niveis & {"mestrado", "doutorado"} \
+            or niveis & {"residencia", "certificacao"}:
+        return None
+    prog = p.get("programa")
+    fp = cat.resolver(prog, "pos") or {}
+    if fp.get("tipo") == "especialidade_medica":
+        return None
+    dec = cat.area_avaliacao_exata(p["area_capes"]) if p.get("area_capes") else None
+    dele = chave((cat.areas[dec]["grande_area"] if dec else fp.get("grande_area")) or "")
+    pedidas = [(a["nome"], chave(cat.grande_area_de(a["nome"]) or "")) for a in e.get("areas") or [] if a.get("nome")]
+    pedidas = [(n, ga) for n, ga in pedidas if ga]
+    for nome, ga in pedidas:
+        if dele and (MULTIDISCIPLINAR in (dele, ga) or frozenset((dele, ga)) in VIZINHAS):
+            return R(DEPENDE, f"o edital aceita áreas afins a {nome}, e seu programa ({prog}) é de uma área próxima; a afinidade fica a juízo da banca")
+    for g in graduacoes:
+        ga_g = chave((cat.resolver(g.get("curso"), "graduacao") or {}).get("grande_area") or "")
+        for nome, ga in pedidas:
+            if ga_g == ga and ga != MULTIDISCIPLINAR:
+                return R(DEPENDE, f"o edital aceita áreas afins a {nome}, e sua graduação ({g['curso']}) é dessa grande área; a afinidade do seu {p['nivel']} fica a juízo da banca")
+    return None
 
 
 def _mesma_grande_area(cat, nome, dec, fp):
@@ -440,11 +493,11 @@ def _medica(cat, e):
     return False
 
 
-def comparar_exigencia(cat, e, p, area_vaga=None):
+def comparar_exigencia(cat, e, p, area_vaga=None, graduacoes=()):
     rn = comparar_nivel(e.get("niveis") or [], p, _medica(cat, e))
     if rn.nivel == NAO:
         return R(NAO)
-    ra = comparar_area(cat, e, p)
+    ra = comparar_area(cat, e, p, graduacoes)
     r = junta(rn, ra)
     if r.nivel > NAO and e.get("tese_na_area") and not e.get("nota") and area_vaga:
         # tese "na área do concurso": basta se a área do concurso é a do próprio título
@@ -464,8 +517,15 @@ def comparar_exigencia(cat, e, p, area_vaga=None):
                 return R(NAO, "o edital exige tese num tema fora da área do seu programa")
         sobra = _radicais(e["nota"]) - _radicais(" ".join(a.get("nome") or "" for a in e.get("areas") or [])) \
             - {"edita", "exige", "douto", "mestr", "tese", "defen", "disse", "area", "sem", "nomea", "progr", "que", "na", "no"}
-        if r.nivel == PODE and sobra:
+        # a mesma marca serve à alternativa que só vale sob condição (regra de 11/12/2026); aí o motivo não fala em tese
+        fala_em_tese = {"tese", "teses", "dissertacao", "dissertacoes"} & set(chave(e["nota"]).split())
+        if r.nivel == PODE and sobra and fala_em_tese:
             r = R(DEPENDE, *r.motivos, "o edital exige tese ou dissertação num tema específico: " + e["nota"])
+        elif sobra and not fala_em_tese:
+            # as áreas de uma alternativa dessas podem ser leitura nossa, e não o que o edital escreve: a condição
+            # aparece sempre, e o motivo não atribui a área ao edital
+            r = R(DEPENDE, *[re.sub(r"^o edital pede a área ([^;]+); pelo catálogo, (.+) está nela;", r"pelo catálogo, \2 fica na área \1;", m) for m in r.motivos],
+                  "depende da banca: " + e["nota"])
     if r.nivel > NAO and p.get("concluida") is False:
         r = R(DEPENDE, *r.motivos, f"seu {p['nivel']} está em curso; confira em que momento o edital exige o título (inscrição ou posse)")
     return r
@@ -481,7 +541,7 @@ def comparar_pos(cat, cam, perfil, area_vaga=None):
     # cada exigência cumulativa precisa de um título do candidato; o mesmo título pode
     # cobrir duas exigências da mesma área (o doutorado em Música cobre "mestrado e
     # doutorado em Música"), e a área diferente impede o reaproveitamento sozinha
-    tabela = [[comparar_exigencia(cat, e, q, area_vaga) for q in pos] for e in exig]
+    tabela = [[comparar_exigencia(cat, e, q, area_vaga, perfil.get("graduacoes", [])) for q in pos] for e in exig]
     melhores = [melhor(linha) for linha in tabela]
     # certificação ("formação em", título de sociedade, complementação) que o perfil não
     # registra: o formulário não cobre bem esse tipo de título, então fica para o candidato conferir
