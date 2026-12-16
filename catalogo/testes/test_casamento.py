@@ -406,6 +406,18 @@ class Conferencia16Dez(unittest.TestCase):
         self.assertEqual(nivel(v, perfil([("Agronomia", "bacharelado")], [pos("doutorado", "Direito")])), "nao_serve")
 
 
+class NomesDaConfirmacao(unittest.TestCase):
+    """A regra "graduação fora da lista, mas da mesma área" foi testada em 16/12/2026 e reprovada na confirmação
+    (15 de 20 decisões erradas). Ficou só o par de nomes que a confirmação mostrou."""
+
+    def test_graduacao_da_mesma_area_fora_da_lista_continua_fora(self):
+        v = vaga(([grad("Ciência da Computação")], [exig(["mestrado"], area("Engenharia Elétrica"))]))
+        self.assertEqual(nivel(v, perfil([("Engenharia Elétrica", "bacharelado")], [pos("mestrado", "Engenharia Elétrica")])), "nao_serve")
+
+    def test_nomes_proximos_novos(self):  # UFMT 2, vagas 36 e 59
+        self.assertEqual(nivel(vaga(([grad("Análise de Sistemas")], [])), perfil([("Análise e Desenvolvimento de Sistemas", "tecnologo")])), "depende_da_banca")
+
+
 class Vaga(unittest.TestCase):
     def test_ambiguo_rebaixa(self):
         v = vaga(([grad("Química")], []), ambiguo=True, nota="duas leituras")
