@@ -1,31 +1,16 @@
 # Relatório do compilador do Radar · 16/12/2026
 
-138 concursos no dados.js gerado, 135 no publicado; 143 vieram das extrações.
+140 concursos no dados.js gerado, 138 no publicado; 145 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (13 concursos)
+## O que muda no Radar em relação ao publicado (8 concursos)
 
-**ufsm-221-2026**
+**urca-2026**
 - editais alterado
 
-**ifsuldeminas-188-2026**
-- editais alterado
-
-**unifal-002-2026**
-- Resultado final: sem data → 14/12/2026
-
-**uerj-259-2026**
-- inscrição: aberta → encerrada
-
-**uerj-1862-2026**
-- inscrição: aberta → encerrada
-
-**uerj-1880-2026**
+**uerj-1883-2026**
 - concurso novo no Radar
 
-**uerj-1882-2026**
-- concurso novo no Radar
-
-**uerj-1886-2026**
+**uerj-1884-2026**
 - concurso novo no Radar
 
 **furb-07-2026**
@@ -258,13 +243,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **ifg-02-2026**
 - texto corrigido após conferência (2026-12-07): campi
-
-## Dados novos trazidos pela extração (1 concursos)
-
-Etapas que estavam sem data no Radar e agora têm data publicada.
-
-**unifal-002-2026**
-- Resultado final agora tem data: 14/12/2026
 
 ## Mantido do dados.js anterior (23 concursos)
 
