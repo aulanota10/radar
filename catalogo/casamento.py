@@ -65,6 +65,7 @@ _PARES_VIZINHOS = (
 )
 VIZINHAS = {frozenset((chave(a), chave(b))) for a, b in _PARES_VIZINHOS}
 MULTIDISCIPLINAR = chave("Multidisciplinar")
+GRAD_VIZINHA = "seu curso é de uma área próxima"
 
 
 class R:
@@ -180,6 +181,7 @@ def comparar_graduacao(cat, cam, perfil):
             g = dict(g, grau=None)
         for cg in grads:
             rs.append(_uma_graduacao(cat, g, cg, cam.get("graduacao_afins")))
+    rs.sort(key=lambda r: any(GRAD_VIZINHA in x for x in r.motivos))  # entre iguais, a afinidade só de vizinhança fica por último
     m = melhor(rs)
     if m.nivel == NAO:
         # decisão de 12/12/2026 ("na dúvida, mostrar"): nome que o catálogo não sabe ler, ou que
@@ -269,6 +271,12 @@ def _uma_graduacao(cat, g, cg, afins):
         if _mesma_grande_area(cat, nome, None, fc):
             r = _grau(g, cg)
             return R(min(DEPENDE, r.nivel), f"o edital aceita graduação afim a {nome}, e seu curso é da mesma grande área; a afinidade fica a juízo da banca", *r.motivos)
+        # conferência de 16/12/2026: a regra das grandes áreas vizinhas vale também para a graduação afim
+        # (UFG 22, vaga 32: "Ciências Biológicas ou áreas afins" e o candidato é enfermeiro)
+        ga_n, ga_c = chave(cat.grande_area_de(nome) or ""), chave((fc or {}).get("grande_area") or "")
+        if ga_n and ga_c and frozenset((ga_n, ga_c)) in VIZINHAS:
+            r = _grau(g, cg)
+            return R(min(DEPENDE, r.nivel), f"o edital aceita graduação afim a {nome}, e seu curso é de uma área próxima; a afinidade fica a juízo da banca", *r.motivos)
     if esc == "curso" and not g.get("habilitacao") and cg.get("grau") != "tecnologo" \
             and (cat.resolver(nome, "graduacao") or {}).get("tipo") == "grande_area":
         # decisão de 16/12/2026: "Graduação em Engenharia" ou "Licenciatura em Ciências Humanas" pode ser o curso com
@@ -383,6 +391,11 @@ def comparar_area(cat, e, p, graduacoes=()):
                 if ga and fp and fp.get("grande_area") == ga:
                     teto = PODE if fp.get("confianca") == "alta" else DEPENDE
                     rs.append(R(teto, f"o edital pede a grande área {nome}, e {prog} está nela"))
+                elif ga and not dec and prog and (fp or {}).get("confianca") != "alta" and academico and any(
+                        (cat.resolver(g.get("curso"), "graduacao") or {}).get("grande_area") == ga for g in graduacoes):
+                    # conferência de 16/12/2026: o catálogo não sabe ao certo a área do programa e o candidato não a
+                    # declarou, mas a graduação dele é da grande área pedida (UFRB 01: agrônomo com doutorado em Agronegócio)
+                    rs.append(R(DEPENDE, f"o edital pede a grande área {nome}; não sabemos ao certo a área do seu programa ({prog}); confira a área de avaliação dele na CAPES"))
         fn = cat.resolver(nome, "pos") or {}
         especialidade = fn.get("tipo") == "especialidade_medica" and \
             bool(set(e.get("niveis") or []) & {"especializacao", "residencia"})
@@ -405,6 +418,14 @@ def comparar_area(cat, e, p, graduacoes=()):
                     rs.append(R(PODE, f"o edital pede Medicina, e seu programa está na área {dec}, como você declarou"))
                 else:
                     rs.append(R(DEPENDE, f"o edital pede {nome}; seu programa ({prog}) está na área de avaliação {dec}, que esse nome cobre; confira se a banca aceita"))
+        if aproximar and len(rs) == antes and not dec and set(e.get("niveis") or []) & {"mestrado", "doutorado"}:
+            # conferência de 16/12/2026: o mesmo nome amplo, quando o candidato não declarou a área e o catálogo sabe
+            # com confiança alta onde o programa fica (UFRRJ 56: "Doutorado em Letras" e o programa é Linguística)
+            fpc = cat.resolver(prog, "pos") or {}
+            cobre = cat.dados.get("guarda_chuva", {}).get(chave(nome), [])
+            conc_ok = not a.get("concentracao") or (p.get("concentracao") and _conc_bate(p["concentracao"], a["concentracao"]))
+            if fpc.get("confianca") == "alta" and fpc.get("area_avaliacao") in cobre and conc_ok:
+                rs.append(R(DEPENDE, f"o edital pede {nome}; pelo catálogo, seu programa ({prog}) fica na área de avaliação {fpc['area_avaliacao']}, que esse nome cobre; confira se a banca aceita"))
         if aproximar and len(rs) == antes and cat.e_subarea_de(prog, nome):
             rs.append(R(DEPENDE, f"pela tabela do CNPq, {prog} é subárea de {nome}"))
         if aproximar and len(rs) == antes and cat.e_subarea_de(nome, prog) \
@@ -562,6 +583,9 @@ def avaliar_vaga(cat, vaga, perfil):
     best, idx = R(NAO), None
     for i, cam in enumerate(ri.get("caminhos") or []):
         r = junta(comparar_graduacao(cat, cam, perfil), comparar_pos(cat, cam, perfil, vaga.get("area_conhecimento")))
+        # dois elos fracos não fazem um caminho: graduação só vizinha e pós só vizinha continua "não serve"
+        if any(GRAD_VIZINHA in m for m in r.motivos) and any("seu programa" in m and "é de uma área próxima; a afinidade" in m for m in r.motivos):
+            continue
         if r.nivel > best.nivel:
             best, idx = r, i
     if best.nivel > NAO:
