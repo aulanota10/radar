@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 15/12/2026
+//  Última verificação: 16/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "15/12/2026";
+window.RADAR_ATUALIZADO = "16/12/2026";
 
 window.CONCURSOS = [
   {
@@ -10315,7 +10315,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 5 documentos de alteração publicados depois",
     "vagas": "9 vagas",
     "areas": "Ciências da Saúde/ Medicina/ Ginecologia e Obstetrícia, Ciências da Saúde/ Medicina/ Anestesiologia, Ciências da Saúde/ Fonoaudiologia (com ênfase em Linguagem Infantil), Engenharias/ Engenharia Química/ Processos industriais de Engenharia Química, Engenharias/ Engenharia Elétrica/ Circuitos Elétricos, Magnéticos e Eletrônicos/ Circuitos Eletrônicos (com ênfase em Microeletrônica) e Ciências Sociais Aplicadas/ Administração/ Administração de produção/ Administração financeira/ Administração de setores específicos",
     "campi": "Santa Maria e Palmeira das Missões",
@@ -10847,6 +10847,16 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-14",
+        "documento": "Cronograma Ajustado - 1ª etapa (Microeletrônica)",
+        "muda": "datas da prova escrita e datas da prova didática"
+      },
+      {
+        "data": "2026-12-14",
+        "documento": "Retificação do Cronograma Definitivo - 1ª Etapa do Concurso - Prova Escrita…",
+        "muda": "datas da prova escrita"
+      },
+      {
         "data": "2026-11-30",
         "documento": "Cronograma Definitivo - 1ª Etapa do Concurso - Prova Escrita (Administração)",
         "muda": "datas da prova escrita"
@@ -10880,7 +10890,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "221/2026",
       "publicacao": "2026-08-24",
-      "alteracoes": 3
+      "alteracoes": 5
     },
     "vagas_total": 9
   },
@@ -11619,7 +11629,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 22 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 23 documentos de alteração publicados depois",
     "vagas": "19 vagas para Professor EBTT + cadastro de reserva",
     "areas": "15 áreas, entre elas Administração, Português/Espanhol, Zootecnia II - Suinocultura, Nutrição e Produção Animal, Informática e Biologia I",
     "campi": "Pouso Alegre/MG, Carmo de Minas, Inconfidentes, Machado e Muzambinho",
@@ -12451,6 +12461,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-14",
+        "documento": "Resultado Preliminar - Prova Didática (IFS-1, IFS-5, IFS-7, MUZ-2 e MCH-4)",
+        "muda": "datas da prova didática"
+      },
+      {
         "data": "2026-12-08",
         "documento": "Convocação para a Prova de Desempenho Didático-Pedagógico e Entrega de Títulos -…",
         "muda": "datas da prova didática"
@@ -12504,11 +12519,6 @@ window.CONCURSOS = [
         "data": "2026-11-11",
         "documento": "Resultado Preliminar - Confirmação Complementar à Autodeclaração de Pessoas Pretas ou…",
         "muda": "datas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Resultado Preliminar - Prova Didática",
-        "muda": "datas da prova didática"
       }
     ],
     "inscritos": {
@@ -12542,7 +12552,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "188/2026",
       "publicacao": "2026-07-27",
-      "alteracoes": 22
+      "alteracoes": 23
     },
     "vagas_total": 19
   },
@@ -16406,7 +16416,7 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
-        "data": "2026-11-30",
+        "data": "2026-12-01",
         "documento": "Edital Retificador 06/2026",
         "muda": "datas da prova didática"
       },
@@ -42499,8 +42509,8 @@ window.CONCURSOS = [
         "tipo": "resultado",
         "carater": "",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "8 dias úteis após encerramento das provas"
+          "tipo": "exata",
+          "valor": "2026-12-14"
         },
         "detalhe": {}
       }
@@ -85569,7 +85579,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-10",
       "fim": "2026-12-15",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 261,81"
     },
     "etapas": [
@@ -102266,7 +102276,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-16",
       "fim": "2026-12-15",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 276,52"
     },
     "etapas": [
@@ -117897,7 +117907,11 @@ window.CONCURSOS = [
       "inicio": "2027-04-01",
       "fim": "2027-04-07"
     },
-    "no_radar_desde": "2026-12-15",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -117910,9 +117924,8 @@ window.CONCURSOS = [
         "fonte": "quadro preambular, p. 1"
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-15",
     "nota_final": {
       "fases": [
         {
@@ -117933,9 +117946,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos e, por fim, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -118032,7 +118042,15 @@ window.CONCURSOS = [
       "inicio": "2027-02-15",
       "fim": "2027-02-17"
     },
-    "no_radar_desde": "2026-12-15",
+    "logo": "ufv.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Computação"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -118108,13 +118126,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Computação"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-15",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -118151,9 +118164,6 @@ window.CONCURSOS = [
       ],
       "formula": "a Nota Final de cada candidato aprovado será a média aritmética das notas obtidas nas Provas de Conhecimento, de Didática, de Defesa de Projeto, e de Títulos, com duas casas decimais, sendo a última destas com arredondamento."
     },
-    "logo": "ufv.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -118166,6 +118176,572 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "68/2026",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1880-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "História Regional: Ensino de História e Patrimônio Histórico",
+    "campi": "Duque de Caxias - RJ e Centro de Educação e Humanidades; Faculdade de Educação da Baixada Fluminense; Departamento de História",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2026-12-20",
+      "fim": "2027-01-20",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-25"
+        },
+        "detalhe": {
+          "duracao": "6 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-03"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-04"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-25",
+      "fim": "2027-03-03"
+    },
+    "no_radar_desde": "2026-12-16",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "História Regional: Ensino de História e Patrimônio Histórico",
+        "campus": "Centro de Educação e Humanidades; Faculdade de Educação da Baixada Fluminense; Departamento de História",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em História OU Educação, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em História, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Humanas"
+    ],
+    "familias_pos": [
+      "Humanas",
+      "Educação"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL, depois maior idade a partir de 60 anos e, por fim, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1880-2026"
+      ],
+      "extraido_em": "2026-12-15",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1882-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Mecânica dos Sólidos",
+    "campi": "Rio de Janeiro-RJ e Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Mecânica",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40, chegando a R$ 12.113,44 com a maior titulação",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2026-12-28",
+      "fim": "2027-01-30",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-22"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-25"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "Fornecidos: Quadro branco, canetas marcadoras, computador Windows com entrada USB e capaz de ler arquivos em formato PDF e projetor. O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-26"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-22",
+      "fim": "2027-03-25"
+    },
+    "no_radar_desde": "2026-12-16",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Mecânica dos Sólidos",
+        "campus": "Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Mecânica",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em Engenharia Mecânica ou Engenharia da Computação ou Ciência da Computação ou Modelagem Computacional ou Engenharia Naval ou Engenharia Aeronáutica ou Engenharia Aeroespacial, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Engenharia Mecânica ou Engenharia Civil ou Engenharia Mecatrônica ou Física ou Engenharia Naval ou Engenharia Aeronáutica ou Engenharia Aeroespacial, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia Mecânica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Naval",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Aeronáutica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Aeroespacial",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecânica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelagem Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Naval",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Aeronáutica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Aeroespacial",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Exatas",
+      "Engenharias"
+    ],
+    "familias_pos": [
+      "Computação",
+      "Engenharias"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE), opcional para os docentes 40h",
+          "total": 12113.44
+        }
+      ],
+      "total_soma": [
+        "salário base",
+        "adicional de DE"
+      ],
+      "fonte": "item pergunta 5, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-04",
+        "documento": "RETIFICAÇÃO DO EDITAL (errata do vencimento base e do 3.1, f)",
+        "muda": "remuneração e inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1882-2026"
+      ],
+      "extraido_em": "2026-12-15",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1886-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Medicina Legal e Deontologia",
+    "campi": "Rio de Janeiro - RJ e CENTRO BIOMÉDICO; FACULDADE DE CIÊNCIAS MÉDICAS; DEPARTAMENTO DE PATOLOGIA E LABORATÓRIOS",
+    "titulacao": "Mestrado",
+    "regime": "CH Semanal 20",
+    "remuneracao": "R$ 2.765,24 de vencimento básico em CH Semanal 20",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-11",
+      "fim": "2027-02-15",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 138,26"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-08"
+        },
+        "detalhe": {
+          "duracao": "5 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-11"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "8 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-16"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-08",
+      "fim": "2027-03-11"
+    },
+    "no_radar_desde": "2026-12-16",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Medicina Legal e Deontologia",
+        "campus": "CENTRO BIOMÉDICO; FACULDADE DE CIÊNCIAS MÉDICAS; DEPARTAMENTO DE PATOLOGIA E LABORATÓRIOS",
+        "vagas": 1,
+        "requisito": "Mestrado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de mestre em medicina obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtidono exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Medicina, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "mestrado",
+        "regime": "CH Semanal 20",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "8",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, sucessivamente, maior idade a partir dos 60 (sessenta) anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com idade inferior a 60 (sessenta) anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1886-2026"
+      ],
+      "extraido_em": "2026-12-15",
+      "em_conferencia": true
+    },
+    "edital": {
       "alteracoes": 0
     },
     "vagas_total": 1
