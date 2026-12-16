@@ -369,6 +369,55 @@ class Decisoes16Dez(unittest.TestCase):
         self.assertIn("não remete à tabela da CAPES", " ".join(r.motivos))
 
 
+class Conferencia16Dez(unittest.TestCase):
+    """Correções da conferência independente de 16/12/2026 (vagas compatíveis que ficavam escondidas)."""
+
+    def test_graduacao_afim_de_grande_area_vizinha(self):  # UFG 22, vaga 32
+        v = vaga(([grad("Ciências Biológicas")], [exig(["doutorado"], area("Ciências Biológicas"), afins=True)]))
+        v["requisito_interpretado"]["caminhos"][0]["graduacao_afins"] = True
+        self.assertEqual(nivel(v, perfil([("Enfermagem", "bacharelado")], [pos("doutorado", "Fisiologia")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Direito", "bacharelado")], [pos("doutorado", "Fisiologia")])), "nao_serve")
+        so_grad = vaga(([grad("Fisioterapia")], []))
+        so_grad["requisito_interpretado"]["caminhos"][0]["graduacao_afins"] = True
+        self.assertEqual(nivel(so_grad, perfil([("Filosofia", "bacharelado")])), "nao_serve")  # sem pós exigida, a vizinhança não basta
+        # graduação só vizinha e pós só vizinha: dois elos fracos, continua fora
+        self.assertEqual(nivel(v, perfil([("Enfermagem", "bacharelado")], [pos("doutorado", "Enfermagem")])), "nao_serve")
+
+    def test_nome_amplo_sem_area_declarada(self):  # UFRRJ 56, vaga 16: "Doutorado em Letras"
+        v = vaga(([grad("Letras")], [exig(["doutorado"], area("Letras"))]))
+        self.assertEqual(nivel(v, perfil([("Letras", "licenciatura")], [pos("doutorado", "Linguística")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Letras", "licenciatura")], [pos("doutorado", "História")])), "nao_serve")
+
+    def test_ciencias_medicas_e_educacao_cobrem_areas_vizinhas(self):  # UFC 48, vaga 50; UFG 22, vaga 01
+        med = vaga(([grad("Medicina")], [exig(["doutorado"], area("Ciências Médicas"))]))
+        self.assertEqual(nivel(med, perfil([("Medicina", None)], [pos("doutorado", "Tocoginecologia", area_capes="Medicina II")])), "depende_da_banca")
+        edu = vaga(([grad("Pedagogia")], [exig(["doutorado"], area("Educação"))]))
+        self.assertEqual(nivel(edu, perfil([("Pedagogia", None)], [pos("doutorado", "Ensino de Ciências e Matemática", area_capes="Ensino")])), "depende_da_banca")
+        self.assertEqual(nivel(edu, perfil([("Pedagogia", None)], [pos("doutorado", "Química", area_capes="Química")])), "nao_serve")
+
+    def test_curso_sem_a_palavra_engenharia(self):  # UNIFEI 59, vaga 02
+        v = vaga(([grad("Engenharia de Controle e Automação")], []))
+        self.assertEqual(nivel(v, perfil([("Controle e Automação", "bacharelado")])), "depende_da_banca")
+        self.assertEqual(nivel(vaga(([grad("Engenharia Química")], [])), perfil([("Química", "bacharelado")])), "nao_serve")
+
+    def test_grande_area_com_programa_de_area_incerta(self):  # UFRB 01
+        v = vaga(([grad("Agronomia")], [exig(["doutorado"], area("Ciências Agrárias", "grande_area_capes"))]))
+        self.assertEqual(nivel(v, perfil([("Agronomia", "bacharelado")], [pos("doutorado", "Agronegócio")])), "depende_da_banca")
+        self.assertEqual(nivel(v, perfil([("Agronomia", "bacharelado")], [pos("doutorado", "Direito")])), "nao_serve")
+
+
+class NomesDaConfirmacao(unittest.TestCase):
+    """A regra "graduação fora da lista, mas da mesma área" foi testada em 16/12/2026 e reprovada na confirmação
+    (15 de 20 decisões erradas). Ficou só o par de nomes que a confirmação mostrou."""
+
+    def test_graduacao_da_mesma_area_fora_da_lista_continua_fora(self):
+        v = vaga(([grad("Ciência da Computação")], [exig(["mestrado"], area("Engenharia Elétrica"))]))
+        self.assertEqual(nivel(v, perfil([("Engenharia Elétrica", "bacharelado")], [pos("mestrado", "Engenharia Elétrica")])), "nao_serve")
+
+    def test_nomes_proximos_novos(self):  # UFMT 2, vagas 36 e 59
+        self.assertEqual(nivel(vaga(([grad("Análise de Sistemas")], [])), perfil([("Análise e Desenvolvimento de Sistemas", "tecnologo")])), "depende_da_banca")
+
+
 class Vaga(unittest.TestCase):
     def test_ambiguo_rebaixa(self):
         v = vaga(([grad("Química")], []), ambiguo=True, nota="duas leituras")

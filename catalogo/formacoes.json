@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-14",
+ "versao": "2026-12-16",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -24457,7 +24457,8 @@
    "Computação"
   ],
   "educacao": [
-   "Educação"
+   "Educação",
+   "Ensino"
   ],
   "historia": [
    "História"
@@ -24542,6 +24543,11 @@
   ],
   "ensino": [
    "Ensino"
+  ],
+  "ciencias medicas": [
+   "Medicina I",
+   "Medicina II",
+   "Medicina III"
   ]
  },
  "fonte_guarda_chuva": "Nomes amplos de disciplina que os editais usam como área de pós (\"Doutorado em Letras\", \"em Ciências Sociais\") e as áreas de avaliação da CAPES que eles cobrem; mantido à mão. Programa que o candidato declarou numa dessas áreas é lido como recorte plausível do nome (depende da banca; Medicina pode servir).",
@@ -24562,8 +24568,16 @@
  },
  "proximos": [
   [
+   "Agrimensura",
+   "Engenharia de Agrimensura"
+  ],
+  [
    "Agronegócios",
    "Gestão do Agronegócio"
+  ],
+  [
+   "Análise de Sistemas",
+   "Análise e Desenvolvimento de Sistemas"
   ],
   [
    "Audiovisual",
@@ -24602,6 +24616,10 @@
    "Clínica e Cirurgia Veterinárias"
   ],
   [
+   "Controle e Automação",
+   "Engenharia de Controle e Automação"
+  ],
+  [
    "Design de Games",
    "Jogos Digitais"
   ],
@@ -24612,6 +24630,10 @@
   [
    "Design de Moda",
    "Produção do Vestuário"
+  ],
+  [
+   "Eletrônica",
+   "Engenharia Eletrônica"
   ],
   [
    "Energias Renováveis",
@@ -24628,6 +24650,10 @@
   [
    "Jogos Digitais",
    "Programação de Jogos Digitais"
+  ],
+  [
+   "Mecatrônica",
+   "Engenharia Mecatrônica"
   ],
   [
    "Moda",
@@ -24656,6 +24682,10 @@
   [
    "Sistemática",
    "Sistemática e Taxonomia"
+  ],
+  [
+   "Telecomunicações",
+   "Engenharia de Telecomunicações"
   ]
  ],
  "fonte_proximos": "Pares de nomes parecidos que não são a mesma formação (tecnólogo e bacharelado de mesmo tema, programa e área vizinha). Entre eles o casamento responde \"depende da banca\"; mantido à mão.",
