@@ -583,8 +583,11 @@ def avaliar_vaga(cat, vaga, perfil):
     best, idx = R(NAO), None
     for i, cam in enumerate(ri.get("caminhos") or []):
         r = junta(comparar_graduacao(cat, cam, perfil), comparar_pos(cat, cam, perfil, vaga.get("area_conhecimento")))
-        # dois elos fracos não fazem um caminho: graduação só vizinha e pós só vizinha continua "não serve"
-        if any(GRAD_VIZINHA in m for m in r.motivos) and any("seu programa" in m and "é de uma área próxima; a afinidade" in m for m in r.motivos):
+        # a graduação só vizinha é elo fraco: vale quando o caminho exige pós e ela é cumprida sem depender de
+        # afinidade. A confirmação de 16/12/2026 mostrou que, sozinha ou somada a pós afim, ela só trazia ruído
+        # (filósofo em vaga de Fisioterapia, químico em vaga de Agrimensura).
+        if any(GRAD_VIZINHA in m for m in r.motivos) and (not cam.get("exigencias") or any(
+                "afin" in m for m in r.motivos if GRAD_VIZINHA not in m)):
             continue
         if r.nivel > best.nivel:
             best, idx = r, i

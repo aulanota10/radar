@@ -377,6 +377,9 @@ class Conferencia16Dez(unittest.TestCase):
         v["requisito_interpretado"]["caminhos"][0]["graduacao_afins"] = True
         self.assertEqual(nivel(v, perfil([("Enfermagem", "bacharelado")], [pos("doutorado", "Fisiologia")])), "depende_da_banca")
         self.assertEqual(nivel(v, perfil([("Direito", "bacharelado")], [pos("doutorado", "Fisiologia")])), "nao_serve")
+        so_grad = vaga(([grad("Fisioterapia")], []))
+        so_grad["requisito_interpretado"]["caminhos"][0]["graduacao_afins"] = True
+        self.assertEqual(nivel(so_grad, perfil([("Filosofia", "bacharelado")])), "nao_serve")  # sem pós exigida, a vizinhança não basta
         # graduação só vizinha e pós só vizinha: dois elos fracos, continua fora
         self.assertEqual(nivel(v, perfil([("Enfermagem", "bacharelado")], [pos("doutorado", "Enfermagem")])), "nao_serve")
 
