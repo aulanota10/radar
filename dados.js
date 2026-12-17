@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 16/12/2026
+//  Última verificação: 17/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "16/12/2026";
+window.RADAR_ATUALIZADO = "17/12/2026";
 
 window.CONCURSOS = [
   {
@@ -8521,7 +8521,7 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-04",
-          "fim": "2026-12-18"
+          "fim": "2027-03-26"
         },
         "detalhe": {}
       }
@@ -21814,747 +21814,6 @@ window.CONCURSOS = [
       "alteracoes": 6
     },
     "vagas_total": 4
-  },
-  {
-    "id": "ufs-08-2026",
-    "sigla": "UFS",
-    "instituicao": "Universidade Federal de Sergipe",
-    "nivel": "Magistério Superior",
-    "uf": "SE",
-    "numero_edital": "Edital nº 008/2026, publicado em 15/07/2026, com 1 documento de alteração publicado depois",
-    "vagas": "8 vagas",
-    "areas": "8 áreas, entre elas Saúde Coletiva, Design e Sociedade; Design e Ciência; Design e Tecnologia, Contabilidade, Ecologia Florestal; Dendrologia; Avaliação de impactos ambientais; Produção e Tecnologia de Sementes Florestais; Fitossociologia: Fundamentos e Métodos e Biologia",
-    "campi": "CAMPUS DE LAGARTO - CAMPUS UNIVERSITÁRIO PROF. ANTÔNIO GARCIA FILHO; Departamento/Núcleo: Educação em Saúde, CAMPUS DE SÃO CRISTÓVÃO - CIDADE UNIVERSITÁRIA PROF. JOSÉ ALOÍSIO DE CAMPOS; Departamento/Núcleo: Artes Visuais e Design, CAMPUS DE SÃO CRISTÓVÃO - CIDADE UNIVERSITÁRIA PROF. JOSÉ ALOÍSIO DE CAMPOS; Departamento/Núcleo: Ciências Contábeis e CAMPUS DE SÃO CRISTÓVÃO - CIDADE UNIVERSITÁRIA PROF. JOSÉ ALOÍSIO DE CAMPOS; Departamento/Núcleo: Ciências Florestais",
-    "titulacao": "Doutorado, exceto em Biologia, que exige graduação",
-    "regime": "Dedicação Exclusiva e 40 horas semanais",
-    "remuneracao": "R$ 6.397,19 de vencimento básico em Magistério do Ensino Básico, Técnico e Tecnológico (EBTT) - Dedicação Exclusiva",
-    "banca": "Comissão própria da UFS",
-    "link_oficial": "https://cmop.ufs.br/conteudo/79778",
-    "inscricao": {
-      "inicio": "2026-07-20",
-      "fim": "2026-08-18",
-      "situacao": "encerrada",
-      "taxa": "R$ 100,00 (graduação) a R$ 200,00 (doutorado)"
-    },
-    "etapas": [
-      {
-        "nome": "Prova escrita",
-        "tipo": "discursiva",
-        "carater": "Eliminatória e classificatória",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-09-21",
-          "fim": "2027-01-11",
-          "nota": "Datas por área: 03 (Contabilidade): 26/10; demais áreas: 21/09 a 11/01"
-        },
-        "detalhe": {
-          "duracao": "4 horas",
-          "formato": "Sem consulta"
-        },
-        "peso": "3"
-      },
-      {
-        "nome": "Prova didática",
-        "tipo": "didatica",
-        "carater": "Eliminatória e classificatória",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-09-21",
-          "fim": "2027-01-11",
-          "nota": "Datas por área: 03 (Contabilidade): 04/11 a 05/11; demais áreas: 21/09 a 11/01"
-        },
-        "detalhe": {
-          "duracao": "50 minutos, com tolerância de 5 minutos para mais ou para menos",
-          "sorteio": "Sim. Tema sorteado com 24 horas de antecedência",
-          "nota_minima": "70 em 100",
-          "criterios": "Conhecimento sobre o tema (extensão, atualização, profundidade) 30 pontos; Exposição do conteúdo de forma clara e didática 15 pontos; Elaboração, estruturação e execução do plano de aula 15 pontos; Correção e adequação da linguagem oral e escrita 10 pontos; Capacidade de síntese 10 pontos; Sequência lógica e coerência do conteúdo 15 pontos; Cumprimento do tempo 05 pontos",
-          "plano_de_aula": "Exigido: entregues antes da Prova Didática, pelos meios e no período estipulado pelo Cronograma de Provas"
-        },
-        "peso": "3",
-        "temas": {
-          "min": 10,
-          "max": 12
-        }
-      },
-      {
-        "nome": "Prova de projeto de pesquisa",
-        "tipo": "projeto",
-        "carater": "Eliminatória e classificatória",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-09-21",
-          "fim": "2027-01-11",
-          "nota": "Datas por área: 03 (Contabilidade): 09/11 a 10/11; demais áreas: 21/09 a 11/01"
-        },
-        "detalhe": {},
-        "peso": "2"
-      },
-      {
-        "nome": "Prova de títulos",
-        "tipo": "titulos",
-        "carater": "Classificatória",
-        "data": {
-          "tipo": "periodo",
-          "valor": "2026-09-21",
-          "fim": "2027-01-11",
-          "nota": "Datas por área: 03 (Contabilidade): 11/11; demais áreas: 21/09 a 11/01"
-        },
-        "detalhe": {},
-        "peso": "2"
-      },
-      {
-        "nome": "Resultado final",
-        "tipo": "resultado",
-        "carater": "",
-        "data": {
-          "tipo": "exata",
-          "valor": "2026-11-16",
-          "nota": "Datas por área: 03 (Contabilidade): 16/11; demais áreas: sem data"
-        },
-        "detalhe": {}
-      }
-    ],
-    "periodo_provas": {
-      "inicio": "2026-09-21",
-      "fim": "2027-01-11"
-    },
-    "logo": "ufs.png",
-    "formacoes_status": "completo",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Humanas",
-      "Educação",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "formacoes": [
-      "Ciências Biológicas",
-      "Ciências Contábeis",
-      "Ciências Sociais e Sociologia",
-      "Economia",
-      "Educação Física",
-      "Enfermagem",
-      "Engenharia Florestal",
-      "Farmácia",
-      "Filosofia",
-      "Fisioterapia",
-      "Fonoaudiologia",
-      "Graduação não especificada no requisito",
-      "Medicina",
-      "Nutrição",
-      "Odontologia",
-      "Outra graduação (fora do vocabulário)",
-      "Pedagogia",
-      "Psicologia",
-      "Saúde Coletiva",
-      "Serviço Social",
-      "Terapia Ocupacional"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Agrárias",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "areas_formacoes": [
-      {
-        "codigo": "1",
-        "area": "Saúde Coletiva",
-        "campus": "Campus de Lagarto - Campus Universitário Prof. Antônio Garcia Filho / Departamento/Núcleo: Educação em Saúde",
-        "vagas": 1,
-        "requisito": "Graduação em Ciências Sociais, Educação Física, Enfermagem, Farmácia, Filosofia, Fisioterapia, Fonoaudiologia, Medicina, Nutrição, Odontologia, Pedagogia, Psicologia, Serviço Social, Saúde Pública, Saúde Coletiva ou Terapia Ocupacional, com Doutorado em Antropologia Social, Ciência Política, Políticas e Desenvolvimento de Territórios, Educação, Políticas Públicas, Promoção da Saúde, Psicologia, Saúde e Ambiente, Saúde Coletiva, Saúde Pública, Serviço Social ou Sociologia da Saúde.",
-        "fonte": "Anexo I, p. 21",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Ciências Sociais e Sociologia",
-            "familia": "Humanas",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Educação Física",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Enfermagem",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Farmácia",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Filosofia",
-            "familia": "Humanas",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Fisioterapia",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Fonoaudiologia",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Medicina",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Nutrição",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Odontologia",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Pedagogia",
-            "familia": "Educação",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Psicologia",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Serviço Social",
-            "familia": "Sociais Aplicadas",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Saúde Coletiva",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Terapia Ocupacional",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          },
-          {
-            "curso": "Outra graduação (fora do vocabulário)",
-            "familia": "Abrangentes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida",
-            "curso_literal": "Saúde Pública"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "doutorado",
-            "area_literal": "Antropologia Social",
-            "curso": null,
-            "familia": "Humanas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciência Política",
-            "curso": "Ciência Política",
-            "familia": "Humanas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Políticas e Desenvolvimento de Territórios",
-            "curso": null,
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Educação",
-            "curso": null,
-            "familia": "Educação",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Políticas Públicas",
-            "curso": null,
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Promoção da Saúde",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Psicologia",
-            "curso": "Psicologia",
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Saúde e Ambiente",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Saúde Coletiva",
-            "curso": "Saúde Coletiva",
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Saúde Pública",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Serviço Social",
-            "curso": "Serviço Social",
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Sociologia da Saúde",
-            "curso": null,
-            "familia": "Humanas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      },
-      {
-        "codigo": "2",
-        "area": "Design e Sociedade; Design e Ciência; Design e Tecnologia.",
-        "campus": "Campus de São Cristóvão - Cidade Universitária Prof. José Aloísio de Campos / Departamento/Núcleo: Artes Visuais e Design",
-        "vagas": 1,
-        "requisito": "Doutorado em Design",
-        "fonte": "Anexo I, p. 22",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Graduação não especificada no requisito",
-            "familia": "Abrangentes",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "doutorado",
-            "area_literal": "Design",
-            "curso": "Design",
-            "familia": "Arquitetura e Design",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      },
-      {
-        "codigo": "3",
-        "area": "Contabilidade",
-        "campus": "Campus de São Cristóvão - Cidade Universitária Prof. José Aloísio de Campos / Departamento/Núcleo: Ciências Contábeis",
-        "vagas": 1,
-        "requisito": "Graduação em Ciências Contábeis, com Doutorado em Contabilidade",
-        "fonte": "Anexo I, p. 22",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Ciências Contábeis",
-            "familia": "Sociais Aplicadas",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "doutorado",
-            "area_literal": "Contabilidade",
-            "curso": null,
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      },
-      {
-        "codigo": "4",
-        "area": "Ecologia Florestal; Dendrologia; Avaliação de impactos ambientais; Produção e Tecnologia de Sementes Florestais; Fitossociologia: Fundamentos e Métodos",
-        "campus": "Campus de São Cristóvão - Cidade Universitária Prof. José Aloísio de Campos / Departamento/Núcleo: Ciências Florestais",
-        "vagas": 1,
-        "requisito": "Graduação em Engenharia Florestal, com Doutorado em Engenharia Florestal ou Ciências Florestais ou Ciência Florestal ou Recursos Florestais ou Recurso Florestal ou Propriedade Intelectual ou Ciências ou Ciência",
-        "fonte": "Anexo I, p. 22",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Engenharia Florestal",
-            "familia": "Agrárias",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "doutorado",
-            "area_literal": "Engenharia Florestal",
-            "curso": "Engenharia Florestal",
-            "familia": "Agrárias",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciências Florestais",
-            "curso": null,
-            "familia": "Agrárias",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciência Florestal",
-            "curso": null,
-            "familia": "Agrárias",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Recursos Florestais",
-            "curso": null,
-            "familia": "Agrárias",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Recurso Florestal",
-            "curso": null,
-            "familia": "Agrárias",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Propriedade Intelectual",
-            "curso": null,
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciências",
-            "curso": null,
-            "familia": "Abrangentes",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciência",
-            "curso": null,
-            "familia": "Abrangentes",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      },
-      {
-        "codigo": "5",
-        "area": "Biologia",
-        "campus": "Campus de São Cristóvão - Cidade Universitária Prof. José Aloísio de Campos / Departamento/Núcleo: Colégio de Aplicação",
-        "vagas": 1,
-        "requisito": "Graduação Licenciatura em Biologia",
-        "fonte": "Anexo I, p. 23",
-        "nivel_minimo": "graduacao",
-        "formacoes": [
-          {
-            "curso": "Ciências Biológicas",
-            "familia": "Biológicas",
-            "modalidade": [
-              "licenciatura"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": []
-      },
-      {
-        "codigo": "6",
-        "area": "Economia Financeira e Microeconomia",
-        "campus": "Campus de São Cristóvão - Cidade Universitária Prof. José Aloísio de Campos / Departamento/Núcleo: Economia",
-        "vagas": 1,
-        "requisito": "Graduação em Ciências Econômicas, com Mestrado em Ciências Econômicas e Doutorado em Ciências Econômicas",
-        "fonte": "Anexo I, p. 23",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Economia",
-            "familia": "Sociais Aplicadas",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "mestrado",
-            "area_literal": "Ciências Econômicas",
-            "curso": null,
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciências Econômicas",
-            "curso": null,
-            "familia": "Sociais Aplicadas",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      },
-      {
-        "codigo": "7",
-        "area": "Saúde da Mulher I, Saúde da Mulher II, Internato em Ginecologia e Obstetrícia I e Internato em Ginecologia e Obstetrícia II, Propedêutica Médica I/II, Atividades de Extensão e Integração.",
-        "campus": "Campus de Aracaju - Campus Universitário Prof. João Cardoso Nascimento Júnior / Departamento/Núcleo: Medicina",
-        "vagas": 1,
-        "requisito": "Graduação em Medicina, com Residência Médica reconhecida pelo MEC em Ginecologia e Obstetrícia e Doutorado na área de Ciências da Saúde.",
-        "fonte": "Anexo I, p. 24",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Medicina",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "residencia",
-            "area_literal": "Ginecologia e Obstetrícia",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciências da Saúde",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      },
-      {
-        "codigo": "8",
-        "area": "Saúde do Adulto",
-        "campus": "Campus de Aracaju - Campus Universitário Prof. João Cardoso Nascimento Júnior / Departamento/Núcleo: Medicina",
-        "vagas": 1,
-        "requisito": "Graduação em Medicina, com Residência Médica credenciada pelo MEC em Oftalmologia e Doutorado em área das Ciências da Saúde",
-        "fonte": "Anexo I, p. 24",
-        "nivel_minimo": "doutorado",
-        "formacoes": [
-          {
-            "curso": "Medicina",
-            "familia": "Saúde",
-            "modalidade": [
-              "nao_especificada"
-            ],
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": [
-          {
-            "nivel": "residencia",
-            "area_literal": "Oftalmologia",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          },
-          {
-            "nivel": "doutorado",
-            "area_literal": "Ciências da Saúde",
-            "curso": null,
-            "familia": "Saúde",
-            "afins": false,
-            "qualquer_area": false,
-            "carater": "exigida"
-          }
-        ]
-      }
-    ],
-    "observacao": "As provas podem cair a qualquer momento entre 21/09/2026 e 11/01/2027, conforme o departamento definir. O primeiro calendário saiu em 24/09, o de Ciências Contábeis, com aula em 04 e 05/11. Acompanhe cmop.ufs.br, porque o aviso do seu departamento pode vir com pouca antecedência.",
-    "no_radar_desde": "2026-09-15",
-    "remuneracao_tabela": {
-      "linhas": [
-        {
-          "regime": "Magistério Superior - 40 horas semanais",
-          "titulacao": "Doutorado",
-          "vb": 4478.03,
-          "rt": 3862.3
-        },
-        {
-          "regime": "Magistério do Ensino Básico, Técnico e Tecnológico (EBTT) - Dedicação Exclusiva",
-          "titulacao": "Doutorado",
-          "vb": 6397.19,
-          "rt": 7356.77
-        }
-      ],
-      "fonte": "item 1.3, p. 1"
-    },
-    "detalhamento": "completo",
-    "avisos_edital": [],
-    "alteracoes": [
-      {
-        "data": "2026-07-20",
-        "documento": "Edital nº 1, de 17 de julho de 2026, Retificação do Edital nº 8/2026",
-        "muda": "projeto"
-      }
-    ],
-    "inscritos": {
-      "01": 141,
-      "02": 33,
-      "03": 15,
-      "04": 48,
-      "05": 329,
-      "06": 22,
-      "07": 1,
-      "08": 4
-    },
-    "fonte_dados": {
-      "origem": "extracao_v2",
-      "extracoes": [
-        "ufs-08-2026"
-      ],
-      "extraido_em": "2026-10-02",
-      "em_conferencia": true
-    },
-    "edital": {
-      "numero": "008/2026",
-      "publicacao": "2026-07-15",
-      "alteracoes": 1
-    },
-    "vagas_total": 8
   },
   {
     "id": "unifesp-2026",
@@ -37752,7 +37011,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 198/2026, publicado em 29/06/2026, com 6 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 198/2026, publicado em 29/06/2026, com 7 documentos de alteração publicados depois",
     "vagas": "8 vagas",
     "areas": "7 áreas, entre elas Ciências Agrárias/ Medicina Veterinária/ Clínica e Cirurgia Animal (Ênfase em Medicina de Ruminantes), Engenharias/ Engenharia Sanitária, Ciências Exatas e da Terra/ Matemática, Multidisciplinar/Ensino/ Ensino de Ciências e Matemática e Ciências Exatas e da Terra/ Geociências/ Micrometeorologia",
     "campi": "Santa Maria",
@@ -37804,7 +37063,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-11-19",
           "fim": "2027-03-08",
-          "nota": "Datas por área: 03 (Ciências Exatas e da Terra/ Matemática): 19/11; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 24/11; 05 (Ciências Exatas e da Terra/ Geociências/…): 01/12; 02 (Engenharias/ Engenharia Sanitária): 26/02; 06 (Ciências Exatas e da Terra/ Geociências/…): 02/03; 01 (Ciências Agrárias/ Medicina Veterinária/…): 08/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
+          "nota": "Datas por área: 03 (Ciências Exatas e da Terra/ Matemática): 19/11; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 24/11; 05 (Ciências Exatas e da Terra/ Geociências/…): 01/12; 02 (Engenharias/ Engenharia Sanitária): 26/02; 06 (Ciências Exatas e da Terra/ Geociências/…): 03/03; 01 (Ciências Agrárias/ Medicina Veterinária/…): 08/03; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {
           "duracao": "Aula de no mínimo 40 e no máximo 50 minutos",
@@ -38380,6 +37639,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-16",
+        "documento": "CRONOGRAMA DA 2ª ETAPA DO CONCURSO PÚBLICO",
+        "muda": "datas da prova didática e datas da memorial"
+      },
+      {
         "data": "2026-11-25",
         "documento": "Cronograma retificado da segunda etapa (Ensino de Ciências e Matemática)",
         "muda": "datas da prova didática"
@@ -38430,7 +37694,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "198/2026",
       "publicacao": "2026-06-29",
-      "alteracoes": 6
+      "alteracoes": 7
     },
     "vagas_total": 8
   },
@@ -72706,7 +71970,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE FEDERAL DE VIÇOSA",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 57/2026",
+    "numero_edital": "Edital nº 57/2026, com 1 documento de alteração publicado depois",
     "vagas": "1 vaga",
     "areas": "Representação Gráfica",
     "campi": "Departamento de Arquitetura e Urbanismo, do Centro de Ciências Exatas e Tecnológicas",
@@ -72871,6 +72135,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-11",
+        "documento": "Resultados da Prova de Defesa de Memorial, da Prova de Títulos e Resultado Final do…",
+        "muda": "datas"
+      }
+    ],
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -72881,7 +72152,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "57/2026",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 1
   },
@@ -73418,7 +72689,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Ciências da Saúde de Porto Alegre",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 118/2026, publicado em 26/10/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 118/2026, publicado em 26/10/2026, com 5 documentos de alteração publicados depois",
     "vagas": "10 vagas",
     "areas": "9 áreas, entre elas Gerenciamento em Enfermagem, Fisiologia Humana, Fonoaudiologia - Motricidade Orofacial, Fonoaudiologia - Saúde Coletiva e Pediatria Geral",
     "campi": "Departamento de Enfermagem, Departamento de Ciências Básicas da Saúde, Departamento de Fonoaudiologia e Departamento de Pediatria",
@@ -73439,8 +72710,10 @@ window.CONCURSOS = [
         "tipo": "discursiva",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "em data e horário fixados no cronograma próprio de cada concurso, a ser divulgado no site da UFCSPA (provas a partir de 04/01/2027)"
+          "tipo": "periodo",
+          "valor": "2027-01-05",
+          "fim": "2027-01-25",
+          "nota": "Datas por área: Fisioterapia Comunitária e Estágio…: 05/01; Pediatria Geral: 11/01; Fonoaudiologia - Saúde Coletiva e Farmacognosia: 12/01; Toxicologia Ambiental e Toxicologia…: 17/01; Fisiologia Humana e Bioquímica Clínica, Uroanálises e Controle…: 18/01; Fonoaudiologia - Motricidade Orofacial: 21/01; Gerenciamento em Enfermagem: 25/01"
         },
         "detalhe": {
           "duracao": "6 horas",
@@ -73452,8 +72725,8 @@ window.CONCURSOS = [
         "tipo": "pratica",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "A Prova Prática será realizada depois da Prova Didática, em data do cronograma próprio do concurso."
+          "tipo": "exata",
+          "valor": "2027-01-27"
         },
         "detalhe": {}
       },
@@ -73462,8 +72735,10 @@ window.CONCURSOS = [
         "tipo": "didatica",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "em data e horário fixados no cronograma próprio de cada concurso, a ser divulgado no site da UFCSPA (provas a partir de 04/01/2027)"
+          "tipo": "periodo",
+          "valor": "2027-01-08",
+          "fim": "2027-01-31",
+          "nota": "Datas por área: Fisioterapia Comunitária e Estágio…: 08/01 a 12/01; Pediatria Geral: 14/01; Fonoaudiologia - Saúde Coletiva: 15/01 a 19/01; Farmacognosia: 16/01 a 19/01; Toxicologia Ambiental e Toxicologia…: 20/01 a 22/01; Bioquímica Clínica, Uroanálises e Controle…: 21/01 a 26/01; Fonoaudiologia - Motricidade Orofacial: 26/01; Fisiologia Humana: 26/01 a 28/01; Gerenciamento em Enfermagem: 29/01 a 31/01"
         },
         "detalhe": {
           "duracao": "De 45 a 60 minutos. Fora desse intervalo há desconto na nota",
@@ -73502,8 +72777,10 @@ window.CONCURSOS = [
         "tipo": "outra",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "em data e horário fixados no cronograma próprio de cada concurso, a ser divulgado no site da UFCSPA (provas a partir de 04/01/2027)"
+          "tipo": "periodo",
+          "valor": "2027-01-07",
+          "fim": "2027-01-30",
+          "nota": "Datas por área: Fisioterapia Comunitária e Estágio…: 07/01 a 11/01; Pediatria Geral: 13/01; Fonoaudiologia - Saúde Coletiva: 14/01 a 18/01; Farmacognosia: 15/01 a 18/01; Toxicologia Ambiental e Toxicologia…: 19/01 a 21/01; Bioquímica Clínica, Uroanálises e Controle…: 20/01 a 25/01; Fonoaudiologia - Motricidade Orofacial: 25/01; Fisiologia Humana: 25/01 a 27/01; Gerenciamento em Enfermagem: 28/01 a 30/01"
         },
         "detalhe": {}
       },
@@ -73518,6 +72795,10 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
+    "periodo_provas": {
+      "inicio": "2027-01-05",
+      "fim": "2027-01-31"
+    },
     "logo": "ufcspa.png",
     "formacoes_status": "edital",
     "familias": [
@@ -74775,6 +74056,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-15",
+        "documento": "Cronogramas de execução das nove áreas do Edital PROGESP nº 118/2026",
+        "muda": "datas da prova didática, datas da prova escrita, datas e datas da prova prática"
+      },
+      {
+        "data": "2026-12-14",
+        "documento": "RESULTADO DO DEFERIMENTO DE NECESSIDADES ESPECIAIS",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-18",
         "documento": "Edital PROGESP nº 121/2026 (Retificação 03)",
         "muda": "vagas"
@@ -74812,7 +74103,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "118/2026",
       "publicacao": "2026-10-26",
-      "alteracoes": 3
+      "alteracoes": 5
     },
     "vagas_total": 10
   },
@@ -76458,7 +75749,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Itajubá",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 59/2026, publicado em 23/10/2026, com 4 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 59/2026, publicado em 23/10/2026, com 5 documentos de alteração publicados depois",
     "vagas": "29 vagas",
     "areas": "28 áreas, entre elas DESENVOLVIMENTO WEB, CLOUD COMPUTING, BANCO DE DADOS E SISTEMAS COMPUTACIONAIS, ENGENHARIA DE SOFTWARE, IHM, ARQUITETURA E CONFIABILIDADE, PROGRAMAÇÃO, ALGORITMOS, MODELAGEM E VERIFICAÇÃO DE SOFTWARE, REDES DE COMPUTADORES, CRIPTOGRAFIA E PROTOCOLOS SEGUROS e SEGURANÇA DA INFORMAÇÃO",
     "campi": "Pouso Alegre, Itabira e Itajubá",
@@ -79182,6 +78473,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-14",
+        "documento": "COMUNICAÇÃO Nº 454 / 2026 - DDP (11.77.02)",
+        "muda": "datas"
+      },
+      {
         "data": "2026-12-10",
         "documento": "Comunicação nº 452/2026 - DDP, Informações sobre o sorteio de reserva de vagas",
         "muda": "datas"
@@ -79242,7 +78538,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "59/2026",
       "publicacao": "2026-10-23",
-      "alteracoes": 4
+      "alteracoes": 5
     },
     "vagas_total": 29
   },
@@ -80305,15 +79601,18 @@ window.CONCURSOS = [
         "tipo": "didatica",
         "carater": "Eliminatória",
         "data": {
-          "tipo": "periodo",
-          "valor": "2026-12-17",
-          "fim": "2026-12-18"
+          "tipo": "exata",
+          "valor": "2026-12-18"
         },
         "detalhe": {
           "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
           "sorteio": "Tema sorteado com 24 horas de antecedência",
           "nota_minima": "8 em 10",
           "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        },
+        "temas": {
+          "min": 10,
+          "max": 10
         }
       },
       {
@@ -80322,7 +79621,7 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-18"
+          "valor": "2026-12-21"
         },
         "detalhe": {}
       },
@@ -80416,6 +79715,16 @@ window.CONCURSOS = [
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
+      {
+        "data": "2026-12-16",
+        "documento": "ATA DE RESULTADO DA PROVA ESCRITA",
+        "muda": "datas da prova escrita"
+      },
+      {
+        "data": "2026-12-16",
+        "documento": "AVISO - SORTEIO DE PONTOS PARA A PROVA DE AULA, PROVA DE AULA E ANÁLISE DE TÍTULOS",
+        "muda": "datas da prova didática e datas da prova de títulos"
+      },
       {
         "data": "2026-12-02",
         "documento": "Edital de alteração do item 11.2",
@@ -82608,6 +81917,9 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "inscritos": {
+      "01": 46
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -86547,7 +85859,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal Rural da Amazônia",
     "nivel": "Magistério Superior",
     "uf": "PA",
-    "numero_edital": "Edital nº 10/2026, publicado em 19/11/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 10/2026, publicado em 19/11/2026, com 2 documentos de alteração publicados depois",
     "vagas": "59 vagas",
     "areas": "58 áreas, entre elas Clínica Médica de Pequenos Animais - especialidades I, Clínica Médica de Animais de Companhia - especialidades II, Forragicultura, Morfologia Animal e Biologia Molecular e Produção e Nutrição de Ruminantes",
     "campi": "ISPA, CAPANEMA, CAPITÃO POÇO e PARAGOMINAS",
@@ -90053,6 +89365,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-16",
+        "documento": "NOTA INFORMATIVA EDITAL Nº 10/2026",
+        "muda": "datas"
+      },
+      {
         "data": "2026-12-03",
         "documento": "Edital nº 11/2026 - UFRA, de 02 de dezembro de 2026 (Retificação do Edital nº 10/2026)",
         "muda": "vagas, reserva de vagas, datas e prazo de inscrição e outros pontos"
@@ -90069,7 +89386,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "10/2026",
       "publicacao": "2026-11-19",
-      "alteracoes": 1
+      "alteracoes": 2
     },
     "vagas_total": 59
   },
@@ -100225,7 +99542,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-02",
       "fim": "2026-12-16",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 340,00"
     },
     "etapas": [
@@ -107933,7 +107250,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Goiás",
     "nivel": "EBTT",
     "uf": "GO",
-    "numero_edital": "Edital nº 2/2026, publicado em 03/12/2026",
+    "numero_edital": "Edital nº 2/2026, publicado em 03/12/2026, com 1 documento de alteração publicado depois",
     "vagas": "63 vagas",
     "areas": "34 áreas, entre elas Agronomia, Arquitetura e Urbanismo, Artes Visuais, Biomedicina e Biotecnologia",
     "campi": "15 câmpus: Águas Lindas, Anápolis, Aparecida de Goiânia, Cidade de Goiás, Formosa, Goiânia, Goiânia Oeste, Inhumas, Itumbiara, Jataí, Luziânia, Quirinópolis, Senador Canedo, Uruaçu e Valparaíso",
@@ -107945,7 +107262,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-17",
       "fim": "2027-01-14",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 200,00. Pedido de isenção de 17/12 a 18/12"
     },
     "etapas": [
@@ -108191,7 +107508,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação/Inteligência Artificial",
         "campus": "Câmpus Uruaçu",
         "vagas": 3,
-        "requisito": "Graduação em: Informática, Ciência da Computação, Engenharia de Computação, Sistemas de Informação, Inteligência Artificial, Ensino Superior com ênfase em Inteligência Artificial",
+        "requisito": "Graduação em: Informática, Ciência da Computação, Engenharia de Computação, Sistemas de Informação, Inteligência Artificial, Ensino Superior com ênfase em Inteligência Artificial ou Tecnologia em Processamento de Dados",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
         "fonte": "2 (tabela de cargos), p. 2"
@@ -108201,7 +107518,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação/Metodologia e Técnicas da Computação",
         "campus": "Câmpus Formosa",
         "vagas": 1,
-        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Engenharia de Software",
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Computação, Graduação em Engenharia de Software ou Tecnologia em Processamento de Dados",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
         "fonte": "2 (tabela de cargos), p. 2",
@@ -108233,6 +107550,11 @@ window.CONCURSOS = [
           },
           {
             "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Processamento de Dados",
             "familia": "Computação",
             "carater": "exigida"
           }
@@ -108244,7 +107566,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação/Metodologia e Técnicas da Computação",
         "campus": "Câmpus Luziânia",
         "vagas": 2,
-        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Engenharia de Software",
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Computação, Graduação em Engenharia de Software ou Tecnologia em Processamento de Dados",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
         "fonte": "2 (tabela de cargos), p. 2",
@@ -108278,6 +107600,11 @@ window.CONCURSOS = [
             "curso": "Engenharia de Software",
             "familia": "Computação",
             "carater": "exigida"
+          },
+          {
+            "curso": "Processamento de Dados",
+            "familia": "Computação",
+            "carater": "exigida"
           }
         ],
         "titulacoes": []
@@ -108287,7 +107614,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação/Sistema de Computação",
         "campus": "Câmpus Águas Lindas",
         "vagas": 1,
-        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Redes de Computadores",
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Computação, Graduação em Redes de Computadores ou Tecnologia em Processamento de Dados",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
         "fonte": "2 (tabela de cargos), p. 2",
@@ -108319,6 +107646,11 @@ window.CONCURSOS = [
           },
           {
             "curso": "Redes de Computadores",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Processamento de Dados",
             "familia": "Computação",
             "carater": "exigida"
           }
@@ -108330,7 +107662,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação/Sistema de Computação",
         "campus": "Câmpus Cidade de Goiás",
         "vagas": 1,
-        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Redes de Computadores",
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Computação, Graduação em Redes de Computadores ou Tecnologia em Processamento de Dados",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
         "fonte": "2 (tabela de cargos), p. 2",
@@ -108362,6 +107694,11 @@ window.CONCURSOS = [
           },
           {
             "curso": "Redes de Computadores",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Processamento de Dados",
             "familia": "Computação",
             "carater": "exigida"
           }
@@ -108373,7 +107710,7 @@ window.CONCURSOS = [
         "area": "Ciência da Computação/Sistema de Computação",
         "campus": "Câmpus Formosa",
         "vagas": 1,
-        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Sistemas de Informação, Graduação em Computação, Graduação em Redes de Computadores",
+        "requisito": "Graduação em Ciência da Computação, Graduação em Engenharia da Computação, Graduação em Sistemas de Informação, Graduação em Análise e Desenvolvimento de Sistemas, Graduação em Computação, Graduação em Redes de Computadores ou Tecnologia em Processamento de Dados",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
         "fonte": "2 (tabela de cargos), p. 2",
@@ -108405,6 +107742,11 @@ window.CONCURSOS = [
           },
           {
             "curso": "Redes de Computadores",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Processamento de Dados",
             "familia": "Computação",
             "carater": "exigida"
           }
@@ -109100,21 +108442,13 @@ window.CONCURSOS = [
       },
       {
         "codigo": "426",
-        "area": "Letras - Português/Espanhol",
+        "area": "Letras - Português/Espanhol (inclui Letras/Espanhol)",
         "campus": "Câmpus Quirinópolis",
         "vagas": 1,
         "requisito": "Graduação em Letras- Português/Espanhol",
         "nivel_minimo": "graduacao",
         "regime": "40 horas semanais, com Dedicação Exclusiva (DE)",
-        "fonte": "2 (tabela de cargos), p. 2",
-        "formacoes": [
-          {
-            "curso": "Letras",
-            "familia": "Letras",
-            "carater": "exigida"
-          }
-        ],
-        "titulacoes": []
+        "fonte": "2 (tabela de cargos), p. 2"
       },
       {
         "codigo": "427-1",
@@ -109534,6 +108868,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-16",
+        "documento": "Primeiro Termo de Retificação do Edital nº 002/2026",
+        "muda": "vagas, prova escrita, prova didática e etapas do concurso e outros pontos"
+      }
+    ],
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -109545,7 +108886,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "2/2026",
       "publicacao": "2026-12-03",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 63
   },
@@ -112033,7 +111374,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Estadual de Campinas",
     "nivel": "Magistério Superior",
     "uf": "SP",
-    "numero_edital": "Edital nº 11-P-39257/2026, publicado em 17/11/2026",
+    "numero_edital": "Edital nº 11-P-39257/2026, publicado em 17/11/2026, com 1 documento de alteração publicado depois",
     "vagas": "1 vaga",
     "areas": "Química",
     "campi": "Instituto de Química",
@@ -112209,6 +111550,13 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-23",
+        "documento": "EDITAL Nº 11-P-39257/2026, DE 19 DE NOVEMBRO DE 2026 (EDITAL DE RETIFICAÇÃO)",
+        "muda": "datas"
+      }
+    ],
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -112220,7 +111568,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "11-P-39257/2026",
       "publicacao": "2026-11-17",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 1
   },
@@ -114871,7 +114219,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Maranhão",
     "nivel": "Magistério Superior",
     "uf": "MA",
-    "numero_edital": "Edital nº 400/2026, publicado em 10/12/2026, com 1 documento de alteração publicado depois",
+    "numero_edital": "Edital nº 400/2026, publicado em 10/12/2026, com 3 documentos de alteração publicados depois",
     "vagas": "40 vagas",
     "areas": "34 áreas, entre elas Ciências Exatas e da Terra / Probabilidade e Estatística, Ciências Exatas e da Terra / Matemática / Geometria e Topologia / Geometria Diferencial, Matemática, Computação / Engenharia e Arquitetura de Software e Computação / Inteligência Artificial",
     "campi": "São Luís/MA, Bacabal/MA, Balsas/MA, Imperatriz/MA, Pinheiro/MA, Grajaú/MA, São Bernardo/MA, Coordenação do Curso de Matemática - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Ciência e Tecnologia (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Engenharia da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís) e Coordenação do Curso de Ciência da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
@@ -115618,7 +114966,7 @@ window.CONCURSOS = [
         "area": "Educação / Didática e Metodologias de Ensino",
         "campus": "Coordenação do Curso de Pedagogia (Centro de Ciências Sociais – CCSO - Campus de São Luís)",
         "vagas": 1,
-        "requisito": "Formação: Graduação em Pedagogia E Titulação: Doutorado em Educação",
+        "requisito": "Formação: Graduação em Pedagogia E Titulação: Doutorado em Educação ou Ensino ou Metodologias do Ensino.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
         "fonte": "Anexo I (Centro de Ciências Sociais), p. 24",
@@ -115633,6 +114981,24 @@ window.CONCURSOS = [
           {
             "nivel": "doutorado",
             "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Metodologias do Ensino",
             "curso": null,
             "familia": "Educação",
             "afins": false,
@@ -117472,6 +116838,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-15",
+        "documento": "Edital nº 404/2026-PROGEP",
+        "muda": "prova escrita e prova didática"
+      },
+      {
+        "data": "2026-12-14",
+        "documento": "Edital nº 403/2026-PROGEP",
+        "muda": "vagas e projeto"
+      },
+      {
         "data": "2026-12-10",
         "documento": "Edital nº 402/2026-PROGEP",
         "muda": "reserva de vagas"
@@ -117488,7 +116864,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "400/2026",
       "publicacao": "2026-12-10",
-      "alteracoes": 1
+      "alteracoes": 3
     },
     "vagas_total": 40
   },
@@ -117721,7 +117097,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade do Estado de Santa Catarina",
     "nivel": "Magistério Superior",
     "uf": "SC",
-    "numero_edital": "Edital nº 08/2026, publicado em 04/12/2026",
+    "numero_edital": "Edital nº 08/2026, publicado em 04/12/2026, com 1 documento de alteração publicado depois",
     "vagas": "6 vagas",
     "areas": "Clínica Médica de Cães e Gatos, Matemática, Engenharias / Engenharia de Produção / Gerência de Produção e Administração / Gestão de Pessoas no Setor Público",
     "campi": "Lages/SC, São Bento do Sul/SC, Balneário Camboriú/SC, Centro de Ciências Agroveterinárias - CAV, Centro de Educação Superior do Planalto Norte - CEPLAN e Centro de Educação Superior da Foz do Itajaí - CESFI",
@@ -117814,11 +117190,12 @@ window.CONCURSOS = [
     ],
     "formacoes": [],
     "familias_pos": [
-      "Biológicas",
       "Agrárias",
       "Exatas",
       "Engenharias",
-      "Sociais Aplicadas"
+      "Educação",
+      "Sociais Aplicadas",
+      "Abrangentes"
     ],
     "areas_formacoes": [
       {
@@ -117899,7 +117276,7 @@ window.CONCURSOS = [
         "area": "Matemática",
         "campus": "Centro de Ciências Agroveterinárias - CAV",
         "vagas": 1,
-        "requisito": "Para a área de Matemática é obrigatório ter Graduação em Matemática ou Física ou Engenharia, com Doutorado na área de Ciências Ambientais ou Ciências Exatas e da Terra ou Engenharias.",
+        "requisito": "Para a área de Matemática é obrigatório ter Graduação em Matemática ou Física ou Engenharia, com Doutorado em Educação ou curso reconhecido em área pertencente ao Colégio de Ciências Exatas, Tecnológicas e Multidisciplinar da CAPES.",
         "nivel_minimo": "doutorado",
         "regime": "40 horas semanais",
         "fonte": "3.2.1, p. 2",
@@ -117923,9 +117300,9 @@ window.CONCURSOS = [
         "titulacoes": [
           {
             "nivel": "doutorado",
-            "area_literal": "Ciências Ambientais",
+            "area_literal": "Educação",
             "curso": null,
-            "familia": "Biológicas",
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -117944,6 +117321,15 @@ window.CONCURSOS = [
             "area_literal": "Engenharias",
             "curso": null,
             "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Multidisciplinar",
+            "curso": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -118035,6 +117421,13 @@ window.CONCURSOS = [
     "no_radar_desde": "2026-12-13",
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-14",
+        "documento": "Retificação nº 01",
+        "muda": "vagas"
+      }
+    ],
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -118046,7 +117439,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "08/2026",
       "publicacao": "2026-12-04",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 6
   },
@@ -119749,7 +119142,19 @@ window.CONCURSOS = [
       "inicio": "2027-06-07",
       "fim": "2027-06-09"
     },
-    "no_radar_desde": "2026-12-16",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Exatas",
+      "Computação",
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Exatas",
+      "Computação",
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -119822,17 +119227,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Exatas",
-      "Computação",
-      "Engenharias"
-    ],
-    "familias_pos": [
-      "Exatas",
-      "Computação",
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-16",
     "nota_final": {
       "fases": [
         {
@@ -119853,9 +119249,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -119953,7 +119346,15 @@ window.CONCURSOS = [
       "inicio": "2027-06-07",
       "fim": "2027-06-09"
     },
-    "no_radar_desde": "2026-12-16",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -119984,13 +119385,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Engenharias"
-    ],
-    "familias_pos": [
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-16",
     "nota_final": {
       "fases": [
         {
@@ -120011,9 +119407,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -120032,6 +119425,468 @@ window.CONCURSOS = [
       "em_conferencia": true
     },
     "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-fzea-25-2026",
+    "sigla": "USP",
+    "instituicao": "Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº DVACAD/FZEA 25/2026, publicado em 14/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Química Geral",
+    "campi": "Departamento de Ciências Básicas da Faculdade de Zootecnia e Engenharia de Alimentos",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": null,
+    "inscricao": {
+      "inicio": "2026-12-17",
+      "fim": "2027-02-15",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 16,
+          "max": 16
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-17",
+    "areas_formacoes": [
+      {
+        "codigo": "1267280",
+        "area": "Química Geral",
+        "campus": "Departamento de Ciências Básicas da Faculdade de Zootecnia e Engenharia de Alimentos",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "4"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3"
+        }
+      ],
+      "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 3, memorial com arguição 4, prova didática 3) e a eventual aplicação da pontuação diferenciada do item 9. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-fzea-25-2026"
+      ],
+      "extraido_em": "2026-12-17",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "DVACAD/FZEA 25/2026",
+      "publicacao": "2026-12-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-fzea-26-2026",
+    "sigla": "USP",
+    "instituicao": "Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº DVACAD/FZEA 26/2026, publicado em 14/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Bioquímica",
+    "campi": "Departamento de Ciências Básicas da Faculdade de Zootecnia e Engenharia de Alimentos",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": null,
+    "inscricao": {
+      "inicio": "2026-12-17",
+      "fim": "2027-02-15",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 16,
+          "max": 16
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-17",
+    "areas_formacoes": [
+      {
+        "codigo": "1267272",
+        "area": "Bioquímica",
+        "campus": "Departamento de Ciências Básicas da Faculdade de Zootecnia e Engenharia de Alimentos",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "4"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3"
+        }
+      ],
+      "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 3, memorial com arguição 4, prova didática 3) e a eventual aplicação da pontuação diferenciada do item 9. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-fzea-26-2026"
+      ],
+      "extraido_em": "2026-12-17",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "DVACAD/FZEA 26/2026",
+      "publicacao": "2026-12-14",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-fzea-27-2026",
+    "sigla": "USP",
+    "instituicao": "Faculdade de Zootecnia e Engenharia de Alimentos da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº DVACAD/FZEA 27/2026, publicado em 14/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Sustentabilidade e Inovações em Forragicultura e Sistemas de Produção Animal em Pastagens",
+    "campi": "Departamento de Zootecnia da Faculdade de Zootecnia e Engenharia de Alimentos",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": null,
+    "inscricao": {
+      "inicio": "2026-12-17",
+      "fim": "2027-02-15",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 15,
+          "max": 15
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-17",
+    "areas_formacoes": [
+      {
+        "codigo": "1267264",
+        "area": "Sustentabilidade e Inovações em Forragicultura e Sistemas de Produção Animal em Pastagens",
+        "campus": "Departamento de Zootecnia da Faculdade de Zootecnia e Engenharia de Alimentos",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "4"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3"
+        }
+      ],
+      "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos do item 3 (prova escrita 3, memorial com arguição 4, prova didática 3) e a eventual aplicação da pontuação diferenciada do item 9. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-fzea-27-2026"
+      ],
+      "extraido_em": "2026-12-17",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "DVACAD/FZEA 27/2026",
+      "publicacao": "2026-12-14",
       "alteracoes": 0
     },
     "vagas_total": 1
