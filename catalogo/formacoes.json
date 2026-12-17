@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-16",
+ "versao": "2026-12-17",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -12756,6 +12756,22 @@
    "fonte_area": "tabela do CNPq (grande área)"
   },
   {
+   "nome": "Metodologias do Ensino",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "baixa",
+   "obs": "área do concurso (Didática e Metodologias de Ensino) escrita no lugar do programa de doutorado; classificada pela área de avaliação da disciplina principal; conferir no edital UFMA 400, vaga 10",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-17",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Microbiologia",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS BIOLÓGICAS",
@@ -18008,6 +18024,7 @@
   "meteorologia": "Meteorologia",
   "meteorologia agricola": "Meteorologia Agrícola",
   "meteorologia aplicada": "Meteorologia Aplicada",
+  "metodologias do ensino": "Metodologias do Ensino",
   "metodos numericos em engenharia": "Métodos Numéricos em Engenharia",
   "microbiologia": "Microbiologia",
   "microbiologia agricola": "Microbiologia Agrícola",
@@ -24646,6 +24663,10 @@
   [
    "Engenharia Mineral",
    "Tecnologia Mineral"
+  ],
+  [
+   "Ensino",
+   "Metodologias do Ensino"
   ],
   [
    "Jogos Digitais",
