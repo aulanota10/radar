@@ -861,6 +861,11 @@ def fim_no_dia(data, hoje):
     return ""
 
 
+PERIODO_INSCRICAO = re.compile(r"\b(primeiro|segundo|terceiro|quarto|[1-4][ºo°])\s+per[íi]odo", re.I)
+ORDINAL_PERIODO = {"1º": "primeiro", "1o": "primeiro", "1°": "primeiro", "2º": "segundo", "2o": "segundo", "2°": "segundo",
+            "3º": "terceiro", "3o": "terceiro", "3°": "terceiro", "4º": "quarto", "4o": "quarto", "4°": "quarto"}
+
+
 def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
     """Item 'Datas que se aproximam' de um evento, no marco ('ini' ou 'fim') que vence em ref."""
     f, i, j, h = intervalo(e["data"])
@@ -870,6 +875,12 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
     prazo = prazo_fixo(e["tipo_evento"], e["data"])
     if e["tipo_evento"] == "inscricao":
         rot = "abertura das inscrições" if marco == "ini" else "fim das inscrições"
+        # Conferência de 17/12/2026, UNESP 102/2026: inscrição em dois períodos; o fim do primeiro saiu como
+        # "fim das inscrições (é hoje)", e o candidato podia achar que não havia outra chance
+        m = PERIODO_INSCRICAO.search(e.get("descricao_literal") or "")
+        if m:
+            ordinal = ORDINAL_PERIODO.get(m.group(1).lower(), m.group(1).lower())
+            rot = f"{'abertura' if marco == 'ini' else 'fim'} do {ordinal} período de inscrições"
     if periodo:
         quando = texto_ev(e, hoje)
         item = {"tipo": "agendado", "data": ref, "periodo": True,

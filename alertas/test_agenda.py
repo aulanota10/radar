@@ -1837,3 +1837,28 @@ class Conferencia1312(unittest.TestCase):
         c = {"data": d, "hora": "08:00", "texto": "14/12/2026 (segunda), às 08:00: Comparecimento obrigatório antes da prova objetiva"}
         e = {"data": d, "hora": "08:00", "texto": "14/12/2026 (segunda), às 08:00: Comparecimento obrigatório antes da prova dissertativa"}
         self.assertEqual(A.sem_linha_gemea([a, b, c, e]), [b, c, e])
+
+
+class InscricaoEmDoisPeriodos(unittest.TestCase):
+    """Conferência de 17/12/2026, UNESP 102/2026: o fim do primeiro período saía como "fim das inscrições"."""
+
+    def ev(self, lit, i, f):
+        return {"id": "ev-1", "tipo_evento": "inscricao", "etapa_ref": None, "fase": None, "escopo": "geral",
+                "estado": "vigente", "descricao_literal": lit, "data": jan(i, f, "09:00", "17:00")}
+
+    def test_fim_do_primeiro_periodo(self):
+        e = self.ev("Inscrições via internet: primeiro período, das 17h00 de 03/12/2026 às 17h00 do dia 17/12/2026",
+                    "2026-12-03", "2026-12-17")
+        it = A.item_agendado(e, "fim", dt.date(2026, 12, 17), dt.date(2026, 12, 17), {})
+        self.assertIn("fim do primeiro período de inscrições", it["texto"])
+        self.assertNotIn("fim das inscrições", it["texto"])
+
+    def test_abertura_do_segundo_periodo(self):
+        e = self.ev("Inscrições via internet: segundo período, de 09h00 do dia 04/01/2027", "2027-01-04", "2027-02-02")
+        it = A.item_agendado(e, "ini", dt.date(2027, 1, 4), dt.date(2027, 1, 4), {})
+        self.assertIn("abertura do segundo período de inscrições", it["texto"])
+
+    def test_periodo_unico_continua_igual(self):
+        e = self.ev("Inscrições via internet", "2026-12-03", "2026-12-17")
+        it = A.item_agendado(e, "fim", dt.date(2026, 12, 17), dt.date(2026, 12, 17), {})
+        self.assertIn("fim das inscrições", it["texto"])
