@@ -26,9 +26,11 @@ import argparse, collections, datetime as dt, glob, json, os, re, unicodedata
 REGRAS = {
     # antecedência longa (pedido do Samuel em 05/10): o candidato não pode ser pego de surpresa.
     # Datas que só aparecem perto do evento chegam pelo aviso de documento novo, que é o mais cedo possível.
-    "inscricao": [("ini", [0]), ("fim", [7, 2])],
-    "isencao_pedido": [("fim", [5, 2])],
-    "pagamento": [("fim", [2])],
+    # Teste com usuários virtuais de 16/12/2026: sem lembrete no último dia, quatro de oito perderam a confiança
+    # ("a página diz que termina hoje e o aviso não"). Inscrição, isenção e pagamento ganham o aviso do próprio dia.
+    "inscricao": [("ini", [0]), ("fim", [7, 2, 0])],
+    "isencao_pedido": [("fim", [5, 2, 0])],
+    "pagamento": [("fim", [2, 0])],
     # Decisão do Samuel em 22/10/2026 (ponto 2 do checklist de lançamento): resultado e homologação de inscrições
     # têm um aviso só, dois dias antes. A simulação da candidata de Letras no IFMG 1077 recebia dois por publicação
     # (dois dias antes e no dia), e o resultado não pede nada ao candidato além de ir olhar; o prazo de recurso já tem

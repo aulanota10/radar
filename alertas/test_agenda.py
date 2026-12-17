@@ -102,6 +102,19 @@ class Agendados(unittest.TestCase):
         self.assertEqual(len(t), 1)
         self.assertIn("último dia", t[0])
 
+    def test_ultimo_dia_de_inscricao_isencao_e_pagamento_tem_aviso(self):  # decisão de 17/12/2026
+        dia, vespera = dt.date(2026, 10, 23), dt.date(2026, 10, 22)
+        for ev in ({"tipo_evento": "inscricao", "descricao_literal": "Inscrições",
+                    "data": {"forma": "janela", "inicio": {"data": "2026-10-01"}, "fim": {"data": "2026-10-23", "hora": "23:59"}}},
+                   {"tipo_evento": "isencao_pedido", "descricao_literal": "Pedido de isenção",
+                    "data": {"forma": "janela", "inicio": {"data": "2026-10-01"}, "fim": {"data": "2026-10-23"}}},
+                   {"tipo_evento": "pagamento", "descricao_literal": "Pagamento da taxa",
+                    "data": {"forma": "fixa", "data": "2026-10-23", "hora": "22:00"}}):
+            t = rodar([ev], dia, vespera)
+            self.assertEqual(len(t), 1, (ev["tipo_evento"], t))
+            self.assertIn("é hoje", t[0])
+            self.assertEqual(rodar([ev], vespera, vespera - dt.timedelta(days=1)), [], ev["tipo_evento"])  # véspera segue sem aviso
+
     def test_pagamento_com_hora_diz_ate(self):  # FMUSP 168
         t = rodar([{"tipo_evento": "pagamento", "descricao_literal": "Pagamento da taxa",
                     "data": {"forma": "fixa", "data": "2026-10-23", "hora": "16:00"}}], dt.date(2026, 10, 21), dt.date(2026, 10, 20))
