@@ -1,63 +1,8 @@
 # Relatório do compilador do Radar · 17/12/2026
 
-142 concursos no dados.js gerado, 140 no publicado; 148 vieram das extrações.
+142 concursos no dados.js gerado, 142 no publicado; 148 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (21 concursos)
-
-**uerj-2026**
-- Resultado final: 04/11/2026 a 18/12/2026 → 04/11/2026 a 26/03/2027
-
-**ufsm-198-2026**
-- Prova Didática: nota da data alterada
-- editais alterado
-
-**ufv-57-2026**
-- editais: "Edital nº 57/2026" → "Edital nº 57/2026, com 1 documento de alteração publicado depois"
-
-**ufcspa-118-2026**
-- Prova Dissertativa: sem data → 05/01/2027 a 25/01/2027
-- Prova Prática: sem data → 27/01/2027
-- Prova Didática: sem data → 08/01/2027 a 31/01/2027
-- Prova de Defesa da Produção Intelectual e de Projeto ou de Ensino, ou de Pesquisa, ou de Extensão: sem data → 07/01/2027 a 30/01/2027
-- editais alterado
-
-**unifei-59-2026**
-- editais alterado
-
-**uerj-258-2026**
-- PROVA DE AULA: 17/12/2026 a 18/12/2026 → 18/12/2026
-- JULGAMENTO DE TÍTULOS E TRABALHOS: 18/12/2026 → 21/12/2026
-
-**ufra-10-2026**
-- editais alterado
-
-**ufrgs-11-2026**
-- inscrição: aberta → encerrada
-
-**ifg-02-2026**
-- inscrição: abre_em_breve → aberta
-- editais: "Edital nº 2/2026, publicado em 03/12/2026" → "Edital nº 2/2026, publicado em 03/12/2026, com 1 documento de alteração publicado depois"
-
-**unicamp-iq-39257-2026**
-- editais alterado
-
-**ufma-400-2026**
-- editais alterado
-
-**udesc-08-2026**
-- editais: "Edital nº 08/2026, publicado em 04/12/2026" → "Edital nº 08/2026, publicado em 04/12/2026, com 1 documento de alteração publicado depois"
-
-**usp-fzea-25-2026**
-- concurso novo no Radar
-
-**usp-fzea-26-2026**
-- concurso novo no Radar
-
-**usp-fzea-27-2026**
-- concurso novo no Radar
-
-**ufs-08-2026**
-- sai do Radar: resultado final em 16/11/2026, há mais de 30 dias (regra de 11/10/2026)
+## O que muda no Radar em relação ao publicado (6 concursos)
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
@@ -73,6 +18,9 @@
 
 **ufrgs-08-2026**
 - sai do Radar: resultado final em 13/10/2026, há mais de 30 dias (regra de 11/10/2026)
+
+**ufs-08-2026**
+- sai do Radar: resultado final em 16/11/2026, há mais de 30 dias (regra de 11/10/2026)
 
 ## Prova didática já terminou (31 concursos)
 
@@ -135,7 +83,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **uerj-2026**
 - vagas: o dados.js anterior dizia "21 vagas", a extração soma 21 (liberado após conferência: publicada a extração)
-- Resultado final: dados.js anterior 04/11/2026 a 18/12/2026, extração 04/11/2026 a 26/03/2027 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **unila-204-2026**
@@ -273,8 +220,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-15): etapa:Prova Escrita:formato
 
 **uerj-258-2026**
-- PROVA DE AULA: dados.js anterior 17/12/2026 a 18/12/2026, extração 18/12/2026 (liberado após conferência: publicada a extração)
-- JULGAMENTO DE TÍTULOS E TRABALHOS: dados.js anterior 18/12/2026, extração 21/12/2026 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **ufsm-252-2026**
@@ -295,17 +240,7 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 **ifg-02-2026**
 - texto corrigido após conferência (2026-12-07): campi
 
-## Dados novos trazidos pela extração (1 concursos)
-
-Etapas que estavam sem data no Radar e agora têm data publicada.
-
-**ufcspa-118-2026**
-- Prova Dissertativa agora tem data: 05/01/2027 a 25/01/2027
-- Prova Prática agora tem data: 27/01/2027
-- Prova Didática agora tem data: 08/01/2027 a 31/01/2027
-- Prova de Defesa da Produção Intelectual e de Projeto ou de Ensino, ou de Pesquisa, ou de Extensão agora tem data: 07/01/2027 a 30/01/2027
-
-## Mantido do dados.js anterior (23 concursos)
+## Mantido do dados.js anterior (22 concursos)
 
 A extração não trouxe o dado e o Radar já tinha. Vale completar a extração.
 
@@ -329,9 +264,6 @@ A extração não trouxe o dado e o Radar já tinha. Vale completar a extração
 
 **ufba-06-2026**
 - inscrição taxa mantida do dados.js anterior (de R$ 180,00 a R$ 200,00, conforme a área)
-
-**ufs-08-2026**
-- inscrição taxa mantida do dados.js anterior (R$ 100,00 (graduação) a R$ 200,00 (doutorado))
 
 **unifal-002-2026**
 - inscrição taxa mantida do dados.js anterior (R$ 344,00 no Edital 111/2026 (Língua Inglesa). As inscrições já encerraram; cada edital teve prazo próprio)
