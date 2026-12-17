@@ -1,5 +1,26 @@
 {
  "descricao": "Nomes de formação das extrações que o catálogo ainda não sabe ler. Enquanto estão aqui, a exigência que os cita vale \"depende da banca\". Classificar com catalogo/CLASSIFICAR.md.",
  "catalogo_versao": "2026-12-16",
- "nomes": []
+ "nomes": [
+  {
+   "id": 1,
+   "chave": "metodologias do ensino",
+   "grafias": [
+    "Metodologias do Ensino"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufma-400-2026 10"
+   ],
+   "ex_area_vaga": [
+    "Educação / Didática e Metodologias de Ensino"
+   ]
+  }
+ ]
 }
