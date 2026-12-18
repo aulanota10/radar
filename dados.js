@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 17/12/2026
+//  Última verificação: 18/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "17/12/2026";
+window.RADAR_ATUALIZADO = "18/12/2026";
 
 window.CONCURSOS = [
   {
@@ -109270,7 +109270,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-21",
       "fim": "2026-12-17",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 230,34"
     },
     "etapas": [
@@ -119966,7 +119966,24 @@ window.CONCURSOS = [
       "inicio": "2027-03-14",
       "fim": "2027-05-04"
     },
-    "no_radar_desde": "2026-12-17",
+    "logo": "ufu.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Computação",
+      "Humanas",
+      "Educação",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "1",
@@ -120193,7 +120210,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Cirurgia Torácica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -120202,7 +120219,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Cirurgia Torácica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -120230,7 +120247,7 @@ window.CONCURSOS = [
             "nivel": "residencia",
             "area_literal": "Cancerologia Cirúrgica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -120239,7 +120256,7 @@ window.CONCURSOS = [
             "nivel": "especializacao",
             "area_literal": "Cancerologia Cirúrgica",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -120687,22 +120704,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Biológicas",
-      "Computação",
-      "Humanas",
-      "Educação",
-      "Artes",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-17",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -120810,9 +120813,6 @@ window.CONCURSOS = [
       ],
       "fonte": "item 4.1, tabela Dedicação Exclusiva (DE), p. 6"
     },
-    "logo": "ufu.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -120829,5 +120829,593 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 23
+  },
+  {
+    "id": "unesp-fcl-475-2026",
+    "sigla": "UNESP",
+    "instituicao": "Universidade Estadual Paulista \"Júlio de Mesquita Filho\"",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 475/2026, publicado em 16/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Linguística, Letras e Artes",
+    "campi": "Assis e Departamento de Estudos Linguísticos e Literários da Faculdade de Ciências e Letras do Campus de Assis",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+    "remuneracao": "R$ 16.994,01 de vencimento básico em Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, 40 horas semanais",
+    "banca": "Comissão própria da UNESP",
+    "link_oficial": "https://inscricoes.unesp.br",
+    "inscricao": {
+      "inicio": "2027-01-04",
+      "fim": "2027-02-03",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 286,00. Pedido de isenção de 04/01 a 08/01"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo a nota da prova é zero",
+          "criterios": "10 pontos: a) Plano de aula 1,0; b) Adequação ao tema e abordagem do assunto, nível de graduação 1,0; c) Domínio teórico e conceitual do assunto 2,0; d) Exatidão e atualidade das informações 1,0; e) Desenvolvimento sequencial do tema em ordem lógica 1,0; f) Clareza e objetividade na exposição do tema 1,0; g) Adequação da linguagem ao contexto de aula de graduação 1,0; h) Capacidade de síntese e abrangência 1,0; i) Utilização adequada dos recursos didáticos disponíveis 1,0",
+          "plano_de_aula": "Exigido: entregues no dia da prova didática, em momento anterior à ministração da aula teórica pelo candidato"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do projeto de pesquisa, do plano de atividades para a graduação e para a pós-graduação, do plano de ações de extensão universitária",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "após a análise dos recursos do resultado final preliminar"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-18",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Linguística, Letras e Artes",
+        "campus": "Departamento de Estudos Linguísticos e Literários da Faculdade de Ciências e Letras do Campus de Assis",
+        "vagas": 1,
+        "requisito": "Graduação em Letras. Título de Doutor homologado na área de conhecimento objeto do concurso ou em áreas afins.",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP",
+        "fonte": "preâmbulo, 3.1.1 e 3.1.2, p. 1",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística, Letras e Artes",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística, Letras e Artes",
+            "curso": null,
+            "familia": "Letras",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Letras"
+    ],
+    "familias_pos": [
+      "Letras"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de \"Teoria e Análise Linguística\", do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
+    },
+    "logo": "unesp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unesp-fcl-475-2026"
+      ],
+      "extraido_em": "2026-12-18",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "475/2026",
+      "publicacao": "2026-12-16",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-ie-37848-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº IE nº 34/2026, publicado em 26/11/2026",
+    "vagas": "1 vaga",
+    "areas": "Economia Internacional e Microeconomia",
+    "campi": "Departamentos de História Econômica e Teoria Econômica do Instituto de Economia",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2027-01-18",
+      "fim": "2027-02-17",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-05-20"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "2"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-06-15",
+          "fim": "2027-06-17"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "I- adequação ao ponto da prova Didática; II- uso adequado do tempo disponível; III- apresentação de planejamento da aula com interconexão entre os…; IV- adequação aos objetivos de aprendizagem da disciplina do concurso; V- adequação ao nível de aulas de graduação; VI- domínio de ferramentas didáticas",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-06-15",
+          "fim": "2027-06-17"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-06-15",
+          "fim": "2027-06-17"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-06-15",
+          "fim": "2027-06-17"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "07/2027 (data prevista, Anexo I, item 16)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-05-20",
+      "fim": "2027-06-17"
+    },
+    "no_radar_desde": "2026-12-18",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Economia Internacional e Microeconomia",
+        "campus": "Departamentos de História Econômica e Teoria Econômica do Instituto de Economia",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I - Atuação acadêmica e/ou profissional na área do Concurso; e II - Qualificação para atuar no ensino de disciplinas da área nos cursos de Graduação e Pós-Graduação no IE, assim como em atividades de pesquisa, orientação e extensão; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "1.1, quadro, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.2: a Fase I é eliminatória e classificatória, com a prova escrita; 8.3: as provas da Fase II são apenas classificatórias. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora na prova ou em cada uma das provas desta Fase, conforme o caso. 11.2.2, I: caso a Fase I contenha apenas uma prova, a classificação se dará de acordo com a média das notas atribuídas pelos examinadores na referida prova. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na sequência do concurso e na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 2, análise do Plano de Trabalho 1, títulos 2, didática 3, arguição 2). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na prova didática; maior nota na prova de títulos; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-ie-37848-2026"
+      ],
+      "extraido_em": "2026-12-18",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "IE nº 34/2026",
+      "publicacao": "2026-11-26",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-iq-42883-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 11-P-42883/2026, publicado em 15/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Métodos Modernos de Computação em Química",
+    "campi": "Instituto de Química",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2027-01-05",
+      "fim": "2027-03-05",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "criterios": "I - Desempenho didático-pedagógico: Uso dos recursos disponíveis; II - Capacidade de planejamento de aula: Adequação da aula ao tema; III - Conteúdo e conhecimento na área: Fundamentação teórica e…; IV - Comunicação e síntese do assunto: Adequação e coerência…",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição)"
+        },
+        "peso": "1",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 8; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "segundo semestre de 2027/primeiro semestre de 2028 (data prevista, Anexo I, item 16; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-18",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Métodos Modernos de Computação em Química",
+        "campus": "Instituto de Química",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I- Doutorado em Química ou em áreas afins, com formação e identidade científica em Química e experiência consistente no desenvolvimento e na aplicação de métodos, algoritmos e ferramentas computacionais, incluindo softwares, para a investigação de problemas químicos relevantes, como o desenvolvimento de materiais, de rotas de síntese, de fármacos e de proteínas, potencialmente, mas não obrigatoriamente, envolvendo métodos de inteligência artificial e de aprendizado de máquina; a inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue pelo candidato na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; 11.2.3.1: além deles, até (02) dois candidatos inscritos como PcD habilitados; 11.2.3.2: a classificação da Fase I não é considerada na sequência do concurso nem na classificação final; 11.2.4: eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros classificados. 8.3 e 8.4: a Fase II, apenas classificatória, tem escrita, títulos (a primeira, 8.4.1), didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado); 11.7.2: quadro próprio dos PcD habilitados. 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maiores médias na didática, nos títulos, na escrita, na análise do Plano de Trabalho e na arguição; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-iq-42883-2026"
+      ],
+      "extraido_em": "2026-12-18",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "11-P-42883/2026",
+      "publicacao": "2026-12-15",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   }
 ];
