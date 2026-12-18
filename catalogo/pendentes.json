@@ -1,46 +1,5 @@
 {
  "descricao": "Nomes de formação das extrações que o catálogo ainda não sabe ler. Enquanto estão aqui, a exigência que os cita vale \"depende da banca\". Classificar com catalogo/CLASSIFICAR.md.",
- "catalogo_versao": "2026-12-17",
- "nomes": [
-  {
-   "id": 1,
-   "chave": "cancerologia cirurgica",
-   "grafias": [
-    "Cancerologia Cirúrgica"
-   ],
-   "tipos": [
-    "pos"
-   ],
-   "escalas": [
-    "curso"
-   ],
-   "n_vagas": 1,
-   "vagas": [
-    "ufu-206-2026 8"
-   ],
-   "ex_area_vaga": [
-    "Medicina/Cirurgia"
-   ]
-  },
-  {
-   "id": 2,
-   "chave": "cirurgia toracica",
-   "grafias": [
-    "Cirurgia Torácica"
-   ],
-   "tipos": [
-    "pos"
-   ],
-   "escalas": [
-    "curso"
-   ],
-   "n_vagas": 1,
-   "vagas": [
-    "ufu-206-2026 7"
-   ],
-   "ex_area_vaga": [
-    "Medicina/Cirurgia Torácica"
-   ]
-  }
- ]
+ "catalogo_versao": "2026-12-18",
+ "nomes": []
 }
