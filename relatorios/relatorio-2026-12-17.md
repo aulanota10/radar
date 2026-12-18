@@ -1,8 +1,11 @@
 # Relatório do compilador do Radar · 17/12/2026
 
-142 concursos no dados.js gerado, 142 no publicado; 148 vieram das extrações.
+143 concursos no dados.js gerado, 142 no publicado; 149 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (6 concursos)
+## O que muda no Radar em relação ao publicado (7 concursos)
+
+**ufu-206-2026**
+- concurso novo no Radar
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
