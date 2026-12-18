@@ -119890,5 +119890,944 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 1
+  },
+  {
+    "id": "ufu-206-2026",
+    "sigla": "UFU",
+    "instituicao": "Universidade Federal de Uberlândia",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 206/2026, publicado em 17/12/2026",
+    "vagas": "23 vagas",
+    "areas": "14 áreas, entre elas Medicina/Cardiologia, Medicina/Pediatria Geral, Nutrição/Nutrição Clínica, Medicina/Ginecologia e Obstetrícia e Medicina/Endocrinologia",
+    "campi": "Uberlândia - MG, Ituiutaba - MG, Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG)), Faculdade de Direito - FADIR (Campus Santa Mônica, localizado na cidade de Uberlândia (MG)), Instituto de Ciências Exatas e Naturais do Pontal - ICENP (Campus Pontal, localizado na cidade de Ituiutaba (MG)) e Faculdade de Administração, Ciências Contábeis, Engenharia de Produção e Serviço Social - FACES (Campus Pontal, localizado na cidade Ituiutaba (MG))",
+    "titulacao": "Doutorado",
+    "regime": "40 horas semanais, 40 horas semanais com Dedicação Exclusiva e 20 horas semanais",
+    "remuneracao": "R$ 6.397,18 de vencimento básico em Dedicação Exclusiva (DE), chegando a R$ 13.753,95 com a maior titulação",
+    "banca": "Comissão própria da UFU",
+    "link_oficial": "https://www.portalselecao.ufu.br",
+    "inscricao": {
+      "inicio": "2027-01-14",
+      "fim": "2027-01-28",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 320,00. Pedido de isenção de 14/01 a 21/01"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-14"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        }
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-13",
+          "fim": "2027-05-04",
+          "nota": "Datas por área: 13 (Ciências Biológicas/Morfologia), 14 (Ciências da Saúde/Terapia Ocupacional) e 15 (Ciências da Saúde/Terapia Ocupacional): 13/04; 10 (Direito/Direito Processual Civil): 14/04; 1 (Medicina/Cardiologia) e 7 (Medicina/Cirurgia Torácica): 20/04; 2 (Medicina/Pediatria Geral), 5 (Medicina/Endocrinologia) e 8 (Medicina/Cirurgia): 23/04; 4 (Medicina/Ginecologia e Obstetrícia), 6 (Medicina/Psiquiatria) e 12 (Artes/Jogos Digitais): 27/04; 9 (Direito/Direito do Trabalho): 28/04; 3 (Nutrição/Nutrição Clínica) e 11 (Ciência da Computação / Jogos Digitais): 04/05"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "70 em 100",
+          "criterios": "6.11.6.1. plano de aula apresentado, considerados seu conteúdo…; 6.11.6.2. atuação didático-pedagógica com clareza na exposição e…; 6.11.6.3. desenvolvimento objetivo e articulado do tema sorteado para…; 6.11.6.4. respeito à norma padrão do idioma estabelecido pela Unidade…; 6.11.6.5. respeito à duração mínima de 40 (quarenta) e máxima de 50…; 6.11.6.6. adequada fundamentação teórica na abordagem do tema…; 6.11.6.7. cumprimento do plano de aula apresentado; e; 6.11.6.8. uso de variedade de métodos e técnicas de ensino",
+          "plano_de_aula": "Exigido: com referenciais bibliográficos"
+        },
+        "temas": {
+          "min": 7,
+          "max": 30
+        }
+      },
+      {
+        "nome": "Análise de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-20",
+          "fim": "2027-05-05",
+          "nota": "Datas por área: 1 (Medicina/Cardiologia) e 7 (Medicina/Cirurgia Torácica): 20/04; 10 (Direito/Direito Processual Civil): 22/04; 2 (Medicina/Pediatria Geral), 5 (Medicina/Endocrinologia) e 8 (Medicina/Cirurgia): 23/04; 4 (Medicina/Ginecologia e Obstetrícia) e 6 (Medicina/Psiquiatria): 27/04; 12 (Artes/Jogos Digitais): 28/04; 13 (Ciências Biológicas/Morfologia), 14 (Ciências da Saúde/Terapia Ocupacional) e 15 (Ciências da Saúde/Terapia Ocupacional): 03/05; 3 (Nutrição/Nutrição Clínica) e 9 (Direito/Direito do Trabalho): 04/05; 11 (Ciência da Computação / Jogos Digitais): 05/05"
+        },
+        "detalhe": {},
+        "peso": "1"
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-14",
+      "fim": "2027-05-04"
+    },
+    "no_radar_desde": "2026-12-17",
+    "areas_formacoes": [
+      {
+        "codigo": "1",
+        "area": "Medicina/Cardiologia",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica em Clínica Médica reconhecida pela Comissão Nacional de Residência Médica ou Título de Especialista em Clínica Médica, Residência Médica em Cardiologia reconhecida pela Comissão Nacional de Residência Médica ou Título de Especialista em Cardiologia reconhecido pelo Conselho Federal de Medicina /Associação Médica Brasileira",
+        "nivel_minimo": "",
+        "regime": "40 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 3"
+      },
+      {
+        "codigo": "2",
+        "area": "Medicina/Pediatria Geral",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica em Pediatria reconhecida pela Comissão Nacional de Residência Médica ou Título de Especialista em Pediatria registrado no Conselho Federal de Medicina",
+        "nivel_minimo": "",
+        "regime": "40 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 3",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Pediatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Pediatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "3",
+        "area": "Nutrição/Nutrição Clínica",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Nutrição e Doutorado em Ciências Biológicas ou Ciências da Saúde ou Ciências da Nutrição",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 3",
+        "formacoes": [
+          {
+            "curso": "Nutrição",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Nutrição",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "4",
+        "area": "Medicina/Ginecologia e Obstetrícia",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica em Ginecologia e Obstetrícia em Programa de Residência Médica reconhecido pela Comissão Nacional de Residência Médica, Título de Especialista em Ginecologia e Obstetrícia pela Associação Médica Brasileira-Febrasgo e Doutorado em Medicina ou Ciências da Saúde, obtido em programa reconhecido pela CAPES/MEC",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 4",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Ginecologia e Obstetrícia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Ginecologia e Obstetrícia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "5",
+        "area": "Medicina/Endocrinologia",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica em Clínica Médica reconhecida pela Comissão Nacional de Residência Médica, Residência Médica em Endocrinologia reconhecida pela Comissão Nacional de Residência Médica ou Título de Especialista em Endocrinologia reconhecido pelo Conselho Federal de Medicina/Associação Médica Brasileira",
+        "nivel_minimo": "",
+        "regime": "40 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 4"
+      },
+      {
+        "codigo": "6",
+        "area": "Medicina/Psiquiatria",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica em Psiquiatria reconhecida pela Comissão Nacional de Residência Médica ou Título de Especialista em Psiquiatria reconhecido pelo Conselho Federal de Medicina/Associação Médica Brasileira",
+        "nivel_minimo": "",
+        "regime": "40 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 4",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "7",
+        "area": "Medicina/Cirurgia Torácica",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, com registro no Conselho Regional de Medicina (CRM), Residência Médica em Cirurgia Torácica, reconhecida pelo MEC, ou Título de Especialista em Cirurgia Torácica, reconhecido pela Associação Médica Brasileira",
+        "nivel_minimo": "",
+        "regime": "20 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 4",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Cirurgia Torácica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Cirurgia Torácica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "8",
+        "area": "Medicina/Cirurgia",
+        "campus": "Faculdade de Medicina - FAMED (Campus Umuarama, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina, Residência Médica em Cancerologia Cirúrgica ou em Coloproctologia em Programa de Residência Médica reconhecido pela Comissão Nacional de Residência Médica ou Título de Especialista em Cancerologia Cirúrgica ou Coloproctologia reconhecida pela Associação Médica Brasileira",
+        "nivel_minimo": "",
+        "regime": "20 horas semanais",
+        "fonte": "3.1, quadro de vagas, p. 4",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Cancerologia Cirúrgica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Cancerologia Cirúrgica",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Coloproctologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Coloproctologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "9",
+        "area": "Direito/Direito do Trabalho",
+        "campus": "Faculdade de Direito - FADIR (Campus Santa Mônica, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Direito e Doutorado em Direito",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 4",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Direito/Direito Processual Civil",
+        "campus": "Faculdade de Direito - FADIR (Campus Santa Mônica, localizado na cidade de Uberlândia (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Direito e Doutorado em Direito",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 4",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Ciência da Computação / Jogos Digitais",
+        "campus": "Instituto de Ciências Exatas e Naturais do Pontal - ICENP (Campus Pontal, localizado na cidade de Ituiutaba (MG))",
+        "vagas": 5,
+        "requisito": "Título de Doutor obtido em programa de pós-graduação classificado na área de avaliação Ciência da Computação da CAPES",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 5",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "12",
+        "area": "Artes/Jogos Digitais",
+        "campus": "Instituto de Ciências Exatas e Naturais do Pontal - ICENP (Campus Pontal, localizado na cidade de Ituiutaba (MG))",
+        "vagas": 2,
+        "requisito": "Título de Doutor obtido em programa de pós-graduação classificado na área de avaliação Artes ou Comunicação da CAPES",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 5",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "13",
+        "area": "Ciências Biológicas/Morfologia",
+        "campus": "Faculdade de Administração, Ciências Contábeis, Engenharia de Produção e Serviço Social - FACES (Campus Pontal, localizado na cidade Ituiutaba (MG))",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Biológicas ou Biomedicina ou Educação Física ou Enfermagem ou Farmácia ou Fisioterapia ou Fonoaudiologia ou Medicina ou Nutrição ou Odontologia ou Psicologia ou Terapia Ocupacional, com título de doutor em programa de pós-graduação na área de Ciências Biológicas / Morfologia",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 5",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Farmácia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fonoaudiologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Nutrição",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Psicologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14",
+        "area": "Ciências da Saúde/Terapia Ocupacional",
+        "campus": "Faculdade de Administração, Ciências Contábeis, Engenharia de Produção e Serviço Social - FACES (Campus Pontal, localizado na cidade de Ituiutaba (MG))",
+        "vagas": 2,
+        "requisito": "Graduação em Terapia Ocupacional e título de doutor obtido em Programa de Pós-Graduação reconhecido pela CAPES na área de Terapia Ocupacional, ou em Ciências da Reabilitação, ou em Saúde Coletiva, ou em Fisioterapia, ou em Ciências da Saúde, ou em Psicologia",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 5",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Reabilitação",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Fisioterapia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15",
+        "area": "Ciências da Saúde/Terapia Ocupacional",
+        "campus": "Faculdade de Administração, Ciências Contábeis, Engenharia de Produção e Serviço Social - FACES (Campus Pontal, localizado na cidade de Ituiutaba (MG))",
+        "vagas": 3,
+        "requisito": "Graduação em Terapia Ocupacional e título de doutor obtido em Programa de Pós-Graduação reconhecido pela CAPES na área de Terapia Ocupacional, ou em Ciências da Reabilitação ou em Saúde Coletiva ou em Psicologia ou em Educação ou em Ciências Sociais ou em Saúde Mental.",
+        "nivel_minimo": "doutorado",
+        "regime": "40 horas semanais com Dedicação Exclusiva",
+        "fonte": "3.1, quadro de vagas, p. 5",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Reabilitação",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Mental",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Computação",
+      "Humanas",
+      "Educação",
+      "Artes",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Graduação",
+          "vb": 6397.18,
+          "total": 6397.18
+        },
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.18,
+          "rt": 639.72,
+          "total": 7036.9
+        },
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Especialização",
+          "vb": 6397.18,
+          "rt": 1279.44,
+          "total": 7676.62
+        },
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Mestrado",
+          "vb": 6397.18,
+          "rt": 3198.59,
+          "total": 9595.77
+        },
+        {
+          "regime": "Dedicação Exclusiva (DE)",
+          "titulacao": "Doutorado",
+          "vb": 6397.18,
+          "rt": 7356.77,
+          "total": 13753.95
+        },
+        {
+          "regime": "40 horas semanais",
+          "titulacao": "Graduação",
+          "vb": 4478.03,
+          "total": 4478.03
+        },
+        {
+          "regime": "40 horas semanais",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 4478.03,
+          "rt": 335.85,
+          "total": 4813.88
+        },
+        {
+          "regime": "40 horas semanais",
+          "titulacao": "Especialização",
+          "vb": 4478.03,
+          "rt": 671.71,
+          "total": 5149.73
+        },
+        {
+          "regime": "40 horas semanais",
+          "titulacao": "Mestrado",
+          "vb": 4478.03,
+          "rt": 1679.26,
+          "total": 6157.29
+        },
+        {
+          "regime": "40 horas semanais",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.32
+        },
+        {
+          "regime": "20 horas semanais",
+          "titulacao": "Graduação",
+          "vb": 3198.59,
+          "total": 3198.59
+        },
+        {
+          "regime": "20 horas semanais",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 3198.59,
+          "rt": 159.93,
+          "total": 3358.52
+        },
+        {
+          "regime": "20 horas semanais",
+          "titulacao": "Especialização",
+          "vb": 3198.59,
+          "rt": 319.86,
+          "total": 3518.45
+        },
+        {
+          "regime": "20 horas semanais",
+          "titulacao": "Mestrado",
+          "vb": 3198.59,
+          "rt": 799.65,
+          "total": 3998.24
+        },
+        {
+          "regime": "20 horas semanais",
+          "titulacao": "Doutorado",
+          "vb": 3198.59,
+          "rt": 1839.19,
+          "total": 5037.78
+        }
+      ],
+      "fonte": "item 4.1, tabela Dedicação Exclusiva (DE), p. 6"
+    },
+    "logo": "ufu.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufu-206-2026"
+      ],
+      "extraido_em": "2026-12-17",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "206/2026",
+      "publicacao": "2026-12-17",
+      "alteracoes": 0
+    },
+    "vagas_total": 23
   }
 ];
