@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-17",
+ "versao": "2026-12-18",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -2350,6 +2350,23 @@
    "fonte_area": "tabela do CNPq (grande área)"
   },
   {
+   "nome": "Cancerologia Cirúrgica",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina III",
+   "areas_alternativas": [
+    "Medicina I"
+   ],
+   "confianca": "media",
+   "obs": "ramo cirúrgico da antiga especialidade Cancerologia; desde a Resolução CFM 2.162/2017 a lista de especialidades traz Cirurgia Oncológica no lugar",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-18",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Cardiologia",
    "tipo": "especialidade_medica",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -2612,6 +2629,21 @@
    ],
    "origem": "classificacao-2026-10-11",
    "fonte_area": "leitura"
+  },
+  {
+   "nome": "Cirurgia Torácica",
+   "tipo": "especialidade_medica",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina III",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "a tabela do CNPq traz a mesma subárea da Cirurgia com a grafia Cirurgia Toráxica",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-18",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
   },
   {
    "nome": "Cirurgia Veterinária",
@@ -17274,6 +17306,7 @@
   "biotecnologia industrial": "Biotecnologia Industrial",
   "botanica": "Botânica",
   "cancerologia": "Cancerologia",
+  "cancerologia cirurgica": "Cancerologia Cirúrgica",
   "cardiologia": "Cardiologia",
   "cardiologia e hemodinamica": "Cardiologia e Hemodinâmica",
   "cardiologia intervencionista": "Cardiologia Intervencionista",
@@ -17415,6 +17448,7 @@
   "cirurgia oncologica": "Cirurgia Oncológica",
   "cirurgia pediatrica": "Cirurgia Pediátrica",
   "cirurgia plastica": "Cirurgia Plástica",
+  "cirurgia toracica": "Cirurgia Torácica",
   "cirurgia veterinaria": "Cirurgia Veterinária",
   "climatologia": "Climatologia",
   "clinica cirurgica": "Clínica Cirúrgica",
@@ -24602,11 +24636,19 @@
   ],
   [
    "Cancerologia",
+   "Cancerologia Cirúrgica"
+  ],
+  [
+   "Cancerologia",
    "Oncologia"
   ],
   [
    "Cancerologia",
    "Oncologia Clínica"
+  ],
+  [
+   "Cancerologia Cirúrgica",
+   "Cirurgia Oncológica"
   ],
   [
    "Cirurgia Veterinária",
