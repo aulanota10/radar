@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 18/12/2026
+//  Última verificação: 19/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "18/12/2026";
+window.RADAR_ATUALIZADO = "19/12/2026";
 
 window.CONCURSOS = [
   {
@@ -120918,7 +120918,15 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-18",
+    "logo": "unesp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Letras"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Letras"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -120958,13 +120966,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Letras"
-    ],
-    "familias_pos": [
-      "Letras"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-18",
     "nota_final": {
       "fases": [
         {
@@ -120995,9 +120998,6 @@ window.CONCURSOS = [
       ],
       "formula": "10.5: notas de 0 (zero) a 10 (dez) em todas as provas, com os pesos: prova escrita (peso 1), prova de títulos (peso 2), prova didática (peso 2), prova de análise e arguição do projeto de pesquisa na linha de \"Teoria e Análise Linguística\", do plano de atividades para a graduação e para a pós-graduação e do plano de ações de extensão universitária (peso 1). 10.3 e 10.4: aprovados para a segunda fase apenas os candidatos com média igual ou superior a 7,0 (sete); eliminado o candidato com a média das notas da prova escrita menor que 7,0 (sete). 14.1: aprovado(s) o(s) candidato(s) que obtiver(em) média final de todas as provas maior ou igual a 7,0 (sete) atribuídas, por pelo menos, 02 (dois) membros da banca. 14.2 a 14.4: cada examinador indica os candidatos segundo as notas atribuídas; a classificação é pelo maior número de indicações por parte dos membros da Banca Examinadora; empate nas indicações pela média geral dos candidatos empatados. 14.5: critérios de desempate."
     },
-    "logo": "unesp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -121122,7 +121122,13 @@ window.CONCURSOS = [
       "inicio": "2027-05-20",
       "fim": "2027-06-17"
     },
-    "no_radar_desde": "2026-12-18",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -121143,11 +121149,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-18",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -121201,9 +121204,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.2: a Fase I é eliminatória e classificatória, com a prova escrita; 8.3: as provas da Fase II são apenas classificatórias. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora na prova ou em cada uma das provas desta Fase, conforme o caso. 11.2.2, I: caso a Fase I contenha apenas uma prova, a classificação se dará de acordo com a média das notas atribuídas pelos examinadores na referida prova. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados na Fase I, respeitados os empates, mais até 2 PcD habilitados (11.2.3.1); a classificação da Fase I não é considerada na sequência do concurso e na classificação final (11.2.3.2). 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 2, análise do Plano de Trabalho 1, títulos 2, didática 3, arguição 2). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na prova didática; maior nota na prova de títulos; função de jurado). 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (médias). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -121319,7 +121319,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-18",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -121340,11 +121346,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-18",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -121398,9 +121401,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue pelo candidato na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; 11.2.3.1: além deles, até (02) dois candidatos inscritos como PcD habilitados; 11.2.3.2: a classificação da Fase I não é considerada na sequência do concurso nem na classificação final; 11.2.4: eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros classificados. 8.3 e 8.4: a Fase II, apenas classificatória, tem escrita, títulos (a primeira, 8.4.1), didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 1, títulos 1, didática 1, arguição 1). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado); 11.7.2: quadro próprio dos PcD habilitados. 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maiores médias na didática, nos títulos, na escrita, na análise do Plano de Trabalho e na arguição; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
