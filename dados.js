@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 19/12/2026
+//  Última verificação: 20/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "19/12/2026";
+window.RADAR_ATUALIZADO = "20/12/2026";
 
 window.CONCURSOS = [
   {
@@ -118519,7 +118519,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-20",
       "fim": "2027-01-20",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 367,07"
     },
     "etapas": [
@@ -121413,6 +121413,176 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "11-P-42883/2026",
+      "publicacao": "2026-12-15",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-eel-69-2026",
+    "sigla": "USP",
+    "instituicao": "Escola de Engenharia de Lorena da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº ATAc/EEL/USP - 69/2026, publicado em 15/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Materiais e Dispositivos Eletrônicos",
+    "campi": "Departamento de Engenharia de Materiais da Escola de Engenharia de Lorena",
+    "titulacao": "Doutorado",
+    "regime": "Regime de RDIDP (Regime de Dedicação Integral à Docência e à Pesquisa)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": "https://sacc.eel.usp.br/",
+    "inscricao": {
+      "inicio": "2027-01-07",
+      "fim": "2027-04-06",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 12,
+          "max": 12
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Prova pública oral de arguição do projeto de pesquisa",
+        "tipo": "projeto",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-20",
+    "areas_formacoes": [
+      {
+        "codigo": "1226576",
+        "area": "Materiais e Dispositivos Eletrônicos",
+        "campus": "Departamento de Engenharia de Materiais da Escola de Engenharia de Lorena",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de RDIDP (Regime de Dedicação Integral à Docência e à Pesquisa)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "4"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "3"
+        }
+      ],
+      "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos mencionados no item 3 (prova escrita 1, memorial com prova pública de arguição 4, prova didática 3, prova pública oral de arguição do projeto de pesquisa 3) e a eventual aplicação da pontuação diferenciada nos termos do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-eel-69-2026"
+      ],
+      "extraido_em": "2026-12-20",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "ATAc/EEL/USP - 69/2026",
       "publicacao": "2026-12-15",
       "alteracoes": 0
     },
