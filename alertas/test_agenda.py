@@ -1512,6 +1512,50 @@ class ResolvidaEmComoTexto(unittest.TestCase):
         self.assertIsNone(A.caminho_resolucao({}))
 
 
+class Conferencia2112(unittest.TestCase):
+    """Conferência dos avisos de 21/12/2026."""
+    DEF = {"tipo_evento": "procedimento_cotas", "fase": "resultado", "modalidade": "pcd",
+           "descricao_literal": "Resultado da avaliação presencial da deficiência", "data": fx("2026-12-21")}
+    REC = {"tipo_evento": "recurso", "descricao_literal": "Recurso ao resultado da análise do fenótipo: 24 horas, após a publicação do resultado",
+           "data": {"forma": "relativa", "quantidade": 24, "unidade": "horas", "sentido": "apos",
+                    "evento_ancora": "publicação do resultado (procedimento_cotas, resultado)"}}
+
+    def resolver(self, res=None, **data):
+        return A.resolver_relativas([dict(res or self.DEF, id="ev-0001", estado="vigente", escopo="geral"),
+                                     dict(self.REC, id="ev-0002", estado="vigente", escopo="geral", data=dict(self.REC["data"], **data))],
+                                    {"01": "x", "02": "y"}, dt.date(2026, 12, 21))[0]
+
+    def test_recurso_de_24_horas_sem_hora_na_ancora(self):  # UFERSA 030
+        d = self.resolver()
+        self.assertEqual([(x["data"]["data"], x["data"]["hora"], x["escopo"]) for x in d], [("2026-12-22", None, "geral")])
+        self.assertTrue(A.so_cota(d[0]))
+        c, avisos = rodar_avisos([self.DEF, self.REC], dt.date(2026, 12, 21), dt.date(2026, 12, 20))
+        self.assertEqual(A.itens_do_publico(avisos[("t", None)], False), [])
+        m = A.mensagem(c["t"], None, avisos[("t", None)], dt.date(2026, 12, 21), cota=True)
+        self.assertIn("22/12/2026 (terça): último dia: Recurso ao resultado", m)
+        self.assertIn("a hora-limite é a mesma em que saiu a publicação", m)
+
+    def test_sem_hora_so_dias_inteiros_e_para_a_frente(self):
+        self.assertEqual(self.resolver(quantidade=36), [])
+        self.assertEqual(self.resolver(sentido="antes"), [])
+        self.assertEqual(self.resolver(quantidade=48)[0]["data"]["data"], "2026-12-23")
+
+    def test_com_hora_na_ancora_continua_igual(self):
+        d = self.resolver(dict(self.DEF, data=fx("2026-12-21", "17:00")))
+        self.assertEqual((d[0]["data"]["data"], d[0]["data"]["hora"], d[0].get("_sem_hora")), ("2026-12-22", "17:00", None))
+
+    def test_prova_que_continua_traz_o_sorteio_da_vespera(self):  # UFCSPA 118, área 09
+        def ev(tipo, dia, h1, h2, lit):
+            return {"tipo_evento": tipo, "etapa_ref": "didatica", "escopo": ["09"], "descricao_literal": lit, "data": jan(dia, dia, h1, h2)}
+        evs = [ev("sorteio_tema", "2027-01-19", "08:55", "17:55", "Sorteio do ponto, turma 1; o atraso elimina"),
+               ev("prova", "2027-01-20", "08:55", "17:55", "Prova Didática, turma 1"),
+               ev("sorteio_tema", "2027-01-21", "08:55", "14:55", "Sorteio do ponto, turma 2; o atraso elimina"),
+               ev("prova", "2027-01-22", "08:55", "14:55", "Prova Didática, turma 2")]
+        m = rodar_msgs(evs, dt.date(2026, 12, 21), dt.date(2026, 12, 20), vagas=["09"], triagem=[])["09"]
+        for x in ("turma 1; o", "Didática, turma 1", "21/01/2027 (quinta), das 08:55 às 14:55: Sorteio do ponto, turma 2", "Didática, turma 2"):
+            self.assertIn(x, m)
+
+
 if __name__ == "__main__":
     unittest.main()
 

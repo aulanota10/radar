@@ -176,6 +176,11 @@ def so_cota(e):
     if e.get("tipo_evento") == "procedimento_cotas":
         return True
     t = e.get("tipo_evento")
+    # Conferência de 21/12/2026, UFERSA 030: o recurso contra o resultado do procedimento de cotas ("análise do fenótipo",
+    # "avaliação presencial da deficiência") é só de cotista, ainda que o texto não fale em cota
+    ref = ancora_de((e.get("data") or {}).get("evento_ancora")) if (e.get("data") or {}).get("forma") == "relativa" else None
+    if e.get("_ancora_cota") or (t == "recurso" and ref and ref[1] == "procedimento_cotas"):
+        return True
     if t in TIPOS_COTA_PELO_TEXTO and COTA_TEXTO.search(lit) and not COTA_MISTO.search(COTA_NAO_MISTO.sub(" ", lit)):
         return True
     return t in TIPOS_COTA_RESERVA and texto_da_reserva(lit)
@@ -724,6 +729,7 @@ TIPOS_RESOLVIVEIS = PRAZOS - {"inscricao"}
 # Âncora que pode ter uma sessão por turma ou por candidato (UFTM 28: um só confinamento gravado na Lotação 04, o da
 # Turma 07, e o prazo geral do plano valeria também para as outras turmas): a conta só sai com o id do evento.
 SESSOES = {"prova", "confinamento", "sorteio_tema", "sorteio_ordem", "sorteio_turma", "convocacao", "outro"}
+NOTA_SEM_HORA = " (a hora-limite é a mesma em que saiu a publicação de que o prazo é contado)"
 FIM_23H59 = re.compile(r"\b23\s*h\s*59|\b23:59", re.I)
 
 
@@ -743,6 +749,11 @@ def ancora_de(ancora):
     tps = [t for t in toks if t in tipos]
     etapa = next((t for t in toks if t in NOME_ETAPA), None)
     fase = next((t for t in toks if t in ("preliminar", "final")), None)
+    if "procedimento_cotas" in tps and tps.count("resultado") == 1:
+        # Conferência de 21/12/2026, UFERSA 030: em "(procedimento_cotas, resultado)", "resultado" é a fase do procedimento,
+        # e não um segundo tipo; o recurso de 24 horas contra a confirmação ficava sem data e fora da mensagem
+        tps.remove("resultado")
+        fase = "resultado"
     if any(t not in tipos and t not in NOME_ETAPA and t not in ("preliminar", "final") and t != evid for t in toks):
         return None  # "(procedimento_cotas, pcd)": qualificador que o leitor não sabe conferir
     if not tps:  # UFTM 28: "resultado (didatica)", o tipo vem antes do parêntese
@@ -772,6 +783,8 @@ def nome_da_ancora(anc):
     if t in ("outro", "entrega_documento"):
         r = re.split(r"\s*[(,;:]", rotulo(anc), maxsplit=1)[0].strip()
         return f"o evento “{r}”" if len(r) >= 8 else "o evento de referência"
+    if t == "procedimento_cotas" and fase == "resultado":
+        return "o resultado do procedimento de cotas"
     n = nome_evento(anc)
     return ("o " if n.startswith(("resultado", "sorteio", "pagamento", "prazo", "confinamento", "envio")) else "a ") + n
 
@@ -827,9 +840,15 @@ def resolver_relativas(eventos, nomes_area, hoje):
             anc = lst[0][1]
             ad, ah = D(anc["data"]["data"]), anc["data"].get("hora")
             sinal = 1 if d["sentido"] == "apos" else -1
-            if un == "hora":
-                if not ah or minutos(ah) is None:
+            sem_hora = un == "hora" and minutos(ah) is None
+            if sem_hora:
+                # Conferência de 21/12/2026, UFERSA 030: "24 horas após a publicação do resultado", com o resultado de 21/12
+                # sem hora no cronograma. O dia do limite é certo quando são dias inteiros (22/12); a hora é a da publicação,
+                # e a linha diz isso (NOTA_SEM_HORA). Para trás, ou em horas quebradas, nem o dia é certo.
+                if sinal < 0 or q % 24:
                     continue
+                nd, nh = ad + dt.timedelta(days=q // 24), None
+            elif un == "hora":
                 t0 = dt.datetime.combine(ad, dt.time(minutos(ah) // 60, minutos(ah) % 60))
                 t1 = t0 + sinal * dt.timedelta(hours=q)
                 nd, nh = t1.date(), t1.strftime("%H:%M")
@@ -842,6 +861,12 @@ def resolver_relativas(eventos, nomes_area, hoje):
             novo = dict(e, data={"forma": "fixa", "data": nd.isoformat(), "hora": nh, "_limite": True},
                         escopo=areas_ if areas_ else "geral", _derivado_de=e.get("id"),
                         _conta=f"conta do edital: {q:g} {unid} {'depois' if sinal > 0 else 'antes'} {contrai(nome_da_ancora(anc))}, em {quando}")
+            if sem_hora:
+                novo["_sem_hora"] = True
+                if e["escopo"] == "geral" and set(areas_) == set(nomes_area):
+                    novo["escopo"] = "geral"  # a mesma conta para todas as áreas é um aviso geral só
+            if anc["tipo_evento"] == "procedimento_cotas":
+                novo["_ancora_cota"] = True
             derivados.append(novo)
             cobertas |= set(areas_)
         if cobertas:
@@ -905,6 +930,8 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
             if not re.match(r"(último|ultimo) dia|prazo final|até\b", rot, re.I) \
                     and not re.search(r"imediatamente (ap[óo]s|depois)", e.get("descricao_literal") or "", re.I):  # FMUSP: "último dia: Último dia..."
                 rot = f"último dia: {rot}"
+        if e.get("_sem_hora"):
+            rot += NOTA_SEM_HORA
         hfim = (hj if f == "janela" and marco == "fim" else hi if f == "janela" else h)
         hora = f", até {hfim}" if hfim and marco == "fim" and (f == "janela" or prazo) else f", às {hfim}" if hfim else ""
         item = {"tipo": "agendado", "data": ref,
@@ -1105,6 +1132,7 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                 if continua or cobre(i, True):
                     # prazo com data fixa (a data calculada do envio da UFRGS 09) é "até 23:59", como no aviso agendado
                     item = item_agendado(e, "fim" if prazo_fixo(e["tipo_evento"], e["data"]) else "ini", i, hoje, fonte)
+                    item["continua"] = bool(continua and not cobre(i, True))
                     de_cota = not continua and not cobre(i, False)
                 elif e["tipo_evento"] == "entrega_documento" and j and cobre(j, True):
                     item = item_agendado(e, "fim", j, hoje, fonte)
@@ -1210,7 +1238,10 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
     def presencas_do_dia_da_prova(d, its):
         """Conferência de 15/11/2026 (UFRPE 21, turnos 3 e 4): a mensagem levava a prova didática de 16/12, que continua a
         de 15/12, e deixava de fora o fechamento do acesso de 16/12 às 8h e às 14h (item 20.4: quem não chega no horário é
-        eliminado), embora levasse os de 15/12. A presença do mesmo dia da prova (companheiros) vai junto dela."""
+        eliminado), embora levasse os de 15/12. A presença do mesmo dia da prova (companheiros) vai junto dela.
+        Conferência de 21/12/2026 (UFCSPA 118, área 09): a mensagem levava a didática de 22/01, que continua a de 20/01, e
+        deixava de fora o sorteio do ponto dela, na véspera (21/01, a ausência elimina). A prova que entrou por continuação
+        traz também o que a antecede nos DIAS_ANTES dias, como o aviso agendado dela traria."""
         presentes = {x.get("ev") for x in its}
         out = []
         for x in list(its):
@@ -1220,7 +1251,7 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                 continue
             for e in companheiros(p, vig, d, hoje):
                 f, i, _, h = intervalo(e["data"])
-                if id(e) in presentes or f not in ("fixa", "janela") or i != x["data"]:
+                if id(e) in presentes or f not in ("fixa", "janela") or (i != x["data"] and not x.get("continua")):
                     continue
                 ds = dest[id(e)]
                 if not (None in ds or (d is not None and d in ds)):
