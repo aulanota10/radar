@@ -2,49 +2,32 @@
 
 147 concursos no dados.js gerado, 147 no publicado; 153 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (18 concursos)
+## O que muda no Radar em relação ao publicado (11 concursos)
 
-**ifsc-01-2026**
-- Resultado final: 12/01/2027 → sem data
-- editais alterado
+**ufv-65-2026**
+- inscrição: consultar → aberta
+- inscrição inicio:  → 23/11/2026
+- inscrição fim:  → 23/12/2026
 
-**urca-2026**
-- editais alterado
+**ufv-66-2026**
+- inscrição: consultar → aberta
+- inscrição inicio:  → 23/11/2026
+- inscrição fim:  → 07/01/2027
 
-**ufpel-028-2026**
-- editais alterado
+**ufv-64-2026**
+- inscrição: consultar → aberta
+- inscrição inicio:  → 23/11/2026
+- inscrição fim:  → 22/01/2027
 
-**uneb-085-2026**
-- editais alterado
+**ufv-67-2026**
+- inscrição: consultar → aberta
+- inscrição inicio:  → 23/11/2026
+- inscrição fim:  → 22/01/2027
 
-**usp-fm-199-2026**
-- editais alterado
-
-**ufrn-108-2026**
-- Prova Didática: nota da data alterada
-- Defesa de Memorial e Projeto de Atuação Profissional: nota da data alterada
-- Prova de Títulos: nota da data alterada
-
-**ifmg-1077-2026**
-- editais: "Edital nº 1077/2026, com 6 documentos de alteração publicados depois" → "Edital nº 1077/2026, com 7 documentos de alteração publicados depois"
-
-**unilab-14-2026**
-- Resultado final: 19/11/2026 a 22/12/2026 → 19/11/2026 a 24/12/2026
-- editais alterado
-
-**uerj-255-2026**
-- Resultado final: sem data → 15/12/2026
-
-**unifei-59-2026**
-- Prova Escrita: sem data → 11/01/2027 a 20/01/2027
-- Prova Didática: sem data → 12/01/2027 a 21/01/2027
-- Prova Científica: sem data → 12/01/2027 a 21/01/2027
-
-**ufsm-252-2026**
-- editais alterado
-
-**ufma-400-2026**
-- editais alterado
+**ufv-68-2026**
+- inscrição: consultar → aberta
+- inscrição inicio:  → 30/11/2026
+- inscrição fim:  → 30/12/2026
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
@@ -233,7 +216,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 - texto corrigido após conferência (2026-11-08): campi
 
 **unilab-14-2026**
-- Resultado final: dados.js anterior 19/11/2026 a 22/12/2026, extração 19/11/2026 a 24/12/2026 (liberado após conferência: publicada a extração)
 - texto corrigido após conferência (2026-11-08): campi
 
 **uerj-255-2026**
@@ -283,18 +265,6 @@ Conferidos nos documentos oficiais (compilador/liberados.json); o dados.js gerad
 
 **ifg-02-2026**
 - texto corrigido após conferência (2026-12-07): campi
-
-## Dados novos trazidos pela extração (2 concursos)
-
-Etapas que estavam sem data no Radar e agora têm data publicada.
-
-**uerj-255-2026**
-- Resultado final agora tem data: 15/12/2026
-
-**unifei-59-2026**
-- Prova Escrita agora tem data: 11/01/2027 a 20/01/2027
-- Prova Didática agora tem data: 12/01/2027 a 21/01/2027
-- Prova Científica agora tem data: 12/01/2027 a 21/01/2027
 
 ## Mantido do dados.js anterior (22 concursos)
 
