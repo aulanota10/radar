@@ -111295,8 +111295,10 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UENF",
     "link_oficial": "https://www.uenf.br",
     "inscricao": {
-      "situacao": "consultar",
-      "taxa": "R$ 120,00. Inscrições por 60 dias corridos a contar da publicação do edital no Diário Oficial do Estado de 01/12/2026; confira a data final no edital"
+      "inicio": "2026-12-01",
+      "fim": "2027-01-29",
+      "situacao": "aberta",
+      "taxa": "R$ 120,00"
     },
     "etapas": [
       {
