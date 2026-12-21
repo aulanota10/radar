@@ -111296,7 +111296,7 @@ window.CONCURSOS = [
     "link_oficial": "https://www.uenf.br",
     "inscricao": {
       "situacao": "consultar",
-      "taxa": "R$ 120,00. Inscrições por 60 dias corridos a contar da publicação do edital no DOU de 15/10/2026; confira a data final no edital"
+      "taxa": "R$ 120,00. Inscrições por 60 dias corridos a contar da publicação do edital no Diário Oficial do Estado de 01/12/2026; confira a data final no edital"
     },
     "etapas": [
       {
