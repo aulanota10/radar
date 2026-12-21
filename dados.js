@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 20/12/2026
+//  Última verificação: 21/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "20/12/2026";
+window.RADAR_ATUALIZADO = "21/12/2026";
 
 window.CONCURSOS = [
   {
@@ -12562,7 +12562,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina",
     "nivel": "EBTT",
     "uf": "SC",
-    "numero_edital": "Edital nº 01/2026, publicado em 20/07/2026, com 6 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 01/2026, publicado em 20/07/2026, com 7 documentos de alteração publicados depois",
     "vagas": "46 vagas de provimento imediato + cadastro de reserva",
     "areas": "24 áreas, entre elas Administração, Artes Cênicas, Artes Visuais, Automação Industrial e Educação Física",
     "campi": "São Carlos, Xanxerê, Palhoça Bilíngue e Canoinhas",
@@ -12664,8 +12664,8 @@ window.CONCURSOS = [
         "tipo": "resultado",
         "carater": "",
         "data": {
-          "tipo": "exata",
-          "valor": "2027-01-12"
+          "tipo": "nao_divulgada",
+          "nota": "As datas das etapas acima relacionadas serão oportunamente divulgadas no site da FAURGS, por meio de novo Cronograma de Execução."
         },
         "detalhe": {}
       }
@@ -14263,6 +14263,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-16",
+        "documento": "COMUNICADO - RETIFICAÇÃO DO CRONOGRAMA DE EXECUÇÃO",
+        "muda": "datas da prova didática, datas da prova de títulos e datas"
+      },
+      {
         "data": "2026-11-23",
         "documento": "Comunicado - Prova de Desempenho Didático - Área Artes Cênicas",
         "muda": "etapas do concurso"
@@ -14349,7 +14354,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "01/2026",
       "publicacao": "2026-07-20",
-      "alteracoes": 6
+      "alteracoes": 7
     },
     "vagas_total": 46
   },
@@ -14359,7 +14364,7 @@ window.CONCURSOS = [
     "instituicao": "Fundação Universidade Regional do Cariri",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 13 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 02/2026, publicado em 22/06/2026, com 14 documentos de alteração publicados depois",
     "vagas": "26 vagas",
     "areas": "18 áreas, entre elas ASSISTÊNCIA EM ENFERMAGEM, CLÍNICA CIRÚRGICA/ ANATOMIA/ HISTOLOGIA/ SEMIOLOGIA/ INTERNATO, IMUNOLOGIA / MICROBIOLOGIA / PATOLOGIA CLÍNICA / INTERNATO, HISTOLOGIA E EMBRIOLOGIA / INFECTOLOGIA / ANATOMIA PATOLÓGICA / INTERNATO e CLÍNICA MÉDICA / ANESTESIA / SEMIOLOGIA/ FARMACOLOGIA / INTERNATO",
     "campi": "CCBS - ENFERMAGEM, CCBS - MEDICINA, CH - LÍNGUAS E LITERATURAS e CH - CIÊNCIAS SOCIAIS",
@@ -15391,6 +15396,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-17",
+        "documento": "ORDEM DE SERVIÇO Nº 084/2026",
+        "muda": "datas"
+      },
+      {
         "data": "2026-12-15",
         "documento": "Ordem de Serviço nº 077/2026",
         "muda": "datas"
@@ -15444,11 +15454,6 @@ window.CONCURSOS = [
         "data": "2026-08-20",
         "documento": "Novo Cronograma de Execução",
         "muda": "datas"
-      },
-      {
-        "data": "2026-08-05",
-        "documento": "Corrigenda nº 01 do Edital nº 02/2026-GR/URCA",
-        "muda": "vagas, prova escrita, prova de títulos e banca e outros pontos"
       }
     ],
     "inscritos": {
@@ -15486,7 +15491,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "02/2026",
       "publicacao": "2026-06-22",
-      "alteracoes": 13
+      "alteracoes": 14
     },
     "vagas_total": 26
   },
@@ -42365,7 +42370,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Pelotas",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 36 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 37 documentos de alteração publicados depois",
     "vagas": "32 vagas, com 40% reservadas a negros, indígenas e quilombolas e 5% a pessoas com deficiência",
     "areas": "28 áreas, entre elas Mercadologia, Teoria da Computação, Ciência da Computação, Processamento de Sinais e Eletrônica e Irrigação e Drenagem",
     "campi": "Pelotas e/ou proximidades",
@@ -44021,6 +44026,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-15",
+        "documento": "",
+        "muda": "datas"
+      },
+      {
         "data": "2026-12-10",
         "documento": "Edital CPP nº 028/2026 Convocação, Procedimento de Confirmação Complementar à…",
         "muda": "datas"
@@ -44074,11 +44084,6 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Formulário de homologação, banca e cronograma, área 20 (SEI nº 4379853)",
         "muda": "datas, datas da prova escrita e datas da prova didática"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Formulário de homologação, banca e cronograma, área 18 (SEI nº 4379847)",
-        "muda": "datas, datas da prova escrita e datas da prova didática"
       }
     ],
     "inscritos": {
@@ -44122,7 +44127,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "028/2026",
       "publicacao": "2026-09-14",
-      "alteracoes": 36
+      "alteracoes": 37
     },
     "vagas_total": 32
   },
@@ -44562,7 +44567,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade do Estado da Bahia",
     "nivel": "Magistério Superior",
     "uf": "BA",
-    "numero_edital": "Edital nº 085/2026, publicado em 09/09/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 085/2026, publicado em 09/09/2026, com 4 documentos de alteração publicados depois",
     "vagas": "7 vagas (5 ampla concorrência, 2 para autodeclarados negros, cadastro de reserva para PcD)",
     "areas": "7 áreas, entre elas Saúde da Mulher; Componente(s) Curricular(es): Ginecologia; Obstetrícia, Clínica Médica; Componente(s) Curricular(es): Clínica Médica; Semiologia Médica, Saúde da Criança e do Adolescente; Componente(s) Curricular(es): Pediatria, Saúde Mental; Componente(s) Curricular(es): Psiquiatria; Internato em Saúde Mental e Oftalmologia; Componente(s) Curricular(es): Oftalmologia",
     "campi": "Salvador/BA",
@@ -45099,6 +45104,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-16",
+        "documento": "EDITAL COMPLEMENTAR Nº 120/2026",
+        "muda": "datas da memorial"
+      },
+      {
         "data": "2026-11-30",
         "documento": "Cronograma do Sorteio do Ponto e da realização da Aula Pública (Edital nº 085/2026)",
         "muda": "datas da prova didática"
@@ -45134,7 +45144,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "085/2026",
       "publicacao": "2026-09-09",
-      "alteracoes": 3
+      "alteracoes": 4
     },
     "vagas_total": 7
   },
@@ -45144,7 +45154,7 @@ window.CONCURSOS = [
     "instituicao": "Faculdade de Medicina da Universidade de São Paulo",
     "nivel": "Magistério Superior",
     "uf": "SP",
-    "numero_edital": "Edital nº DVACAD/FM/199/2026, publicado em 14/09/2026",
+    "numero_edital": "Edital nº DVACAD/FM/199/2026, publicado em 14/09/2026, com 1 documento de alteração publicado depois",
     "vagas": "1 vaga",
     "areas": "Disciplina de Transplante de Órgãos do Aparelho Digestivo",
     "campi": "Departamento de Gastroenterologia e Nutrologia da Faculdade de Medicina da Universidade de São Paulo",
@@ -45333,6 +45343,16 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-16",
+        "documento": "EDITAL DVACAD/FM/277/2026",
+        "muda": "datas"
+      }
+    ],
+    "inscritos": {
+      "1264362": 1
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -45344,7 +45364,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "DVACAD/FM/199/2026",
       "publicacao": "2026-09-14",
-      "alteracoes": 0
+      "alteracoes": 1
     },
     "vagas_total": 1
   },
@@ -47880,6 +47900,14 @@ window.CONCURSOS = [
     "no_radar_desde": "2026-09-22",
     "detalhamento": "completo",
     "avisos_edital": [],
+    "inscritos": {
+      "DVACAD/FM/152/2026|1264516": 1,
+      "DVACAD/FM/153/2026|1266667": 3,
+      "DVACAD/FM/154/2026|1264346": 2,
+      "DVACAD/FM/155/2026|1264419": 2,
+      "DVACAD/FM/166/2026|1266500": 3,
+      "DVACAD/FM/168/2026|1266055": 4
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -47941,7 +47969,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2027-02-22",
-          "fim": "2027-03-21"
+          "fim": "2027-03-21",
+          "nota": "Datas por área: Estado, Sociedade e Políticas Públicas…: 01/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 01/03 a 02/03; Internato em Medicina de Urgência com…: 02/03; Biologia Celular e Molecular e Biofísica: 02/03 a 03/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {
           "duracao": "De 50 a 60 minutos. Ficar abaixo de 50 ou passar de 60 não elimina, mas é penalizado pela banca",
@@ -47964,7 +47993,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2027-02-22",
-          "fim": "2027-03-21"
+          "fim": "2027-03-21",
+          "nota": "Datas por área: Estado, Sociedade e Políticas Públicas…: 05/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 08/03; Internato em Medicina de Urgência com… e Biologia Celular e Molecular e Biofísica: 09/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {},
         "peso": "0,2"
@@ -47976,7 +48006,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2027-02-22",
-          "fim": "2027-03-21"
+          "fim": "2027-03-21",
+          "nota": "Datas por área: Ensino de História, Estado, Sociedade e Políticas Públicas… e Fisioterapia Cardiovascular e Respiratória e…: 12/03; Biologia Celular e Molecular e Biofísica: 13/03; Internato em Medicina de Urgência com…: 14/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {},
         "peso": "0,1"
@@ -55583,15 +55614,15 @@ window.CONCURSOS = [
       }
     ],
     "inscritos": {
-      "01": 19,
-      "02": 29,
-      "03": 61,
-      "04": 127,
-      "05": 135,
-      "06": 143,
-      "07": 73,
-      "08": 74,
-      "09": 95
+      "01": 15,
+      "02": 26,
+      "03": 48,
+      "04": 102,
+      "05": 108,
+      "06": 100,
+      "07": 54,
+      "08": 65,
+      "09": 73
     },
     "fonte_dados": {
       "origem": "extracao_v2",
@@ -58233,7 +58264,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 1077/2026, com 6 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 1077/2026, com 7 documentos de alteração publicados depois",
     "vagas": "50 vagas",
     "areas": "22 áreas, entre elas Ciências Biológicas, Educação Física, Enfermagem, Engenharia de Controle e Automação - Automação Industrial e Engenharia de Controle e Automação",
     "campi": "Ibirité e Bom Despacho, Sabará, Congonhas, Piumhi e Betim",
@@ -59111,6 +59142,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-14",
+        "documento": "RETIFICAÇÃO Nº 07",
+        "muda": "prova didática e prova escrita"
+      },
+      {
         "data": "2026-12-03",
         "documento": "",
         "muda": "convocação"
@@ -59177,7 +59213,7 @@ window.CONCURSOS = [
     },
     "edital": {
       "numero": "1077/2026",
-      "alteracoes": 6
+      "alteracoes": 7
     },
     "vagas_total": 50
   },
@@ -65787,7 +65823,7 @@ window.CONCURSOS = [
     "instituicao": "UNIVERSIDADE DA INTEGRAÇÃO INTERNACIONAL DA LUSOFONIA AFRO-BRASILEIRA",
     "nivel": "Magistério Superior",
     "uf": "CE",
-    "numero_edital": "Edital nº 14/2026, publicado em 01/10/2026, com 21 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 14/2026, publicado em 01/10/2026, com 22 documentos de alteração publicados depois",
     "vagas": "15 vagas",
     "areas": "9 áreas, entre elas Avaliação Nutricional e Nutrição Clínica, Fundamentos da Terapia Ocupacional, Atividades e Recursos Terapêuticos Ocupacionais, Práticas em Atenção Primária à Saúde/Semiologia Médica, Anatomia Humana e Cirurgia e Medicina Baseada em Evidências, Epidemiologia e Pesquisa Clínica",
     "campi": "Baturité/CE e São Francisco do Conde/BA",
@@ -65858,8 +65894,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-19",
-          "fim": "2026-12-22",
-          "nota": "Datas por área: Saúde da Mulher: 19/11; Métodos de Imagem: 19/11; Psiquiatria: 19/11; Saúde da Criança: 27/11; Medicina Baseada em Evidências…: 27/11; Práticas em Atenção Primária à…: 03/12; Anatomia Humana e Cirurgia: 03/12; Fundamentos da Terapia Ocupacional…: 11/12; Avaliação Nutricional e Nutrição Clínica: 22/12"
+          "fim": "2026-12-24",
+          "nota": "Datas por área: Saúde da Mulher: 19/11; Métodos de Imagem: 19/11; Psiquiatria: 19/11; Saúde da Criança: 27/11; Medicina Baseada em Evidências…: 27/11; Práticas em Atenção Primária à…: 03/12; Anatomia Humana e Cirurgia: 03/12; Fundamentos da Terapia Ocupacional…: 11/12; Avaliação Nutricional e Nutrição Clínica: 24/12"
         },
         "detalhe": {}
       }
@@ -66447,6 +66483,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-16",
+        "documento": "Cronograma de Atividades (atualizado) do Setor de Estudo Avaliação Nutricional e Nutrição…",
+        "muda": "datas da prova de títulos e datas"
+      },
+      {
         "data": "2026-12-01",
         "documento": "Cronograma de Atividades (atualizado) do Setor de Estudo Avaliação Nutricional e Nutrição…",
         "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
@@ -66500,11 +66541,6 @@ window.CONCURSOS = [
         "data": "2026-11-03",
         "documento": "Alteração do Cronograma",
         "muda": "datas"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Cronograma de Atividades – Saúde da Mulher (28/10/2026)",
-        "muda": "datas da prova escrita, datas da prova didática, datas da prova de títulos e datas"
       }
     ],
     "inscritos": {
@@ -66527,7 +66563,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "14/2026",
       "publicacao": "2026-10-01",
-      "alteracoes": 21
+      "alteracoes": 22
     },
     "vagas_total": 15
   },
@@ -66907,6 +66943,9 @@ window.CONCURSOS = [
         "muda": "inscrição"
       }
     ],
+    "inscritos": {
+      "01": 36
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -66986,8 +67025,8 @@ window.CONCURSOS = [
         "tipo": "resultado",
         "carater": "",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+          "tipo": "exata",
+          "valor": "2026-12-15"
         },
         "detalhe": {}
       }
@@ -67116,6 +67155,11 @@ window.CONCURSOS = [
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
+      {
+        "data": "2026-12-15",
+        "documento": "",
+        "muda": "datas"
+      },
       {
         "data": "2026-12-02",
         "documento": "Comunicado (adiamento da prova de aula de um candidato, 02/12/2026)",
@@ -67697,6 +67741,9 @@ window.CONCURSOS = [
         "muda": "prazo de inscrição, datas, datas da prova escrita e datas da prova didática e outros pontos"
       }
     ],
+    "inscritos": {
+      "01": 6
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -75770,8 +75817,10 @@ window.CONCURSOS = [
         "tipo": "discursiva",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "data, horário e local no edital de convocação (10.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (11.4.1, I)"
+          "tipo": "periodo",
+          "valor": "2027-01-11",
+          "fim": "2027-01-20",
+          "nota": "Datas por área: LETRAS, LINGUÍSTICA E LITERATURA e LETRAS: PORTUGUÊS/INGLÊS: 11/01; DESENVOLVIMENTO E EDUCAÇÃO INFANTIL: 18/01; LÍNGUA PORTUGUESA E LÍNGUA BRASILEIRA DE…: 20/01; demais áreas: sem data (data, horário e local no edital de convocação (10.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (11.4.1, I))"
         },
         "detalhe": {
           "duracao": "3 horas"
@@ -75782,8 +75831,10 @@ window.CONCURSOS = [
         "tipo": "didatica",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "24 horas após sorteio do tópico da Prova Didática (sorteio tema, didatica)"
+          "tipo": "periodo",
+          "valor": "2027-01-12",
+          "fim": "2027-01-21",
+          "nota": "Datas por área: LETRAS: PORTUGUÊS/INGLÊS: 12/01; LÍNGUA PORTUGUESA E LÍNGUA BRASILEIRA DE…: 21/01; demais áreas: sem data (24 horas após sorteio do tópico da Prova Didática (sorteio tema, didatica))"
         },
         "detalhe": {
           "duracao": "50 minutos, com tolerância de 5 para mais ou para menos. Aos 55 minutos a banca interrompe",
@@ -75804,8 +75855,10 @@ window.CONCURSOS = [
         "tipo": "projeto",
         "carater": "Eliminatória e classificatória",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "data no edital de convocação; ordem de apresentação igual à da Prova Didática"
+          "tipo": "periodo",
+          "valor": "2027-01-12",
+          "fim": "2027-01-21",
+          "nota": "Datas por área: LETRAS: PORTUGUÊS/INGLÊS: 12/01; LÍNGUA PORTUGUESA E LÍNGUA BRASILEIRA DE…: 21/01; demais áreas: sem data (data no edital de convocação; ordem de apresentação igual à da Prova Didática)"
         },
         "detalhe": {}
       },
@@ -75830,6 +75883,10 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
+    "periodo_provas": {
+      "inicio": "2027-01-11",
+      "fim": "2027-01-21"
+    },
     "logo": "unifei.png",
     "formacoes_status": "edital",
     "familias": [
@@ -79768,7 +79825,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 252/2026, publicado em 03/11/2026, com 2 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 252/2026, publicado em 03/11/2026, com 3 documentos de alteração publicados depois",
     "vagas": "6 vagas",
     "areas": "Ciências Exatas e da Terra/ Ciência da Computação/ Metodologia e Técnicas da Computação, Linguística, Letras e Artes/ Artes/ Artes Plásticas/ Fotografia, Ciências Sociais Aplicadas/ Economia/ Crescimento e Desenvolvimento Econômico (ênfase em Macroeconomia), Ciências Exatas e da Terra/ Física/ Física Estatística e Termodinâmica e Ciências Exatas e da Terra/ Física/ Física Clássica e Física Quântica/ Mecânica e Campos",
     "campi": "Cachoeira do Sul e Santa Maria",
@@ -80158,6 +80215,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-17",
+        "documento": "EDITAL UFSM N. 281/2026",
+        "muda": "datas"
+      },
+      {
         "data": "2026-11-17",
         "documento": "Edital UFSM N. 257/2026",
         "muda": "datas"
@@ -80179,7 +80241,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "252/2026",
       "publicacao": "2026-11-03",
-      "alteracoes": 2
+      "alteracoes": 3
     },
     "vagas_total": 6
   },
@@ -102541,6 +102603,9 @@ window.CONCURSOS = [
         "muda": "vagas, remuneração e inscrição"
       }
     ],
+    "inscritos": {
+      "01": 2
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -114219,7 +114284,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Maranhão",
     "nivel": "Magistério Superior",
     "uf": "MA",
-    "numero_edital": "Edital nº 400/2026, publicado em 10/12/2026, com 3 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 400/2026, publicado em 10/12/2026, com 5 documentos de alteração publicados depois",
     "vagas": "40 vagas",
     "areas": "34 áreas, entre elas Ciências Exatas e da Terra / Probabilidade e Estatística, Ciências Exatas e da Terra / Matemática / Geometria e Topologia / Geometria Diferencial, Matemática, Computação / Engenharia e Arquitetura de Software e Computação / Inteligência Artificial",
     "campi": "São Luís/MA, Bacabal/MA, Balsas/MA, Imperatriz/MA, Pinheiro/MA, Grajaú/MA, São Bernardo/MA, Coordenação do Curso de Matemática - Bacharelado (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Ciência e Tecnologia (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís), Coordenação do Curso de Engenharia da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís) e Coordenação do Curso de Ciência da Computação (Centro de Ciências Exatas e Tecnologia – CCET - Campus de São Luís)",
@@ -115161,7 +115226,7 @@ window.CONCURSOS = [
         "area": "Letras / Línguas Estrangeiras Modernas / Ensino e Estágio de Língua Francesa",
         "campus": "Coordenação do Curso de Letras – Português e Francês (Centro de Ciências Humanas – CCH - Campus de São Luís)",
         "vagas": 1,
-        "requisito": "Formação: Graduação em Letras com habilitacão em língua francesa (Licenciatura em Letras – Francês ou Letras – Português e Francês) E Titulação: Doutorado em Linguística ou Linguística Aplicada ou Estudos da Linguagem ou Estudos Linguísticos ou Letras. Obs: As Provas (Escrita e Didática) serão realizadas em Língua Francesa.",
+        "requisito": "Formação: Graduação em Letras com habilitacão em língua francesa (Licenciatura em Letras – Francês ou Letras – Português e Francês) E Titulação: Doutorado em Linguística ou Linguística Aplicada ou Estudos da Linguagem ou Estudos Linguísticos ou Letras. Obs: As Provas (Escrita e Didática) serão realizadas em Língua Francesa, bem como a defesa do projeto de pesquisa, cuja redação também deverá ser feita em francês.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
         "fonte": "Anexo I (Centro de Ciências Humanas), p. 27",
@@ -116289,7 +116354,7 @@ window.CONCURSOS = [
         "area": "Zoologia",
         "campus": "Coordenação do Curso de Licenciatura em Ciências Naturais (Centro de Ciências de Pinheiro – CCPI - Campus de Pinheiro)",
         "vagas": 1,
-        "requisito": "Formação: Graduação em Ciências Biológicas (Licenciatura ou Bacharelado) E Titulação: Doutorado em Zoologia ou Ecologia ou Biodiversidade ou Biologia Animal ou Genética Animal ou Biologia Evolutiva ou Evolução e Diversidade.",
+        "requisito": "Formação: Graduação em Ciências Biológicas (Licenciatura ou Bacharelado) E Titulação: Doutorado em Zoologia ou Ecologia ou Biodiversidade ou Biologia Animal ou Genética Animal ou Biologia Evolutiva ou Evolução e Diversidade ou Ciência Animal.",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
         "fonte": "Anexo I (Centro de Ciências de Pinheiro), p. 34",
@@ -116365,6 +116430,15 @@ window.CONCURSOS = [
             "area_literal": "Evolução e Diversidade",
             "curso": null,
             "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Animal",
+            "curso": null,
+            "familia": "Agrárias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -116838,6 +116912,16 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-18",
+        "documento": "EDITAL N o 407/2026-PROGEP",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-12-17",
+        "documento": "EDITAL Nº 405/2026-PROGEP",
+        "muda": "vagas e etapas do concurso"
+      },
+      {
         "data": "2026-12-15",
         "documento": "Edital nº 404/2026-PROGEP",
         "muda": "prova escrita e prova didática"
@@ -116864,7 +116948,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "400/2026",
       "publicacao": "2026-12-10",
-      "alteracoes": 3
+      "alteracoes": 5
     },
     "vagas_total": 40
   },
@@ -121506,7 +121590,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-20",
+    "logo": "usp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "1226576",
@@ -121527,11 +121617,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-20",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -121568,9 +121655,6 @@ window.CONCURSOS = [
       ],
       "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos mencionados no item 3 (prova escrita 1, memorial com prova pública de arguição 4, prova didática 3, prova pública oral de arguição do projeto de pesquisa 3) e a eventual aplicação da pontuação diferenciada nos termos do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
     },
-    "logo": "usp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
