@@ -1548,6 +1548,8 @@ def compila_grupo(id_radar, exts, atual, hoje, validador=None, conservador=False
                     and d.get("forma") == "relativa" and d.get("quantidade") and d.get("sentido") != "antes"):
                 anc = (d.get("evento_ancora") or "").lower()
                 onde = "no DOU" if ("diário oficial" in anc or "dou" in anc or "publica" in anc) else ""
+                if "diário oficial do estado" in anc or "doerj" in anc or "doe" in anc.split():
+                    onde = "no Diário Oficial do Estado"  # UENF LAMAV (21/12/2026): o edital sai no DOERJ, não no DOU
                 pub = v(base.get("data_publicacao"))
                 prazo_rel = (f"Inscrições por {d['quantidade']} {UNIDADE.get(d.get('unidade'), d.get('unidade') or '')} "
                              f"a contar da publicação do edital{(' ' + onde) if onde else ''}"
