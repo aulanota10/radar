@@ -2,7 +2,13 @@
 
 147 concursos no dados.js gerado, 147 no publicado; 153 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (6 concursos)
+## O que muda no Radar em relação ao publicado (7 concursos)
+
+**uenf-lamav-2026**
+- inscrição: consultar → aberta
+- inscrição inicio:  → 01/12/2026
+- inscrição fim:  → 29/01/2027
+- taxa de inscrição alterada
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
