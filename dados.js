@@ -109534,7 +109534,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UFV",
     "link_oficial": "https://www.ufv.br/soc",
     "inscricao": {
-      "situacao": "consultar",
+      "inicio": "2026-11-23",
+      "fim": "2026-12-23",
+      "situacao": "aberta",
       "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
@@ -110310,7 +110312,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UFV",
     "link_oficial": "https://www.ufv.br/soc",
     "inscricao": {
-      "situacao": "consultar",
+      "inicio": "2026-11-23",
+      "fim": "2027-01-07",
+      "situacao": "aberta",
       "taxa": "R$ 120,75. Inscrições por 45 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
@@ -110712,7 +110716,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UFV",
     "link_oficial": "https://www.ufv.br/soc",
     "inscricao": {
-      "situacao": "consultar",
+      "inicio": "2026-11-23",
+      "fim": "2027-01-22",
+      "situacao": "aberta",
       "taxa": "R$ 120,75. Inscrições por 60 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
@@ -110914,7 +110920,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UFV",
     "link_oficial": "https://www.ufv.br/soc",
     "inscricao": {
-      "situacao": "consultar",
+      "inicio": "2026-11-23",
+      "fim": "2027-01-22",
+      "situacao": "aberta",
       "taxa": "R$ 120,75. Inscrições por 60 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
@@ -118382,7 +118390,9 @@ window.CONCURSOS = [
     "banca": "Comissão própria da UFV",
     "link_oficial": "https://www.ufv.br/soc",
     "inscricao": {
-      "situacao": "consultar",
+      "inicio": "2026-11-30",
+      "fim": "2026-12-30",
+      "situacao": "aberta",
       "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
