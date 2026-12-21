@@ -2,32 +2,10 @@
 
 147 concursos no dados.js gerado, 147 no publicado; 153 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (11 concursos)
+## O que muda no Radar em relação ao publicado (7 concursos)
 
-**ufv-65-2026**
-- inscrição: consultar → aberta
-- inscrição inicio:  → 23/11/2026
-- inscrição fim:  → 23/12/2026
-
-**ufv-66-2026**
-- inscrição: consultar → aberta
-- inscrição inicio:  → 23/11/2026
-- inscrição fim:  → 07/01/2027
-
-**ufv-64-2026**
-- inscrição: consultar → aberta
-- inscrição inicio:  → 23/11/2026
-- inscrição fim:  → 22/01/2027
-
-**ufv-67-2026**
-- inscrição: consultar → aberta
-- inscrição inicio:  → 23/11/2026
-- inscrição fim:  → 22/01/2027
-
-**ufv-68-2026**
-- inscrição: consultar → aberta
-- inscrição inicio:  → 30/11/2026
-- inscrição fim:  → 30/12/2026
+**uenf-lamav-2026**
+- taxa de inscrição alterada
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
