@@ -121768,7 +121768,15 @@ window.CONCURSOS = [
       "inicio": "2027-02-22",
       "fim": "2027-02-24"
     },
-    "no_radar_desde": "2026-12-22",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -121853,13 +121861,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-22",
     "nota_final": {
       "fases": [
         {
@@ -121880,9 +121883,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -121997,7 +121997,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-22",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -122018,11 +122024,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-22",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -122076,9 +122079,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue pelo candidato na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; 11.2.3.1: além deles, até (02) dois candidatos inscritos como PcD habilitados; 11.2.3.2: a classificação da Fase I não é considerada na sequência do concurso nem na classificação final; 11.2.4: eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros classificados. 8.3 e 8.4: a Fase II, apenas classificatória, tem títulos (a primeira, 8.4.1), escrita, didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 3, títulos 3, didática 3, arguição 4). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado); 11.7.2: quadro próprio dos PcD habilitados. 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maior média na didática; maior média nos títulos; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -122195,7 +122195,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-22",
+    "logo": "unicamp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -122216,11 +122222,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-22",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -122274,9 +122277,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue pelo candidato na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; 11.2.3.1: além deles, até (02) dois candidatos inscritos como PcD habilitados; 11.2.3.2: a classificação da Fase I não é considerada na sequência do concurso nem na classificação final; 11.2.4: eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros classificados. 8.3 e 8.4: a Fase II, apenas classificatória, tem títulos (a primeira, 8.4.1), escrita, didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 3, títulos 3, didática 3, arguição 4). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado); 11.7.2: quadro próprio dos PcD habilitados. 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maior média na didática; maior média nos títulos; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
     },
-    "logo": "unicamp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
