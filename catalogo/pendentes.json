@@ -1,26 +1,5 @@
 {
  "descricao": "Nomes de formação das extrações que o catálogo ainda não sabe ler. Enquanto estão aqui, a exigência que os cita vale \"depende da banca\". Classificar com catalogo/CLASSIFICAR.md.",
- "catalogo_versao": "2026-12-18",
- "nomes": [
-  {
-   "id": 1,
-   "chave": "medicina de adolescentes",
-   "grafias": [
-    "Medicina de Adolescentes"
-   ],
-   "tipos": [
-    "pos"
-   ],
-   "escalas": [
-    "curso"
-   ],
-   "n_vagas": 1,
-   "vagas": [
-    "uerj-1888-2026 01"
-   ],
-   "ex_area_vaga": [
-    "Pediatria com ênfase em Medicina do Adolescente"
-   ]
-  }
- ]
+ "catalogo_versao": "2026-12-22",
+ "nomes": []
 }
