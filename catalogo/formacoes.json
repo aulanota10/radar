@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-18",
+ "versao": "2026-12-22",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -18022,6 +18022,7 @@
   "mediacao cultural": "Mediação Cultural",
   "medicina": "Medicina",
   "medicina da familia e comunidade": "Medicina de Família e Comunidade",
+  "medicina de adolescentes": "Hebiatria",
   "medicina de emergencia": "Medicina de Emergência",
   "medicina de familia e comunidade": "Medicina de Família e Comunidade",
   "medicina do trabalho": "Medicina do Trabalho",
