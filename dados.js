@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 21/12/2026
+//  Última verificação: 22/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "21/12/2026";
+window.RADAR_ATUALIZADO = "22/12/2026";
 
 window.CONCURSOS = [
   {
@@ -11629,7 +11629,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 23 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 24 documentos de alteração publicados depois",
     "vagas": "19 vagas para Professor EBTT + cadastro de reserva",
     "areas": "15 áreas, entre elas Administração, Português/Espanhol, Zootecnia II - Suinocultura, Nutrição e Produção Animal, Informática e Biologia I",
     "campi": "Pouso Alegre/MG, Carmo de Minas, Inconfidentes, Machado e Muzambinho",
@@ -12461,6 +12461,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-21",
+        "documento": "Resultado Preliminar - Prova de Títulos",
+        "muda": "datas da prova de títulos"
+      },
+      {
         "data": "2026-12-14",
         "documento": "Resultado Preliminar - Prova Didática (IFS-1, IFS-5, IFS-7, MUZ-2 e MCH-4)",
         "muda": "datas da prova didática"
@@ -12514,11 +12519,6 @@ window.CONCURSOS = [
         "data": "2026-11-11",
         "documento": "Comunicado N° 3",
         "muda": "datas da prova didática e datas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Resultado Preliminar - Confirmação Complementar à Autodeclaração de Pessoas Pretas ou…",
-        "muda": "datas"
       }
     ],
     "inscritos": {
@@ -12552,7 +12552,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "188/2026",
       "publicacao": "2026-07-27",
-      "alteracoes": 23
+      "alteracoes": 24
     },
     "vagas_total": 19
   },
@@ -44567,7 +44567,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade do Estado da Bahia",
     "nivel": "Magistério Superior",
     "uf": "BA",
-    "numero_edital": "Edital nº 085/2026, publicado em 09/09/2026, com 4 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 085/2026, publicado em 09/09/2026, com 5 documentos de alteração publicados depois",
     "vagas": "7 vagas (5 ampla concorrência, 2 para autodeclarados negros, cadastro de reserva para PcD)",
     "areas": "7 áreas, entre elas Saúde da Mulher; Componente(s) Curricular(es): Ginecologia; Obstetrícia, Clínica Médica; Componente(s) Curricular(es): Clínica Médica; Semiologia Médica, Saúde da Criança e do Adolescente; Componente(s) Curricular(es): Pediatria, Saúde Mental; Componente(s) Curricular(es): Psiquiatria; Internato em Saúde Mental e Oftalmologia; Componente(s) Curricular(es): Oftalmologia",
     "campi": "Salvador/BA",
@@ -44631,7 +44631,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2027-01-05",
-          "fim": "2027-01-06"
+          "fim": "2027-01-06",
+          "nota": "Datas por área: 001 (Saúde da Mulher; Componente(s)…), 002 (Clínica Médica; Componente(s)…), 005 (Oftalmologia; Componente(s) Curricular(es)…) e 007 (Cirurgia; Componente(s) Curricular(es)…): 05/01; 003 (Saúde da Criança e do Adolescente…), 004 (Saúde Mental; Componente(s) Curricular(es)…) e 006 (Medicina de Família e Comunidade…): 06/01"
         },
         "detalhe": {
           "duracao": "Memorial de até 15 laudas. Apresentação de até 30 minutos, seguida de arguição"
@@ -45104,6 +45105,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-21",
+        "documento": "Cronograma para Apresentação do Memorial (Edital nº 085/2026)",
+        "muda": "datas da memorial"
+      },
+      {
         "data": "2026-12-16",
         "documento": "EDITAL COMPLEMENTAR Nº 120/2026",
         "muda": "datas da memorial"
@@ -45144,7 +45150,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "085/2026",
       "publicacao": "2026-09-09",
-      "alteracoes": 4
+      "alteracoes": 5
     },
     "vagas_total": 7
   },
@@ -47970,7 +47976,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2027-02-22",
           "fim": "2027-03-21",
-          "nota": "Datas por área: Estado, Sociedade e Políticas Públicas…: 01/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 01/03 a 02/03; Internato em Medicina de Urgência com…: 02/03; Biologia Celular e Molecular e Biofísica: 02/03 a 03/03; demais áreas: 22/02 a 21/03"
+          "nota": "Datas por área: Defesa Cibernética e Estado, Sociedade e Políticas Públicas…: 01/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 01/03 a 02/03; Internato em Medicina de Urgência com…: 02/03; Biologia Celular e Molecular e Biofísica: 02/03 a 03/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {
           "duracao": "De 50 a 60 minutos. Ficar abaixo de 50 ou passar de 60 não elimina, mas é penalizado pela banca",
@@ -47994,7 +48000,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2027-02-22",
           "fim": "2027-03-21",
-          "nota": "Datas por área: Estado, Sociedade e Políticas Públicas…: 05/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 08/03; Internato em Medicina de Urgência com… e Biologia Celular e Molecular e Biofísica: 09/03; demais áreas: 22/02 a 21/03"
+          "nota": "Datas por área: Defesa Cibernética: 04/03; Estado, Sociedade e Políticas Públicas…: 05/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 08/03; Internato em Medicina de Urgência com… e Biologia Celular e Molecular e Biofísica: 09/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {},
         "peso": "0,2"
@@ -48007,7 +48013,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2027-02-22",
           "fim": "2027-03-21",
-          "nota": "Datas por área: Ensino de História, Estado, Sociedade e Políticas Públicas… e Fisioterapia Cardiovascular e Respiratória e…: 12/03; Biologia Celular e Molecular e Biofísica: 13/03; Internato em Medicina de Urgência com…: 14/03; demais áreas: 22/02 a 21/03"
+          "nota": "Datas por área: Defesa Cibernética: 08/03; Ensino de História, Estado, Sociedade e Políticas Públicas… e Fisioterapia Cardiovascular e Respiratória e…: 12/03; Biologia Celular e Molecular e Biofísica: 13/03; Internato em Medicina de Urgência com…: 14/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {},
         "peso": "0,1"
@@ -71996,6 +72002,9 @@ window.CONCURSOS = [
     },
     "detalhamento": "completo",
     "avisos_edital": [],
+    "inscritos": {
+      "01": 77
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -121680,6 +121689,607 @@ window.CONCURSOS = [
     "edital": {
       "numero": "ATAc/EEL/USP - 69/2026",
       "publicacao": "2026-12-15",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1888-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "2 vagas",
+    "areas": "Pediatria com ênfase em Medicina do Adolescente",
+    "campi": "Rio de Janeiro - RJ e Centro Biomédico (CBI); Faculdade de Ciências Médicas (FCM); Departamento de Pediatria - DPED (Campus Rio de Janeiro)",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-04",
+      "fim": "2027-01-22",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-22"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-24"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-24"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-22",
+      "fim": "2027-02-24"
+    },
+    "no_radar_desde": "2026-12-22",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Pediatria com ênfase em Medicina do Adolescente",
+        "campus": "Centro Biomédico (CBI); Faculdade de Ciências Médicas (FCM); Departamento de Pediatria - DPED (Campus Rio de Janeiro)",
+        "vagas": 2,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de Doutor em Ciências Médicas, Ciências da Saúde ou Medicina, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Medicina e certificado de conclusão de residência médica em Pediatria ou Medicina de Adolescentes ou Saúde da Família ou Clínica Médica, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Médicas",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Pediatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Medicina de Adolescentes",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Saúde da Família",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Clínica Médica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1888-2026"
+      ],
+      "extraido_em": "2026-12-22",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 2
+  },
+  {
+    "id": "unicamp-ifgw-41579-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 08-P-41579/2026, publicado em 18/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Física Teórica",
+    "campi": "Instituto de Física Gleb Wataghin",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-12-23",
+      "fim": "2027-01-26",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "I - Aderência ao tempo de duração, que deverá ser de 50 a 60 minutos; II - Aderência ao assunto escolhido ou sorteado, conforme o caso; III - Adequação ao nível da disciplina a cujo conteúdo pertence o…; IV - Organização da exposição; V - Demonstração de encadeamento lógico na exposição; VI - Clareza da exposição; VII - Domínio teórico e conceitual do assunto; VIII - Coerência, exatidão e atualidade dos conceitos apresentados; IX - Capacidade de síntese e abrangência do desenvolvimento; X - Uso adequado dos recursos didáticos disponíveis",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultandose, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição). Facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição (9.4.2); o critério X da avaliação é o uso adequado dos recursos didáticos disponíveis (9.4.4, X); o edital não diz que recursos a sala…"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 8; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027/segundo semestre de 2027 (data prevista, Anexo I, item 16; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-22",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Física Teórica",
+        "campus": "Instituto de Física Gleb Wataghin",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I - Ter sólida formação em física teórica e/ou computacional em uma ou mais das seguintes especialidades: Óptica Quântica, Computação e Informação Quântica Teórica; Física Computacional aplicada à Matéria Condensada, Sistemas Complexos e/ou áreas afins e apresentar histórico expressivo de pesquisa científica; II - Ter experiência em pesquisa teórica e/ou computacional em uma ou mais das seguintes especialidades, cujas possíveis linhas de pesquisa incluem, entre outras: Óptica Quântica, Computação e Informação Quântica Teórica, em linhas de pesquisa tais como métodos de geração de estados quânticos da luz, comunicações quânticas, computação quântica, criptografia quântica, geração e manipulação de estados emaranhados, aprendizado de máquina quântico e otimização quântica; Física Computacional aplicada à Matéria Condensada, em linhas de pesquisa tais como fases topológicas da matéria, materiais fortemente correlacionados, sistemas granulares, fluidos complexos, sistemas biológicos, sistemas fora do equilíbrio, movimentos estocásticos não-brownianos e aprendizagem de máquina no estudo de sistemas condensados; Sistemas Complexos, em linhas de pesquisa tais como dinâmica de populações, processos de sincronização, redes complexas, sistemas complexos desordenados, sistemas fora do equilíbrio, vidros de spin e controle quântico de sistemas desordenados; III - Comprometimento com atividades de pesquisa, ensino e extensão; A inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue pelo candidato na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; 11.2.3.1: além deles, até (02) dois candidatos inscritos como PcD habilitados; 11.2.3.2: a classificação da Fase I não é considerada na sequência do concurso nem na classificação final; 11.2.4: eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros classificados. 8.3 e 8.4: a Fase II, apenas classificatória, tem títulos (a primeira, 8.4.1), escrita, didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 3, títulos 3, didática 3, arguição 4). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado); 11.7.2: quadro próprio dos PcD habilitados. 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maior média na didática; maior média nos títulos; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-ifgw-41579-2026"
+      ],
+      "extraido_em": "2026-12-22",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "08-P-41579/2026",
+      "publicacao": "2026-12-18",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "unicamp-ifgw-41713-2026",
+    "sigla": "UNICAMP",
+    "instituicao": "Universidade Estadual de Campinas",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº 08-P-41713/2026, publicado em 18/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Cosmologia Observacional e Física de Astropartículas",
+    "campi": "Instituto de Física Gleb Wataghin",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+    "remuneracao": "",
+    "banca": "Comissão própria da UNICAMP",
+    "link_oficial": "https://inscricoes.unicamp.br",
+    "inscricao": {
+      "inicio": "2026-12-23",
+      "fim": "2027-01-26",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Escrita",
+        "tipo": "discursiva",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Didática",
+        "tipo": "didatica",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "criterios": "I - Aderência ao tempo de duração, que deverá ser de 50 a 60 minutos; II - Aderência ao assunto escolhido ou sorteado, conforme o caso; III - Adequação ao nível da disciplina a cujo conteúdo pertence o…; IV - Organização da exposição; V - Demonstração de encadeamento lógico na exposição; VI - Clareza da exposição; VII - Domínio teórico e conceitual do assunto; VIII - Coerência, exatidão e atualidade dos conceitos apresentados; IX - Capacidade de síntese e abrangência do desenvolvimento; X - Uso adequado dos recursos didáticos disponíveis",
+          "recursos": "Proibidos: simples leitura do texto da aula. O candidato pode usar recursos próprios (mas facultandose, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição). Facultando-se, com prévia aprovação da Comissão Julgadora, o emprego de roteiros, apontamentos, tabelas, gráficos, dispositivos ou outros recursos pedagógicos utilizáveis na exposição (9.4.2); o critério X da avaliação é o uso adequado dos recursos didáticos disponíveis (9.4.4, X); o edital não diz que recursos a sala…"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Análise do Plano de Trabalho",
+        "tipo": "projeto",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 8; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Arguição",
+        "tipo": "outra",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027 (data prevista, Anexo I, item 11; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {},
+        "peso": "4"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "primeiro semestre de 2027/segundo semestre de 2027 (data prevista, Anexo I, item 16; o cronograma poderá sofrer alterações)"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-22",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Cosmologia Observacional e Física de Astropartículas",
+        "campus": "Instituto de Física Gleb Wataghin",
+        "vagas": 1,
+        "requisito": "Requisito para admissão: d) possuir Título de Doutor (14.1). Perfil desejável (1.3): I - Ter sólida formação em Física e/ou áreas afins, com conhecimentos em Cosmologia Observacional, e/ou Física de Neutrinos e/ou Física de Astropartículas, e apresentar histórico expressivo de pesquisa científica; II - Ter experiência em pesquisa observacional e/ou experimental em uma ou mais das seguintes áreas: Cosmologia Observacional, Física Experimental de Neutrinos e Física Experimental de Astropartículas, incluindo métodos de análise e interpretação de dados observacionais e experimentais. Também é desejável que o candidato tenha experiência com dinâmica e composição do universo observacional em grandes escalas e/ou com partículas ou radiação de astropartículas do universo e/ou com experimentos de neutrinos. A inscrição do candidato que deixar de atender ao perfil desejável não será indeferida por este motivo (1.3.1).",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Turno Parcial - RTP (12 horas semanais), com opção preferencial para o Regime de Dedicação Integral à Docência e à Pesquisa - RDIDP, a critério da Congregação da Unidade (2.1)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RTP (12 horas semanais)",
+          "total": 2945.78
+        },
+        {
+          "regime": "RTC (24 horas semanais)",
+          "total": 7477.61
+        },
+        {
+          "regime": "RDIDP",
+          "total": 16994.31
+        }
+      ],
+      "fonte": "item 2.5, a, p. 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova oral",
+          "vale": "10",
+          "peso": "4",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.2: a Fase I, eliminatória e classificatória, tem só a prova de análise do plano de trabalho entregue pelo candidato na inscrição. 11.2.1: habilitados na Fase I os candidatos com nota igual ou superior a 07 (sete) de pelo menos 03 (três) dos 05 (cinco) membros da Comissão Julgadora. 11.2.2, I: com uma só prova na Fase I, a classificação se dá pela média das notas atribuídas pelos examinadores. 11.2.3: convocados para a Fase II os 8 (oito) primeiros classificados dentre os habilitados, respeitados os empates; 11.2.3.1: além deles, até (02) dois candidatos inscritos como PcD habilitados; 11.2.3.2: a classificação da Fase I não é considerada na sequência do concurso nem na classificação final; 11.2.4: eliminados os não habilitados e os habilitados com nota inferior aos 8 primeiros classificados. 8.3 e 8.4: a Fase II, apenas classificatória, tem títulos (a primeira, 8.4.1), escrita, didática e arguição. 11.5: cada examinador calcula a nota final de cada candidato pela média ponderada das notas por ele atribuídas em cada prova, da Fase I e da Fase II (pesos do 8.1: escrita 1, análise do Plano de Trabalho 3, títulos 3, didática 3, arguição 4). 11.6: habilitados os candidatos com nota final mínima igual ou superior a 07 (sete) de no mínimo 03 (três) dos 05 (cinco) examinadores. 11.7: cada examinador classifica os habilitados pela ordem decrescente das notas finais por ele atribuídas, com desempate pelo próprio examinador (idade igual ou superior a 60 anos; maior nota na didática; maior nota nos títulos; função de jurado); 11.7.2: quadro próprio dos PcD habilitados. 11.8: primeiro colocado é o candidato que obtiver a primeira posição do maior número de membros da Comissão Julgadora; empate decidido pela Comissão pelos critérios do 11.8.1 (idade; maior média na didática; maior média nos títulos; jurado). 11.9 e 11.10: o quadro é refeito sem o classificado, sucessivamente, até o último habilitado."
+    },
+    "logo": "unicamp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "unicamp-ifgw-41713-2026"
+      ],
+      "extraido_em": "2026-12-22",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "08-P-41713/2026",
+      "publicacao": "2026-12-18",
       "alteracoes": 0
     },
     "vagas_total": 1
