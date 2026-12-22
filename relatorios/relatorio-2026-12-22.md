@@ -1,29 +1,8 @@
 # Relatório do compilador do Radar · 22/12/2026
 
-150 concursos no dados.js gerado, 147 no publicado; 156 vieram das extrações.
+150 concursos no dados.js gerado, 150 no publicado; 156 vieram das extrações.
 
-## O que muda no Radar em relação ao publicado (12 concursos)
-
-**ifsuldeminas-188-2026**
-- editais alterado
-
-**uneb-085-2026**
-- Apresentação de Memorial: nota da data alterada
-- editais alterado
-
-**ufrn-108-2026**
-- Prova Didática: nota da data alterada
-- Defesa de Memorial e Projeto de Atuação Profissional: nota da data alterada
-- Prova de Títulos: nota da data alterada
-
-**uerj-1888-2026**
-- concurso novo no Radar
-
-**unicamp-ifgw-41579-2026**
-- concurso novo no Radar
-
-**unicamp-ifgw-41713-2026**
-- concurso novo no Radar
+## O que muda no Radar em relação ao publicado (6 concursos)
 
 **furb-07-2026**
 - sai do Radar: resultado final em 08/10/2026, há mais de 30 dias (regra de 11/10/2026)
