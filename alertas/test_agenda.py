@@ -1512,6 +1512,35 @@ class ResolvidaEmComoTexto(unittest.TestCase):
         self.assertIsNone(A.caminho_resolucao({}))
 
 
+class Conferencia2212(unittest.TestCase):
+    """Conferência dos avisos de 22/12/2026, UFERSA 030."""
+    LIT = ("Resultado preliminar - Análise documental para caracterização da deficiência",
+           "Resultado preliminar - Procedimento de Confirmação Complementar")
+
+    def titulo(self, texto, lit):
+        return A.titulo_doc("d/x.pdf", {"d/x.pdf": {"numero_literal": {"valor": lit}, "tipo": "resultado_etapa"}}, {"d/x.pdf": {"texto": texto}})
+
+    def test_link_que_so_diz_a_fase_usa_o_titulo_do_documento(self):
+        for lit in self.LIT:
+            t = self.titulo("Resultado preliminar (PDF)", lit)
+            self.assertEqual(t, lit)
+            self.assertTrue(A.titulo_so_cota(t))
+
+    def test_link_que_diz_a_etapa_ou_literal_sem_resultado_fica(self):
+        self.assertEqual(self.titulo("Resultado preliminar da prova escrita", self.LIT[0]), "Resultado preliminar da prova escrita")
+        self.assertEqual(self.titulo("Resultado final", "Edital nº 136, de 18 de dezembro de 2026"), "Resultado final")
+
+    def test_confirmacao_complementar_com_outra_etapa_vai_a_todos(self):
+        self.assertFalse(A.titulo_so_cota("Resultado da prova didática e da confirmação complementar"))
+
+    def test_prazo_sem_hora_no_ultimo_dia_avisa_que_pode_ter_terminado(self):
+        evs = [Conferencia2112.DEF, Conferencia2112.REC]
+        c, avisos = rodar_avisos(evs, dt.date(2026, 12, 22), dt.date(2026, 12, 21))
+        m = A.mensagem(c["t"], None, avisos[("t", None)], dt.date(2026, 12, 22), cota=True)
+        self.assertIn("pode já ter terminado", m)
+        self.assertNotIn("a hora-limite é a mesma", m)
+
+
 class Conferencia2112(unittest.TestCase):
     """Conferência dos avisos de 21/12/2026."""
     DEF = {"tipo_evento": "procedimento_cotas", "fase": "resultado", "modalidade": "pcd",

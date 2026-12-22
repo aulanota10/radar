@@ -110,7 +110,9 @@ TIPOS_COTA_PELO_TEXTO = {"recurso", "recurso_resultado", "outro"}
 # Conferência de 01/12/2026 (IFSULDEMINAS 188): o título "Caracterização de Deficiência, 188 2026, Recursal" diz
 # "de", não "da", e o aviso do documento ia a quem não marcou cota.
 COTA_TEXTO = re.compile(r"autodeclara[çc][ãa]o|heteroidentifica|equipe multidisciplinar|biopsicossocial"
-                        r"|caracteriza[çc][ãa]o d[ae] defici[êe]ncia", re.I)
+                        r"|caracteriza[çc][ãa]o d[ae] defici[êe]ncia"
+                        # UFERSA 030, conferência de 22/12/2026: "Procedimento de Confirmação Complementar" (à autodeclaração)
+                        r"|confirma[çc][ãa]o complementar", re.I)
 COTA_MISTO = re.compile(r"memorial|prova|t[íi]tulo|did[áa]tica|inscri|pontua|homologa", re.I)
 # Conferência de 12/11/2026 (IFSULDEMINAS 188): "candidatos inscritos nas vagas para Pessoas Pretas ou Pardas" e
 # "pelo sistema de inscrição" não misturam outra etapa; só dizem quem recorre e por onde. Saem antes do teste.
@@ -730,6 +732,9 @@ TIPOS_RESOLVIVEIS = PRAZOS - {"inscricao"}
 # Turma 07, e o prazo geral do plano valeria também para as outras turmas): a conta só sai com o id do evento.
 SESSOES = {"prova", "confinamento", "sorteio_tema", "sorteio_ordem", "sorteio_turma", "convocacao", "outro"}
 NOTA_SEM_HORA = " (a hora-limite é a mesma em que saiu a publicação de que o prazo é contado)"
+# Conferência de 22/12/2026, UFERSA 030: a mensagem sai às 14h, e no último dia o prazo sem hora pode já ter fechado
+NOTA_SEM_HORA_HOJE = (" (o prazo fecha hoje, na mesma hora em que saiu a publicação de que ele é contado, e pode já ter terminado:"
+                      " confira a hora no documento)")
 FIM_23H59 = re.compile(r"\b23\s*h\s*59|\b23:59", re.I)
 
 
@@ -931,7 +936,7 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
                     and not re.search(r"imediatamente (ap[óo]s|depois)", e.get("descricao_literal") or "", re.I):  # FMUSP: "último dia: Último dia..."
                 rot = f"último dia: {rot}"
         if e.get("_sem_hora"):
-            rot += NOTA_SEM_HORA
+            rot += NOTA_SEM_HORA_HOJE if ref == hoje else NOTA_SEM_HORA
         hfim = (hj if f == "janela" and marco == "fim" else hi if f == "janela" else h)
         hora = f", até {hfim}" if hfim and marco == "fim" and (f == "janela" or prazo) else f", às {hfim}" if hfim else ""
         item = {"tipo": "agendado", "data": ref,
@@ -1781,6 +1786,9 @@ def limpa_titulo(t, pub=None):
 
 # Texto de link que não diz que documento é (UFRGS 08: "PDF (divulgado em 13/10/2026 às 07:05)").
 GENERICO = re.compile(r"^(pdf|arquivo|anexo|download|baixar|clique aqui|link|documento|acesse|ver|aqui)\W*$", re.I)
+# Link que só diz a fase do resultado, sem a etapa (UFERSA 030, conferência de 22/12/2026: "Resultado preliminar (PDF)" em dois
+# documentos só de cota, que iam a todos porque o título não dizia de que tratavam).
+SO_FASE = re.compile(r"^resultados?(\s+(preliminar|parcial|provis[óo]rio|definitivo|final))?\W*$", re.I)
 # Link cujo texto é o próprio endereço (UNIFESP 365 e outros: "https://www.google.com/url?q=https").
 ENDERECO = re.compile(r"^https?://\S*$", re.I)
 SO_NUMERO = re.compile(r"^[\d\s().,/-]*$")
@@ -1819,6 +1827,9 @@ def titulo_doc(cam, triagem, registro, outros=(), mesmo_texto_em_outros_arquivos
         abertura_falsa = bool(re.search(r"\bedital de abertura\b", sem_par, re.I)) and tri.get("tipo") not in (
             None, "edital_abertura", "edital_consolidado") and bool(val(tri.get("numero_literal")))
         if abertura_falsa:
+            t = val(tri["numero_literal"])
+        elif SO_FASE.match(sem_par) and len(val(tri.get("numero_literal")) or "") > len(sem_par) \
+                and re.search(r"resultado", val(tri["numero_literal"]), re.I):
             t = val(tri["numero_literal"])
         elif concatenado or sem_sentido or compartilhado:
             nome = val((triagem.get(cam) or {}).get("numero_literal")) or titulo_do_arquivo(cam)
