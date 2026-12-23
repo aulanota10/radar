@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 22/12/2026
+//  Última verificação: 23/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "22/12/2026";
+window.RADAR_ATUALIZADO = "23/12/2026";
 
 window.CONCURSOS = [
   {
@@ -10315,7 +10315,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 5 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 6 documentos de alteração publicados depois",
     "vagas": "9 vagas",
     "areas": "Ciências da Saúde/ Medicina/ Ginecologia e Obstetrícia, Ciências da Saúde/ Medicina/ Anestesiologia, Ciências da Saúde/ Fonoaudiologia (com ênfase em Linguagem Infantil), Engenharias/ Engenharia Química/ Processos industriais de Engenharia Química, Engenharias/ Engenharia Elétrica/ Circuitos Elétricos, Magnéticos e Eletrônicos/ Circuitos Eletrônicos (com ênfase em Microeletrônica) e Ciências Sociais Aplicadas/ Administração/ Administração de produção/ Administração financeira/ Administração de setores específicos",
     "campi": "Santa Maria e Palmeira das Missões",
@@ -10360,8 +10360,8 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "exata",
-          "valor": "2027-01-15",
-          "nota": "Datas por área: 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 15/01; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
+          "valor": "2027-01-19",
+          "nota": "Datas por área: 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 19/01; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
@@ -10380,8 +10380,8 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "exata",
-          "valor": "2027-01-15",
-          "nota": "Datas por área: 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 15/01; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
+          "valor": "2027-01-18",
+          "nota": "Datas por área: 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 18/01; demais áreas: sem data (O cronograma de cada etapa do certame será publicado e atualizado na página do concurso)"
         },
         "detalhe": {},
         "peso": "3"
@@ -10847,6 +10847,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-21",
+        "documento": "Cronograma 2ª etapa (Microeletrônica)",
+        "muda": "datas da prova didática e datas da memorial"
+      },
+      {
         "data": "2026-12-14",
         "documento": "Cronograma Ajustado - 1ª etapa (Microeletrônica)",
         "muda": "datas da prova escrita e datas da prova didática"
@@ -10890,7 +10895,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "221/2026",
       "publicacao": "2026-08-24",
-      "alteracoes": 5
+      "alteracoes": 6
     },
     "vagas_total": 9
   },
@@ -79696,8 +79701,8 @@ window.CONCURSOS = [
         "tipo": "resultado",
         "carater": "",
         "data": {
-          "tipo": "nao_divulgada",
-          "nota": "em até 07 dias úteis (o edital não diz a partir de quê)"
+          "tipo": "exata",
+          "valor": "2026-12-21"
         },
         "detalhe": {}
       }
@@ -79781,6 +79786,11 @@ window.CONCURSOS = [
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
+      {
+        "data": "2026-12-21",
+        "documento": "",
+        "muda": "datas"
+      },
       {
         "data": "2026-12-16",
         "documento": "ATA DE RESULTADO DA PROVA ESCRITA",
@@ -91665,7 +91675,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-03",
       "fim": "2026-12-22",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 200,00. Pedido de isenção de 30/11 a 03/12"
     },
     "etapas": [
@@ -101233,6 +101243,29 @@ window.CONCURSOS = [
         "muda": "inscrição"
       }
     ],
+    "inscritos": {
+      "21": 34,
+      "06": 4,
+      "07": 12,
+      "08": 55,
+      "09": 9,
+      "10": 31,
+      "11": 20,
+      "12": 67,
+      "13": 20,
+      "14": 70,
+      "15": 37,
+      "16": 21,
+      "17": 6,
+      "18": 4,
+      "19": 41,
+      "20": 5,
+      "01": 40,
+      "02": 27,
+      "03": 62,
+      "04": 94,
+      "05": 44
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -121916,7 +121949,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-23",
       "fim": "2027-01-26",
-      "situacao": "abre_em_breve"
+      "situacao": "aberta"
     },
     "etapas": [
       {
@@ -122114,7 +122147,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-23",
       "fim": "2027-01-26",
-      "situacao": "abre_em_breve"
+      "situacao": "aberta"
     },
     "etapas": [
       {
@@ -122396,7 +122429,35 @@ window.CONCURSOS = [
       "inicio": "2027-04-26",
       "fim": "2027-04-28"
     },
-    "no_radar_desde": "2026-12-22",
+    "logo": "ufes.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -122446,7 +122507,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Economia Regional e Desenvolvimento",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -122482,7 +122543,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Propriedade Intelectual e Inovação",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123075,7 +123136,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Artes, Cultura e Linguagens",
             "curso": null,
-            "familia": null,
+            "familia": "Artes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123165,7 +123226,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino e Processos Formativos",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123183,7 +123244,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Museologia e Patrimônio",
             "curso": null,
-            "familia": null,
+            "familia": "Sociais Aplicadas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123192,7 +123253,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Metodologias de Ensino e Processos de Aprendizagem",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123288,7 +123349,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Educação Química",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123488,7 +123549,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Pesquisa Operacional",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123596,7 +123657,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Modelos de Decisão e Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123713,7 +123774,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Pesquisa Operacional",
             "curso": null,
-            "familia": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123821,7 +123882,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Modelos de Decisão e Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Abrangentes",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123922,7 +123983,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino-Aprendizagem",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -123931,7 +123992,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino-Aprendizagem",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124057,7 +124118,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino-Aprendizagem",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124066,7 +124127,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Ensino-Aprendizagem",
             "curso": null,
-            "familia": null,
+            "familia": "Educação",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124175,7 +124236,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biodiversidade Vegetal",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124302,7 +124363,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Doenças Infecciosas",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124411,7 +124472,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde, Ambiente e Trabalho",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124420,7 +124481,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde Global e Sustentabilidade",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124429,7 +124490,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde da Criança e da Mulher",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124438,7 +124499,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Bioética Aplicada e Saúde Coletiva",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124447,7 +124508,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde Pública na Amazônia",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124465,7 +124526,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Avaliação de Tecnologias em Saúde",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124474,7 +124535,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Saúde no Ciclo Vital",
             "curso": null,
-            "familia": null,
+            "familia": "Saúde",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124699,7 +124760,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Letras Vernáculas",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -124849,33 +124910,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Exatas",
-      "Engenharias",
-      "Arquitetura e Design",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Biológicas",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Arquitetura e Design",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Artes",
-      "Sociais Aplicadas",
-      "Abrangentes"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-22",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -124930,9 +124966,6 @@ window.CONCURSOS = [
       ],
       "fonte": "item 6.2, tabela, p. 7"
     },
-    "logo": "ufes.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -124949,5 +124982,559 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 25
+  },
+  {
+    "id": "uerj-1885-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Sistemas de Telecomunicações com ênfase em Comunicações Móveis (código CNPq: 3.04.06.03-0)",
+    "campi": "Rio de Janeiro-RJ e Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Eletrônica e de Telecomunicações",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 6.950,85 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-19",
+      "fim": "2027-02-22",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-14"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-16"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-17"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-06-14",
+      "fim": "2027-06-16"
+    },
+    "no_radar_desde": "2026-12-23",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Sistemas de Telecomunicações com ênfase em Comunicações Móveis (código CNPq: 3.04.06.03-0)",
+        "campus": "Centro de Tecnologia e Ciências; Faculdade de Engenharia; Departamento de Engenharia Eletrônica e de Telecomunicações",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em Engenharia, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Engenharia, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Engenharia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "familias_pos": [
+      "Engenharias"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-11-27",
+        "documento": "AVISO DE ALTERAÇÃO DE ITEM DO EDITAL REFERENTE AO VALOR DA TAXA DE INSCRIÇÃO DO CERTAME",
+        "muda": "inscrição"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1885-2026"
+      ],
+      "extraido_em": "2026-12-23",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1887-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "REUMATOLOGIA",
+    "campi": "Cabo Frio e Centro Biomédico - CBI; Faculdade de Ciências Médicas - FCM; Departamento de Ciências Médicas Integradas - DEPCMI, Campus Cabo Frio",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-02",
+      "fim": "2027-01-31",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-08"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA PRÁTICA OU TEÓRICO-PRÁTICA",
+        "tipo": "pratica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-11"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-10"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-10"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-08",
+      "fim": "2027-03-10"
+    },
+    "no_radar_desde": "2026-12-23",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "REUMATOLOGIA",
+        "campus": "Centro Biomédico - CBI; Faculdade de Ciências Médicas - FCM; Departamento de Ciências Médicas Integradas - DEPCMI, Campus Cabo Frio",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor em Reumatologia ou Medicina ou Ciências Médicas ou Ciências da Saúde ou Ciências, obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em Medicina e certificado de especialização em Reumatologia e/ou Residência em Reumatologia, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Medicina",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Médicas",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador acompanha todas as provas e o julgamento de títulos e trabalhos e atribui, em todas essas etapas e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula, na prova prática e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1887-2026"
+      ],
+      "extraido_em": "2026-12-23",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "uerj-1889-2026",
+    "sigla": "UERJ",
+    "instituicao": "Universidade do Estado do Rio de Janeiro",
+    "nivel": "Magistério Superior",
+    "uf": "RJ",
+    "numero_edital": "",
+    "vagas": "1 vaga",
+    "areas": "Cirurgia Torácica",
+    "campi": "Rio de Janeiro - RJ e Centro Biomédico - CBI; Faculdade de Ciências Médicas - FCM; Departamento de Cirurgia Geral",
+    "titulacao": "Doutorado",
+    "regime": "CH Semanal 40",
+    "remuneracao": "R$ 7.341,48 de vencimento básico em CH Semanal 40",
+    "banca": "Comissão própria da UERJ",
+    "link_oficial": "https://prossim.uerj.br/",
+    "inscricao": {
+      "inicio": "2027-01-04",
+      "fim": "2027-02-02",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 367,07"
+    },
+    "etapas": [
+      {
+        "nome": "PROVA ESCRITA",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-08"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "PROVA DE AULA",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-11"
+        },
+        "detalhe": {
+          "duracao": "De 50 a 60 minutos. Menos de 50 minutos elimina o candidato",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (Compete ao candidato providenciar os recursos audiovisuais que pretenda utilizar na prova de aula e que não sejam disponibilizados pela Unidade)"
+        }
+      },
+      {
+        "nome": "JULGAMENTO DE TÍTULOS E TRABALHOS",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-11"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em até 07 dias úteis"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-08",
+      "fim": "2027-03-11"
+    },
+    "no_radar_desde": "2026-12-23",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Cirurgia Torácica",
+        "campus": "Centro Biomédico - CBI; Faculdade de Ciências Médicas - FCM; Departamento de Cirurgia Geral",
+        "vagas": 1,
+        "requisito": "Doutorado (Exigência Mínima de Qualificação do quadro preambular); 2.1, f: possuir título de doutor na área de concentração em Ciências OU Ciências Médicas , obtido em curso de pós-graduação credenciado pelos órgãos competentes em âmbito nacional, ou obtido no exterior, desde que o tenha revalidado no país, em conformidade com as normas vigentes, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008. 2.1, g: possuir diploma de curso de graduação em medicina e certificado de especialização ou residência médica em cirurgia torácica, obtido em curso realizado em instituição oficial ou reconhecida de ensino superior, conforme Lei Estadual n.º 5.343 de 08 de dezembro de 2008.",
+        "nivel_minimo": "doutorado",
+        "regime": "CH Semanal 40",
+        "fonte": "quadro preambular, p. 1",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": null,
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": null,
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Cirurgia Torácica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Cirurgia Torácica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "familias_pos": [
+      "Saúde"
+    ],
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10"
+        },
+        {
+          "etapa": "Prova de títulos"
+        }
+      ],
+      "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
+    },
+    "logo": "uerj.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uerj-1889-2026"
+      ],
+      "extraido_em": "2026-12-23",
+      "em_conferencia": true
+    },
+    "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
   }
 ];
