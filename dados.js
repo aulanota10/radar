@@ -122293,5 +122293,2661 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 1
+  },
+  {
+    "id": "ufes-207-2026",
+    "sigla": "UFES",
+    "instituicao": "Universidade Federal do Espírito Santo",
+    "nivel": "Magistério Superior",
+    "uf": "ES",
+    "numero_edital": "Edital nº 207/2026, publicado em 22/12/2026",
+    "vagas": "25 vagas",
+    "areas": "20 áreas, entre elas Ciências Sociais Aplicadas (código CNPq: 6.00.00.00 -7) / Economia (código CNPq: 6.03.00.00), Serviço Social (cód. CNPq: 6.10.00.00-0) / Fundamentos do Serviço Social (cód. CNPq: 6.10.01.00-7), Administração (código CNPq: 6.02.00.00-6) / Ciências Contábeis (código CNPq: 6.02.04.00-1), Administração (código CNPq: 6.02.00.00-6) / Contabilidade e Finanças Públicas (código CNPq: 6.02.02.01-7) e Engenharia Civil (cód. CNPq 3.01.00.00-3) / Estruturas (cód. CNPq 3.01.02.00-6)",
+    "campi": "Vitória/ES, São Mateus/ES, Gemologia / CCJE (Vitória / ES), Serviço Social / CCJE (Vitória / ES), Ciências Contábeis / CCJE (Vitória / ES) e Engenharia Civil / CT (Vitória / ES)",
+    "titulacao": "Doutorado, exceto em Educação (CNPq/CAPES: 7.08.00.00-6). / Educação Física… (graduação) e Educação (CNPq/CAPES: 7.08.00.00-6). / Educação Especial… (especialização)",
+    "regime": "40h DE",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Magistério Superior - 40h com Dedicação Exclusiva (DE), chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFES",
+    "link_oficial": "https://progep.ufes.br/",
+    "inscricao": {
+      "inicio": "2027-01-11",
+      "fim": "2027-02-10",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 250,00",
+      "excecoes": [
+        {
+          "areas": "Área: Educação Física. Tema: A pessoa com deficiência e a formação de professores de Educação Física na perspectiva da inclusão: abordagens sociocultural e pedagógica (Área: Educação Física (código CNPQ…)",
+          "inicio": "2027-02-08",
+          "fim": "2027-03-09"
+        }
+      ]
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-26",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        }
+      },
+      {
+        "nome": "Prova prática",
+        "tipo": "pratica",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-29",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de aptidão didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-28",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Fora desse intervalo há desconto na nota",
+          "nota_minima": "70 em 100",
+          "plano_de_aula": "Exigido: uma cópia para cada membro da comissão examinadora, entregues antes do início de sua prova, entregando no momento do sorteio",
+          "recursos": "O candidato pode usar recursos próprios (exceto aqueles que serão utilizados como apoio didático para a apresentação das provas). O edital não diz que recursos a sala oferece. Armas e aparelhos eletrônicos são proibidos no local do exame, exceto os aparelhos usados como apoio didático na apresentação das provas; o que for levado é recolhido, e o descumprimento elimina (9.14). A aula é gravada em vídeo pela Ufes, e o candidato não pode gravar…"
+        },
+        "temas": {
+          "min": 5,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de plano de trabalho",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-04-30",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {}
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-04-29",
+          "fim": "2027-04-30",
+          "nota": "Datas por área: Artes / Música (Artes (Cód. CNPq 8.03.00.00-6) / Música…) e Educação; Educação Especial; Linguística, Letras e Artes; Linguística; Linguística Aplicada; Letras (Educação (7.08.00.00-6); Educação Especial…): 30/04; demais áreas: 29/04"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-04-26",
+      "fim": "2027-04-28"
+    },
+    "no_radar_desde": "2026-12-22",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ciências Sociais Aplicadas (código CNPq: 6.00.00.00 -7) / Economia (código CNPq: 6.03.00.00)",
+        "campus": "Gemologia / CCJE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação: Economia. Pós-graduação: Doutorado em Ciências Econômicas ou Economia ou Economia Aplicada ou Economia Regional e Desenvolvimento ou Desenvolvimento Econômico ou Administração ou Relações Internacionais ou Propriedade Intelectual e Inovação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Economia",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Econômicas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia Aplicada",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia Regional e Desenvolvimento",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Desenvolvimento Econômico",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Relações Internacionais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Propriedade Intelectual e Inovação",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Serviço Social (cód. CNPq: 6.10.00.00-0) / Fundamentos do Serviço Social (cód. CNPq: 6.10.01.00-7)",
+        "campus": "Serviço Social / CCJE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação: Serviço Social. Pós-graduação: Doutorado em Ciências Humanas ou Ciências Sociais Aplicadas ou Educação ou Ciência Política ou Saúde Coletiva.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2"
+      },
+      {
+        "codigo": "03",
+        "area": "Administração (código CNPq: 6.02.00.00-6) / Ciências Contábeis (código CNPq: 6.02.04.00-1)",
+        "campus": "Ciências Contábeis / CCJE (Vitória / ES)",
+        "vagas": 3,
+        "requisito": "Graduação: Ciências Contábeis (código CNPq: 6.02.04.00-1). Pós-Graduação: Mestrado em Ciências Contábeis (código CNPq: 6.02.04.00-1), ou Administração (código CNPq: 6.02.00.00-6), ou Economia (código CNPq: 6.03.00.00-0); e Doutorado em Ciências Contábeis (código CNPq: 6.02.04.00-1), ou Administração (código CNPq: 6.02.00.00-6), ou Economia (código CNPq: 6.03.00.00-0), ou Engenharia de Produção (código CNPq:3.08.00.00-5), ou Educação (código CNPq:7.08.00.00-6).",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Contábeis",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Administração (código CNPq: 6.02.00.00-6) / Contabilidade e Finanças Públicas (código CNPq: 6.02.02.01-7)",
+        "campus": "Ciências Contábeis / CCJE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Contábeis (código CNPq: 6.02.04.00-1); Mestrado em Ciências Contábeis (código CNPq: 6.02.04.00-1) ou Administração (código CNPq: 6.02.00.00-6) ou Economia (código CNPq: 6.03.00.00-0); Doutorado em Ciências Contábeis (código CNPq: 6.02.04.00-1), ou Administração (código CNPq: 6.02.00.00-6), ou Economia (código CNPq: 6.03.00.00-0), ou Engenharia de Produção (código CNPq:3.08.00.00-5), ou Educação (código CNPq:7.08.00.00-6).",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Contábeis",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Contábeis",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05",
+        "area": "Engenharia Civil (cód. CNPq 3.01.00.00-3) / Estruturas (cód. CNPq 3.01.02.00-6)",
+        "campus": "Engenharia Civil / CT (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação plena em Engenharia Civil, e Pós-Graduação: Doutorado em Engenharia Civil, subárea de Estruturas, ou Doutorado em Engenharia de Estruturas ou Doutorado em Estruturas.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Civil",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Estruturas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estruturas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06",
+        "area": "Engenharia de Produção (Cód. CNPq 3.08.00.00-5) / Gerência da Produção (Cód. CNPq 3.08.01.00-1)",
+        "campus": "Engenharia de Produção / CT (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação plena em Engenharia de Produção e doutorado em Engenharias ou Administração.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Produção",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Arquitetura e Urbanismo (Cód. CNPq: 6.04.00.00-5) / Fundamentos de Arquitetura e Urbanismo (Cód. CNPq: 6.04.01.00-1), História da Arquitetura e Urbanismo (Cód. CNPq: 6.04.01.01-0), Teoria da Arquitetura (Cód. CNPq: 6.04.01.02-8), História do Urbanismo (Cód. CNPq: 6.04.01.03-6), Teoria do Urbanismo (Cód. CNPq: 6.04.01.04-4)",
+        "campus": "Arquitetura e Urbanismo / CAR (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação em: Arquitetura e Urbanismo. Pós-Graduação em: Doutorado em Arquitetura ou Urbanismo ou História ou Artes ou Geografia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Arquitetura",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Urbanismo",
+            "curso": null,
+            "familia": "Arquitetura e Design",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08",
+        "area": "Artes (Cód. CNPq 8.03.00.00-6) / Música (Cód. CNPq 8.03.03.00-5)",
+        "campus": "Teoria da Arte e Música / CAR (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação: Música (Licenciatura ou Bacharelado) ou Educação Artística com habilitação em Música. Pós-Graduação: Doutorado em Música ou Artes ou Educação ou História ou Filosofia ou Comunicação ou Comunicação Social ou Ciências da Comunicação ou Artes, Cultura e Linguagens ou Letras ou Psicologia ou Neurociências ou Estudos Culturais ou Ciências Sociais ou Sociologia ou Ciências do Movimento ou Educação Física ou Dança ou Ensino e Processos Formativos ou Ensino de artes ou Museologia e Patrimônio ou Metodologias de Ensino e Processos de Aprendizagem ou Computação, Comunicação e Artes ou Serviço Social ou Política Social ou Cinema ou Antropologia ou Ciência Política.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Música",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Música",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Artística",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Música",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes, Cultura e Linguagens",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Psicologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Neurociências",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Culturais",
+            "curso": null,
+            "familia": "Abrangentes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências do Movimento",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Dança",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino e Processos Formativos",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de artes",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Museologia e Patrimônio",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Metodologias de Ensino e Processos de Aprendizagem",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação, Comunicação e Artes",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Serviço Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Política Social",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Cinema",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Política",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09",
+        "area": "Química (Código CNPq 1.06.00.00-0)",
+        "campus": "Química / CCE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação em Licenciatura ou Bacharelado em Química com Doutorado em Ensino de Química ou em Educação Química ou em Educação em Ciências ou em Ensino de Ciências ou em Química.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Química",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Química",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação em Ciências",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Ciências",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Química",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Probabilidade e Estatística (Código CNPq 1.02.00.00-2) / Análise de dados (1.02.02.08-0)",
+        "campus": "Estatística / CCE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Doutor em Estatística. Doutor em Probabilidade e Estatística. Doutor em Estatística e Ciência de Dados Doutor em Bioestatística E Graduação em Estatística Doutor em Bioestatística E Mestrado em Estatística) Doutor em Ciências com área de concentração Estatística. Doutor em Ciências com área de concentração em Estatística e Experimentação Agronômica. Doutor em Ciência Atuarial (ou Atuária) E Graduação em Estatística Doutor em Ciência Atuarial (ou Atuária) E Mestrado em Estatística Doutor em População, Território e Estatísticas Públicas E Graduação em Estatística. Doutor em População, Território e Estatísticas Públicas E Mestrado em Estatística. Doutor em Estatística e Experimentação Agropecuária E Graduação em Estatística. Doutor em Estatística e Experimentação Agropecuária E Mestrado em Estatística. Doutor em Ciência de Dados E Graduação em Estatística. Doutor em Ciência de Dados E Mestrado em Estatística. Doutor em Ciência de Dados e Inteligência Artificial E Graduação em Estatística. Doutor em Ciência de Dados e Inteligência Artificial E Mestrado em Estatística. Doutor em Matemática Aplicada e Ciência de Dados E Graduação em Estatística. Doutor em Matemática Aplicada e Ciência de Dados E Mestrado em Estatística. Doutor em Ciência da Computação E Graduação em Estatística. Doutor em Ciência da Computação E Mestrado em Estatística. Doutor em Ciências da Computação e Matemática Computacional E Graduação em Estatística. Doutor em Pesquisa Operacional E Graduação em Estatística Doutor em Pesquisa Operacional E Mestrado em Estatística Doutor em Ciências da Computação e Matemática Computacional E Mestrado em Estatística. Doutor em Computação Aplicada E Graduação em Estatística. Doutor em Computação Aplicada E Mestrado em Estatística. Doutor em Demografia E Graduação em Estatística Doutor em Demografia E Mestrado em Estatística Doutor em Engenharia da Computação E Graduação em Estatística. Doutor em Engenharia da Computação E Mestrado em Estatística. Doutor em Engenharia Elétrica E Graduação em Estatística. Doutor em Engenharia Elétrica E Mestrado em Estatística. Doutor em Engenharia de Produção E Graduação em Estatística. Doutor em Engenharia de Produção E Mestrado em Estatística. Doutor em Engenharia Ambiental E Graduação em Estatística. Doutor em Engenharia Ambiental E Mestrado em Estatística. Doutor em Matemática Computacional E Graduação em Estatística. Doutor em Matemática Computacional E Mestrado em Estatística. Doutor em Economia E Graduação em Estatística. Doutor em Economia E Mestrado em Estatística. Doutorado em Sensoriamento Remoto E Graduação em Estatística. Doutorado em Sensoriamento Remoto E Mestrado em Estatística. Doutorado em Matemática E Graduação em Estatística. Doutorado em Matemática E Mestrado em Estatística. Doutorado em Estatística e Ciência de Dados E Graduação em Estatística. Doutorado em Estatística e Ciência de Dados E Mestrado em Estatística. Doutorado em Modelos de Decisão e Saúde E Graduação em Estatística. Doutorado em Modelos de Decisão e Saúde E Mestrado em Estatística. Doutorado em Modelagem Computacional E Graduação em Estatística. Doutorado em Modelagem Computacional E Mestrado em Estatística.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 2",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Estatística",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bioestatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Atuarial",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Atuária",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "População, Território e Estatísticas Públicas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística e Experimentação Agropecuária",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência de Dados e Inteligência Artificial",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Computação e Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Pesquisa Operacional",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação Aplicada",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Demografia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Ambiental",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sensoriamento Remoto",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelos de Decisão e Saúde",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelagem Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bioestatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Atuarial",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Atuária",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "População, Território e Estatísticas Públicas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística e Experimentação Agropecuária",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência de Dados e Inteligência Artificial",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Aplicada e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Computação e Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Pesquisa Operacional",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação Aplicada",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Demografia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Ambiental",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sensoriamento Remoto",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Matemática",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estatística e Ciência de Dados",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelos de Decisão e Saúde",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Modelagem Computacional",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Educação (7.08.00.00-6); Educação Especial (7.08.07.05-1); Linguística, Letras e Artes (8.00.00.00-2); Linguística (8.01.00.00-7); Linguística Aplicada (8.01.06.00-5); Letras (8.02.00.00-1)",
+        "campus": "Educação e Ciências Humanas / CEUNES (São Mateus / ES)",
+        "vagas": 1,
+        "requisito": "Graduação em Letras Libras (Licenciatura ou Bacharelado); ou Graduação na área da Educação (Licenciaturas) acrescido de curso de Libras em instituição reconhecida pelo MEC. Doutorado em uma das áreas: Educação (7.08.00.00-6) ou Educação Especial (7.08.07.05-1) ou Educação Física (4.09.00.00-2) ou Ensino-Aprendizagem (7.08.04.00-1) ou Linguística, Letras e Artes (8.00.00.00-2) ou Linguística (8.01.00.00-7) ou Linguística Aplicada (8.01.06.00-5) ou Letras (8.02.00.00-1).",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Outra graduação (fora do vocabulário)",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino-Aprendizagem",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino-Aprendizagem",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística, Letras e Artes",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino-Aprendizagem",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino-Aprendizagem",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística, Letras e Artes",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "12",
+        "area": "Botânica (cód. CNPq 2.03.00.00-0) / Taxonomia de Fanerógamos (cód. CNPq 2.03.04.02-1)",
+        "campus": "Ciências Agrárias e Biológicas / CEUNES (São Mateus / ES)",
+        "vagas": 1,
+        "requisito": "Doutorado em Biologia Vegetal, ou Botânica, ou Biodiversidade Vegetal, ou Ecologia, ou Sistemática e Evolução, obtidos na forma da lei.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Vegetal",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade Vegetal",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemática e Evolução",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "13",
+        "area": "Enfermagem (cód. CNPq: 4.04.00.00-0) / Enfermagem Médico-Cirúrgica (cód. CNPq: 4.04.01.00-6)",
+        "campus": "Ciências da Saúde / CEUNES (São Mateus / ES)",
+        "vagas": 2,
+        "requisito": "Graduação em Enfermagem e Doutorado em Ciências, ou em áreas de Ciências da Saúde, ou em áreas de Ciências Biológicas, ou em Educação, ou Saúde Coletiva, ou Enfermagem, ou Ciências Fisiológicas, ou Epidemiologia, ou Saúde Pública, ou Doenças Infecciosas, ou Morfologia.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Enfermagem",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Fisiológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Epidemiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Doenças Infecciosas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Morfologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14",
+        "area": "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva - Código CNPq: 4.04.06.00-8",
+        "campus": "Ciências da Saúde / CEUNES (São Mateus / ES)",
+        "vagas": 2,
+        "requisito": "Graduação em Enfermagem e Doutorado em Saúde Coletiva ou Saúde Pública ou Epidemiologia ou Epidemiologia em Saúde Pública ou Saúde da Família ou Promoção da Saúde ou Saúde Pública e Meio Ambiente ou Saúde, Ambiente e Trabalho ou Saúde Global e Sustentabilidade ou Saúde da Criança e da Mulher ou Bioética Aplicada e Saúde Coletiva ou Saúde Pública na Amazônia ou Nutrição em Saúde Pública ou Avaliação de Tecnologias em Saúde ou Saúde no Ciclo Vital ou Doutorado em Ciências da saúde obtido em programa de pós-graduação pertencente à área de avaliação de Saúde Coletiva da CAPES ou Doutorado em outro programa de pós-graduação pertencente à referida área de avaliação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Epidemiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Epidemiologia em Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde da Família",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Promoção da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública e Meio Ambiente",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde, Ambiente e Trabalho",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Global e Sustentabilidade",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde da Criança e da Mulher",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bioética Aplicada e Saúde Coletiva",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Pública na Amazônia",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Nutrição em Saúde Pública",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Avaliação de Tecnologias em Saúde",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde no Ciclo Vital",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15",
+        "area": "Área: Educação Física (código CNPQ: 4.09.00.00-2). Tema: A pessoa com deficiência e a formação de professores de Educação Física na perspectiva da inclusão: abordagens sociocultural e pedagógica. (Tema definido conforme autorização que consta na Decisão Nº 46/2025, do Conselho de Ensino, Pesquisa e Extensão da Ufes)",
+        "campus": "Ginástica / CEFD (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação: Licenciatura ou Bacharelado em Educação Física. Pós-Graduação: Doutorado em Educação Física ou Doutorado em Ciências do Movimento Humano ou Doutorado em Educação ou Doutorado em Educação Especial ou Doutorado em Educação Especial e Inclusiva.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências do Movimento Humano",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Especial e Inclusiva",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "16",
+        "area": "Área - Botânica (cód. CNPq 2.03.00.00-0); Subárea - Taxonomia Vegetal (cód. CNPq 2.03.04.00-5) / Taxonomia de Criptógamos (cód. CNPq 2.03.04.01-3)",
+        "campus": "Ciências Biológicas / CCHN (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação: Ciências Biológicas. Pós-Graduação: Doutorado em Ciências Biológicas (Botânica ou Biologia Vegetal), Botânica, Biologia Vegetal, Biodiversidade, Sistemática e Evolução ou Ciências com área de concentração em Botânica.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Vegetal",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemática e Evolução",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "17",
+        "area": "Linguística (Cód. CNPq 80100007) / Teoria e Análise Linguística (Cód. CNPq 80101003)",
+        "campus": "Línguas Vernáculas / CCHN (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação em Letras ou em Língua Portuguesa ou em Linguística; Pós-Graduação: Doutorado em Linguística ou em Estudos Linguísticos ou em Estudos da Linguagem ou em Linguística Aplicada ou em Letras Vernáculas ou Língua Portuguesa ou em Ciências da Linguagem.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Língua Portuguesa",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Linguística",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Linguísticos",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras Vernáculas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Língua Portuguesa",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "18",
+        "area": "Grande Área: Ciências Humanas (7.00.00.00-0). Área de Conhecimento: Educação (7.08.00.00-6). Subárea: Ensino-Aprendizagem (7.08.04.00-1). Especialidade: Métodos e Técnicas de Ensino (7.08.04.02-8)",
+        "campus": "Teorias de Ensino e Práticas Educacionais / CE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Graduação em Licenciatura em Física; com Doutorado em Educação, ou em Ensino de Física, ou em Educação em Ciências e Matemática, ou em Ensino de Ciências.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h DE",
+        "fonte": "2.2.1, p. 3",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Física",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação em Ciências e Matemática",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino de Ciências",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "19",
+        "area": "Educação (CNPq/CAPES: 7.08.00.00-6). / Educação Física (Código CNPq/CAPES: 4.09.00.00-2)",
+        "campus": "Colégio de Aplicação Criarte / CE (Vitória / ES)",
+        "vagas": 1,
+        "requisito": "Licenciatura em Educação Física.",
+        "nivel_minimo": "graduacao",
+        "regime": "40h DE",
+        "fonte": "2.2.2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "20",
+        "area": "Educação (CNPq/CAPES: 7.08.00.00-6). / Educação Especial (CNPq/CAPES: 7.08.07.05-1)",
+        "campus": "Colégio de Aplicação Criarte / CE (Vitória / ES)",
+        "vagas": 2,
+        "requisito": "Licenciatura em Pedagogia OU Licenciatura em Educação Especial ACRESCIDOS DE Pós-graduação lato sensu em: Educação Especial ou Educação Inclusiva ou Atendimento Educacional Especializado com carga horária mínima de 360h.",
+        "nivel_minimo": "especializacao",
+        "regime": "40h DE",
+        "fonte": "2.2.2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Especial",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "especializacao",
+            "area_literal": "Educação Especial",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Educação Inclusiva",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Atendimento Educacional Especializado",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.19,
+          "rt": 639.72,
+          "total": 7036.91
+        },
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.63
+        },
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Especialização ou RSC-I + Graduação",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.63
+        },
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Mestrado ou RSC-II + Especialização",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        },
+        {
+          "regime": "Magistério Superior - 40h com Dedicação Exclusiva (DE)",
+          "titulacao": "Doutorado ou RSC-III + Mestrado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 6.2, tabela, p. 7"
+    },
+    "logo": "ufes.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufes-207-2026"
+      ],
+      "extraido_em": "2026-12-22",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "207/2026",
+      "publicacao": "2026-12-22",
+      "alteracoes": 0
+    },
+    "vagas_total": 25
   }
 ];
