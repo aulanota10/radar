@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-22",
+ "versao": "2026-12-23",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -1276,6 +1276,21 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Artes, Cultura e Linguagens",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Artes",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "nome de programa de pós em Artes (UFJF)",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Artes, Culturas e Tecnologias",
    "tipo": "area_pos",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -1490,6 +1505,21 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Avaliação de Tecnologias em Saúde",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "o edital UFES 207 lista o nome entre os programas da área de avaliação Saúde Coletiva",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Banco de Dados",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -1654,6 +1684,21 @@
    ],
    "origem": "classificacao-2026-10-11",
    "fonte_area": "tabela de áreas de avaliação da CAPES"
+  },
+  {
+   "nome": "Biodiversidade Vegetal",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Biodiversidade",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
   },
   {
    "nome": "Biodiversidade e Biotecnologia",
@@ -2310,6 +2355,23 @@
    ],
    "origem": "classificacao-2026-10-11",
    "fonte_area": "leitura"
+  },
+  {
+   "nome": "Bioética, Ética Aplicada e Saúde Coletiva",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Filosofia"
+   ],
+   "confianca": "media",
+   "obs": "nome truncado pelo edital UFES 207, que escreve \"Bioética Aplicada e Saúde Coletiva\"; o programa (UFRJ, Fiocruz, UERJ e UFF) chama-se Bioética, Ética Aplicada e Saúde Coletiva",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
   },
   {
    "nome": "Botânica",
@@ -4451,6 +4513,24 @@
    "confianca_leitura": "alta"
   },
   {
+   "nome": "Computação, Comunicação e Artes",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Artes",
+    "Computação",
+    "Comunicação, Informação e Museologia"
+   ],
+   "confianca": "media",
+   "obs": "nome de programa interdisciplinar (UFPB); o nome junta três áreas",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Comunicação",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -5727,6 +5807,23 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Doenças Infecciosas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Medicina II",
+   "areas_alternativas": [
+    "Ciências Biológicas III",
+    "Medicina I"
+   ],
+   "confianca": "media",
+   "obs": "programa de pós; não é a mesma formação que Doenças Infecciosas e Parasitárias",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Doenças Infecciosas e Parasitárias",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -5935,6 +6032,23 @@
     "pos"
    ],
    "origem": "classificacao-2026-12-11",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
+   "nome": "Economia Regional e Desenvolvimento",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Economia",
+   "areas_alternativas": [
+    "Planejamento Urbano e Regional / Demografia"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
    "fonte_area": "leitura",
    "confianca_leitura": "alta"
   },
@@ -6195,6 +6309,23 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11",
+   "fonte_area": "leitura"
+  },
+  {
+   "nome": "Educação Química",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Educação",
+    "Química"
+   ],
+   "confianca": "media",
+   "obs": "o edital UFES 207 lista o nome ao lado de Ensino de Química, como opção separada",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
    "fonte_area": "leitura"
   },
   {
@@ -8627,6 +8758,23 @@
    "confianca_leitura": "alta"
   },
   {
+   "nome": "Ensino e Processos Formativos",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Ensino",
+   "areas_alternativas": [
+    "Educação"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Ensino em Saúde e Tecnologia",
    "tipo": "area_pos",
    "grande_area": "MULTIDISCIPLINAR",
@@ -8675,6 +8823,27 @@
    ],
    "origem": "classificacao-2026-10-11",
    "fonte_area": "leitura"
+  },
+  {
+   "nome": "Ensino-Aprendizagem",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "alta",
+   "obs": "subárea da Educação na tabela do CNPq (7.08.04.00-1), citada pelo edital com o código",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "area_cnpq": [
+    "ensino aprendizagem",
+    "educacao",
+    "ciencias humanas"
+   ],
+   "fonte_area": "tabela do CNPq (grande área)"
   },
   {
    "nome": "Entomologia",
@@ -11599,6 +11768,21 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Letras Vernáculas",
+   "tipo": "curso_graduacao",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "língua portuguesa e suas literaturas; nome de programa de pós e também de curso de graduação",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Letras e Linguística",
    "tipo": "area_pos",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -12788,6 +12972,22 @@
    "fonte_area": "tabela do CNPq (grande área)"
   },
   {
+   "nome": "Metodologias de Ensino e Processos de Aprendizagem",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS HUMANAS",
+   "area_avaliacao": "Educação",
+   "areas_alternativas": [
+    "Ensino"
+   ],
+   "confianca": "baixa",
+   "obs": "não localizado como nome de programa de doutorado; parece área de concentração ou linha escrita no lugar do programa; classificado pela área da disciplina principal",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Metodologias do Ensino",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS HUMANAS",
@@ -13012,6 +13212,23 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Modelos de Decisão e Saúde",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Matemática / Probabilidade e Estatística",
+    "Saúde Coletiva"
+   ],
+   "confianca": "media",
+   "obs": "nome de programa interdisciplinar (UFPB), entre estatística e saúde",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Morfofisiologia, Introdução à Terapia Ocupacional e Estágio Supervisionado",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -13172,6 +13389,23 @@
     "ciencias sociais aplicadas"
    ],
    "fonte_area": "tabela do CNPq (grande área)"
+  },
+  {
+   "nome": "Museologia e Patrimônio",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
+   "area_avaliacao": "Comunicação, Informação e Museologia",
+   "areas_alternativas": [
+    "Artes"
+   ],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
   },
   {
    "nome": "Musicologia",
@@ -14081,6 +14315,28 @@
    "confianca_leitura": "alta"
   },
   {
+   "nome": "Pesquisa Operacional",
+   "tipo": "area_pos",
+   "grande_area": "ENGENHARIAS",
+   "area_avaliacao": "Engenharias III",
+   "areas_alternativas": [
+    "Computação",
+    "Matemática / Probabilidade e Estatística"
+   ],
+   "confianca": "alta",
+   "obs": "subárea da Engenharia de Produção na tabela do CNPq",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "area_cnpq": [
+    "pesquisa operacional",
+    "engenharia de producao",
+    "engenharias"
+   ],
+   "fonte_area": "tabela do CNPq (grande área)"
+  },
+  {
    "nome": "Pintura",
    "tipo": "curso_graduacao",
    "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
@@ -14661,6 +14917,24 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11",
+   "fonte_area": "leitura"
+  },
+  {
+   "nome": "Propriedade Intelectual e Inovação",
+   "tipo": "area_pos",
+   "grande_area": "MULTIDISCIPLINAR",
+   "area_avaliacao": "Interdisciplinar",
+   "areas_alternativas": [
+    "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+    "Direito",
+    "Economia"
+   ],
+   "confianca": "media",
+   "obs": "programa da Academia do INPI, na área Interdisciplinar",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
    "fonte_area": "leitura"
   },
   {
@@ -15511,6 +15785,22 @@
    "fonte_area": "tabela do CNPq (grande área)"
   },
   {
+   "nome": "Saúde Global e Sustentabilidade",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "media",
+   "obs": "o edital UFES 207 lista o nome entre os programas da área de avaliação Saúde Coletiva",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Saúde Integral",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -15613,6 +15903,21 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Saúde Pública na Amazônia",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": null,
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura",
+   "confianca_leitura": "alta"
+  },
+  {
    "nome": "Saúde da Comunicação Humana",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS DA SAÚDE",
@@ -15657,6 +15962,23 @@
     "pos"
    ],
    "origem": "classificacao-2026-12-11",
+   "fonte_area": "leitura"
+  },
+  {
+   "nome": "Saúde da Criança e da Mulher",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Enfermagem",
+    "Medicina II"
+   ],
+   "confianca": "media",
+   "obs": "o edital UFES 207 lista o nome entre os programas da área de avaliação Saúde Coletiva; Saúde da Criança e Saúde da Mulher, sozinhas, estão em Medicina II",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
    "fonte_area": "leitura"
   },
   {
@@ -15834,6 +16156,36 @@
     "pos"
    ],
    "origem": "classificacao-2026-12-11",
+   "fonte_area": "leitura"
+  },
+  {
+   "nome": "Saúde no Ciclo Vital",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [],
+   "confianca": "media",
+   "obs": "o edital UFES 207 lista o nome entre os programas da área de avaliação Saúde Coletiva",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
+   "fonte_area": "leitura"
+  },
+  {
+   "nome": "Saúde, Ambiente e Trabalho",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS DA SAÚDE",
+   "area_avaliacao": "Saúde Coletiva",
+   "areas_alternativas": [
+    "Ciências Ambientais"
+   ],
+   "confianca": "media",
+   "obs": "o edital UFES 207 lista o nome entre os programas da área de avaliação Saúde Coletiva",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-23",
    "fonte_area": "leitura"
   },
   {
@@ -17232,6 +17584,7 @@
   "arte teatro": "Teatro",
   "artes": "Artes",
   "artes cenicas": "Artes Cênicas",
+  "artes cultura e linguagens": "Artes, Cultura e Linguagens",
   "artes culturas e tecnologias": "Artes, Culturas e Tecnologias",
   "artes da cena": "Artes da Cena",
   "artes musica": "Música",
@@ -17252,6 +17605,7 @@
   "automacao": "Automação",
   "automacao e sistemas": "Automação e Sistemas",
   "automacao industrial": "Automação Industrial",
+  "avaliacao de tecnologias em saude": "Avaliação de Tecnologias em Saúde",
   "banco de dados": "Banco de Dados",
   "bases biologicas neurociencias e linguagem aplicadas a fonoaudiologia": "Bases Biológicas, Neurociências e Linguagem Aplicadas à Fonoaudiologia",
   "bases morfofuncionais e oncologia": "Bases Morfofuncionais e Oncologia",
@@ -17264,8 +17618,10 @@
   "biociencias animais": "Biociências Animais",
   "biodiversidade": "Biodiversidade",
   "biodiversidade e biotecnologia": "Biodiversidade e Biotecnologia",
+  "biodiversidade vegetal": "Biodiversidade Vegetal",
   "bioengenharia": "Bioengenharia",
   "bioestatistica": "Bioestatística",
+  "bioetica aplicada e saude coletiva": "Bioética, Ética Aplicada e Saúde Coletiva",
   "biofisica": "Biofísica",
   "bioinformatica": "Bioinformática",
   "biologia": "Ciências Biológicas",
@@ -17464,6 +17820,7 @@
   "composicao": "Composição",
   "computacao": "Computação",
   "computacao aplicada": "Computação Aplicada",
+  "computacao comunicacao e artes": "Computação, Comunicação e Artes",
   "computacao e matematica computacional": "Computação e Matemática Computacional",
   "computacao em nuvem": "Computação em Nuvem",
   "comunicacao": "Comunicação",
@@ -17552,6 +17909,7 @@
   "disfagia": "Disfagia",
   "disfuncao temporomandibular e dor orofacial": "Disfunção Temporomandibular e Dor Orofacial",
   "disturbios da comunicacao humana": "Distúrbios da Comunicação Humana",
+  "doencas infecciosas": "Doenças Infecciosas",
   "doencas infecciosas e parasitarias": "Doenças Infecciosas e Parasitárias",
   "doencas parasitarias": "Doenças Parasitárias",
   "ecologia": "Ecologia",
@@ -17565,6 +17923,7 @@
   "economia politica": "Economia Política",
   "economia politica internacional": "Economia Política Internacional",
   "economia publica": "Economia Pública",
+  "economia regional e desenvolvimento": "Economia Regional e Desenvolvimento",
   "economia rural": "Economia Rural",
   "economia rural agricola": "Economia Rural",
   "educacao": "Educação",
@@ -17589,6 +17948,7 @@
   "educacao musical": "Educação Musical",
   "educacao na amazonia": "Educação na Amazônia",
   "educacao para as ciencias": "Educação para as Ciências",
+  "educacao quimica": "Educação Química",
   "eletroeletronica": "Eletroeletrônica",
   "eletromecanica": "Eletromecânica",
   "eletronica": "Eletrônica",
@@ -17749,6 +18109,7 @@
   "engenheiro sanitarista e ambiental": "Engenharia Sanitária e Ambiental",
   "enologia": "Enologia",
   "ensino": "Ensino",
+  "ensino aprendizagem": "Ensino-Aprendizagem",
   "ensino das artes": "Ensino de Artes",
   "ensino das ciencias": "Ensino de Ciências",
   "ensino de artes": "Ensino de Artes",
@@ -17761,6 +18122,7 @@
   "ensino de fisica": "Ensino de Física",
   "ensino de matematica": "Ensino de Matemática",
   "ensino de quimica": "Ensino de Química",
+  "ensino e processos formativos": "Ensino e Processos Formativos",
   "ensino em saude e tecnologia": "Ensino em Saúde e Tecnologia",
   "ensino filosofia e historia das ciencias": "Ensino, Filosofia e História das Ciências",
   "ensino na saude": "Ensino na Saúde",
@@ -17978,6 +18340,7 @@
   "letras portugues espanhol": "Letras Português e Espanhol",
   "letras portugues ingles": "Letras Português e Inglês",
   "letras portugues libras": "Letras Português e Libras",
+  "letras vernaculas": "Letras Vernáculas",
   "libras": "Língua Brasileira de Sinais",
   "limnologia": "Limnologia",
   "lingua brasileira de sinais": "Língua Brasileira de Sinais",
@@ -18059,6 +18422,7 @@
   "meteorologia": "Meteorologia",
   "meteorologia agricola": "Meteorologia Agrícola",
   "meteorologia aplicada": "Meteorologia Aplicada",
+  "metodologias de ensino e processos de aprendizagem": "Metodologias de Ensino e Processos de Aprendizagem",
   "metodologias do ensino": "Metodologias do Ensino",
   "metodos numericos em engenharia": "Métodos Numéricos em Engenharia",
   "microbiologia": "Microbiologia",
@@ -18080,6 +18444,7 @@
   "modelagem e sistemas computacionais": "Modelagem e Sistemas Computacionais",
   "modelagem e sistemas computacionais aplicados a area": "Modelagem e Sistemas Computacionais",
   "modelagem matematica e computacional": "Modelagem Matemática e Computacional",
+  "modelos de decisao e saude": "Modelos de Decisão e Saúde",
   "morfofisiologia introducao a terapia ocupacional e estagio supervisionado": "Morfofisiologia, Introdução à Terapia Ocupacional e Estágio Supervisionado",
   "morfofisiologia voz e motricidade orofacial e cervical e estagio supervisionado": "Morfofisiologia, Voz e Motricidade Orofacial e Cervical e Estágio Supervisionado",
   "morfologia": "Morfologia",
@@ -18096,6 +18461,7 @@
   "multiprofissional em saude da familia": "Residência Multiprofissional em Saúde da Família",
   "multiprofissional em saude da familia e comunidade": "Residência Multiprofissional em Saúde da Família",
   "museologia": "Museologia",
+  "museologia e patrimonio": "Museologia e Patrimônio",
   "musica": "Música",
   "musicologia": "Musicologia",
   "musicoterapia": "Musicoterapia",
@@ -18150,6 +18516,7 @@
   "performance de musica contemporanea": "Performance de Música Contemporânea",
   "performance de percussao": "Performance de Percussão",
   "performance musical": "Performance Musical",
+  "pesquisa operacional": "Pesquisa Operacional",
   "pintura": "Pintura",
   "planejamento de colecao de moda": "Planejamento de Coleção de Moda",
   "planejamento de sistemas energeticos": "Planejamento de Sistemas Energéticos",
@@ -18189,6 +18556,7 @@
   "programacao visual": "Programação Visual",
   "promocao da saude": "Promoção da Saúde",
   "propriedade intelectual": "Propriedade Intelectual",
+  "propriedade intelectual e inovacao": "Propriedade Intelectual e Inovação",
   "propriedade intelectual e transferencia de tecnologia para a inovacao": "Propriedade Intelectual e Transferência de Tecnologia para a Inovação",
   "protecao de plantas": "Proteção de Plantas",
   "protese buco maxilofacial": "Prótese Bucomaxilofacial",
@@ -18272,11 +18640,13 @@
   "robotica": "Robótica",
   "saneamento e recursos hidricos": "Saneamento e Recursos Hídricos",
   "saude": "Saúde",
+  "saude ambiente e trabalho": "Saúde, Ambiente e Trabalho",
   "saude bucal coletiva": "Saúde Bucal Coletiva",
   "saude coletiva": "Saúde Coletiva",
   "saude da comunicacao humana": "Saúde da Comunicação Humana",
   "saude da comunidade": "Saúde da Comunidade",
   "saude da crianca": "Saúde da Criança",
+  "saude da crianca e da mulher": "Saúde da Criança e da Mulher",
   "saude da crianca e do adolescente": "Saúde da Criança e do Adolescente",
   "saude da familia": "Saúde da Família",
   "saude da mulher": "Saúde da Mulher",
@@ -18288,12 +18658,15 @@
   "saude e biologicas": "Saúde e Biológicas",
   "saude e comunidade": "Saúde e Comunidade",
   "saude e desenvolvimento humano": "Saúde e Desenvolvimento Humano",
+  "saude global e sustentabilidade": "Saúde Global e Sustentabilidade",
   "saude integral": "Saúde Integral",
   "saude materno infantil": "Saúde Materno Infantil",
   "saude mental": "Saúde Mental",
+  "saude no ciclo vital": "Saúde no Ciclo Vital",
   "saude preventiva": "Saúde Preventiva",
   "saude publica": "Saúde Pública",
   "saude publica e meio ambiente": "Saúde Pública e Meio Ambiente",
+  "saude publica na amazonia": "Saúde Pública na Amazônia",
   "saude sociedade e ambiente": "Saúde, Sociedade e Ambiente",
   "saude tecnologia e producao animal integrada": "Saúde, Tecnologia e Produção Animal Integrada",
   "seguranca da informacao": "Segurança da Informação",
@@ -24636,6 +25009,10 @@
    "Mídias Audiovisuais"
   ],
   [
+   "Biodiversidade Vegetal",
+   "Biologia Vegetal"
+  ],
+  [
    "Cancerologia",
    "Cancerologia Cirúrgica"
   ],
@@ -24692,6 +25069,14 @@
    "Produção do Vestuário"
   ],
   [
+   "Doenças Infecciosas",
+   "Doenças Infecciosas e Parasitárias"
+  ],
+  [
+   "Educação Química",
+   "Ensino de Química"
+  ],
+  [
    "Eletrônica",
    "Engenharia Eletrônica"
   ],
@@ -24709,6 +25094,10 @@
   ],
   [
    "Ensino",
+   "Metodologias de Ensino e Processos de Aprendizagem"
+  ],
+  [
+   "Ensino",
    "Metodologias do Ensino"
   ],
   [
@@ -24716,8 +25105,20 @@
    "Programação de Jogos Digitais"
   ],
   [
+   "Letras Português",
+   "Letras Vernáculas"
+  ],
+  [
+   "Letras Vernáculas",
+   "Língua Portuguesa"
+  ],
+  [
    "Mecatrônica",
    "Engenharia Mecatrônica"
+  ],
+  [
+   "Metodologias de Ensino e Processos de Aprendizagem",
+   "Metodologias do Ensino"
   ],
   [
    "Moda",
@@ -24726,6 +25127,10 @@
   [
    "Moda",
    "Produção do Vestuário"
+  ],
+  [
+   "Museologia",
+   "Museologia e Patrimônio"
   ],
   [
    "Mídias Audiovisuais",
@@ -24738,6 +25143,30 @@
   [
    "Produção Publicitária",
    "Publicidade e Propaganda"
+  ],
+  [
+   "Propriedade Intelectual",
+   "Propriedade Intelectual e Inovação"
+  ],
+  [
+   "Propriedade Intelectual e Inovação",
+   "Propriedade Intelectual e Transferência de Tecnologia para a Inovação"
+  ],
+  [
+   "Saúde Pública",
+   "Saúde Pública na Amazônia"
+  ],
+  [
+   "Saúde da Criança",
+   "Saúde da Criança e da Mulher"
+  ],
+  [
+   "Saúde da Criança e da Mulher",
+   "Saúde da Mulher"
+  ],
+  [
+   "Saúde e Ambiente",
+   "Saúde, Ambiente e Trabalho"
   ],
   [
    "Sistemática",
