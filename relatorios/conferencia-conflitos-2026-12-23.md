@@ -11,3 +11,5 @@ Depois da liberação, a compilação local foi refeita: os dois campos da UFSM 
 ## Para o Samuel
 
 nenhum
+
+Rodada de publicação: não disparada, porque a ferramenta do GitHub para disparar o workflow não existe nesta sessão. A publicação fica para a próxima Rodada diária; como a de hoje ainda não tinha rodado, se ela rodar mais tarde já lê o liberados.json com estes dois campos, senão fica para a de amanhã.
