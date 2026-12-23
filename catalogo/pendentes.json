@@ -1,5 +1,427 @@
 {
  "descricao": "Nomes de formação das extrações que o catálogo ainda não sabe ler. Enquanto estão aqui, a exigência que os cita vale \"depende da banca\". Classificar com catalogo/CLASSIFICAR.md.",
  "catalogo_versao": "2026-12-22",
- "nomes": []
+ "nomes": [
+  {
+   "id": 1,
+   "chave": "artes cultura e linguagens",
+   "grafias": [
+    "Artes, Cultura e Linguagens"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 08"
+   ],
+   "ex_area_vaga": [
+    "Artes (Cód. CNPq 8.03.00.00-6) / Música (Cód. CNPq 8.03.03.00-5)"
+   ]
+  },
+  {
+   "id": 2,
+   "chave": "avaliacao de tecnologias em saude",
+   "grafias": [
+    "Avaliação de Tecnologias em Saúde"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  },
+  {
+   "id": 3,
+   "chave": "biodiversidade vegetal",
+   "grafias": [
+    "Biodiversidade Vegetal"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 12"
+   ],
+   "ex_area_vaga": [
+    "Botânica (cód. CNPq 2.03.00.00-0) / Taxonomia de Fanerógamos (cód. CNP"
+   ]
+  },
+  {
+   "id": 4,
+   "chave": "bioetica aplicada e saude coletiva",
+   "grafias": [
+    "Bioética Aplicada e Saúde Coletiva"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  },
+  {
+   "id": 5,
+   "chave": "computacao comunicacao e artes",
+   "grafias": [
+    "Computação, Comunicação e Artes"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 08"
+   ],
+   "ex_area_vaga": [
+    "Artes (Cód. CNPq 8.03.00.00-6) / Música (Cód. CNPq 8.03.03.00-5)"
+   ]
+  },
+  {
+   "id": 6,
+   "chave": "doencas infecciosas",
+   "grafias": [
+    "Doenças Infecciosas"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 13"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem (cód. CNPq: 4.04.00.00-0) / Enfermagem Médico-Cirúrgica (có"
+   ]
+  },
+  {
+   "id": 7,
+   "chave": "economia regional e desenvolvimento",
+   "grafias": [
+    "Economia Regional e Desenvolvimento"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 01"
+   ],
+   "ex_area_vaga": [
+    "Ciências Sociais Aplicadas (código CNPq: 6.00.00.00 -7) / Economia (có"
+   ]
+  },
+  {
+   "id": 8,
+   "chave": "educacao quimica",
+   "grafias": [
+    "Educação Química"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 09"
+   ],
+   "ex_area_vaga": [
+    "Química (Código CNPq 1.06.00.00-0)"
+   ]
+  },
+  {
+   "id": 9,
+   "chave": "ensino aprendizagem",
+   "grafias": [
+    "Ensino-Aprendizagem"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "area_capes",
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 11"
+   ],
+   "ex_area_vaga": [
+    "Educação (7.08.00.00-6); Educação Especial (7.08.07.05-1); Linguística"
+   ]
+  },
+  {
+   "id": 10,
+   "chave": "ensino e processos formativos",
+   "grafias": [
+    "Ensino e Processos Formativos"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 08"
+   ],
+   "ex_area_vaga": [
+    "Artes (Cód. CNPq 8.03.00.00-6) / Música (Cód. CNPq 8.03.03.00-5)"
+   ]
+  },
+  {
+   "id": 11,
+   "chave": "letras vernaculas",
+   "grafias": [
+    "Letras Vernáculas"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 17"
+   ],
+   "ex_area_vaga": [
+    "Linguística (Cód. CNPq 80100007) / Teoria e Análise Linguística (Cód. "
+   ]
+  },
+  {
+   "id": 12,
+   "chave": "metodologias de ensino e processos de aprendizagem",
+   "grafias": [
+    "Metodologias de Ensino e Processos de Aprendizagem"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 08"
+   ],
+   "ex_area_vaga": [
+    "Artes (Cód. CNPq 8.03.00.00-6) / Música (Cód. CNPq 8.03.03.00-5)"
+   ]
+  },
+  {
+   "id": 13,
+   "chave": "modelos de decisao e saude",
+   "grafias": [
+    "Modelos de Decisão e Saúde"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 10"
+   ],
+   "ex_area_vaga": [
+    "Probabilidade e Estatística (Código CNPq 1.02.00.00-2) / Análise de da"
+   ]
+  },
+  {
+   "id": 14,
+   "chave": "museologia e patrimonio",
+   "grafias": [
+    "Museologia e Patrimônio"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 08"
+   ],
+   "ex_area_vaga": [
+    "Artes (Cód. CNPq 8.03.00.00-6) / Música (Cód. CNPq 8.03.03.00-5)"
+   ]
+  },
+  {
+   "id": 15,
+   "chave": "pesquisa operacional",
+   "grafias": [
+    "Pesquisa Operacional"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 10"
+   ],
+   "ex_area_vaga": [
+    "Probabilidade e Estatística (Código CNPq 1.02.00.00-2) / Análise de da"
+   ]
+  },
+  {
+   "id": 16,
+   "chave": "propriedade intelectual e inovacao",
+   "grafias": [
+    "Propriedade Intelectual e Inovação"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 01"
+   ],
+   "ex_area_vaga": [
+    "Ciências Sociais Aplicadas (código CNPq: 6.00.00.00 -7) / Economia (có"
+   ]
+  },
+  {
+   "id": 17,
+   "chave": "saude ambiente e trabalho",
+   "grafias": [
+    "Saúde, Ambiente e Trabalho"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  },
+  {
+   "id": 18,
+   "chave": "saude da crianca e da mulher",
+   "grafias": [
+    "Saúde da Criança e da Mulher"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  },
+  {
+   "id": 19,
+   "chave": "saude global e sustentabilidade",
+   "grafias": [
+    "Saúde Global e Sustentabilidade"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  },
+  {
+   "id": 20,
+   "chave": "saude no ciclo vital",
+   "grafias": [
+    "Saúde no Ciclo Vital"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  },
+  {
+   "id": 21,
+   "chave": "saude publica na amazonia",
+   "grafias": [
+    "Saúde Pública na Amazônia"
+   ],
+   "tipos": [
+    "pos"
+   ],
+   "escalas": [
+    "curso"
+   ],
+   "n_vagas": 1,
+   "vagas": [
+    "ufes-207-2026 14"
+   ],
+   "ex_area_vaga": [
+    "Enfermagem - Código CNPq: 4.04.00.00-0 / Enfermagem em Saúde Coletiva "
+   ]
+  }
+ ]
 }
