@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 23/12/2026
+//  Última verificação: 24/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "23/12/2026";
+window.RADAR_ATUALIZADO = "24/12/2026";
 
 window.CONCURSOS = [
   {
@@ -85952,7 +85952,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-09",
       "fim": "2026-12-23",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 180,00. Pedido de isenção de 04/12 a 07/12"
     },
     "etapas": [
@@ -109578,7 +109578,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-23",
       "fim": "2026-12-23",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
@@ -109748,7 +109748,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-23",
       "fim": "2026-12-23",
-      "situacao": "aberta"
+      "situacao": "encerrada"
     },
     "etapas": [
       {
@@ -125058,7 +125058,15 @@ window.CONCURSOS = [
       "inicio": "2027-06-14",
       "fim": "2027-06-16"
     },
-    "no_radar_desde": "2026-12-23",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Engenharias"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Engenharias"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -125089,13 +125097,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Engenharias"
-    ],
-    "familias_pos": [
-      "Engenharias"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-23",
     "nota_final": {
       "fases": [
         {
@@ -125116,9 +125119,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
@@ -125226,7 +125226,15 @@ window.CONCURSOS = [
       "inicio": "2027-03-08",
       "fim": "2027-03-10"
     },
-    "no_radar_desde": "2026-12-23",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -125311,13 +125319,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-23",
     "nota_final": {
       "fases": [
         {
@@ -125344,9 +125347,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador acompanha todas as provas e o julgamento de títulos e trabalhos e atribui, em todas essas etapas e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula, na prova prática e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -125436,7 +125436,15 @@ window.CONCURSOS = [
       "inicio": "2027-03-08",
       "fim": "2027-03-11"
     },
-    "no_radar_desde": "2026-12-23",
+    "logo": "uerj.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -125494,13 +125502,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde"
-    ],
-    "familias_pos": [
-      "Saúde"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-23",
     "nota_final": {
       "fases": [
         {
@@ -125519,9 +125522,6 @@ window.CONCURSOS = [
       ],
       "formula": "9.2: cada examinador atribui, em todas as provas e no julgamento de títulos e trabalhos e a cada candidato, graus de 0 (zero) a 10 (dez), admitindo-se 0,5 como fração mínima. 9.2.1: o grau no julgamento de títulos e trabalhos é a pontuação total nos quadros do Anexo II dividida por 100. 9.3: NOTA FINAL POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas. 9.4: MÉDIA POR EXAMINADOR = média aritmética dos graus conferidos por um mesmo examinador em cada uma das provas e no julgamento de títulos e trabalhos. 9.5: MÉDIA POR PROVA = média aritmética dos graus conferidos por cada examinador em uma mesma prova e no julgamento de títulos e trabalhos. 9.6: MÉDIA FINAL = média aritmética das MÉDIAS POR EXAMINADOR. 10.1: aprovado o candidato com NOTA FINAL POR EXAMINADOR igual ou superior a 8 (oito) com, pelo menos, 2 (dois) examinadores. 10.2 a 10.5: cada examinador propõe a classificação pela ordem das MÉDIAS POR EXAMINADOR; o indicado em primeiro lugar recebe tantos pontos quantos forem os aprovados, e os seguintes um ponto a menos; classificação pela soma dos pontos das indicações. 10.6 e 10.7: desempate pela maior MÉDIA FINAL; persistindo, maior idade a partir dos 60 anos, maior MÉDIA POR PROVA na prova escrita, na prova de aula e no julgamento de títulos e trabalhos, maior idade entre os candidatos com menos de 60 anos e sorteio público."
     },
-    "logo": "uerj.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -125533,6 +125533,176 @@ window.CONCURSOS = [
       "em_conferencia": true
     },
     "edital": {
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-iqsc-026-2026",
+    "sigla": "USP",
+    "instituicao": "Instituto de Química de São Carlos da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº IQSC/USP - 026/2026, publicado em 16/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Química Ambiental",
+    "campi": "Departamento de Química e Física Molecular do Instituto de Química de São Carlos",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": null,
+    "inscricao": {
+      "inicio": "2027-01-11",
+      "fim": "2027-04-12",
+      "situacao": "abre_em_breve"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 11,
+          "max": 11
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "5"
+      },
+      {
+        "nome": "Avaliação do plano de trabalho",
+        "tipo": "projeto",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-24",
+    "areas_formacoes": [
+      {
+        "codigo": "1267736",
+        "area": "Química Ambiental",
+        "campus": "Departamento de Química e Física Molecular do Instituto de Química de São Carlos",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, III)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (RDIDP)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "5"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "2"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "vale": "10",
+          "peso": "2"
+        }
+      ],
+      "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos mencionados no item 3 (prova escrita 1,0, julgamento do memorial com prova pública de arguição 5,0, prova didática 2,0, avaliação do plano de trabalho 2,0) e a eventual aplicação da pontuação diferenciada nos termos do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-iqsc-026-2026"
+      ],
+      "extraido_em": "2026-12-24",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "IQSC/USP - 026/2026",
+      "publicacao": "2026-12-16",
       "alteracoes": 0
     },
     "vagas_total": 1
