@@ -1512,6 +1512,47 @@ class ResolvidaEmComoTexto(unittest.TestCase):
         self.assertIsNone(A.caminho_resolucao({}))
 
 
+class Conferencia2312(unittest.TestCase):
+    """Conferência dos avisos de 23/12/2026."""
+    HOJE, ONTEM = dt.date(2026, 12, 23), dt.date(2026, 12, 22)
+
+    def homologados(self, com_recurso):  # UFRGS 11
+        doc = "documentos/t/HI-53.pdf"
+        evs = [{"tipo_evento": "homologacao_inscricoes", "fase": "final", "descricao_literal": "Edital HI nº 53, resultado das inscrições",
+                "data": fx("2026-12-22"), "fonte": {"documento": doc}}]
+        if com_recurso:
+            evs.append({"tipo_evento": "recurso", "descricao_literal": "Recurso contra o resultado das inscrições", "fonte": {"documento": doc},
+                        "data": {"forma": "relativa", "quantidade": 5, "unidade": "dias_uteis", "sentido": "apos",
+                                 "evento_ancora": "divulgação do Edital HI (homologacao_inscricoes)"}})
+        tri = [{"caminho": doc, "sha256": "a", "tipo": "homologados_final", "pertence": {"valor": "sim"}, "leitura": "le",
+                "data_publicacao": {"valor": "2026-12-22"}, "escopo": {"valor": "geral"}}]
+        return rodar_publicos(evs, self.HOJE, self.ONTEM, triagem=tri)[None][0]
+
+    def test_lista_com_recurso_nao_e_final(self):
+        m = self.homologados(True)
+        self.assertIn("lista de inscrições homologadas, da qual ainda cabe recurso", m)
+        self.assertNotIn("lista final", m)
+        self.assertIn("lista final de inscrições homologadas", self.homologados(False))
+
+    def test_link_do_diario_oficial_usa_o_numero_do_edital(self):  # UFMA 400
+        t = A.titulo_doc("d/x.pdf", {"d/x.pdf": {"numero_literal": {"valor": "Edital nº 405"}, "tipo": "retificacao"}},
+                         {"d/x.pdf": {"texto": "Link para o Diário Oficial da União"}})
+        self.assertEqual(t, "Edital nº 405")
+
+    def test_prorrogacao_sem_hora_diz_a_hora_do_prazo_original(self):  # UNESP 107
+        velho = {"tipo_evento": "inscricao", "descricao_literal": "Inscrições", "estado": "substituido", "escopo": "geral",
+                 "data": jan("2026-10-27", "2026-11-26", "09:00", "17:00")}
+        novo = dict(velho, estado="vigente", descricao_literal="Inscrições; período prorrogado até 26/12/2026",
+                    data={"forma": "janela", "inicio": {"data": "2026-10-27", "hora": "09:00"}, "fim": {"data": "2026-12-26"}})
+        d = dt.date(2026, 12, 26)
+        A.marcar_hora_original([velho, novo])
+        self.assertIn("o prazo original fechava às 17:00", A.item_agendado(novo, "fim", d, self.HOJE, {})["texto"])
+        outro = dict(novo, descricao_literal="Inscrições")
+        outro.pop("_hora_original")
+        A.marcar_hora_original([velho, outro])
+        self.assertNotIn("prazo original", A.item_agendado(outro, "fim", d, self.HOJE, {})["texto"])
+
+
 class Conferencia2212(unittest.TestCase):
     """Conferência dos avisos de 22/12/2026, UFERSA 030."""
     LIT = ("Resultado preliminar - Análise documental para caracterização da deficiência",

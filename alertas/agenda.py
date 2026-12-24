@@ -896,6 +896,31 @@ ORDINAL_PERIODO = {"1º": "primeiro", "1o": "primeiro", "1°": "primeiro", "2º"
             "3º": "terceiro", "3o": "terceiro", "3°": "terceiro", "4º": "quarto", "4o": "quarto", "4°": "quarto"}
 
 
+PRORROGADO = re.compile(r"prorrog", re.I)
+
+
+def marcar_hora_original(eventos):
+    """Conferência de 23/12/2026, UNESP 107: o despacho prorroga as inscrições "até 26/12/2026", sem hora, e o prazo original
+    fechava às 17:00. O extrator não leva a hora de um ato para o outro; a mensagem diz a do prazo original, para que o
+    candidato não conte com o dia inteiro. Só quando os prazos substituídos do mesmo evento têm uma única hora de fim."""
+    def fim(e):
+        d = e.get("data") or {}
+        if d.get("forma") == "janela":
+            return D((d.get("fim") or {}).get("data")), (d.get("fim") or {}).get("hora")
+        return (D(d.get("data")), d.get("hora")) if d.get("forma") == "fixa" else (None, None)
+
+    for e in eventos:
+        dia, hora = fim(e)
+        if e.get("estado") != "vigente" or e["tipo_evento"] not in PRAZOS or not dia or hora \
+                or not PRORROGADO.search(e.get("descricao_literal") or ""):
+            continue
+        horas = {fim(x)[1] for x in eventos if x.get("estado") == "substituido" and x["tipo_evento"] == e["tipo_evento"]
+                 and x.get("etapa_ref") == e.get("etapa_ref") and x.get("escopo") == e.get("escopo")
+                 and fim(x)[0] and fim(x)[0] < dia}
+        if len(horas) == 1 and None not in horas:
+            e["_hora_original"] = horas.pop()
+
+
 def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
     """Item 'Datas que se aproximam' de um evento, no marco ('ini' ou 'fim') que vence em ref."""
     f, i, j, h = intervalo(e["data"])
@@ -935,6 +960,8 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
             if not re.match(r"(último|ultimo) dia|prazo final|até\b", rot, re.I) \
                     and not re.search(r"imediatamente (ap[óo]s|depois)", e.get("descricao_literal") or "", re.I):  # FMUSP: "último dia: Último dia..."
                 rot = f"último dia: {rot}"
+        if e.get("_hora_original") and (marco == "fim" or prazo):
+            rot += f" (a prorrogação não diz a hora; o prazo original fechava às {e['_hora_original']})"
         if e.get("_sem_hora"):
             rot += NOTA_SEM_HORA_HOJE if ref == hoje else NOTA_SEM_HORA
         hfim = (hj if f == "janela" and marco == "fim" else hi if f == "janela" else h)
@@ -1785,7 +1812,9 @@ def limpa_titulo(t, pub=None):
 
 
 # Texto de link que não diz que documento é (UFRGS 08: "PDF (divulgado em 13/10/2026 às 07:05)").
-GENERICO = re.compile(r"^(pdf|arquivo|anexo|download|baixar|clique aqui|link|documento|acesse|ver|aqui)\W*$", re.I)
+# UFMA 400, conferência de 23/12/2026: "Link para o Diário Oficial da União" era o título de cinco retificações diferentes.
+GENERICO = re.compile(r"^(pdf|arquivo|anexo|download|baixar|clique aqui|link|documento|acesse|ver|aqui"
+                      r"|link (?:para o|do) (?:di[áa]rio oficial(?: da uni[ãa]o)?|dou))\W*$", re.I)
 # Link que só diz a fase do resultado, sem a etapa (UFERSA 030, conferência de 22/12/2026: "Resultado preliminar (PDF)" em dois
 # documentos só de cota, que iam a todos porque o título não dizia de que tratavam).
 SO_FASE = re.compile(r"^resultados?(\s+(preliminar|parcial|provis[óo]rio|definitivo|final))?\W*$", re.I)
@@ -1946,6 +1975,7 @@ def executar(vigia, hoje, anterior):
         tem_res_final = tem_resultado_final(c["eventos"])
 
         # prazo relativo com âncora datada: a conta do edital vira data (conferência de 27/10/2026)
+        marcar_hora_original(c["eventos"])
         derivados, cobre = resolver_relativas(c["eventos"], nomes_area, hoje)
         c["eventos"] = c["eventos"] + derivados
         sombra = sombras(c["eventos"])
@@ -2177,6 +2207,11 @@ def executar(vigia, hoje, anterior):
                         PROVISORIO.search(titulo) or (qual is not None and qual.get("fase") == "preliminar")
                         or (qual is None and so_preliminar_no_dia(c["eventos"], D(val(t.get("data_publicacao"))), esc))):
                     frase = "o resultado provisório"
+                if t.get("tipo") == "homologados_final" and any(e["tipo_evento"] == "recurso" and e["estado"] == "vigente"
+                                                                for e in evs_doc):
+                    # Conferência de 23/12/2026, UFRGS 11: os Editais HI abrem recurso no próprio texto, e "a lista final"
+                    # fazia quem ficou de fora achar que não havia mais o que fazer
+                    frase = "a lista de inscrições homologadas, da qual ainda cabe recurso"
             if frase:
                 base_frase = frase
                 for d, q in itens_doc_por_area(quais if qual is not None else [], destinos(esc), canceladas):
