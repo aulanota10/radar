@@ -980,8 +980,9 @@ class TextoLongoDoSorteioEDosPortoes(unittest.TestCase):
                 "data": {"forma": "condicionada", "condicao_literal": self.QUANDO}},
                {"tipo_evento": "outro", "descricao_literal": self.PORTOES, "data": fx("2027-01-24", "07:45")}]
         t = rodar_msgs(evs, dt.date(2027, 1, 17), dt.date(2027, 1, 16))[None]
-        self.assertIn("• 10 minutos antes do início de aplicação das provas: O sorteio do tema para a Prova Dissertativa-Argumentativa "
-                      "(antes de: Realização das Provas Objetiva e Dissertativa)", t)
+        # 25/12/2026: a linha passou a trazer a data e a hora (portões às 07h45, 15 minutos antes do início: provas às 08:00)
+        self.assertIn("• 24/01/2027 (domingo), às 07:50: O sorteio do tema para a Prova Dissertativa-Argumentativa, 10 minutos antes do "
+                      "início de aplicação das provas, que é às 08:00 (faltam 7 dias)", t)
         self.assertIn("Fechamento dos portões às 07h45, 15 (quinze) minutos antes do início das provas; depois disso não se entra (faltam 7 dias)", t)
         self.assertNotIn("será realizado", t)
         self.assertNotIn("...", t)
@@ -1010,7 +1011,8 @@ class PrazoRelativoComAncoraDatada(unittest.TestCase):
 
     def test_mensagem_da_vespera_leva_o_prazo(self):
         m = rodar_msgs([dict(self.RES, escopo=["02"]), self.TIT], dt.date(2026, 10, 27), dt.date(2026, 10, 26), vagas=["02"], triagem=[])
-        self.assertIn("28/10/2026 (quarta), até 17:00: último dia: Anexar os títulos em até 24 horas (é amanhã)", m["02"])
+        self.assertIn("28/10/2026 (quarta), até 17:00: último dia: Anexar os títulos em até 24 horas; conta do edital: 24 horas depois do "
+                      "resultado preliminar da prova didática, em 27/10/2026 (terça), às 17:00 (é amanhã)", m["02"])
 
     def test_dias_antes_de_evento_pelo_id_com_23h59(self):
         inst = {"id": "ev-0192", "estado": "vigente", "escopo": ["05"], "tipo_evento": "outro",
@@ -1045,7 +1047,8 @@ class PrazoRelativoComAncoraDatada(unittest.TestCase):
                "data": {"forma": "relativa", "quantidade": 4, "unidade": "dias_corridos", "sentido": "antes",
                         "evento_ancora": "início do concurso (outro, ev-0100)"}}
         m = rodar_msgs([inst, env], dt.date(2026, 10, 28), dt.date(2026, 10, 27), vagas=["07"], triagem=[])
-        self.assertIn("30/10/2026 (sexta), até 23:59: último dia: Envio do Título e Resumo, até 23h59 (faltam 2 dias)", m["07"])
+        self.assertIn("30/10/2026 (sexta), até 23:59: último dia: Envio do Título e Resumo, até 23h59; conta do edital: 4 dias antes do "
+                      "evento “Ato de Instalação do Concurso”, em 03/11/2026 (terça), às 12:30 (faltam 2 dias)", m["07"])
 
 
 class Conferencia2710(unittest.TestCase):
@@ -1624,6 +1627,70 @@ class Conferencia2112(unittest.TestCase):
         m = rodar_msgs(evs, dt.date(2026, 12, 21), dt.date(2026, 12, 20), vagas=["09"], triagem=[])["09"]
         for x in ("turma 1; o", "Didática, turma 1", "21/01/2027 (quinta), das 08:55 às 14:55: Sorteio do ponto, turma 2", "Didática, turma 2"):
             self.assertIn(x, m)
+
+
+class TextosConfusosDe2512(unittest.TestCase):
+    """Conferência de 25/12/2026: FMUSP 152 a 199 (de que ato o prazo é contado) e IFMG 1077 (data e hora dos sorteios)."""
+    REC = {"tipo_evento": "recurso", "descricao_literal": "recurso contra a apreciação das inscrições, contado da publicação do ato",
+           "data": {"forma": "relativa", "quantidade": 10, "unidade": "dias_corridos", "sentido": "apos",
+                    "evento_ancora": "publicação da apreciação das inscrições (homologacao_inscricoes)"},
+           "fonte": {"documento": "documentos/t/Edital DVACAD-FM-152-2026.pdf"}}
+
+    def ato(self, dia, doc="Edital DVACAD-FM-271-2026.pdf"):
+        return {"tipo_evento": "homologacao_inscricoes", "fase": "final", "descricao_literal": "Julgamento das inscrições",
+                "data": fx(dia), "fonte": {"documento": "documentos/t/" + doc}}
+
+    def recurso(self, dia_ato, hoje, **k):
+        return rodar_msgs([self.REC, self.ato(dia_ato, **k)], hoje, hoje - dt.timedelta(days=1))[None]
+
+    def test_prazo_calculado_diz_de_que_ato_e_onde_saiu(self):
+        t = self.recurso("2026-12-16", dt.date(2026, 12, 25))
+        self.assertIn("; conta do edital: 10 dias depois da homologação das inscrições, em 16/12/2026 (quarta) (Edital DVACAD-FM-271-2026); "
+                      "como o último dia cai no sábado, confirme com a instituição como e até quando enviar (é amanhã)", t)
+
+    def test_prazo_em_dia_de_semana_nao_manda_confirmar(self):
+        t = self.recurso("2026-12-18", dt.date(2026, 12, 27))
+        self.assertIn("em 18/12/2026 (sexta) (Edital DVACAD-FM-271-2026) (é amanhã)", t)
+        self.assertNotIn("confirme com a instituição", t)
+
+    def test_documento_sem_nome_util_ou_o_mesmo_do_prazo_nao_e_citado(self):
+        for doc in ("4912608e-d785-442b-9ccd-cf5ab92cb30e.pdf", "edital.pdf", "Edital DVACAD-FM-152-2026.pdf"):
+            self.assertIn("em 18/12/2026 (sexta) (é amanhã)", self.recurso("2026-12-18", dt.date(2026, 12, 27), doc=doc))
+
+    PROVAS = [{"tipo_evento": "prova", "etapa_ref": et, "descricao_literal": "Realização das Provas Objetiva e Dissertativa",
+               "data": fx("2027-01-24")} for et in ("objetiva", "escrita")]
+    DID = {"tipo_evento": "prova", "etapa_ref": "didatica", "descricao_literal": "Realização da Prova de Desempenho Didático",
+           "data": {"forma": "janela", "inicio": {"data": "2027-04-19"}, "fim": {"data": "2027-04-29"}}}
+    SORT_DID = {"tipo_evento": "sorteio_tema", "etapa_ref": "didatica",
+                "descricao_literal": "O sorteio do tema para a Prova de Desempenho Didático ocorrerá na mesma data de aplicação da Prova Objetiva",
+                "data": {"forma": "condicionada", "condicao_literal": "na mesma data de aplicação da Prova Objetiva"}}
+    SORT_ESC = {"tipo_evento": "sorteio_tema", "etapa_ref": "escrita", "descricao_literal": TextoLongoDoSorteioEDosPortoes.SORTEIO,
+                "data": {"forma": "condicionada", "condicao_literal": TextoLongoDoSorteioEDosPortoes.QUANDO}}
+    PORTOES = {"tipo_evento": "outro", "descricao_literal": TextoLongoDoSorteioEDosPortoes.PORTOES, "data": fx("2027-01-24", "07:45")}
+
+    def test_sorteio_no_dia_da_objetiva_traz_a_data_e_a_da_didatica(self):
+        t = rodar_msgs(self.PROVAS + [self.DID, self.SORT_DID], dt.date(2026, 12, 25), dt.date(2026, 12, 24))[None]
+        self.assertIn("• 24/01/2027 (domingo), na mesma data de aplicação da Prova Objetiva: O sorteio do tema para a Prova de Desempenho "
+                      "Didático; a prova didática é em outra data: período provável de 19/04/2027 (segunda) a 29/04/2027 (quinta) (faltam 30 dias)", t)
+        self.assertNotIn("a referência é", t)
+
+    def test_sem_a_data_da_didatica_a_linha_nao_inventa(self):
+        t = rodar_msgs(self.PROVAS + [self.SORT_DID], dt.date(2026, 12, 25), dt.date(2026, 12, 24))[None]
+        self.assertIn("para a Prova de Desempenho Didático (faltam 30 dias)", t)
+
+    def test_sorteio_minutos_antes_vai_depois_dos_portoes(self):
+        t = rodar_msgs(self.PROVAS + [self.SORT_ESC, self.PORTOES], dt.date(2026, 12, 25), dt.date(2026, 12, 24))[None]
+        self.assertLess(t.index("às 07:45"), t.index("às 07:50"))
+
+    def test_sem_hora_de_inicio_fica_a_regra_do_edital(self):
+        t = rodar_msgs(self.PROVAS + [self.SORT_ESC], dt.date(2026, 12, 25), dt.date(2026, 12, 24))[None]
+        self.assertIn("• 10 minutos antes do início de aplicação das provas: O sorteio do tema para a Prova Dissertativa-Argumentativa (antes de:", t)
+
+    def test_no_dia_da_prova_o_sorteio_ja_passou(self):
+        for m in rodar_msgs(self.PROVAS + [self.SORT_ESC, self.PORTOES], dt.date(2027, 1, 24), dt.date(2027, 1, 23)).values():
+            for l in m.split("\n"):
+                if "07:50" in l:
+                    self.assertIn(A.JA_PASSOU, l)
 
 
 if __name__ == "__main__":

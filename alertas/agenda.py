@@ -702,6 +702,39 @@ def companheiros(e, eventos, d, hoje=None):
     return out
 
 
+MINUTOS_ANTES_DO_INICIO = re.compile(r"^(\d{1,2})\s*(?:\([^)]*\)\s*)?minutos antes do in[íi]cio (?:d[ae] (?:aplica[çc][ãa]o|realiza[çc][ãa]o) )?d[ae]s? provas?\s*\.?$", re.I)
+PORTOES_ANTES_DO_INICIO = re.compile(r"\b(\d{1,2}) ?(?:h|:) ?(\d{2})\D{0,12}?(\d{1,2})\s*(?:\([^)]*\)\s*)?minutos antes do in[íi]cio das provas", re.I)
+
+
+def inicio_da_prova(e, eventos):
+    """Hora de início da prova em minutos: a do próprio evento ou, sem ela, a que o fechamento dos portões do mesmo dia e
+    da mesma etapa dá ("às 07h45, 15 (quinze) minutos antes do início das provas"). None se não há ou se há duas."""
+    _, i, _, h = intervalo(e["data"])
+    if minutos(h) is not None:
+        return minutos(h)
+    horas = set()
+    for x in eventos:
+        if x["estado"] != "vigente" or intervalo(x["data"])[1] != i or x["escopo"] != e["escopo"] \
+                or (x.get("etapa_ref") and x.get("etapa_ref") != e.get("etapa_ref")):
+            continue
+        m = PORTOES_ANTES_DO_INICIO.search(x.get("descricao_literal") or "")
+        if m:
+            horas.add(int(m.group(1)) * 60 + int(m.group(2)) + int(m.group(3)))
+    return horas.pop() if len(horas) == 1 else None
+
+
+def hora_do_sorteio(c, e, eventos):
+    """(hora, hora de início) do que o edital marca "N minutos antes do início das provas" quando a prova e tem dia fixo e
+    início conhecido, ou None. Conferência de 25/12/2026, IFMG 1077: a linha saía sem data nem hora."""
+    m = MINUTOS_ANTES_DO_INICIO.match((c["data"].get("condicao_literal") or "").strip()) if c["data"].get("forma") == "condicionada" else None
+    if not m or intervalo(e["data"])[0] != "fixa":
+        return None
+    ini = inicio_da_prova(e, eventos)
+    if ini is None or ini < int(m.group(1)):
+        return None
+    return tuple(f"{x // 60:02d}:{x % 60:02d}" for x in (ini - int(m.group(1)), ini))
+
+
 def linha_com_data(quando, rot):
     """"<quando>: <rótulo>", sem repetir o rótulo quando a data é a condição do edital copiada do mesmo trecho
     (UERJ 227, conferência de 04/11/2026: "Divulgação da lista de pontos ... imediatamente após o resultado da prova
@@ -794,6 +827,32 @@ def nome_da_ancora(anc):
     return ("o " if n.startswith(("resultado", "sorteio", "pagamento", "prazo", "confinamento", "envio")) else "a ") + n
 
 
+HASH_NO_NOME = re.compile(r"\b(?=[0-9a-f]*[a-f])(?=[0-9a-f]*\d)[0-9a-f]{8,}\b", re.I)
+
+
+def documento_da_ancora(anc, e):
+    """" (Edital DVACAD FM 271 2026)": o documento em que saiu o ato de que o prazo é contado, quando é outro que não o
+    do próprio prazo e o nome do arquivo o identifica (tem número, não é código gerado, não é longo)."""
+    doc = (anc.get("fonte") or {}).get("documento")
+    if not doc or doc == (e.get("fonte") or {}).get("documento"):
+        return ""
+    t = titulo_do_arquivo(doc)
+    return f" ({t})" if re.search(r"\d", t) and len(t) <= 60 and not HASH_NO_NOME.search(t) else ""
+
+
+def nota_da_conta(e, ref):
+    """Conferência de 25/12/2026, FMUSP 152 a 199: "26/12/2026 (sábado): último dia: Recurso ..., contado da publicação do
+    ato no Diário Oficial" não dizia quando o ato saiu nem em que documento, e o candidato não achava a decisão de que
+    recorreria. A linha diz a conta e, quando o prazo cai no fim de semana, manda confirmar o envio: o leitor não sabe
+    se o edital prorroga."""
+    if not e.get("_conta"):
+        return ""
+    t = f"; {e['_conta']}"
+    if ref.weekday() >= 5 and " depois " in e["_conta"]:
+        t += f"; como o último dia cai no {DIAS[ref.weekday()]}, confirme com a instituição como e até quando enviar"
+    return t
+
+
 def resolver_relativas(eventos, nomes_area, hoje):
     """Eventos derivados, com a data calculada, e {id(evento original): áreas que eles cobrem}.
     O original continua na agenda; para as áreas cobertas, vale o derivado."""
@@ -865,7 +924,7 @@ def resolver_relativas(eventos, nomes_area, hoje):
             quando = fmt(ad) + (f", às {ah}" if ah else "")
             novo = dict(e, data={"forma": "fixa", "data": nd.isoformat(), "hora": nh, "_limite": True},
                         escopo=areas_ if areas_ else "geral", _derivado_de=e.get("id"),
-                        _conta=f"conta do edital: {q:g} {unid} {'depois' if sinal > 0 else 'antes'} {contrai(nome_da_ancora(anc))}, em {quando}")
+                        _conta=f"conta do edital: {q:g} {unid} {'depois' if sinal > 0 else 'antes'} {contrai(nome_da_ancora(anc))}, em {quando}{documento_da_ancora(anc, e)}")
             if sem_hora:
                 novo["_sem_hora"] = True
                 if e["escopo"] == "geral" and set(areas_) == set(nomes_area):
@@ -964,6 +1023,7 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
             rot += f" (a prorrogação não diz a hora; o prazo original fechava às {e['_hora_original']})"
         if e.get("_sem_hora"):
             rot += NOTA_SEM_HORA_HOJE if ref == hoje else NOTA_SEM_HORA
+        rot += nota_da_conta(e, ref)
         hfim = (hj if f == "janela" and marco == "fim" else hi if f == "janela" else h)
         hora = f", até {hfim}" if hfim and marco == "fim" and (f == "janela" or prazo) else f", às {hfim}" if hfim else ""
         item = {"tipo": "agendado", "data": ref,
@@ -996,6 +1056,9 @@ RESULTADOS = {"resultado", "resultado_final"}
 # "Leitura da prova escrita": cada candidato lê a própria prova (UERJ, item 9.1.1, i). Compromisso como a prova,
 # sem os avisos de 7, 2 e 1 dia da presença.
 LEITURA = re.compile(r"\bleitura (p[úu]blica )?da(s)? prova", re.I)
+
+
+NA_MESMA_DATA = re.compile(r"^n[ao] mesm[ao] (data|dia)\b", re.I)
 
 
 def referencia_sem_data(e):
@@ -1218,6 +1281,18 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
             out.append(item)
         return out
 
+    def prova_em_outra_data(e, p, d):
+        """"; a prova didática é em outra data, ...", para o sorteio feito no dia da prova de outra etapa."""
+        et = e.get("etapa_ref")
+        if not et or et == p.get("etapa_ref"):
+            return ""
+        pi = intervalo(p["data"])[1]
+        depois = [x for x in vig if x["tipo_evento"] == "prova" and x.get("etapa_ref") == et and intervalo(x["data"])[1]
+                  and (None in dest[id(x)] or (d is not None and d in dest[id(x)]))]
+        if len(depois) != 1 or intervalo(depois[0]["data"])[1] <= pi:
+            return ""
+        return f"; a {nome_evento(depois[0])} é em outra data: {texto_ev(depois[0], hoje)}"
+
     def atrelados(d, its):
         """Evento crítico sem data cuja referência é uma prova ou um resultado da mensagem (conferência de 02/11/2026)."""
         presentes = {x.get("ev") for x in its}
@@ -1235,7 +1310,8 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                                 and not x.get("periodo")),
                         key=lambda x: (x["data"], (x.get("hora") or "99:99")[:5])):
             p = por_id.get(x.get("ev"))
-            if p is not None and x["data"] >= hoje and p["tipo_evento"] in RESULTADOS | {"prova", "sorteio_tema"}:
+            # o sorteio com a hora calculada pelo início da prova não tem data própria e não serve de referência
+            if p is not None and intervalo(p["data"])[1] and x["data"] >= hoje and p["tipo_evento"] in RESULTADOS | {"prova", "sorteio_tema"}:
                 refs.append((p, x))
         out = []
         for e in vig:
@@ -1260,6 +1336,10 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                         "ev": id(e), "ordem": ordem.get(id(e), 0), "completa": True, "atrelado": True, "ref_ev": id(p),
                         "texto": f"{linha_com_data(texto_ev(e, hoje), rot)} (a referência é {corta(rotulo(p), 70)}, em {ref})",
                         "fonte": fonte}
+                if NA_MESMA_DATA.search(referencia_sem_data(e)) and p["tipo_evento"] == "prova":
+                    # Conferência de 25/12/2026, IFMG 1077: a regra saía no lugar da data, e o sorteio do tema da didática no dia
+                    # da objetiva parecia dizer que a didática também era nesse dia
+                    item["texto"] = f"{fmt(pi)}, {texto_ev(e, hoje)}: {rot}{prova_em_outra_data(e, p, d)} ({falta(pi, hoje)})"
                 if x.get("so_cota") or so_cota(e):
                     item["so_cota"] = True
                 presentes.add(id(e))
@@ -2131,6 +2211,14 @@ def executar(vigia, hoje, anterior):
                                 if periodo and intervalo(cpn["data"])[0] not in ("fixa", "janela"):
                                     continue  # sorteio sem data não vai com o período: pode já ter ocorrido (IFMG 1077: junto da prova objetiva)
                                 _, ci2, _, ch2 = intervalo(cpn["data"])
+                                calc = None if ci2 else hora_do_sorteio(cpn, e, c["eventos"])
+                                if calc:
+                                    qd = texto_ev(cpn, hoje).rstrip(" .")
+                                    avisos[(slug, d)].append({"tipo": "agendado", "data": ref, "hora": calc[0],
+                                        "ev": id(cpn), "ordem": ordem.get(id(cpn), 0),
+                                        "texto": f"{fmt(ref)}, às {calc[0]}: {sem_tempo_repetido(rotulo(cpn), qd)}, {qd}, que é às {calc[1]} ({falta(ref, hoje)})",
+                                        "fonte": dict(cpn.get("fonte") or {}, documento=(cpn.get("fonte") or {}).get("documento") or edital)})
+                                    continue
                                 quando = f" ({falta(ci2, hoje)})" if ci2 else f" (antes de: {corta(rotulo(e), 70)})"
                                 avisos[(slug, d)].append({"tipo": "agendado", "data": ci2 or ref, "hora": ch2 or "", "antes": not ci2,
                                     **({"fim_hoje": fim_no_dia(cpn["data"], hoje)} if ci2 == hoje else {}),
