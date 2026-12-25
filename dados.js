@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 24/12/2026
+//  Última verificação: 25/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "24/12/2026";
+window.RADAR_ATUALIZADO = "25/12/2026";
 
 window.CONCURSOS = [
   {
@@ -58254,6 +58254,44 @@ window.CONCURSOS = [
         "muda": "datas e datas da prova objetiva"
       }
     ],
+    "inscritos": {
+      "01": 107,
+      "02": 60,
+      "03": 101,
+      "04": 89,
+      "05": 62,
+      "06": 89,
+      "07": 72,
+      "08": 88,
+      "09": 53,
+      "10": 84,
+      "12": 75,
+      "13": 53,
+      "14": 89,
+      "15": 41,
+      "16": 31,
+      "17": 33,
+      "18": 91,
+      "19": 69,
+      "20": 49,
+      "21": 42,
+      "22": 63,
+      "23": 14,
+      "24": 153,
+      "25": 283,
+      "26": 61,
+      "27": 256,
+      "28": 108,
+      "29": 200,
+      "30": 226,
+      "31": 57,
+      "32": 105,
+      "33": 167,
+      "34": 56,
+      "35": 19,
+      "36": 6,
+      "37": 207
+    },
     "fonte_dados": {
       "origem": "extracao_v2",
       "extracoes": [
@@ -125625,7 +125663,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-24",
+    "logo": "usp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "1267736",
@@ -125646,11 +125690,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-24",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -125687,9 +125728,6 @@ window.CONCURSOS = [
       ],
       "formula": "9: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos mencionados no item 3 (prova escrita 1,0, julgamento do memorial com prova pública de arguição 5,0, prova didática 2,0, avaliação do plano de trabalho 2,0) e a eventual aplicação da pontuação diferenciada nos termos do item 10. 5, § 2º: habilitados para a segunda fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 11: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 13: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 14: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 15: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
     },
-    "logo": "usp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -125703,6 +125741,160 @@ window.CONCURSOS = [
     "edital": {
       "numero": "IQSC/USP - 026/2026",
       "publicacao": "2026-12-16",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "usp-fe-45-2026",
+    "sigla": "USP",
+    "instituicao": "Faculdade de Educação da Universidade de São Paulo",
+    "nivel": "Magistério Superior",
+    "uf": "SP",
+    "numero_edital": "Edital nº FEUSP nº 45/2026, publicado em 15/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Psicologia e Psicanálise",
+    "campi": "Departamento de Filosofia da Educação e Ciências da Educação da Faculdade de Educação",
+    "titulacao": "Doutorado",
+    "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (R.D.I.D.P.)",
+    "remuneracao": "",
+    "banca": "Comissão própria da USP",
+    "link_oficial": "https://www4.fe.usp.br",
+    "inscricao": {
+      "inicio": "2026-12-18",
+      "fim": "2027-02-15",
+      "situacao": "aberta"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "4"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 60 minutos. Terminar antes de 40 minutos dá nota zero na prova. Aos 60 minutos a banca interrompe",
+          "arguicao": "Sim, por até 30 minutos, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "recursos": "O candidato pode usar recursos próprios (IV - o candidato poderá utilizar o material didático que julgar necessário;)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 3,
+          "max": 6
+        }
+      },
+      {
+        "nome": "Julgamento do memorial com prova pública de arguição",
+        "tipo": "memorial",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "no prazo de trinta a cento e vinte dias, a contar da data da publicação no Diário Oficial do Estado da aprovação das inscrições"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "imediatamente após seu término, em sessão pública"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-25",
+    "areas_formacoes": [
+      {
+        "codigo": "1267159",
+        "area": "Psicologia e Psicanálise",
+        "campus": "Departamento de Filosofia da Educação e Ciências da Educação da Faculdade de Educação",
+        "vagas": 1,
+        "requisito": "prova de que possui título de Doutor, outorgado pela USP, por ela reconhecido ou de validade nacional (1, II)",
+        "nivel_minimo": "doutorado",
+        "regime": "Regime de Dedicação Integral à Docência e à Pesquisa (R.D.I.D.P.)",
+        "fonte": "preâmbulo, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "RDIDP",
+          "total": 16994.01
+        }
+      ],
+      "fonte": "item preâmbulo, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "4",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "3"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "3"
+        }
+      ],
+      "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos mencionados no item 3 (prova escrita 4, julgamento do memorial com prova pública de arguição 3, prova didática 3) e a eventual aplicação da pontuação diferenciada nos termos do item 9. 5, § 2º: habilitados para a 2ª fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
+    },
+    "logo": "usp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "usp-fe-45-2026"
+      ],
+      "extraido_em": "2026-12-25",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "FEUSP nº 45/2026",
+      "publicacao": "2026-12-15",
       "alteracoes": 0
     },
     "vagas_total": 1
