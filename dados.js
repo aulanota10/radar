@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 25/12/2026
+//  Última verificação: 26/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "25/12/2026";
+window.RADAR_ATUALIZADO = "26/12/2026";
 
 window.CONCURSOS = [
   {
@@ -125822,7 +125822,13 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-25",
+    "logo": "usp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [],
     "areas_formacoes": [
       {
         "codigo": "1267159",
@@ -125843,11 +125849,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [],
+    "observacao": "",
+    "no_radar_desde": "2026-12-25",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -125879,9 +125882,6 @@ window.CONCURSOS = [
       ],
       "formula": "8: ao término da apreciação das provas, cada candidato terá de cada examinador uma nota final que será a média ponderada das notas por ele conferidas nas duas fases, observados os pesos mencionados no item 3 (prova escrita 4, julgamento do memorial com prova pública de arguição 3, prova didática 3) e a eventual aplicação da pontuação diferenciada nos termos do item 9. 5, § 2º: habilitados para a 2ª fase os que obtiverem, da maioria dos membros da Comissão Julgadora, nota da fase eliminatória mínima 7 (sete). 10: as notas das provas poderão variar de zero a dez, com aproximação até a primeira casa decimal. 12: habilitados os que obtiverem, da maioria dos examinadores, nota final mínima 7 (sete). 13: a indicação dos candidatos será feita por examinador, segundo as maiores notas por ele conferidas; no empate, o examinador desempata motivando sua decisão. 14: será proposto para nomeação o candidato que obtiver o maior número de indicações da comissão julgadora; o empate nas indicações é decidido pela maior média geral e, persistindo, pela Comissão Julgadora, motivadamente."
     },
-    "logo": "usp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
