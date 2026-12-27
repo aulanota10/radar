@@ -21,10 +21,11 @@
   "ufersa-030-2026": {
     "campos": [
       "vagas",
-      "inscrição inicio"
+      "inscrição inicio",
+      "Resultado final"
     ],
-    "conferido_em": "2026-10-04",
-    "evidencia": "Retificação do Edital 031-2026: quadro com 24 vagas (Angicos DENGE retirada) e item 7.2 com inscrições de 26/09 a 11/10/2026."
+    "conferido_em": "2026-12-27",
+    "evidencia": "Retificação do Edital 031-2026: quadro com 24 vagas (Angicos DENGE retirada) e item 7.2 com inscrições de 26/09 a 11/10/2026. Conferência de 27/12/2026: Resultado final do Edital nº 030/2026-UFERSA, da CPPS, em documentos/ufersa-030-2026/resultado-final-edital-030-2026-UFERSA.pdf, fecho: 'Resultado final Publicação 23/12/2026, às 20h27min.' O cronograma provisório previa 22/12/2026."
   },
   "ufba-06-2026": {
     "campos": [
@@ -374,10 +375,15 @@
   },
   "ufmt-02-2026": {
     "campos": [
-      "inscrição inicio"
+      "inscrição inicio",
+      "vagas",
+      "Prova Escrita",
+      "Prova Didática",
+      "Resultado final",
+      "inscrição fim"
     ],
-    "conferido_em": "2026-12-06",
-    "evidencia": "Edital nº 3/PROGEP/UFMT/2026/02, retificação do Anexo II (Cronograma) do Edital nº 2/PROGEP/UFMT/2026, DOU de 02/12/2026, seção 3, p. 121 e 122: Inscrição paga de 03/12/2026 a 22/12/2026; isenção de 03/12/2026 a 07/12/2026. As retificações nº 4 e nº 5 (03 e 04/12/2026) não mudam o cronograma."
+    "conferido_em": "2026-12-27",
+    "evidencia": "Edital nº 3/PROGEP/UFMT/2026/02, retificação do Anexo II (Cronograma) do Edital nº 2/PROGEP/UFMT/2026, DOU de 02/12/2026, seção 3, p. 121 e 122: Inscrição paga de 03/12/2026 a 22/12/2026; isenção de 03/12/2026 a 07/12/2026. As retificações nº 4 e nº 5 (03 e 04/12/2026) não mudam o cronograma. Conferência de 27/12/2026: Edital de Retificação nº 6/PROGEP/UFMT/2026, DOU nº 242 de 24/12/2026, seção 3, p. 73 a 77. Anexo I (Quadro de Vagas) retificado pela Retificação nº 6, em documentos/ufmt-02-2026/ANEXO_I_QUADRO_DE_VAGAS_RETIFICADO_06_24-12-2026_1.pdf: totais por campus Araguaia 4, Cuiabá 38, Lucas do Rio Verde 33, Sinop 17 e Várzea Grande 20, somando 112 vagas. Anexo II (Cronograma) retificado pelas Retificações nº 06 e 07, em ANEXO_I_QUADRO_DE_VAGAS_RETIFICADO_06_24-12-2026vERSAO FINAL PADRONIZADA.pdf: inscrição paga para todas as vagas de 04/01/2027 a 17/01/2027 (boleto até 18/01/2027), aplicação da Prova Escrita em 21/02/2027, Prova Didática em 04/04/2027 e Resultado Final do Concurso em 19/04/2027."
   },
   "urca-2026": {
     "campos": [
@@ -403,9 +409,10 @@
   "ufsm-221-2026": {
     "campos": [
       "Prova Didática",
-      "Prova de Defesa de Produção Intelectual"
+      "Prova de Defesa de Produção Intelectual",
+      "Prova Escrita"
     ],
-    "conferido_em": "2026-12-23",
-    "evidencia": "Cronograma da 2ª etapa de Microeletrônica (área 05), assinado pela Comissão Examinadora em 21/12/2026, em documentos/ufsm-221-2026/Cronograma-2ETAPA_Concurso-Microeletrnica_DELC.pdf: apresentação do Memorial descritivo (Prova de Defesa de Produção Intelectual, item 8.13.8 do edital) em 18/01/2027 e Prova Didática em 19/01/2027, na Sala 132 do CT. Substitui a previsão de início da 2ª etapa em 15/01/2027 do Memorando 010/2026 do DELC; 15/01/2027 passa a ser só a entrega do Memorial pelo PEN."
+    "conferido_em": "2026-12-27",
+    "evidencia": "Cronograma da 2ª etapa de Microeletrônica (área 05), assinado pela Comissão Examinadora em 21/12/2026, em documentos/ufsm-221-2026/Cronograma-2ETAPA_Concurso-Microeletrnica_DELC.pdf: apresentação do Memorial descritivo (Prova de Defesa de Produção Intelectual, item 8.13.8 do edital) em 18/01/2027 e Prova Didática em 19/01/2027, na Sala 132 do CT. Substitui a previsão de início da 2ª etapa em 15/01/2027 do Memorando 010/2026 do DELC; 15/01/2027 passa a ser só a entrega do Memorial pelo PEN. Conferência de 27/12/2026: Retificação do Edital 221/2026 assinada pela Reitora em 21/12/2026, em documentos/ufsm-221-2026/Retificao de edital 221.2026 - Nova data provvel - Engenharia Qumica.pdf, válida só para a área de Engenharias/ Engenharia Química/ Processos industriais de Engenharia Química (área 04): item 8.1 passa a 'período provável para início da realização das Provas de 08/11/2026 a 21/06/2027'. As demais áreas seguem com 08/11/2026 a 21/02/2027."
   }
 }
