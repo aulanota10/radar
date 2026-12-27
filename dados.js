@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 26/12/2026
+//  Última verificação: 27/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "26/12/2026";
+window.RADAR_ATUALIZADO = "27/12/2026";
 
 window.CONCURSOS = [
   {
@@ -10315,7 +10315,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 6 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 221/2026, publicado em 24/08/2026, com 7 documentos de alteração publicados depois",
     "vagas": "9 vagas",
     "areas": "Ciências da Saúde/ Medicina/ Ginecologia e Obstetrícia, Ciências da Saúde/ Medicina/ Anestesiologia, Ciências da Saúde/ Fonoaudiologia (com ênfase em Linguagem Infantil), Engenharias/ Engenharia Química/ Processos industriais de Engenharia Química, Engenharias/ Engenharia Elétrica/ Circuitos Elétricos, Magnéticos e Eletrônicos/ Circuitos Eletrônicos (com ênfase em Microeletrônica) e Ciências Sociais Aplicadas/ Administração/ Administração de produção/ Administração financeira/ Administração de setores específicos",
     "campi": "Santa Maria e Palmeira das Missões",
@@ -10345,8 +10345,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-11-08",
-          "fim": "2027-02-21",
-          "nota": "Datas por área: 06 (Ciências Sociais Aplicadas/ Administração/…): 30/11; 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 14/12; demais áreas: 08/11 a 21/02"
+          "fim": "2027-06-21",
+          "nota": "Datas por área: 04 (Engenharias/ Engenharia Química/ Processos…): 08/11 a 21/06; 06 (Ciências Sociais Aplicadas/ Administração/…): 30/11; 05 (Engenharias/ Engenharia Elétrica/ Circuitos…): 14/12; demais áreas: 08/11 a 21/02"
         },
         "detalhe": {
           "duracao": "5 horas",
@@ -10410,7 +10410,7 @@ window.CONCURSOS = [
     ],
     "periodo_provas": {
       "inicio": "2026-11-08",
-      "fim": "2027-02-21"
+      "fim": "2027-06-21"
     },
     "logo": "ufsm.png",
     "formacoes_status": "completo",
@@ -10852,6 +10852,11 @@ window.CONCURSOS = [
         "muda": "datas da prova didática e datas da memorial"
       },
       {
+        "data": "2026-12-21",
+        "documento": "Retificação do Edital de Concurso Público N. 221, de 20 de agosto de 2026 (Engenharias/…",
+        "muda": "datas da prova escrita"
+      },
+      {
         "data": "2026-12-14",
         "documento": "Cronograma Ajustado - 1ª etapa (Microeletrônica)",
         "muda": "datas da prova escrita e datas da prova didática"
@@ -10895,7 +10900,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "221/2026",
       "publicacao": "2026-08-24",
-      "alteracoes": 6
+      "alteracoes": 7
     },
     "vagas_total": 9
   },
@@ -37021,7 +37026,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Santa Maria",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 198/2026, publicado em 29/06/2026, com 7 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 198/2026, publicado em 29/06/2026, com 8 documentos de alteração publicados depois",
     "vagas": "8 vagas",
     "areas": "7 áreas, entre elas Ciências Agrárias/ Medicina Veterinária/ Clínica e Cirurgia Animal (Ênfase em Medicina de Ruminantes), Engenharias/ Engenharia Sanitária, Ciências Exatas e da Terra/ Matemática, Multidisciplinar/Ensino/ Ensino de Ciências e Matemática e Ciências Exatas e da Terra/ Geociências/ Micrometeorologia",
     "campi": "Santa Maria",
@@ -37044,8 +37049,8 @@ window.CONCURSOS = [
         "data": {
           "tipo": "periodo",
           "valor": "2026-09-13",
-          "fim": "2027-04-26",
-          "nota": "Datas por área: 02 (Engenharias/ Engenharia Sanitária): 13/09 a 26/04; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 26/10; 03 (Ciências Exatas e da Terra/ Matemática): 27/10; 05 (Ciências Exatas e da Terra/ Geociências/…): 16/11; 06 (Ciências Exatas e da Terra/ Geociências/…): 27/11; 01 (Ciências Agrárias/ Medicina Veterinária/…): 21/12; demais áreas: 13/09 a 27/12"
+          "fim": "2027-06-27",
+          "nota": "Datas por área: 02 (Engenharias/ Engenharia Sanitária): 13/09 a 26/04; 07 (Ciências Biológicas/ Imunologia/ Imunologia…): 13/09 a 27/06; 04 (Multidisciplinar/Ensino/ Ensino de Ciências…): 26/10; 03 (Ciências Exatas e da Terra/ Matemática): 27/10; 05 (Ciências Exatas e da Terra/ Geociências/…): 16/11; 06 (Ciências Exatas e da Terra/ Geociências/…): 27/11; 01 (Ciências Agrárias/ Medicina Veterinária/…): 21/12; demais áreas: 13/09 a 27/12"
         },
         "detalhe": {
           "duracao": "5 horas",
@@ -37125,7 +37130,7 @@ window.CONCURSOS = [
     ],
     "periodo_provas": {
       "inicio": "2026-09-13",
-      "fim": "2027-04-26"
+      "fim": "2027-06-27"
     },
     "logo": "ufsm.png",
     "formacoes_status": "completo",
@@ -37649,6 +37654,11 @@ window.CONCURSOS = [
     ],
     "alteracoes": [
       {
+        "data": "2026-12-21",
+        "documento": "Retificação do Edital de Concurso Público N. 198, de 25 de junho de 2026 (Ciências…",
+        "muda": "datas da prova escrita"
+      },
+      {
         "data": "2026-12-16",
         "documento": "CRONOGRAMA DA 2ª ETAPA DO CONCURSO PÚBLICO",
         "muda": "datas da prova didática e datas da memorial"
@@ -37704,7 +37714,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "198/2026",
       "publicacao": "2026-06-29",
-      "alteracoes": 7
+      "alteracoes": 8
     },
     "vagas_total": 8
   },
@@ -42375,7 +42385,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Pelotas",
     "nivel": "Magistério Superior",
     "uf": "RS",
-    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 37 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 028/2026, publicado em 14/09/2026, com 38 documentos de alteração publicados depois",
     "vagas": "32 vagas, com 40% reservadas a negros, indígenas e quilombolas e 5% a pessoas com deficiência",
     "areas": "28 áreas, entre elas Mercadologia, Teoria da Computação, Ciência da Computação, Processamento de Sinais e Eletrônica e Irrigação e Drenagem",
     "campi": "Pelotas e/ou proximidades",
@@ -44031,6 +44041,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-23",
+        "documento": "Edital nº 028/2026 - Retificação 02",
+        "muda": "recursos e datas"
+      },
+      {
         "data": "2026-12-15",
         "documento": "",
         "muda": "datas"
@@ -44084,11 +44099,6 @@ window.CONCURSOS = [
         "data": "2026-10-29",
         "documento": "Formulário de homologação, banca e cronograma, área 23 (SEI nº 4380642)",
         "muda": "datas, datas da prova escrita e datas da prova didática"
-      },
-      {
-        "data": "2026-10-29",
-        "documento": "Formulário de homologação, banca e cronograma, área 20 (SEI nº 4379853)",
-        "muda": "datas, datas da prova escrita e datas da prova didática"
       }
     ],
     "inscritos": {
@@ -44132,7 +44142,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "028/2026",
       "publicacao": "2026-09-14",
-      "alteracoes": 37
+      "alteracoes": 38
     },
     "vagas_total": 32
   },
@@ -47943,7 +47953,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal do Rio Grande do Norte",
     "nivel": "Magistério Superior",
     "uf": "RN",
-    "numero_edital": "Edital nº 108/2026-PROGESP, publicado em 16/09/2026, com 4 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 108/2026-PROGESP, publicado em 16/09/2026, com 5 documentos de alteração publicados depois",
     "vagas": "15 vagas",
     "areas": "14 áreas, entre elas Internato em Medicina de Urgência com atuação em Unidades de Pronto Atendimento/UPAS, Ensino de História, Criptografia e Governança, Engenharia de Segurança Cibernética e Defesa Cibernética",
     "campi": "Natal-RN, Caicó/RN e Santa Cruz/RN",
@@ -48005,7 +48015,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2027-02-22",
           "fim": "2027-03-21",
-          "nota": "Datas por área: Defesa Cibernética: 04/03; Estado, Sociedade e Políticas Públicas…: 05/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 08/03; Internato em Medicina de Urgência com… e Biologia Celular e Molecular e Biofísica: 09/03; demais áreas: 22/02 a 21/03"
+          "nota": "Datas por área: Defesa Cibernética: 04/03; Estado, Sociedade e Políticas Públicas…: 05/03; Ensino de História e Fisioterapia Cardiovascular e Respiratória e…: 08/03; Biologia Celular e Molecular e Biofísica: 09/03; Internato em Medicina de Urgência com…: 11/03; demais áreas: 22/02 a 21/03"
         },
         "detalhe": {},
         "peso": "0,2"
@@ -48681,7 +48691,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "108/2026-PROGESP",
       "publicacao": "2026-09-16",
-      "alteracoes": 4
+      "alteracoes": 5
     },
     "vagas_total": 15
   },
@@ -48780,7 +48790,7 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "exata",
-          "valor": "2026-12-22"
+          "valor": "2026-12-23"
         },
         "detalhe": {}
       }
@@ -53371,7 +53381,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal dos Vales do Jequitinhonha e Mucuri",
     "nivel": "Magistério Superior",
     "uf": "MG",
-    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 17 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 101/2026, publicado em 24/09/2026, com 19 documentos de alteração publicados depois",
     "vagas": "24 vagas",
     "areas": "23 áreas, entre elas Ciência da Computação (ou Informática) OU Engenharias - Subárea: Análise de Algoritmos e Complexidade de Computação ou Metodologia e Técnicas da Computação ou Banco de Dados ou Sistemas de Informação ou Linguagens de Programação ou Inteligência Artificial ou Inteligência Computacional, Ciência da Computação (ou Informática) OU Engenharias - Subárea: Sistemas de Computação OU Arquitetura de Sistemas de Computação OU Hardware OU Linguagens de Programação OU Metodologia e Técnicas da Computação OU Sistemas de Informação OU Inteligência Artificia, Interdisciplinar, Sociologia, Odontologia (4.02.00.00- 0) - Subárea: Clínica Odontológica (4.02.01.00-7) - Especialidade: em Dentística ou Prótese Dentária e Ciências Exatas e da Terra/Química",
     "campi": "Conceição do Mato Dentro, Diamantina, Janaúba, Teófilo Otoni e Unaí",
@@ -53407,7 +53417,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2026-12-14",
           "fim": "2027-05-31",
-          "nota": "Datas por área: Área 101.1 (Ciência da Computação (ou Informática) OU…), Área 101.2 (Ciência da Computação (ou Informática) OU…), Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12; Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.3 (Interdisciplinar, Sociologia): 15/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 22/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 01/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.20 (Economia): 15/03 a 31/05"
+          "nota": "Datas por área: Área 101.1 (Ciência da Computação (ou Informática) OU…), Área 101.2 (Ciência da Computação (ou Informática) OU…), Área 101.5 (Ciências Exatas e da Terra/Química), Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…) e Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 14/12; Área 101.6 (Ciências Agrárias - Subárea…) e Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.3 (Interdisciplinar, Sociologia): 15/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 22/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 01/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.20 (Economia): 15/03 a 31/05"
         },
         "detalhe": {
           "duracao": "4 horas"
@@ -53431,9 +53441,9 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2027-01-18",
+          "valor": "2027-01-27",
           "fim": "2027-05-31",
-          "nota": "Datas por área: Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.20 (Economia): 15/03 a 31/05; Área 101.3 (Interdisciplinar, Sociologia): 30/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
+          "nota": "Datas por área: Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 02/02; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 05/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.6 (Ciências Agrárias - Subárea…): 02/03; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 09/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.20 (Economia): 15/03 a 31/05; Área 101.3 (Interdisciplinar, Sociologia): 30/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 06/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 05/05"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos",
@@ -53454,9 +53464,9 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2027-01-18",
+          "valor": "2027-01-27",
           "fim": "2027-05-31",
-          "nota": "Datas por área: Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 04/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 10/03; Área 101.20 (Economia): 15/03 a 31/05; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 08/04"
+          "nota": "Datas por área: Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 04/02; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 11/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.6 (Ciências Agrárias - Subárea…): 03/03; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 10/03; Área 101.20 (Economia): 15/03 a 31/05; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 08/04"
         },
         "detalhe": {}
       },
@@ -53466,9 +53476,9 @@ window.CONCURSOS = [
         "carater": "Classificatória",
         "data": {
           "tipo": "periodo",
-          "valor": "2027-01-18",
+          "valor": "2027-01-27",
           "fim": "2027-05-31",
-          "nota": "Datas por área: Área 101.6 (Ciências Agrárias - Subárea…): 18/01 a 29/01; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 18/01 a 22/02; Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.20 (Economia): 15/03 a 31/05; Área 101.3 (Interdisciplinar, Sociologia): 31/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
+          "nota": "Datas por área: Área 101.1 (Ciência da Computação (ou Informática) OU…) e Área 101.2 (Ciência da Computação (ou Informática) OU…): 27/01; Área 101.9 (Farmácia - Subárea: Farmacotecnia): 27/01 a 14/04; Área 101.8 (Farmácia - Subárea: Cuidado Farmacêutico…): 27/01 a 15/04; Área 101.5 (Ciências Exatas e da Terra/Química): 01/02; Área 101.11 (Ciências Humanas, Educação, Educação Básica…): 15/02; Área 101.15 (Ensino de Geografia, Novas Tecnologias…), Área 101.16 (Geografia Econômica; Geografia Regional e…) e Área 101.17 (Metodologia Quantitativa de Banco de Dados…): 15/02 a 26/02; Área 101.10 (Nutrição - Subárea: Nutrição Básica e…): 15/02 a 29/03; Área 101.7 (Recursos Florestais E Engenharia Florestal -…): 15/02 a 01/04; Área 101.19 (Ciência da Computação (OU Informática) OU…): 15/02 a 26/04; Área 101.14 (Psicologia (70700001) - Subárea: Tratamento…): 16/02; Área 101.23 (Medicina Veterinária - Subárea: Clínica e…): 22/02 a 26/02; Área 101.12 (Ciências Humanas, Ciências Sociais Aplicadas…): 22/02 a 25/03; Área 101.21 (Educação (70800006) - Subárea: Fundamentos…): 22/02 a 16/04; Área 101.6 (Ciências Agrárias - Subárea…): 04/03; Área 101.13 (Psicologia (70700001) - Subárea: Psicologia…): 09/03 a 15/04; Área 101.22 (Engenharia - Subárea: Engenharia de Produção…): 11/03; Área 101.20 (Economia): 15/03 a 31/05; Área 101.3 (Interdisciplinar, Sociologia): 31/03; Área 101.18 (Química (1.06.00.00-0) ou Ciências -…): 09/04; Área 101.4 (Odontologia (4.02.00.00- 0) - Subárea…): 06/05"
         },
         "detalhe": {}
       },
@@ -55121,7 +55131,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "101/2026",
       "publicacao": "2026-09-24",
-      "alteracoes": 17
+      "alteracoes": 19
     },
     "vagas_total": 24
   },
@@ -65917,6 +65927,7 @@ window.CONCURSOS = [
           "duracao": "De 45 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
           "sorteio": "Tema sorteado com 24 horas de antecedência",
           "criterios": "Domínio do Conteúdo Pontuação máxima: 6; Coerência entre o tema, os objetivos previstos no plano de aula e os… Pontuação máxima: 1; Desempenho didático e utilização adequada do tempo Pontuação máxima: 1; Comunicação, Clareza, Pertinência e Objetividade Pontuação máxima: 1; Estruturação do Plano de Aula Pontuação máxima: 1",
+          "plano_de_aula": "Exigido: versão impressa, a cada membro da Comissão Julgadora, entregues no início prova didática, com objetivos",
           "recursos": "O candidato pode usar recursos próprios (Na prova didática, poderão ser utilizados, para apresentação e exposição de conteúdo, quaisquer recursos audiovisuais, competindo ao candidato providenciar, por seus próprios meios, a obtenção, instalação e manuseio do equipamento necessário)"
         },
         "temas": {
@@ -66526,7 +66537,8 @@ window.CONCURSOS = [
           "etapa": "Prova de títulos",
           "carater": "Classificatória"
         }
-      ]
+      ],
+      "formula": "A nota final de cada candidato no concurso consistirá da média das notas finais de cada fase do certame (art. 35, parágrafo único). Empate: desempate, sucessivamente, por I - pessoa idosa (Lei nº 10.741/2003); II - maior média na prova didática; III - maior média na prova escrita; V - maior média na avaliação de títulos; VI - antiguidade no exercício de funções docentes no magistério superior; ou IV - maior média na prova prática ou prático-oral, quando houver; VII - maior idade (art. 36, § 2º, na ordem e numeração em que estão escritos)"
     },
     "detalhamento": "completo",
     "avisos_edital": [],
@@ -75872,7 +75884,7 @@ window.CONCURSOS = [
           "tipo": "periodo",
           "valor": "2027-01-11",
           "fim": "2027-01-20",
-          "nota": "Datas por área: LETRAS, LINGUÍSTICA E LITERATURA e LETRAS: PORTUGUÊS/INGLÊS: 11/01; DESENVOLVIMENTO E EDUCAÇÃO INFANTIL: 18/01; LÍNGUA PORTUGUESA E LÍNGUA BRASILEIRA DE…: 20/01; demais áreas: sem data (data, horário e local no edital de convocação (10.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (11.4.1, I))"
+          "nota": "Datas por área: LETRAS, LINGUÍSTICA E LITERATURA e LETRAS: PORTUGUÊS/INGLÊS: 11/01; DESENVOLVIMENTO E EDUCAÇÃO INFANTIL e FUNDAMENTOS DA EDUCAÇÃO E FORMAÇÃO DOCENTE: 18/01; LÍNGUA PORTUGUESA E LÍNGUA BRASILEIRA DE…: 20/01; demais áreas: sem data (data, horário e local no edital de convocação (10.3); em duas fases, no primeiro dia previsto no edital de convocação, logo após o sorteio de temas (11.4.1, I))"
         },
         "detalhe": {
           "duracao": "3 horas"
@@ -91701,19 +91713,19 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Mato Grosso",
     "nivel": "Magistério Superior",
     "uf": "MT",
-    "numero_edital": "Edital nº 2/PROGEP/UFMT, de 17 de novembro de 2026, publicado em 18/11/2026, com 8 documentos de alteração publicados depois",
-    "vagas": "86 vagas",
-    "areas": "58 áreas, entre elas Direito / Direito Privado; Prática Jurídica Trabalhista e Previdenciária; Direito Processual do Trabalho; Direito Previdenciário, Direito / Direito Público; Prática Jurídica Criminal; Direito Processual Penal; Direito Penal, Educação Física / Treinamento Esportivo e Estágio Supervisionado, Educação Física / Esportes Individuais e Coletivos e Estágio Supervisionado e Agronomia/Fitotecnia",
+    "numero_edital": "Edital nº 2/PROGEP/UFMT, de 17 de novembro de 2026, publicado em 18/11/2026, com 11 documentos de alteração publicados depois",
+    "vagas": "112 vagas",
+    "areas": "62 áreas, entre elas Direito / Direito Privado; Prática Jurídica Trabalhista e Previdenciária; Direito Processual do Trabalho; Direito Previdenciário, Direito / Direito Público; Prática Jurídica Criminal; Direito Processual Penal; Direito Penal, Educação Física / Treinamento Esportivo e Estágio Supervisionado, Educação Física / Esportes Individuais e Coletivos e Estágio Supervisionado e Agronomia/Fitotecnia",
     "campi": "Campus Universitário do Araguaia / Instituto de Ciências Humanas e Sociais / Curso de Direito, Campus Universitário do Araguaia / Instituto de Ciências Biológicas e da Saúde / Curso de Graduação em Educação Física - Licenciatura, Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Fitotecnia e Fitossanidade e Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Zootecnia e Extensão Rural",
     "titulacao": "Conforme a área",
-    "regime": "40h, Dedicação Exclusiva e 20h",
+    "regime": "40h, Dedicação Exclusiva, 20h e Dedicação exclusiva",
     "remuneracao": "R$ 6.180,86 de vencimento básico em DE, chegando a R$ 14.288,85 com a maior titulação",
     "banca": "Comissão própria da UFMT",
     "link_oficial": "https://www.concursos.ufmt.br",
     "inscricao": {
       "inicio": "2026-12-03",
-      "fim": "2026-12-22",
-      "situacao": "encerrada",
+      "fim": "2027-01-17",
+      "situacao": "aberta",
       "taxa": "R$ 200,00. Pedido de isenção de 30/11 a 03/12"
     },
     "etapas": [
@@ -91733,7 +91745,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "exata",
-          "valor": "2027-01-31"
+          "valor": "2027-02-21"
         },
         "detalhe": {
           "duracao": "4 horas",
@@ -91746,7 +91758,7 @@ window.CONCURSOS = [
         "carater": "Eliminatória e classificatória",
         "data": {
           "tipo": "exata",
-          "valor": "2027-03-14"
+          "valor": "2027-04-04"
         },
         "detalhe": {
           "duracao": "De 40 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
@@ -91778,14 +91790,14 @@ window.CONCURSOS = [
         "carater": "",
         "data": {
           "tipo": "exata",
-          "valor": "2027-03-29"
+          "valor": "2027-04-19"
         },
         "detalhe": {}
       }
     ],
     "periodo_provas": {
       "inicio": "2027-01-31",
-      "fim": "2027-03-14"
+      "fim": "2027-04-04"
     },
     "logo": "ufmt.png",
     "formacoes_status": "edital",
@@ -91797,6 +91809,7 @@ window.CONCURSOS = [
       "Computação",
       "Engenharias",
       "Humanas",
+      "Educação",
       "Letras",
       "Artes",
       "Sociais Aplicadas",
@@ -98331,7 +98344,7 @@ window.CONCURSOS = [
         "codigo": "57",
         "area": "Ciência da Computação / Sistema de Computação",
         "campus": "Campus Universitário de Várzea Grande / Faculdade de Engenharia / Departamento de Engenharia de Computação e Automação",
-        "vagas": 1,
+        "vagas": 3,
         "requisito": "Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Computação ou Graduação em Engenharia de Computação ou Graduação em Engenharia de Controle e Automação ou Graduação em Engenharia de Redes de Comunicações ou Graduação em Engenharia de Sistemas ou Graduação em Engenharia de Sistemas e Computação ou Graduação em Engenharia de Software ou Graduação em Engenharia Eletrônica ou Graduação em Engenharia Elétrica ou Graduação em Engenharia em Sistemas Digitais ou Graduação em Engenharia de Telecomunicações ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação e Doutorado em Engenharia de Computação ou Doutorado em Análise de Sistemas ou Doutorado em Ciência da Computação ou Doutorado em Computação ou Doutorado em Engenharia de Controle e Automação ou Doutorado em Engenharia de Redes de Comunicações ou Doutorado em Engenharia de Sistemas ou Doutorado em Engenharia em Sistemas Digitais ou Doutorado em Engenharia de Sistemas e Computação ou Doutorado em Engenharia de Software ou Doutorado em Engenharia de Telecomunicações ou Doutorado em Engenharia Elétrica ou Doutorado em Engenharia Eletrônica ou Doutorado em Engenharia Mecatrônica ou Doutorado em Informática ou Doutorado em Inteligência Artificial ou Doutorado em Microeletrônica ou Doutorado em Sistemas Mecatrônicos ou Doutorado em Sistemas de Informação",
         "nivel_minimo": "doutorado",
         "regime": "Dedicação Exclusiva",
@@ -98889,7 +98902,7 @@ window.CONCURSOS = [
         "codigo": "59",
         "area": "Ciência da Computação / Teoria da Computação",
         "campus": "Campus Universitário de Várzea Grande / Faculdade de Engenharia / Departamento de Engenharia de Computação e Automação",
-        "vagas": 1,
+        "vagas": 3,
         "requisito": "Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Computação ou Graduação em Engenharia de Redes de Comunicações ou Graduação em Engenharia de Sistemas ou Graduação em Engenharia de Sistemas e Computação ou Graduação em Engenharia de Software ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação e Mestrado em Engenharia de Computação ou Mestrado em Análise de Sistemas ou Mestrado em Ciência da Computação ou Mestrado em Computação ou Mestrado em Engenharia de Controle e Automação ou Mestrado em Engenharia de Redes de Comunicações ou Mestrado em Engenharia de Sistemas ou Mestrado em Engenharia em Sistemas Digitais ou Mestrado em Engenharia de Sistemas e Computação ou Mestrado em Engenharia de Software ou Mestrado em Engenharia de Telecomunicações ou Mestrado em Engenharia Elétrica ou Mestrado em Engenharia Eletrônica ou Mestrado em Engenharia Mecatrônica ou Mestrado em Informática ou Mestrado em Inteligência Artificial ou Mestrado em Microeletrônica ou Mestrado em Sistemas Mecatrônicos ou Mestrado em Sistemas de Informação.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
@@ -99129,7 +99142,7 @@ window.CONCURSOS = [
         "codigo": "60",
         "area": "Ciência da Computação",
         "campus": "Campus Universitário de Várzea Grande / Faculdade de Ciências e Tecnologia / Departamento de Computação e Tecnologia",
-        "vagas": 1,
+        "vagas": 6,
         "requisito": "Graduação em: Ciência da Computação ou Engenharia de Computação ou Engenharia Elétrica ou Sistemas de Informação ou Engenharia de Software ou Inteligência Artificial ou Engenharia de Controle e Automação ou Engenharia Eletrônica e Mestrado em: Ciência da Computação ou Computação ou Computação Aplicada ou Engenharia da Computação ou Engenharia de Computação e Sistemas ou Engenharia de Sistemas e Computação ou Informática ou Ciência e Tecnologia da Computação ou Engenharia de Software ou Informática Aplicada ou Sistemas de Informação ou Sistemas e Computação ou Engenharia Elétrica ou Automação e Sistemas ou Tecnologia da Informação ou Engenharia da Informação ou Engenharia de Controle e Automação ou Engenharia de Sistemas e Automação ou Engenharia de Sistemas Eletrônicos ou Engenharia de Teleinformática ou Engenharia Elétrica e Computação.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
@@ -99373,10 +99386,10 @@ window.CONCURSOS = [
         "area": "Letras / Literatura em língua portuguesa",
         "campus": "Campus Universitário de Lucas do Rio Verde / Faculdade de Tecnologia e Humanidades/ Curso de Letras – Português e Inglês",
         "vagas": 2,
-        "requisito": "Licenciatura em Letras ou Letras Português e Literatura ou Teoria Literária. Mestrado ou Doutorado em Letras ou Teoria Literária ou Literatura Brasileira ou Literatura Portuguesa.",
+        "requisito": "Licenciatura em Letras ou Letras Português e Literatura ou Teoria Literária. Mestrado ou Doutorado em Letras ou Teoria Literária ou Literatura Brasileira ou Literatura Portuguesa ou Estudos de Linguagem ou Estudos Literários.",
         "nivel_minimo": "mestrado",
         "regime": "Dedicação Exclusiva",
-        "fonte": "2 (Anexo I, inclusão), p. 2",
+        "fonte": "Anexo I, p. 16",
         "formacoes": [
           {
             "curso": "Letras",
@@ -99458,6 +99471,779 @@ window.CONCURSOS = [
             "area_literal": "Literatura Portuguesa",
             "curso": null,
             "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos de Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos de Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos Literários",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Literários",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "62",
+        "area": "Letras, Linguística e Artes Letras / Libras (1)",
+        "campus": "Campus Universitário de Cuiabá / Instituto de Linguagens/ Curso Letras Libras Licenciatura",
+        "vagas": 3,
+        "requisito": "Licenciatura em qualquer área do conhecimento. Mestrado em Letras, Linguística, Estudos de Linguagem ou Educação, com pesquisa com ênfase na tradução e interpretação da Libras/Língua Portuguesa.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação exclusiva",
+        "fonte": "Anexo I, p. 5",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos de Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "63",
+        "area": "Letras, Linguística e Artes - Letras/Libras (2)",
+        "campus": "Campus Universitário de Cuiabá / Instituto de Linguagens/ Curso Letras Libras Licenciatura",
+        "vagas": 3,
+        "requisito": "Licenciatura em Letras-Libras, em Letras ou em Pedagogia com fluência em Libras. Mestrado em Letras, Linguística, Estudos de Linguagem ou Educação, com ênfase no ensino de Libras.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação exclusiva",
+        "fonte": "Anexo I, p. 5",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos de Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "64",
+        "area": "Letras, Linguística e Artes Letras / Libras (3)",
+        "campus": "Campus Universitário de Cuiabá / Instituto de Linguagens/ Curso Letras Libras Licenciatura",
+        "vagas": 2,
+        "requisito": "Graduação em Letras - Língua Portuguesa (Licenciatura). Mestrado em Letras, Linguística ou Estudos de Linguagem.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h",
+        "fonte": "Anexo I, p. 5",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Estudos de Linguagem",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "65",
+        "area": "Educação/ Educação e Relações Étnico-Raciais",
+        "campus": "Campus Universitário de Cuiabá / Instituto de Educação/ DTFE",
+        "vagas": 3,
+        "requisito": "Graduação em Pedagogia e outros cursos de licenciatura e Doutorado em Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, p. 5",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "66",
+        "area": "Ciência da Computação / Engenharia de Software",
+        "campus": "Campus Universitário de Várzea Grande / Faculdade de Engenharia/ Departamento de Engenharia de Computação e Automação",
+        "vagas": 5,
+        "requisito": "Graduação em Engenharia de Software ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Computação ou Graduação em Engenharia de Computação ou Graduação em Engenharia de Redes de Comunicações ou Graduação em Engenharia de Sistemas ou Graduação em Engenharia de Sistemas e Computação ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação. Mestrado em Engenharia de Software ou Mestrado em Análise de Sistemas ou Mestrado em Ciência da Computação ou Mestrado em Computação ou Mestrado em Engenharia de Computação ou Mestrado em Engenharia de Redes de Comunicações ou Mestrado em Engenharia de Sistemas ou Mestrado em Engenharia de Sistemas e Computação ou Mestrado em Informática ou Mestrado em Inteligência Artificial ou Mestrado em Sistemas de Informação.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, p. 22",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Redes de Comunicações",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Sistemas",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Sistemas e Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Informática",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Inteligência Artificial",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Análise de Sistemas",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Redes de Comunicações",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Sistemas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Sistemas e Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Informática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Inteligência Artificial",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "67",
+        "area": "Ciência da Computação / Processamento de Imagens e Visão Computacional",
+        "campus": "Campus Universitário de Várzea Grande / Faculdade de Engenharia/ Departamento de Engenharia de Computação e Automação",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia de Software ou Graduação em Engenharia de Computação ou Graduação em Análise de Sistemas ou Graduação em Ciência da Computação ou Graduação em Ciência de Dados ou Graduação em Computação ou Graduação em Informática ou Graduação em Inteligência Artificial ou Graduação em Sistemas de Informação ou Graduação em Engenharia de Sistemas. Mestrado ou Doutorado em Engenharia de Software ou Mestrado ou Doutorado em Análise de Sistemas ou Mestrado ou Doutorado em Ciência da Computação ou Mestrado ou Doutorado em Computação ou Mestrado ou Doutorado em Engenharia de Computação ou Mestrado ou Doutorado em Engenharia de Controle e Automação ou Mestrado ou Doutorado em Engenharia de Redes de Comunicações ou Mestrado ou Doutorado em Engenharia de Sistemas ou Mestrado ou Doutorado em Engenharia em Sistemas Digitais ou Mestrado ou Doutorado em Engenharia de Sistemas e Computação ou Mestrado ou Doutorado em Engenharia Elétrica ou Mestrado ou Doutorado em Engenharia Eletrônica ou Mestrado ou Doutorado em Engenharia Mecatrônica ou Mestrado ou Doutorado em Informática ou Mestrado ou Doutorado em Inteligência Artificial ou Mestrado ou Doutorado em Sistemas de Informação ou Mestrado ou Doutorado em Microeletrônica.",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, p. 22",
+        "formacoes": [
+          {
+            "curso": "Engenharia de Software",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Análise de Sistemas",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência de Dados",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Informática",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Inteligência Artificial",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sistemas de Informação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Sistemas",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Software",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Análise de Sistemas",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Análise de Sistemas",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Controle e Automação",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Controle e Automação",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Redes de Comunicações",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Redes de Comunicações",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Sistemas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Sistemas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia em Sistemas Digitais",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia em Sistemas Digitais",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia de Sistemas e Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Sistemas e Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Eletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Eletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Engenharia Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Informática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Informática",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Inteligência Artificial",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Inteligência Artificial",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sistemas de Informação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Microeletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Microeletrônica",
+            "curso": null,
+            "familia": "Engenharias",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -99588,6 +100374,21 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-24",
+        "documento": "Edital n.º 02/PROGEP/UFMT/2026 (retificado pelo Edital de retificação nº…",
+        "muda": "datas da prova didática"
+      },
+      {
+        "data": "2026-12-24",
+        "documento": "Anexo I - Quadro de Vagas (retificado pelo Edital de retificação nº 6/PROGEP/UFMT/2026)",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-12-24",
+        "documento": "Anexo II - Cronograma do Concurso (retificado pelos Editais de retificação nº 06 e…",
+        "muda": "datas, datas da prova escrita, datas da prova de títulos e datas da prova didática e outros pontos"
+      },
+      {
         "data": "2026-12-04",
         "documento": "Edital de Retificação nº 05/PROGEP/UFMT/2026 ao Edital n.º 02/PROGEP/UFMT/2026",
         "muda": "vagas, prova escrita, prova didática e datas da prova escrita"
@@ -99639,9 +100440,9 @@ window.CONCURSOS = [
     "edital": {
       "numero": "2/PROGEP/UFMT, de 17 de novembro de 2026",
       "publicacao": "2026-11-18",
-      "alteracoes": 8
+      "alteracoes": 11
     },
-    "vagas_total": 86
+    "vagas_total": 112
   },
   {
     "id": "ufrgs-11-2026",
@@ -101714,7 +102515,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-10-27",
       "fim": "2026-12-26",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 286,00"
     },
     "etapas": [
@@ -125898,5 +126699,735 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 1
+  },
+  {
+    "id": "ufmg-2865-2026",
+    "sigla": "UFMG",
+    "instituicao": "Universidade Federal de Minas Gerais",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 2865/2026, publicado em 21/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Gestão de Pessoas",
+    "campi": "INSTITUTO DE CIÊNCIAS AGRÁRIAS",
+    "titulacao": "Doutorado",
+    "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFMG",
+    "link_oficial": "https://www.ufmg.br/montesclaros/concursos/",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 215,99. Inscrições por 60 dias corridos a contar da publicação do edital no DOU de 21/12/2026; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "5 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "50 minutos",
+          "arguicao": "Sim",
+          "sorteio": "Tema sorteado com 24 horas de antecedência"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Julgamento de Títulos",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em horário e data que serão comunicados aos candidatos, durante a realização do Concurso"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-27",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Gestão de Pessoas",
+        "campus": "INSTITUTO DE CIÊNCIAS AGRÁRIAS",
+        "vagas": 1,
+        "requisito": "Doutorado em Administração ou áreas afins",
+        "nivel_minimo": "doutorado",
+        "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
+        "fonte": "Quadro 1, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 3.1, Tabela I, p. 2"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "100",
+          "peso": "1",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "100",
+          "peso": "1"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "peso": "1"
+        }
+      ],
+      "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
+    },
+    "logo": "ufmg.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2865-2026"
+      ],
+      "extraido_em": "2026-12-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2865/2026",
+      "publicacao": "2026-12-21",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufmg-2867-2026",
+    "sigla": "UFMG",
+    "instituicao": "Universidade Federal de Minas Gerais",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 2867/2026, publicado em 18/12/2026",
+    "vagas": "1 vaga",
+    "areas": "Física",
+    "campi": "INSTITUTO DE CIÊNCIAS AGRÁRIAS",
+    "titulacao": "Doutorado",
+    "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFMG",
+    "link_oficial": "https://www.ufmg.br/montesclaros/concursos/",
+    "inscricao": {
+      "situacao": "consultar",
+      "taxa": "R$ 215,99. Inscrições por 60 dias corridos a contar da publicação do edital no DOU de 18/12/2026; confira a data final no edital"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "5 horas",
+          "formato": "Com consulta durante 1 hora"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {
+          "duracao": "50 minutos",
+          "arguicao": "Sim",
+          "sorteio": "Tema sorteado com 24 horas de antecedência"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Julgamento de Títulos",
+        "tipo": "titulos",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "em horário e data que serão comunicados aos candidatos, durante a realização do Concurso"
+        },
+        "detalhe": {}
+      }
+    ],
+    "no_radar_desde": "2026-12-27",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Física",
+        "campus": "INSTITUTO DE CIÊNCIAS AGRÁRIAS",
+        "vagas": 1,
+        "requisito": "Doutorado em Física ou em áreas afins",
+        "nivel_minimo": "doutorado",
+        "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
+        "fonte": "Quadro 1, p. 1",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Física",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "familias_pos": [
+      "Exatas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40 (quarenta) horas semanais, em tempo integral, com dedicação exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        }
+      ],
+      "fonte": "item 3.1, Tabela I, p. 1"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "100",
+          "peso": "1",
+          "carater": "Eliminatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "100",
+          "peso": "1"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "peso": "1"
+        }
+      ],
+      "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
+    },
+    "logo": "ufmg.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufmg-2867-2026"
+      ],
+      "extraido_em": "2026-12-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "2867/2026",
+      "publicacao": "2026-12-18",
+      "alteracoes": 0
+    },
+    "vagas_total": 1
+  },
+  {
+    "id": "ufsm-282-2026",
+    "sigla": "UFSM",
+    "instituicao": "Universidade Federal de Santa Maria",
+    "nivel": "Magistério Superior",
+    "uf": "RS",
+    "numero_edital": "Edital nº 282/2026, publicado em 23/12/2026",
+    "vagas": "5 vagas",
+    "areas": "Ciências da Saúde/ Odontologia/ Cirurgia Buco-Maxilo-Facial, Linguística, Letras e Artes/ Letras (com ênfase em Francês), Ciências Agrárias/ Agronomia/ Ciência do Solo/ Química do Solo, Engenharias/ Engenharia Elétrica/ Telecomunicações/ Teoria Eletromagnética, Micro-ondas, Propagação de Ondas, Antenas/ Sistemas de Telecomunicações e Ciências Sociais Aplicadas/ Comunicação/ Relações Públicas e Propaganda",
+    "campi": "Santa Maria, Cachoeira do Sul, Frederico Westphalen, Santa Maria; Departamento de Estomatologia Centro de Ciências da Saúde, Santa Maria; Departamento de Letras Estrangeiras Modernas Centro de Artes e Letras, Santa Maria; Departamento de Solos Centro de Ciências Rurais e Cachoeira do Sul; Coordenadoria Acadêmica Campus de Cachoeira do Sul",
+    "titulacao": "Doutorado",
+    "regime": "Dedicação Exclusiva",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva, chegando a R$ 13.753,98 com a maior titulação",
+    "banca": "Comissão própria da UFSM",
+    "link_oficial": "https://www.ufsm.br/trabalhe-na-ufsm/",
+    "inscricao": {
+      "inicio": "2026-12-24",
+      "fim": "2027-01-22",
+      "situacao": "aberta",
+      "taxa": "R$ 412,60"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-03-09",
+          "fim": "2027-06-22",
+          "nota": "Data provável, pelo edital"
+        },
+        "detalhe": {
+          "duracao": "5 horas",
+          "formato": "Com consulta durante 2 horas"
+        },
+        "peso": "3,5"
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O cronograma de cada etapa do certame será publicado e atualizado na página do concurso"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 50 minutos. Cumprir o tempo conta na avaliação da banca",
+          "arguicao": "Sim, por até 15 minutos, a critério da banca",
+          "sorteio": "Tema sorteado com 24 horas de antecedência"
+        },
+        "peso": "7",
+        "temas": {
+          "min": 10,
+          "max": 15
+        }
+      },
+      {
+        "nome": "Prova de Defesa de Produção Intelectual",
+        "tipo": "memorial",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O cronograma de cada etapa do certame será publicado e atualizado na página do concurso"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Prova de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O edital ainda não fixou a data"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Encerradas todas as provas, em sessão pública, em local e horário previamente divulgado no cronograma do concurso público"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-03-09",
+      "fim": "2027-06-22"
+    },
+    "no_radar_desde": "2026-12-27",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ciências da Saúde/ Odontologia/ Cirurgia Buco-Maxilo-Facial",
+        "campus": "Santa Maria; Departamento de Estomatologia Centro de Ciências da Saúde",
+        "vagas": 1,
+        "requisito": "Graduação em Odontologia e Doutorado na área de Odontologia*",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "2 e 9.3, p. 1",
+        "formacoes": [
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Odontologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Odontologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Linguística, Letras e Artes/ Letras (com ênfase em Francês)",
+        "campus": "Santa Maria; Departamento de Letras Estrangeiras Modernas Centro de Artes e Letras",
+        "vagas": 1,
+        "requisito": "Graduação em Letras (licenciatura) e Doutorado na área de Letras ou na área de Linguística*",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "2 e 9.3, p. 1",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Ciências Agrárias/ Agronomia/ Ciência do Solo/ Química do Solo",
+        "campus": "Santa Maria; Departamento de Solos Centro de Ciências Rurais",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Química e Doutorado na área de Agronomia*",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "2 e 9.3, p. 1",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Agronomia",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Engenharias/ Engenharia Elétrica/ Telecomunicações/ Teoria Eletromagnética, Micro-ondas, Propagação de Ondas, Antenas/ Sistemas de Telecomunicações",
+        "campus": "Cachoeira do Sul; Coordenadoria Acadêmica Campus de Cachoeira do Sul",
+        "vagas": 1,
+        "requisito": "Graduação em Engenharia Elétrica ou Engenharia da Computação ou Engenharia de Telecomunicações ou Engenharia Eletrônica e Doutorado na área de Engenharia Elétrica*",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "2 e 9.3, p. 2",
+        "formacoes": [
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Telecomunicações",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05",
+        "area": "Ciências Sociais Aplicadas/ Comunicação/ Relações Públicas e Propaganda",
+        "campus": "Frederico Westphalen; Ciências da Comunicação Campus de Frederico Westphalen",
+        "vagas": 1,
+        "requisito": "Graduação em Relações Públicas ou Comunicação Social com habilitação em Relações Públicas e Doutorado na área de Comunicação*",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "2 e 9.3, p. 2",
+        "formacoes": [
+          {
+            "curso": "Relações Públicas",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação Social",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Agrárias",
+      "Engenharias",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.98
+        }
+      ],
+      "fonte": "item 13.2, p. 17"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3,5",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "peso": "7",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "8.15.3: a nota final de cada candidato(a) consistirá no somatório das notas ponderadas da 1ª Etapa (Prova Escrita), da 2ª Etapa (Prova Didática, Prova de Defesa de Produção Intelectual e Prova Prática (se prevista)) e da nota ponderada na Prova de Títulos: I - Nota da 1ª Etapa: Valor 10,00 (dez) e Peso 3,5; II - Nota da 2ª Etapa: Valor 10,00 (dez) e Peso 4,5; III - Nota da 3ª Etapa: Valor 10,00 (dez) e Peso 2 (dois). 8.13.15: o resultado da 2ª etapa consistirá no somatório das notas ponderadas das Provas: I - Prova Didática, com Valor 10,00 (dez) e Peso 7,00 (sete); II - Prova de Defesa de Produção Intelectual, com Valor 10,00 (dez) e Peso 3,00 (três). 8.13.23: serão considerados classificados(as) os candidatos(as) com nota mínima de 7,00 (sete) no resultado definitivo da 2ª etapa. 8.12.1: nota mínima de 7,00 (sete) na Prova Escrita."
+    },
+    "logo": "ufsm.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufsm-282-2026"
+      ],
+      "extraido_em": "2026-12-27",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "282/2026",
+      "publicacao": "2026-12-23",
+      "alteracoes": 0
+    },
+    "vagas_total": 5
   }
 ];
