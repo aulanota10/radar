@@ -11,6 +11,8 @@ ufersa-030-2026 | Resultado final | 22/12/2026 | 23/12/2026 | LIBERAR | Resultad
 ufsm-221-2026 | Prova Escrita | 08/11/2026 a 21/02/2027 | 08/11/2026 a 21/06/2027 | LIBERAR | Retificação do Edital 221/2026 assinada em 21/12/2026, item 8.1, só para a área 04 (Engenharia Química): período provável de 08/11/2026 a 21/06/2027 | A ampliação vale só para a área 04; a compilação liberada mostra na nota "04: 08/11 a 21/06" e mantém "demais áreas: 08/11 a 21/02".
 unesp-assistente-2026 | vagas | "1 vaga por edital, em 8 concursos independentes" | 8 | MANTER | Preâmbulo dos editais 88, 091, 102, 163, 217, 336, 729 e 743/2026, 1 cargo de Professor Assistente em cada | Mesma decisão das conferências anteriores: os valores concordam no total e o texto publicado diz mais que a soma.
 
+Rodada de publicação: não disparada. A ferramenta mcp__github__actions_run_trigger não existe nesta sessão; as liberações entram na próxima Rodada diária (a de hoje ainda não tinha rodado às 13h47; se não rodar, fica para a de amanhã).
+
 ## Para o Samuel
 
 UFMT 02/2026: a etapa "Questões objetivas (primeira parte da Prova Escrita)" segue em 31/01/2027 no site e na extração, embora seja a mesma aplicação da Prova Escrita, agora em 21/02/2027; a extração precisa atualizar a data dessa etapa (não é conflito, por isso não há o que liberar).
