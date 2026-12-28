@@ -1,5 +1,5 @@
 {
- "versao": "2026-12-23",
+ "versao": "2026-12-28",
  "descricao": "Catálogo de formações do alerta de concurso novo. Formações canônicas tiradas do requisito_interpretado das extrações do aulanota10/vigia-documentos (171 concursos, 1.047 vagas em 11/10/2026), com área de avaliação da CAPES atribuída por leitura (não há tabela oficial de curso para área). sinonimos leva a chave normalizada de cada grafia (catalogo.chave) ao nome canônico; sinonimos_pos vale só no contexto de pós.",
  "fonte_areas": "Tabela de Áreas de Avaliação da CAPES, 50 áreas em 9 grandes áreas (gov.br/capes, lista consultada em 2026-10-11)",
  "grandes_areas": [
@@ -1962,6 +1962,22 @@
     "pos"
    ],
    "origem": "classificacao-2026-10-11",
+   "fonte_area": "leitura"
+  },
+  {
+   "nome": "Biologia Estrutural",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Ciências Biológicas I"
+   ],
+   "confianca": "media",
+   "obs": "nome com dois sentidos, a morfologia (anatomia, histologia) e a biologia estrutural de macromoléculas (biofísica); os dois caem na Ciências Biológicas II",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-28",
    "fonte_area": "leitura"
   },
   {
@@ -9284,6 +9300,20 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Estudos Literários em Língua Inglesa",
+   "tipo": "area_pos",
+   "grande_area": "LINGUÍSTICA, LETRAS E ARTES",
+   "area_avaliacao": "Linguística e Literatura",
+   "areas_alternativas": [],
+   "confianca": "baixa",
+   "obs": "não localizei programa de doutorado com esse nome; parece a parte de literatura da área do concurso (Língua e Literaturas de Língua Inglesa) escrita no lugar do programa; classificado pela área da disciplina principal",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-28",
+   "fonte_area": "leitura"
+  },
+  {
    "nome": "Estudos Populacionais e Pesquisas Sociais",
    "tipo": "area_pos",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -12914,6 +12944,25 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Metabolismo e Bioenergética",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [],
+   "confianca": "alta",
+   "obs": "subárea da Bioquímica na tabela do CNPq",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-28",
+   "area_cnpq": [
+    "metabolismo e bioenergetica",
+    "bioquimica",
+    "ciencias biologicas"
+   ],
+   "fonte_area": "tabela do CNPq (grande área)"
+  },
+  {
    "nome": "Meteorologia",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS EXATAS E DA TERRA",
@@ -15402,6 +15451,27 @@
    "fonte_area": "leitura"
   },
   {
+   "nome": "Química de Macromoléculas",
+   "tipo": "area_pos",
+   "grande_area": "CIÊNCIAS BIOLÓGICAS",
+   "area_avaliacao": "Ciências Biológicas II",
+   "areas_alternativas": [
+    "Química"
+   ],
+   "confianca": "alta",
+   "obs": "subárea da Bioquímica na tabela do CNPq (proteínas, lipídeos, glicídeos); não é a química de polímeros",
+   "aparece_como": [
+    "pos"
+   ],
+   "origem": "classificacao-2026-12-28",
+   "area_cnpq": [
+    "quimica de macromoleculas",
+    "bioquimica",
+    "ciencias biologicas"
+   ],
+   "fonte_area": "tabela do CNPq (grande área)"
+  },
+  {
    "nome": "Radialismo",
    "tipo": "curso_graduacao",
    "grande_area": "CIÊNCIAS SOCIAIS APLICADAS",
@@ -17639,6 +17709,7 @@
   "biologia de agentes infecciosos e parasitarios": "Biologia de Agentes Infecciosos e Parasitários",
   "biologia de sistemas": "Biologia de Sistemas",
   "biologia do desenvolvimento": "Biologia do Desenvolvimento",
+  "biologia estrutural": "Biologia Estrutural",
   "biologia estrutural e funcional": "Biologia Estrutural e Funcional",
   "biologia evolutiva": "Biologia Evolutiva",
   "biologia experimental": "Biologia Experimental",
@@ -18166,6 +18237,7 @@
   "estudos linguisticos": "Estudos Linguísticos",
   "estudos linguisticos e literarios em ingles": "Estudos Linguísticos e Literários em Inglês",
   "estudos literarios": "Estudos Literários",
+  "estudos literarios em lingua inglesa": "Estudos Literários em Língua Inglesa",
   "estudos populacionais e pesquisas sociais": "Estudos Populacionais e Pesquisas Sociais",
   "estudos surdos": "Estudos Surdos",
   "etica": "Ética",
@@ -18419,6 +18491,7 @@
   "melhoramento genetico animal": "Melhoramento Genético Animal",
   "melhoramento genetico de plantas": "Melhoramento Genético de Plantas",
   "melhoramento vegetal": "Melhoramento Genético de Plantas",
+  "metabolismo e bioenergetica": "Metabolismo e Bioenergética",
   "meteorologia": "Meteorologia",
   "meteorologia agricola": "Meteorologia Agrícola",
   "meteorologia aplicada": "Meteorologia Aplicada",
@@ -18610,6 +18683,7 @@
   "quimica": "Química",
   "quimica analitica": "Química Analítica",
   "quimica de alimentos": "Química de Alimentos",
+  "quimica de macromoleculas": "Química de Macromoléculas",
   "quimica industrial": "Química Industrial",
   "quimica inorganica": "Química Inorgânica",
   "quimica organica": "Química Orgânica",
@@ -25013,6 +25087,14 @@
    "Biologia Vegetal"
   ],
   [
+   "Biologia Celular e Estrutural",
+   "Biologia Estrutural"
+  ],
+  [
+   "Biologia Estrutural",
+   "Biologia Estrutural e Funcional"
+  ],
+  [
    "Cancerologia",
    "Cancerologia Cirúrgica"
   ],
@@ -25099,6 +25181,14 @@
   [
    "Ensino",
    "Metodologias do Ensino"
+  ],
+  [
+   "Estudos Linguísticos e Literários em Inglês",
+   "Estudos Literários em Língua Inglesa"
+  ],
+  [
+   "Estudos Literários",
+   "Estudos Literários em Língua Inglesa"
   ],
   [
    "Jogos Digitais",
