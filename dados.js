@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 27/12/2026
+//  Última verificação: 28/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "27/12/2026";
+window.RADAR_ATUALIZADO = "28/12/2026";
 
 window.CONCURSOS = [
   {
@@ -119657,7 +119657,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-28",
       "fim": "2027-01-30",
-      "situacao": "abre_em_breve",
+      "situacao": "aberta",
       "taxa": "R$ 367,07"
     },
     "etapas": [
@@ -126771,7 +126771,15 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-27",
+    "logo": "ufmg.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -126802,13 +126810,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-27",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -126842,9 +126845,6 @@ window.CONCURSOS = [
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
     },
-    "logo": "ufmg.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -126933,7 +126933,15 @@ window.CONCURSOS = [
         "detalhe": {}
       }
     ],
-    "no_radar_desde": "2026-12-27",
+    "logo": "ufmg.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Exatas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -126964,13 +126972,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Abrangentes"
-    ],
-    "familias_pos": [
-      "Exatas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-27",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -127004,9 +127007,6 @@ window.CONCURSOS = [
       ],
       "formula": "10.3: após a atribuição de notas aos candidatos, em todas as provas previstas para o Concurso, cada um dos Examinadores deverá: I- dar peso um às notas de todas as provas realizadas; II- calcular a nota final de cada um dos candidatos, mediante a extração das médias das notas atribuídas a cada um deles; III- classificar os candidatos pela sequência decrescente das médias apuradas. 11.4: aprovados os candidatos que obtiverem, de três ou mais Examinadores, a média igual ou superior a setenta pontos. 11.5: classificação pelas listas de cada Examinador, ficando em primeiro lugar o candidato indicado pelo maior número de Examinadores."
     },
-    "logo": "ufmg.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "fonte_dados": {
@@ -127118,7 +127118,25 @@ window.CONCURSOS = [
       "inicio": "2027-03-09",
       "fim": "2027-06-22"
     },
-    "no_radar_desde": "2026-12-27",
+    "logo": "ufsm.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Agrárias",
+      "Engenharias",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -127349,23 +127367,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Agrárias",
-      "Exatas",
-      "Computação",
-      "Engenharias",
-      "Letras",
-      "Sociais Aplicadas"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Agrárias",
-      "Engenharias",
-      "Letras",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-27",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -127408,9 +127411,6 @@ window.CONCURSOS = [
       ],
       "formula": "8.15.3: a nota final de cada candidato(a) consistirá no somatório das notas ponderadas da 1ª Etapa (Prova Escrita), da 2ª Etapa (Prova Didática, Prova de Defesa de Produção Intelectual e Prova Prática (se prevista)) e da nota ponderada na Prova de Títulos: I - Nota da 1ª Etapa: Valor 10,00 (dez) e Peso 3,5; II - Nota da 2ª Etapa: Valor 10,00 (dez) e Peso 4,5; III - Nota da 3ª Etapa: Valor 10,00 (dez) e Peso 2 (dois). 8.13.15: o resultado da 2ª etapa consistirá no somatório das notas ponderadas das Provas: I - Prova Didática, com Valor 10,00 (dez) e Peso 7,00 (sete); II - Prova de Defesa de Produção Intelectual, com Valor 10,00 (dez) e Peso 3,00 (três). 8.13.23: serão considerados classificados(as) os candidatos(as) com nota mínima de 7,00 (sete) no resultado definitivo da 2ª etapa. 8.12.1: nota mínima de 7,00 (sete) na Prova Escrita."
     },
-    "logo": "ufsm.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [
       "Remuneração: o edital informa total de R$ 13.753,98, mas vencimento (R$ 6.397,19) mais retribuição (R$ 7.356,77) dão R$ 13.753,96. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
@@ -127429,5 +127429,964 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 5
+  },
+  {
+    "id": "ufr-19-2026",
+    "sigla": "UFR",
+    "instituicao": "Universidade Federal de Rondonópolis",
+    "nivel": "Magistério Superior",
+    "uf": "MT",
+    "numero_edital": "Edital nº 19/2026, publicado em 21/12/2026",
+    "vagas": "19 vagas",
+    "areas": "16 áreas, entre elas Ciências Econômicas, Anatomia Humana, Audiologia, Bioquímica Humana e Clínica e Clínica Médica",
+    "campi": "Rondonópolis/MT, Faculdade de Ciências Aplicadas e Políticas (FACAP), Faculdade de Ciências da Saúde (FCS), Instituto de Ciências Agrárias e Tecnológicas (ICAT) e Instituto de Ciências Exatas e Naturais (ICEN)",
+    "titulacao": "Conforme a área",
+    "regime": "40h semanais com dedicação exclusiva - DE e 40h semanais",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em 40h semanais com dedicação exclusiva - DE, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFR",
+    "link_oficial": "https://ufr.edu.br/concursos/",
+    "inscricao": {
+      "inicio": "2026-12-28",
+      "fim": "2027-01-25",
+      "situacao": "aberta",
+      "taxa": "R$ 300,00. Pedido de isenção de 28/12 a 01/01"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-02-12"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Com consulta durante 30 minutos"
+        },
+        "peso": "2"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-02-20",
+          "fim": "2027-02-21"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 50 minutos. Menos de 40 minutos elimina o candidato",
+          "arguicao": "Não há arguição",
+          "sorteio": "Tema sorteado com 24 horas de antecedência",
+          "nota_minima": "70 em 100",
+          "criterios": "100 pontos: Avaliação do plano de aula de acordo com a aula a ser ministrada… 10,00; Domínio teórico-prático do seu campo de saber 55,00; Organização de ideias, clareza, coerência e comunicabilidade (senso… 25,00; Adequação da exposição ao tempo previsto, com uso coerente do tempo 10,00",
+          "plano_de_aula": "Exigido: 4 (quatro) cópias impressas, entregues antes do início da primeira apresentação da prova didática, com Objetivos, Conteúdo, Metodologias, Recursos, Avaliação e Referências",
+          "recursos": "Fornecidos: projetor multimídia com cabo HDMI e quadro branco e pincéis ou quadro negro e giz. Proibidos: telefones celulares, smartwatches e quaisquer outros dispositivos eletrônicos de comunicação ou com acesso à internet. O candidato pode usar recursos próprios (recursos utilizados pela pessoa candidata durante a prova). A proibição de aparelhos está no item do controle do tempo, que admite relógio simples ou cronômetro (11.7.3); o edital não diz se notebook próprio é aceito como recurso, então vale perguntar. A UFR não fornece computador (11.7.18), e a banca não informa o tempo decorrido (11.7.6)"
+        },
+        "peso": "3",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Avaliação de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-02-26",
+          "fim": "2027-03-01"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-03-15"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-02-12",
+      "fim": "2027-02-21"
+    },
+    "no_radar_desde": "2026-12-28",
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Ciências Econômicas",
+        "campus": "Faculdade de Ciências Aplicadas e Políticas (FACAP)",
+        "vagas": 1,
+        "requisito": "Graduação: Ciências Econômicas. Doutorado: Ciências Econômicas.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 2",
+        "formacoes": [
+          {
+            "curso": "Ciências Econômicas",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Econômicas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Anatomia Humana",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 1,
+        "requisito": "Graduação: Biomedicina; Ciências Biológicas; Enfermagem; Educação Física; Fisioterapia; Medicina; ou Terapia Ocupacional. Doutorado: Anatomia; Morfologia; Biologia Estrutural; Ciências Morfofuncionais; Ciências da Reabilitação; Ciências da Saúde; ou Ciências Biológicas.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Anatomia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Morfologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Estrutural",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Morfofuncionais",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Reabilitação",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Audiologia",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 1,
+        "requisito": "Graduação: Fonoaudiologia. Mestrado: Fonoaudiologia; Ciências da Saúde; ou áreas afins.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Fonoaudiologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Fonoaudiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": true,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Bioquímica Humana e Clínica",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 1,
+        "requisito": "Graduação: Biomedicina; Ciências Biológicas; Enfermagem; Farmácia; Nutrição; ou Fisioterapia. Doutorado: Bioquímica; Biologia Molecular; Química de Macromoléculas; Metabolismo e Bioenergética; Análises Clínicas; Ciências da Saúde; Ciências Biológicas.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Biomedicina",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Farmácia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Nutrição",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Bioquímica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biologia Molecular",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Química de Macromoléculas",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Metabolismo e Bioenergética",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Análises Clínicas",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05",
+        "area": "Clínica Médica",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 2,
+        "requisito": "Graduação: Medicina. Residência Médica reconhecida pelo MEC e/ou Registro de Qualificação de Especialista (RQE): Hematologia; Oncologia; ou Nefrologia.",
+        "nivel_minimo": "especializacao",
+        "regime": "40h semanais",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Hematologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Hematologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Oncologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Oncologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "residencia",
+            "area_literal": "Nefrologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Nefrologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06",
+        "area": "Enfermagem/Enfermagem Médico-Cirúrgica",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 1,
+        "requisito": "Graduação: Enfermagem. Doutorado: Enfermagem; Ciências da Saúde; Saúde Coletiva; ou Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Enfermagem",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Medicina da Família e Comunidade",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 2,
+        "requisito": "Graduação: Medicina. Residência Médica reconhecida pelo MEC e/ou Registro de Qualificação de Especialista (RQE): Medicina da Família e Comunidade.",
+        "nivel_minimo": "especializacao",
+        "regime": "40h semanais",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Medicina da Família e Comunidade",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Medicina da Família e Comunidade",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08",
+        "area": "Psiquiatria",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 2,
+        "requisito": "Graduação: Medicina. Residência Médica reconhecida pelo MEC e/ou Registro de Qualificação de Especialista (RQE): Psiquiatria.",
+        "nivel_minimo": "especializacao",
+        "regime": "40h semanais",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Psiquiatria",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09",
+        "area": "Terapia Ocupacional",
+        "campus": "Faculdade de Ciências da Saúde (FCS)",
+        "vagas": 1,
+        "requisito": "Graduação: Terapia Ocupacional. Mestrado: Terapia Ocupacional; Ciências da Saúde; Ciências Biológicas ou Educação.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Terapia Ocupacional",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Construção Civil",
+        "campus": "Instituto de Ciências Agrárias e Tecnológicas (ICAT)",
+        "vagas": 1,
+        "requisito": "Graduação: Engenharia Civil. Doutorado: Grande área: Engenharias.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Engenharia Civil",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Ciência da Computação: Engenharia de Software",
+        "campus": "Instituto de Ciências Exatas e Naturais (ICEN)",
+        "vagas": 1,
+        "requisito": "Graduação: cursos na área de Computação. Mestrado: qualquer área do conhecimento.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "12",
+        "area": "Ciência da Computação: Gestão de Tecnologia da Informação",
+        "campus": "Instituto de Ciências Exatas e Naturais (ICEN)",
+        "vagas": 1,
+        "requisito": "Graduação: cursos na área de Computação. Mestrado: qualquer área do conhecimento.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "13",
+        "area": "Ciência da Computação: Inteligência Artificial",
+        "campus": "Instituto de Ciências Exatas e Naturais (ICEN)",
+        "vagas": 1,
+        "requisito": "Graduação: cursos na área de Computação. Mestrado: qualquer área do conhecimento.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "14",
+        "area": "Ciência da Computação: Redes e Sistemas Operacionais",
+        "campus": "Instituto de Ciências Exatas e Naturais (ICEN)",
+        "vagas": 1,
+        "requisito": "Graduação: cursos na área de Computação. Mestrado: qualquer área do conhecimento.",
+        "nivel_minimo": "mestrado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "15",
+        "area": "Fundamentos da Educação",
+        "campus": "Instituto de Ciências Humanas e Sociais (ICHS)",
+        "vagas": 1,
+        "requisito": "Graduação: Pedagogia; Filosofia; Sociologia; ou Ciências Sociais. Doutorado: Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Filosofia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Sociologia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências Sociais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "16",
+        "area": "Língua e Literaturas de Língua Inglesa",
+        "campus": "Instituto de Ciências Humanas e Sociais (ICHS)",
+        "vagas": 1,
+        "requisito": "Graduação: Letras. Doutorado: Linguística Aplicada; Estudos Linguísticos; Estudos Literários em Língua Inglesa.",
+        "nivel_minimo": "doutorado",
+        "regime": "40h semanais com dedicação exclusiva - DE",
+        "fonte": "3.2, Quadro 2, p. 3",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Linguísticos",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos Literários em Língua Inglesa",
+            "curso": null,
+            "familia": null,
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Engenharias",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "40h semanais com dedicação exclusiva - DE",
+          "titulacao": "Graduação",
+          "vb": 6397.19,
+          "total": 6397.19
+        },
+        {
+          "regime": "40h semanais com dedicação exclusiva - DE",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 6397.19,
+          "rt": 639.72,
+          "total": 7036.91
+        },
+        {
+          "regime": "40h semanais com dedicação exclusiva - DE",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.33
+        },
+        {
+          "regime": "40h semanais com dedicação exclusiva - DE",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "40h semanais com dedicação exclusiva - DE",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        },
+        {
+          "regime": "40h semanais",
+          "titulacao": "Graduação",
+          "vb": 4478.03,
+          "total": 4478.03
+        },
+        {
+          "regime": "40h semanais",
+          "titulacao": "Aperfeiçoamento",
+          "vb": 4478.03,
+          "rt": 335.85,
+          "total": 4813.88
+        },
+        {
+          "regime": "40h semanais",
+          "titulacao": "Especialização",
+          "vb": 4478.03,
+          "rt": 671.71,
+          "total": 5149.74
+        },
+        {
+          "regime": "40h semanais",
+          "titulacao": "Mestrado",
+          "vb": 4478.03,
+          "rt": 1679.26,
+          "total": 6157.29
+        },
+        {
+          "regime": "40h semanais",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.33
+        }
+      ],
+      "fonte": "item 4.1, Quadro 3, p. 4"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "100",
+          "minimo": "70",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "100",
+          "minimo": "70",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "100",
+          "peso": "2",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "NF = [(PE × 2) + (PD × 3) + (AT × 2)] / 7"
+    },
+    "logo": "ufr.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [
+      "Remuneração: o edital informa total de R$ 7.676,33, mas vencimento (R$ 6.397,19) mais retribuição (R$ 1.279,44) dão R$ 7.676,63. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "ufr-19-2026"
+      ],
+      "extraido_em": "2026-12-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "19/2026",
+      "publicacao": "2026-12-21",
+      "alteracoes": 0
+    },
+    "vagas_total": 19
   }
 ];
