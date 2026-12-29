@@ -116,7 +116,10 @@ COTA_TEXTO = re.compile(r"autodeclara[çc][ãa]o|heteroidentifica|equipe multidi
 COTA_MISTO = re.compile(r"memorial|prova|t[íi]tulo|did[áa]tica|inscri|pontua|homologa", re.I)
 # Conferência de 12/11/2026 (IFSULDEMINAS 188): "candidatos inscritos nas vagas para Pessoas Pretas ou Pardas" e
 # "pelo sistema de inscrição" não misturam outra etapa; só dizem quem recorre e por onde. Saem antes do teste.
-COTA_NAO_MISTO = re.compile(r"inscrit[oa]s?\s+(?:nas|para\s+as|às)\s+vagas|sistema\s+de\s+inscri[çc][ãa]o", re.I)
+# Conferência de 28/12/2026 (UFMS 137): "análise das inscrições na condição de PcD" também só diz quem recorre; o
+# recurso do resultado da heteroidentificação e da análise de PcD ia a quem não marcou cota.
+COTA_NAO_MISTO = re.compile(r"inscrit[oa]s?\s+(?:nas|para\s+as|às)\s+vagas|sistema\s+de\s+inscri[çc][ãa]o"
+                            r"|inscri[çc](?:[õo]es|[ãa]o)\s+na\s+condi[çc][ãa]o\s+de", re.I)
 # Seção 19/24 (10/12/2026). IFMG 1077: "Publicação da lista referente às inscrições nas modalidades de reserva de vagas
 # (deferimento parcial ou indeferimento do pedido de reserva)" e o recurso contra ela iam a todos, porque o texto não
 # fala de heteroidentificação nem de autodeclaração e porque "inscrições" contava como mistura. O mesmo padrão aparece

@@ -650,6 +650,14 @@ class CotaEComissao(unittest.TestCase):
                                    "descricao_literal": "Interposição de recursos contra o resultado preliminar dos " + self.LIT_COTA}))
         self.assertTrue(A.so_cota({"tipo_evento": "recurso", "descricao_literal": "Recurso contra o parecer da Banca de Heteroidentificação"}))  # UFRN 108
 
+    def test_recurso_da_analise_das_inscricoes_na_condicao_de_pcd_e_so_cota(self):  # UFMS 137, conferência de 28/12/2026
+        self.assertTrue(A.so_cota({"tipo_evento": "recurso", "descricao_literal":
+            "Período de recurso do resultado preliminar do procedimento de heteroidentificação e confirmação documental "
+            "PPIQ da análise das inscrições na condição de PcD."}))
+        # recurso que mistura a homologação das inscrições de todos continua indo a todos
+        self.assertFalse(A.so_cota({"tipo_evento": "recurso", "descricao_literal":
+            "Recurso contra o indeferimento das inscrições e contra o resultado da heteroidentificação"}))
+
     def test_titulo_de_heteroidentificacao_sem_evento_e_so_cota(self):  # IFSULDEMINAS 188, conferência de 17/11/2026
         self.assertTrue(A.titulo_so_cota("Heteroidentificação - Edital 188 2026 - Final Heteroidentificação - Edital 188_2026 - Final.pdf"))
         self.assertTrue(A.titulo_so_cota("Heteroidentificação - Edital 188 2026 - Recursos x.pdf"))
