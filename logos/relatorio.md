@@ -1,4 +1,4 @@
-# Logotipos · relatório de 28/10/2026
+# Logotipos · relatório de 29/12/2026
 
 151 instituições no universo, 151 com selo escolhido, 0 ainda não buscadas, 0 buscadas sem resultado, 7 para o Samuel decidir.
 
@@ -11,14 +11,13 @@
 - UNICAMP: só há versão horizontal; observação da busca: Também há zips com as quatro versões em eps, ai, cdr, tif, dxf, wmf (https://www.unicamp.br/unicamp/unicamp_hoje/logotipo/eps.zip etc.), não listados por serem vetoriais não processáveis; e GIFs. O manual do ano 50 (PDF) não foi conferido quanto à primeira página.
 - UNIFAL-MG: só há versão horizontal; observação da busca: A página da pagina_identidade sugerida deu erro no servidor; usei a versão encontrada por busca. Existe uma pasta do Drive só do logo dos 110 anos (https://drive.google.com/drive/u/0/folders/1dMGwsWhARjfuoAoMRCGoiM7Ua7EmPmEI), não incluída. A página não fala de versões horizontal/vertical, mono ou negativa.
 
-## Processamento de 28/10/2026
+## Processamento de 29/12/2026
 
-57 processadas, 80 sem mudança, 14 com erro.
+19 processadas, 119 sem mudança, 13 com erro.
 
-Processadas: CEFET-MG, CP2, IFAM, IFBA, IFCE, IFMA, IFPA, IFPE, IFPR, IFRJ, IFRN, IFRO, IFSertãoPE, IFTM, UEA, UEAP, UEFS, UEMS, UEPA, UEPB, UEPG, UESC, UESPI, UFABC, UFAM, UFBA, UFCAT, UFF, UFGD, UFJF, UFMG, UFOB, UFPE, UFPI, UFPR, UFRA, UFRB, UFRGS, UFRR, UFS, UFSJ, UFT, UNCISAL, UNEB, UNEMAT, UNICENTRO, UNIFAP, UNIFESP, UNIFESSPA, UNILAB, UNIMONTES, UNIOESTE, UNIPAMPA, UNIR, UNITINS, UNIVASF, UPE
+Processadas: UEPG, UESC, UFBA, UFJF, UFMG, UFPE, UFPR, UFRB, UFRGS, UFS, UFSJ, UFTM, UNCISAL, UNEB, UNEMAT, UNICENTRO, UNIFESP, UNILAB, UNIMONTES
 
 ### Escolha que falhou e foi substituída pela próxima da regra (tenta de novo na próxima rodada)
-- UEPG (selo): usou https://www.uepg.br/wp-content/uploads/2026/09/PNGs.zip; a escolha falhou: ConnectionError: HTTPSConnectionPool(host='static.uepg.br', port=443): Max retries exceeded with url: /logo/uepg150x127.png (Caused by NewConnectionError("HTTPSConnection(host='
 - UESC (selo): usou https://www.uesc.br/nucleo-web/padrao-brasao/png.zip; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uesc.png'
 - UESC (marca): usou https://www.uesc.br/nucleo-web/padrao-brasao/png.zip; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uesc.png'
 - UFBA (selo): usou https://commons.wikimedia.org/wiki/Special:FilePath/Brasão_da_UFBA.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufba.png'
@@ -32,13 +31,15 @@ Processadas: CEFET-MG, CP2, IFAM, IFBA, IFCE, IFMA, IFPA, IFPE, IFPR, IFRJ, IFRN
 - UFPR (selo): usou https://pt.wikipedia.org/wiki/Special:FilePath/Logo_oficial_da_UFPR_(fundo_branco).svg; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufpr.png'
 - UFPR (marca): usou https://pt.wikipedia.org/wiki/Special:FilePath/Logo_oficial_da_UFPR_(fundo_branco).svg; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufpr.png'
 - UFRB (selo): usou https://commons.wikimedia.org/wiki/Special:FilePath/Símbolo_da_UFRB.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufrb.png'
-- UFRB (marca): usou https://ufrb.edu.br/ascom/images/marca-azul.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufrb.png'
+- UFRB (marca): usou https://commons.wikimedia.org/wiki/Special:FilePath/Símbolo_da_UFRB.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufrb.png'
 - UFRGS (selo): usou https://pt.wikipedia.org/wiki/Special:FilePath/Brasão_UFRGS.svg; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufrgs.png'
 - UFRGS (marca): usou https://pt.wikipedia.org/wiki/Special:FilePath/Brasão_UFRGS.svg; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufrgs.png'
 - UFS (selo): usou https://drive.google.com/uc?export=download&id=1lcItZ2cTgOpkQ-5OXP-Ew-jqcv5sFC76; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufs.png'
 - UFS (marca): usou https://drive.google.com/uc?export=download&id=1lcItZ2cTgOpkQ-5OXP-Ew-jqcv5sFC76; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufs.png'
 - UFSJ (selo): usou https://ufsj.edu.br/portal2-repositorio/File/ascom/marcasparadisponibilizaoempng.zip; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufsj.png'
 - UFSJ (marca): usou https://ufsj.edu.br/portal2-repositorio/File/ascom/marcasparadisponibilizaoempng.zip; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufsj.png'
+- UFTM (selo): usou http://www.uftm.edu.br/images/comunicacao/identidadevisual/v5/Logotipo-UFTM.pdf; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uftm.png'
+- UFTM (marca): usou http://www.uftm.edu.br/images/comunicacao/identidadevisual/v5/Logotipo-UFTM.pdf; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uftm.png'
 - UNCISAL (selo): usou https://commons.wikimedia.org/wiki/Special:FilePath/Brasão_da_UNCISAL.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uncisal.svg'
 - UNCISAL (marca): usou https://commons.wikimedia.org/wiki/Special:FilePath/Brasão_da_UNCISAL.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uncisal.svg'
 - UNEB (selo): usou https://commons.wikimedia.org/wiki/Special:FilePath/Brasão_da_UNEB.png; a escolha falhou: FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uneb.png'
@@ -59,13 +60,12 @@ Processadas: CEFET-MG, CP2, IFAM, IFBA, IFCE, IFMA, IFPA, IFPE, IFPR, IFRJ, IFRN
 - IFAC: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ifac.png'
 - IFAP: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ifap.png'
 - IFES: RuntimeError: nenhum candidato baixou; ValueError: formato não processado: zip
-- IFPB: RuntimeError: nenhum candidato baixou; ValueError: o endereço devolveu uma página HTML, não um arquivo: https://www.ifpb.edu.br/comunicacao/publicacoes/marca-ifpb/marca-em-vetor/geral.jpg | ValueError: o endereço devolveu uma página HTML, não um arquivo: https://www.ifpb.edu.br/comunicacao/publicacoes/marca-ifpb/marca-em-jpg/geral.jpg
+- IFPB: RuntimeError: nenhum candidato baixou; ConnectTimeout: HTTPSConnectionPool(host='www.ifpb.edu.br', port=443): Max retries exceeded with url: /comunicacao/publicacoes/marca-ifpb/marca-em-vetor/geral.jpg (Caused by Co | ConnectTimeout: HTTPSConnectionPool(host='www.ifpb.edu.br', port=443): Max retries exceeded with url: /comunicacao/publicacoes/marca-ifpb/marca-em-jpg/geral.jpg (Caused by Conn
 - IFPI: RuntimeError: nenhum candidato baixou; HTTPError: 403 Client Error: Forbidden for url: https://www.ifpi.edu.br/a-instituicao/reitoria/Logo_IFPI_Nova.zip
-- UERJ: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uerj.png' | ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer')) | ConnectionError: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+- UERJ: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uerj.png' | ValueError: nenhum arquivo do zip contém 'vertical'; há: Marca_UERJ/BRANCA/AI/Uerj_CMYK_branca_v8.ai, Marca_UERJ/BRANCA/AI/Uerj_RGBWEB_branca_v8.ai, Marca_UERJ/BRANCA/CDR/U | ValueError: nenhum arquivo do zip contém 'horizontal'; há: Marca_UERJ/BRANCA/AI/Uerj_CMYK_branca_v8.ai, Marca_UERJ/BRANCA/AI/Uerj_RGBWEB_branca_v8.ai, Marca_UERJ/BRANCA/CDR
 - UFDPar: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufdpar.png' | ConnectTimeout: HTTPSConnectionPool(host='ufdpar.edu.br', port=443): Max retries exceeded with url: /preuni/logo_ufdpar.png (Caused by ConnectTimeoutError(<HTTPSConnection(host
 - UFMT: RuntimeError: nenhum candidato baixou; ConnectTimeout: HTTPSConnectionPool(host='www.ufmt.br', port=443): Max retries exceeded with url: /assets/images/icons/Logos/logo_vertical.png (Caused by ConnectTimeoutError(<H | ConnectTimeout: HTTPSConnectionPool(host='www.ufmt.br', port=443): Max retries exceeded with url: /assets/images/icons/Logos/log_vertical.png (Caused by ConnectTimeoutError(<HT | ConnectTimeout: HTTPSConnectionPool(host='cms.ufmt.br', port=443): Max retries exceeded with url: /files/galleries/4/Marca%20UFMT/UFMT%20-%20Marcas.zip (Caused by ConnectTimeou
-- UFOP: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufop.png' | UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7ad45ee240e0>
+- UFOP: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/ufop.png' | UnidentifiedImageError: cannot identify image file <_io.BytesIO object at 0x7f00118afc90>
 - UFR: RuntimeError: nenhum candidato baixou; HTTPError: 403 Client Error: Forbidden for url: https://ufr.edu.br/protic/wp-content/uploads/2021/09/Logotipo-da-UFR.zip
-- UFTM: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uftm.png' | ConnectTimeout: HTTPConnectionPool(host='www.uftm.edu.br', port=80): Max retries exceeded with url: /images/comunicacao/identidadevisual/v5/Logotipo-UFTM-versao-2.png (Caused b | ConnectTimeout: HTTPConnectionPool(host='www.uftm.edu.br', port=80): Max retries exceeded with url: /images/comunicacao/identidadevisual/v5/Logotipo-UFTM-versao-3.png (Caused b
 - UNEAL: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/uneal.png'
 - USP: RuntimeError: nenhum candidato baixou; FileNotFoundError: [Errno 2] No such file or directory: '/home/runner/work/radar/radar/logos/manuais/usp.png' | ConnectTimeout: HTTPSConnectionPool(host='scs.usp.br', port=443): Max retries exceeded with url: /identidadevisual/wp-content/uploads/2022/08/brasao_usp1.pdf (Caused by Connect | ConnectTimeout: HTTPSConnectionPool(host='scs.usp.br', port=443): Max retries exceeded with url: /identidadevisual/wp-content/uploads/2022/08/brasao_usp1.png (Caused by Connect

@@ -967,22 +967,21 @@
   "UEPG": {
     "urls": {
       "selo": "https://static.uepg.br/logo/uepg150x127.png",
-      "marca": "https://www.uepg.br/wp-content/uploads/2026/09/PDFs.zip",
-      "substituto": true
+      "marca": "https://www.uepg.br/wp-content/uploads/2026/09/PDFs.zip"
     },
     "hashes": {
-      "https://www.uepg.br/wp-content/uploads/2026/09/PNGs.zip": "948b7137f6a0b71adb971091d163b19ad072327ed6d4438a23aed3ac5e6c63c7",
+      "https://static.uepg.br/logo/uepg150x127.png": "f043ba91f42700a9d4d84644fde17008125cfe3b6bcf815fbdd8cbd8a9a80ef2",
       "https://www.uepg.br/wp-content/uploads/2026/09/PDFs.zip": "90766ecbe64c22b22059fb7768a9ebfd4fc51ea592815b1505e85b0f880b20bf"
     },
     "formatos": {
-      "https://www.uepg.br/wp-content/uploads/2026/09/PNGs.zip": "png",
+      "https://static.uepg.br/logo/uepg150x127.png": "png",
       "https://www.uepg.br/wp-content/uploads/2026/09/PDFs.zip": "pdf"
     },
     "arquivos": [
       "uepg.png",
       "uepg-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UERGS": {
     "urls": {
@@ -1068,7 +1067,7 @@
       "uesc.png",
       "uesc-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UESPI": {
     "urls": {
@@ -1192,7 +1191,7 @@
       "ufba.png",
       "ufba-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFC": {
     "urls": {
@@ -1446,7 +1445,7 @@
       "ufjf.png",
       "ufjf-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFLA": {
     "urls": {
@@ -1498,7 +1497,7 @@
       "ufmg.png",
       "ufmg-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFMS": {
     "urls": {
@@ -1619,7 +1618,7 @@
       "ufpe.png",
       "ufpe-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFPI": {
     "urls": {
@@ -1655,7 +1654,7 @@
       "ufpr.svg",
       "ufpr-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFPel": {
     "urls": {
@@ -1698,18 +1697,16 @@
       "substituto": true
     },
     "hashes": {
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Símbolo_da_UFRB.png": "1d174852b8e0127f97f0077ee8d93e9d33d797d5a5d7a28ce5cda650691198d5",
-      "https://ufrb.edu.br/ascom/images/marca-azul.png": "77f0b771e934c5d41e1c5cd3f1ca80be257b0b216f634228bbd4f90e924fbf7e"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Símbolo_da_UFRB.png": "1d174852b8e0127f97f0077ee8d93e9d33d797d5a5d7a28ce5cda650691198d5"
     },
     "formatos": {
-      "https://commons.wikimedia.org/wiki/Special:FilePath/Símbolo_da_UFRB.png": "png",
-      "https://ufrb.edu.br/ascom/images/marca-azul.png": "png"
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Símbolo_da_UFRB.png": "png"
     },
     "arquivos": [
       "ufrb.png",
       "ufrb-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFRGS": {
     "urls": {
@@ -1728,7 +1725,7 @@
       "ufrgs.svg",
       "ufrgs-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFRJ": {
     "urls": {
@@ -1831,7 +1828,7 @@
       "ufs.png",
       "ufs-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFSB": {
     "urls": {
@@ -1900,7 +1897,7 @@
       "ufsj.png",
       "ufsj-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UFSM": {
     "urls": {
@@ -1935,6 +1932,24 @@
       "uft-marca.png"
     ],
     "processado_em": "2026-10-28"
+  },
+  "UFTM": {
+    "urls": {
+      "selo": "repo:logos/manuais/uftm.png",
+      "marca": "repo:logos/manuais/uftm.png",
+      "substituto": true
+    },
+    "hashes": {
+      "http://www.uftm.edu.br/images/comunicacao/identidadevisual/v5/Logotipo-UFTM.pdf": "9529be308000413a0c648356d5e827200041fe4a959347f94b9659daf71b7e6f"
+    },
+    "formatos": {
+      "http://www.uftm.edu.br/images/comunicacao/identidadevisual/v5/Logotipo-UFTM.pdf": "pdf"
+    },
+    "arquivos": [
+      "uftm.png",
+      "uftm-marca.png"
+    ],
+    "processado_em": "2026-12-29"
   },
   "UFU": {
     "urls": {
@@ -2004,7 +2019,7 @@
       "uncisal.png",
       "uncisal-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNEB": {
     "urls": {
@@ -2022,7 +2037,7 @@
       "uneb.png",
       "uneb-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNEMAT": {
     "urls": {
@@ -2040,7 +2055,7 @@
       "unemat.png",
       "unemat-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNESP": {
     "urls": {
@@ -2111,7 +2126,7 @@
       "unicentro.png",
       "unicentro-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNIFAL-MG": {
     "urls": {
@@ -2180,7 +2195,7 @@
       "unifesp.png",
       "unifesp-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNIFESSPA": {
     "urls": {
@@ -2249,7 +2264,7 @@
       "unilab.png",
       "unilab-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNIMONTES": {
     "urls": {
@@ -2267,7 +2282,7 @@
       "unimontes.png",
       "unimontes-marca.png"
     ],
-    "processado_em": "2026-10-28"
+    "processado_em": "2026-12-29"
   },
   "UNIOESTE": {
     "urls": {
