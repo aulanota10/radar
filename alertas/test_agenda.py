@@ -2184,3 +2184,29 @@ class Conferencia2812(unittest.TestCase):
         # a descrição curta com a mesma marca continua inteira, como antes
         curto = "Sorteio do tema da prova didática, com presença obrigatória" + marca
         self.assertEqual(A.rotulo({"tipo_evento": "sorteio_tema", "descricao_literal": curto}), curto)
+
+    # Grupo 5: anexo republicado por retificação já conhecida
+    def test_anexos_republicados_dizem_qual_retificacao_e_saem_juntos(self):  # UFMT 02, conferência de 28/12/2026
+        def doc(cam, sha, nl, tipo="retificacao"):
+            return {"caminho": cam, "sha256": sha, "tipo": tipo, "pertence": {"valor": "sim"}, "escopo": {"valor": "geral"},
+                    "data_publicacao": {"valor": "2026-12-24"}, "numero_literal": {"valor": nl}}
+        tri = [doc("ret6.pdf", "r", "Edital n.º 02/2026 (retificado pelo Edital de retificação nº 6/PROGEP/UFMT/2026)"),
+               doc("anexo3.pdf", "a", "Anexo III - Conteúdo Programático (retificado pelo Edital de Retificação nº 6/PROGEP/UFMT/2026)"),
+               doc("anexo5.pdf", "b", "Anexo V - Temas para a Prova Didática (retificado pelo Edital de Retificação nº 6/PROGEP/UFMT/2026)")]
+        with tempfile.TemporaryDirectory() as v:
+            os.makedirs(os.path.join(v, "extracoes", "t"))
+            json.dump({"sigla": "TESTE", "numero_edital": "2/2026", "eventos": []}, open(os.path.join(v, "extracoes", "t", "concurso-t.json"), "w"))
+            json.dump(tri, open(os.path.join(v, "extracoes", "t", "triagem-t.json"), "w"))
+            ant = {"gerado_em": "2026-12-27", "concursos": {"t": {"docs": {"ret6.pdf": "r"}, "eventos": {}}}}  # a retificação já era conhecida
+            concursos, _, avisos, _, _, _ = A.executar(v, self.H28, ant)
+            m = A.mensagem(concursos["t"], None, avisos[("t", None)], self.H28)
+        self.assertNotIn("Saiu uma retificação", m)
+        self.assertEqual(m.count("Novos documentos publicados: "), 1, m)
+        self.assertIn("Anexo III - Conteúdo Programático", m.split("\n")[2])
+        self.assertIn("; Anexo V - Temas para a Prova Didática", m.split("\n")[2])
+        self.assertIn("• São as versões destes anexos atualizadas pela Retificação nº 6, publicada em 24/12/2026; não é uma retificação nova", m)
+
+    def test_numero_da_retificacao_do_anexo(self):
+        self.assertEqual(A.anexo_de_retificacao("Anexo I - Quadro de Vagas (retificação 05)"), "5")
+        self.assertIsNone(A.anexo_de_retificacao("Edital n.º 02/2026 (retificado pelo Edital de retificação nº 6)"))
+        self.assertIsNone(A.anexo_de_retificacao("Anexo IV – Conteúdo Programático Comum para Todas as Áreas"))

@@ -1680,6 +1680,17 @@ def horario_individual(e):
         s in t for s in ("cada candidat", "horário do sorteio", "horario do sorteio", "seu ponto", "sorteio do ponto", "após o sorteio", "apos o sorteio"))
 
 
+ANEXO_RETIFICADO = re.compile(r"^\W*anexo\s+[IVXLC\d]+\b.*?(?:\bretificad[oa]s?\s+pel[oa]s?\s+(?:edita(?:l|is)\s+de\s+)?retifica[çc][ãa]o"
+                              r"|\(\s*retifica[çc][ãa]o)\s+(?:n[ºo°.]*\s*)?0*(\d+)", re.I)
+
+
+def anexo_de_retificacao(titulo):
+    """Número da retificação que atualizou o anexo, quando o título do documento é o de um anexo do edital republicado
+    por ela ("Anexo V - Temas para a Prova Didática (retificado pelo Edital de Retificação nº 6/PROGEP/UFMT/2026)")."""
+    m = ANEXO_RETIFICADO.search(str(titulo or ""))
+    return m.group(1) if m else None
+
+
 VAGA_RESERVADA = re.compile(r"^(?!.*ampla concorr).*(?:vagas? especia|vagas? reservad|(?:para|às|aos) (?:as |os )?(?:pessoas|candidat[oa]s) (?:negr|pret|ind[íi]gen|quilombol|com defici))", re.I)
 PROVISORIO = re.compile(r"provis[óo]ri|prelimin", re.I)
 
@@ -2491,6 +2502,26 @@ def executar(vigia, hoje, anterior):
                     # Conferência de 23/12/2026, UFRGS 11: os Editais HI abrem recurso no próprio texto, e "a lista final"
                     # fazia quem ficou de fora achar que não havia mais o que fazer
                     frase = "a lista de inscrições homologadas, da qual ainda cabe recurso"
+            n_ret = anexo_de_retificacao(val(t.get("numero_literal")) or c["_titulos"].get(cam)) \
+                if t.get("tipo") == "retificacao" and not evs_doc else None
+            if frase and n_ret:
+                # Conferência de 28/12/2026, UFMT 02: os Anexos III e V, republicados com o cabeçalho da Retificação nº 6 (DOU
+                # de 24/12, já lida na véspera), saíam como "Saiu uma retificação do edital", e o segundo ficava só com o
+                # título, porque a frase repetida é mostrada uma vez. O anexo republicado diz qual retificação o atualizou
+                # e, quando ela já era conhecida, que não é retificação nova; os anexos do mesmo ato saem num bloco só.
+                rx = re.compile(rf"retifica[çc][ãa]o\s+(?:n[ºo°.]*\s*)?0*{n_ret}\b", re.I)
+                conhecida = any(q_ not in novos and rx.search(str(val(x_.get("numero_literal")) or "")) for q_, x_ in triagem.items())
+                pub = D(val(t.get("data_publicacao")))
+                cauda = f" pela Retificação nº {n_ret}" + (f", publicada em {pub:%d/%m/%Y}" if pub else "") \
+                    + ("; não é uma retificação nova" if conhecida else "")
+                item = {"tipo": "documento", "doc": cam, "grupo": f"anexos-da-retificacao-{n_ret}", "fonte": {"documento": cam},
+                        "texto": "é a versão deste anexo atualizada" + cauda,
+                        "texto_plural": "são as versões destes anexos atualizadas" + cauda}
+                if doc_cota:
+                    item["so_cota"] = True
+                for d in destinos(esc):
+                    avisos[(slug, d)].append(item)
+                continue
             if frase:
                 base_frase = frase
                 for d, q in itens_doc_por_area(quais if qual is not None else [], destinos(esc), canceladas):
@@ -2768,9 +2799,16 @@ def mensagem(c, area, itens, hoje, cota=False):
     docs = collections.OrderedDict()
     for x in itens:
         if x["tipo"] in ("documento", "data_nova", "mudanca"):
-            docs.setdefault(sha.get(x["doc"]) or x["doc"], []).append(x)
+            docs.setdefault(x.get("grupo") or sha.get(x["doc"]) or x["doc"], []).append(x)
     for _, xs in docs.items():
         cam = xs[0]["doc"]
+        cams = list(collections.OrderedDict((sha.get(x["doc"]) or x["doc"], x["doc"]) for x in xs).values())
+        if len(cams) > 1 and all(x.get("grupo") for x in xs):
+            # anexos republicados pela mesma retificação (UFMT 02, conferência de 28/12/2026): um bloco só
+            out.append("Novos documentos publicados: " + "; ".join(c["_titulos"].get(k) or limpa_titulo(os.path.basename(k)) for k in cams))
+            out.append("• " + xs[0]["texto_plural"][0].upper() + xs[0]["texto_plural"][1:])
+            out.append("")
+            continue
         # UNESPAR 023, conferência de 04/11/2026: com o mesmo arquivo em dois links, um título dizia a etapa e o outro não;
         # o aviso genérico sai quando o específico está no bloco, e o "saiu" vem antes do prazo que corre dele
         generico = "saiu " + DOC_AVISO["resultado_etapa"]
