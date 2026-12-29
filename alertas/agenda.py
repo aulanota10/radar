@@ -1193,6 +1193,24 @@ def maior_antecedencia(e):
     return max((n for _, ants in regra or [] for n in ants), default=0)
 
 
+LIGADOS_A_INSCRICAO = {"inscricao", "isencao_pedido", "pagamento"}
+NO_PEDIDO_DE_INSCRICAO = re.compile(r"(?:pedido|ato|momento|formul[áa]rio|requerimento)\s+d[ae]\s+inscri[çc][ãa]o"
+                                    r"|junto\s+(?:com|[àa])\s+(?:a\s+)?inscri[çc][ãa]o", re.I)
+NOTA_DOCUMENTOS_DO_PEDIDO = "; confira no edital a lista completa dos documentos do pedido de inscrição"
+
+
+def enviado_com_a_inscricao(e, inscricoes):
+    """Documento que o candidato envia com o pedido de inscrição: o texto diz isso, ou a janela é a da inscrição."""
+    if e["tipo_evento"] != "entrega_documento":
+        return False
+    if NO_PEDIDO_DE_INSCRICAO.search(e.get("descricao_literal") or ""):
+        return True
+    f, i, j, _ = intervalo(e["data"])
+    hf = (e["data"].get("fim") or {}).get("hora")
+    return f == "janela" and any(intervalo(x["data"])[1:3] == (i, j) and (x["data"].get("fim") or {}).get("hora") == hf
+                                 for x in inscricoes if intervalo(x["data"])[0] == "janela")
+
+
 def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, canceladas, retidas=frozenset()):
     """Completa as mensagens do concurso com o que não pode faltar nelas (conferência de 13/10):
     eventos críticos do destinatário entre hoje e a última data agendada da mensagem, os outros dias da
@@ -1271,10 +1289,51 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                 item["ordem"] = ordem.get(id(e), 0)
                 item["completa"] = True
                 out.append(item)
+        out += ligados_a_inscricao(d, base + out)
         out += resultados_com_hora(d, base + out)
         out += presencas_do_dia_da_prova(d, base + out)
         out += alvos_do_comparecimento(d, base + out)
         out += atrelados(d, base + out)
+        return out
+
+    def ligados_a_inscricao(d, its):
+        """Conferência de 28/12/2026. A linha da inscrição saía sozinha e escondia o prazo que vence antes ou junto dela:
+        na UFR 19, a abertura (28/12 a 25/01) sem o pedido de isenção, que abre no mesmo dia e termina em 01/01; na UFLA
+        144 e na UNESP 821 (FCA), o fim das inscrições sem o pagamento da taxa, que vence no mesmo dia e hora; no IME-USP
+        038, o último dia para anexar o memorial e o resumo sem dizer que é também o fim das inscrições. Inscrição, pedido
+        de isenção, pagamento da taxa e documento enviado com o pedido de inscrição formam um grupo: quando a mensagem
+        traz a linha de um deles, os outros que vencem de hoje até a data que essa linha cita vão junto."""
+        def fim(e):
+            _, i_, j_, _ = intervalo(e["data"])
+            return j_ or i_
+
+        meus = [e for e in vig if (None in dest[id(e)] or (d is not None and d in dest[id(e)]))
+                and intervalo(e["data"])[0] in ("fixa", "janela") and fim(e)]
+        inscricoes = [e for e in meus if e["tipo_evento"] == "inscricao"]
+        grupo = [e for e in meus if e["tipo_evento"] in LIGADOS_A_INSCRICAO or enviado_com_a_inscricao(e, inscricoes)]
+        ids = {id(e) for e in grupo}
+        citadas = [fim(por_id[x["ev"]]) for x in its if x.get("tipo") == "agendado" and not x.get("antes")
+                   and x.get("ev") in ids and x.get("data") and x["data"] >= hoje and not x.get("so_cota")]
+        if not citadas:
+            return []
+        presentes = {x.get("ev") for x in its}
+        out = []
+        for e in grupo:
+            if id(e) in presentes or not (hoje <= fim(e) <= max(citadas)):
+                continue
+            fonte = dict(e.get("fonte") or {})
+            fonte["documento"] = fonte.get("documento") or edital
+            item = item_agendado(e, "fim", fim(e), hoje, fonte)
+            item.update(ordem=ordem.get(id(e), 0), completa=True)
+            out.append(item)
+        # IME-USP 038: o pedido de inscrição leva outros documentos além dos que têm linha própria (identidade, quitação
+        # eleitoral e militar, prova do título), e o esquema não os guarda; a linha da inscrição manda conferir a lista
+        if any(por_id[x["ev"]]["tipo_evento"] == "entrega_documento" for x in its + out if x.get("ev") in ids):
+            for x in its + out:
+                e = por_id.get(x.get("ev"))
+                if e is not None and e["tipo_evento"] == "inscricao" and ": fim d" in x["texto"] and NOTA_DOCUMENTOS_DO_PEDIDO not in x["texto"]:
+                    k_ = x["texto"].rfind(" (")
+                    x["texto"] = x["texto"][:k_] + NOTA_DOCUMENTOS_DO_PEDIDO + x["texto"][k_:]
         return out
 
     def resultados_com_hora(d, its):

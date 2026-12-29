@@ -2082,3 +2082,35 @@ class Conferencia2812(unittest.TestCase):
                "descricao_literal": "Envio dos títulos pelo sistema"}]
         ls = rodar(ev, self.H28, dt.date(2026, 12, 27))  # 7 dias antes do fim
         self.assertEqual(ls, ["04/01/2027 (segunda), até 17:00: último dia: Envio dos títulos pelo sistema (faltam 7 dias)"])
+
+    # Grupo 2: prazo ligado à inscrição que está na agenda e não saía na mensagem
+    def test_abertura_das_inscricoes_leva_a_isencao_e_o_pagamento(self):  # UFR 19, conferência de 28/12/2026
+        evs = [{"tipo_evento": "inscricao", "descricao_literal": "Período para realização de inscrição", "data": jan("2026-12-28", "2027-01-25")},
+               {"tipo_evento": "isencao_pedido", "descricao_literal": "Período para solicitação de isenção da taxa de inscrição",
+                "data": jan("2026-12-28", "2027-01-01")},
+               {"tipo_evento": "pagamento", "descricao_literal": "Data limite para pagamento da taxa de inscrição", "data": fx("2027-01-25")},
+               {"tipo_evento": "entrega_documento", "etapa_ref": "titulos", "descricao_literal": "Inserção dos títulos no sistema",
+                "data": jan("2027-01-10", "2027-01-20")}]
+        ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])
+        self.assertEqual(len(ls), 3, ls)  # a entrega dos títulos não é do pedido de inscrição e fica de fora
+        self.assertTrue(ls[0].endswith("abertura das inscrições (é hoje)"), ls)
+        self.assertTrue(any("de 28/12/2026 (segunda) a 01/01/2027 (sexta): Período para solicitação de isenção" in l for l in ls), ls)
+        self.assertTrue(any(l.startswith("• 25/01/2027 (segunda): último dia: Data limite para pagamento") for l in ls), ls)
+
+    def test_fim_das_inscricoes_leva_o_pagamento_do_mesmo_dia(self):  # UFLA 144 e UNESP 821 (FCA), conferência de 28/12/2026
+        evs = [{"tipo_evento": "inscricao", "descricao_literal": "período de inscrição", "data": jan("2026-12-04", "2027-01-04", None, "17:00")},
+               {"tipo_evento": "pagamento", "descricao_literal": "pagamento da taxa de inscrição, impreterivelmente",
+                "data": fx("2027-01-04", "17:00")},
+               {"tipo_evento": "pagamento", "descricao_literal": "segunda via do boleto", "data": fx("2027-01-06")}]
+        ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])  # 7 dias antes do fim das inscrições
+        self.assertEqual(ls, ["• 04/01/2027 (segunda), até 17:00: fim das inscrições (faltam 7 dias)",
+                              "• 04/01/2027 (segunda), até 17:00: último dia: Pagamento da taxa de inscrição, impreterivelmente (faltam 7 dias)"])
+
+    def test_documento_do_pedido_leva_o_fim_das_inscricoes(self):  # IME-USP 038, conferência de 28/12/2026
+        evs = [{"tipo_evento": "inscricao", "descricao_literal": "inscrições ao concurso", "data": jan("2026-07-17", "2027-01-12", "09:00", "17:00")},
+               {"tipo_evento": "entrega_documento", "etapa_ref": "memorial", "data": jan("2026-07-17", "2027-01-12", "09:00", "17:00"),
+                "descricao_literal": "anexar, no pedido de inscrição, o memorial circunstanciado"}]
+        ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])  # 15 dias antes do fim da entrega
+        self.assertEqual(len(ls), 2, ls)
+        self.assertIn("• 12/01/2027 (terça), até 17:00: fim das inscrições; confira no edital a lista completa dos documentos "
+                      "do pedido de inscrição (faltam 15 dias)", ls)
