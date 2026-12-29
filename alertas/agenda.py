@@ -1369,6 +1369,31 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                 item["ordem"] = ordem.get(id(e), 0)
                 item["completa"] = True
                 out.append(item)
+        # Conferência de 28/12/2026, UFCSPA 118, área 02 (e área 07 na de 27/12): a prova didática de 26/01 entrava pelo
+        # complemento, e a de 28/01, dos candidatos 09 a 15, ficava de fora, a 31 dias; quem dá a aula no segundo dia lia só
+        # a data do primeiro. Quando um dia da prova de uma etapa está na mensagem, por qualquer caminho, os outros dias da
+        # mesma etapa e do mesmo escopo, até DIAS_SEQUENCIA dias depois, entram junto, em cadeia.
+        mudou = True
+        while mudou:
+            mudou = False
+            ja = presentes | {x.get("ev") for x in out}
+            dias = provas + [(por_id[x["ev"]], x["data"]) for x in out if x.get("ev") in por_id
+                             and por_id[x["ev"]]["tipo_evento"] == "prova" and x.get("data")]
+            for e in vig:
+                ds = dest[id(e)]
+                if id(e) in ja or e["tipo_evento"] != "prova" or not critico(e) or not (None in ds or (d is not None and d in ds)):
+                    continue
+                f, i, j, h = intervalo(e["data"])
+                if f not in ("fixa", "janela") or not i or not any(
+                        p.get("etapa_ref") == e.get("etapa_ref") and p["escopo"] == e["escopo"] and p is not e
+                        and ref < i <= ref + dt.timedelta(days=DIAS_SEQUENCIA) for p, ref in dias):
+                    continue
+                fonte = dict(e.get("fonte") or {})
+                fonte["documento"] = fonte.get("documento") or edital
+                item = item_agendado(e, "ini", i, hoje, fonte)
+                item.update(ordem=ordem.get(id(e), 0), completa=True, continua=True)
+                out.append(item)
+                mudou = True
         out += ligados_a_inscricao(d, base + out)
         out += resultados_com_hora(d, base + out)
         out += presencas_do_dia_da_prova(d, base + out)

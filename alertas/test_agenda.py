@@ -2210,3 +2210,15 @@ class Conferencia2812(unittest.TestCase):
         self.assertEqual(A.anexo_de_retificacao("Anexo I - Quadro de Vagas (retificação 05)"), "5")
         self.assertIsNone(A.anexo_de_retificacao("Edital n.º 02/2026 (retificado pelo Edital de retificação nº 6)"))
         self.assertIsNone(A.anexo_de_retificacao("Anexo IV – Conteúdo Programático Comum para Todas as Áreas"))
+
+    # Grupo 6: outro dia da mesma etapa fora da janela de antecedência
+    def test_segundo_dia_da_prova_entra_com_o_primeiro_que_veio_pelo_complemento(self):  # UFCSPA 118, área 02, conferência de 28/12/2026
+        def did(dia, quem):
+            return {"tipo_evento": "prova", "etapa_ref": "didatica", "escopo": ["02"], "data": jan(dia, dia, "09:00", "18:00"),
+                    "descricao_literal": f"Prova Didática no horário de cada candidato, {quem}"}
+        evs = [did("2027-01-26", "candidatos 01 a 08"), did("2027-01-28", "candidatos 09 a 15"),
+               {"tipo_evento": "prova", "etapa_ref": "defesa_producao", "escopo": ["02"], "data": jan("2027-01-27", "2027-01-27", "08:00", "15:50"),
+                "descricao_literal": "Prova de Defesa de Produção Intelectual, candidatos 09 a 15"}]
+        m = rodar_msgs(evs, self.H28, dt.date(2026, 12, 27), vagas=["02"])["02"]  # 30 dias antes da defesa de 27/01
+        self.assertIn("26/01/2027 (terça)", m)
+        self.assertIn("28/01/2027 (quinta)", m)  # a 31 dias: só entra por ser outro dia da mesma etapa
