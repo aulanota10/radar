@@ -983,6 +983,26 @@ def marcar_hora_original(eventos):
             e["_hora_original"] = horas.pop()
 
 
+def em_quanto(d, hoje):
+    n = (d - hoje).days
+    return "hoje" if n == 0 else "amanhã" if n == 1 else f"em {n} dias"
+
+
+def abre_e_termina(i, j, hoje):
+    """"abre em 14 dias; termina em 15 dias": a contagem da janela de prazo que ainda não abriu ou abre hoje."""
+    return f"abre {em_quanto(i, hoje)}; termina {em_quanto(j, hoje)}"
+
+
+def janela_por_abrir(e, marco, hoje):
+    """Conferência de 28/12/2026, UNIFEI 59, área 24: o envio do plano de aula, que só vale das 8h30 de 11/01 às 8h30 de
+    12/01/2027, saía como "12/01/2027, até 08:30: último dia", sem o início, e o candidato podia enviar antes da hora
+    (na véspera, o mesmo defeito no projeto de pesquisa desclassificava). Janela de prazo de mais de um dia cujo início
+    ainda não passou sai inteira, com o início e o fim, e não como "último dia". A inscrição tem linha própria."""
+    f, i, j, _ = intervalo(e["data"])
+    return bool(f == "janela" and marco == "fim" and i and j and i != j and i >= hoje
+                and e["tipo_evento"] in PRAZOS and e["tipo_evento"] != "inscricao")
+
+
 def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
     """Item 'Datas que se aproximam' de um evento, no marco ('ini' ou 'fim') que vence em ref."""
     f, i, j, h = intervalo(e["data"])
@@ -1016,10 +1036,11 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
         item = {"tipo": "agendado", "data": ref,
                 "texto": f"{texto_ev(e, hoje)}: {rot} ({falta(ref, hoje)})", "fonte": fonte}
     else:
+        por_abrir = janela_por_abrir(e, marco, hoje)
         if (f == "janela" and marco == "fim" and e["tipo_evento"] in PRAZOS and e["tipo_evento"] != "inscricao") or (prazo and e["tipo_evento"] != "inscricao"):
             # UERJ 2026/232, conferência de 02/11/2026: entrega "imediatamente após o resultado da Prova de Aula" não é prazo
             # que corre o dia inteiro, e "último dia" levava o candidato a deixar a entrega para mais tarde
-            if not re.match(r"(último|ultimo) dia|prazo final|até\b", rot, re.I) \
+            if not por_abrir and not re.match(r"(último|ultimo) dia|prazo final|até\b", rot, re.I) \
                     and not re.search(r"imediatamente (ap[óo]s|depois)", e.get("descricao_literal") or "", re.I):  # FMUSP: "último dia: Último dia..."
                 rot = f"último dia: {rot}"
         if e.get("_hora_original") and (marco == "fim" or prazo):
@@ -1031,6 +1052,8 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
         hora = f", até {hfim}" if hfim and marco == "fim" and (f == "janela" or prazo) else f", às {hfim}" if hfim else ""
         item = {"tipo": "agendado", "data": ref,
                 "texto": f"{fmt(ref)}{hora}: {rot} ({falta(ref, hoje)})", "fonte": fonte}
+        if por_abrir:
+            item["texto"] = f"{texto_ev(e, hoje)}: {rot} ({abre_e_termina(i, j, hoje)})"
     # hora de ordenação: a que aparece no texto (UFBA 06, área 17: a consulta das 09:30 saía antes da
     # sessão das 09:00 porque a janela do "outro" ficava sem hora)
     item["hora"] = (h or "") if f == "fixa" else (hj or "") if (marco == "fim" and i != j) else (hi or "")
@@ -2185,7 +2208,7 @@ def executar(vigia, hoje, anterior):
                 dest = [x for x in (nomes_area if dest == [None] else dest) if x not in retidas and x not in canceladas]
                 if not dest:
                     continue
-            disparou, feitos = False, set()
+            disparou, feitos, abertura = False, set(), None
             for marco, ants in regra:
                 ref = i if marco == "ini" else j
                 if not ref:
@@ -2206,8 +2229,19 @@ def executar(vigia, hoje, anterior):
                     if alvo and ref >= hoje and (n > 0 or ref == hoje or vespera) and (marco, ref) not in feitos:
                         feitos.add((marco, ref))
                         disparou = True
+                        if marco == "fim" and abertura is not None and janela_por_abrir(e, marco, hoje):
+                            # Conferência de 28/12/2026, UFMS 137: o recurso de 28 e 29/12 saía em duas linhas, "de 28/12 a
+                            # 29/12 (é hoje)" e "29/12: último dia (é amanhã)", e parecia dois prazos. A abertura e o fim da
+                            # mesma janela que disparam no mesmo dia ficam numa linha só, a da abertura, com as duas contagens.
+                            t = abertura["texto"]
+                            k_ = t.rfind(f"({falta(i, hoje)})")
+                            if k_ >= 0:
+                                abertura["texto"] = t[:k_] + f"({abre_e_termina(i, j, hoje)})"
+                                continue
                         item = item_agendado(e, marco, ref, hoje, fonte, periodo)
                         item["ordem"] = ordem[id(e)]
+                        if marco == "ini" and f == "janela" and i != j and alvo == dest:
+                            abertura = item
                         for d in alvo:
                             avisos[(slug, d)].append(item)
                             for cpn in companheiros(e, c["eventos"], d, hoje):

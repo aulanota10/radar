@@ -485,7 +485,8 @@ class Conferencia1310Textos(unittest.TestCase):
                {"tipo_evento": "isencao_pedido", "descricao_literal": "Solicitações de isenção da taxa de inscrição",
                 "data": jan("2026-10-13", "2026-10-14")}]
         ls = linhas(rodar_msgs(evs, dt.date(2026, 10, 13), dt.date(2026, 10, 12))[None])
-        self.assertTrue(any("isenção" in l and "14/10" in l and "último dia" in l for l in ls), ls)
+        # desde a conferência de 28/12/2026, a janela que abre hoje sai inteira, com a abertura e o fim
+        self.assertTrue(any("isenção" in l and "14/10" in l and "termina amanhã" in l for l in ls), ls)
 
     def test_lista_do_dia_em_ordem_de_hora(self):  # UFBA 06, área 17: a consulta das 09:30 saía antes da sessão das 09:00
         evs = [{"tipo_evento": "outro", "descricao_literal": "Sessão pública da Congregação para abertura/instalação da Banca",
@@ -832,8 +833,9 @@ class ResultadoUmAviso(unittest.TestCase):
               "descricao_literal": "Interposição de recursos contra o resultado preliminar da prova objetiva",
               "data": jan("2027-02-15", "2027-02-16")}
         t = rodar([ev], dt.date(2027, 2, 15), dt.date(2027, 2, 14))  # a abertura e o último dia, que acaba amanhã
-        self.assertEqual(len(t), 2, t)
-        self.assertTrue(any("é hoje" in x for x in t), t)
+        # desde a conferência de 28/12/2026 (UFMS 137), a abertura e o fim da mesma janela saem numa linha só
+        self.assertEqual(len(t), 1, t)
+        self.assertTrue(t[0].endswith("(abre hoje; termina amanhã)"), t)
 
 
 class RotulosETitulosLimpos(unittest.TestCase):
@@ -2051,3 +2053,32 @@ class InscricaoEmDoisPeriodos(unittest.TestCase):
         e = self.ev("Inscrições via internet", "2026-12-03", "2026-12-17")
         it = A.item_agendado(e, "fim", dt.date(2026, 12, 17), dt.date(2026, 12, 17), {})
         self.assertIn("fim das inscrições", it["texto"])
+
+
+class Conferencia2812(unittest.TestCase):
+    """Os 17 textos confusos da conferência dos avisos de 28/12/2026."""
+    H28 = dt.date(2026, 12, 28)
+
+    # Grupo 1: janela que sai partida ou sem o começo
+    def test_abertura_e_fim_da_mesma_janela_numa_linha_so(self):  # UFMS 137, conferência de 28/12/2026
+        ev = [{"tipo_evento": "recurso", "data": jan("2026-12-28", "2026-12-29"),
+               "descricao_literal": "Período de recurso do resultado preliminar da análise das inscrições"}]
+        ls = rodar(ev, self.H28, dt.date(2026, 12, 27))
+        self.assertEqual(len(ls), 1, ls)
+        self.assertTrue(ls[0].startswith("de 28/12/2026 (segunda) a 29/12/2026 (terça): Período de recurso"), ls)
+        self.assertTrue(ls[0].endswith("(abre hoje; termina amanhã)"), ls)
+        self.assertNotIn("último dia", ls[0])
+
+    def test_janela_que_ainda_nao_abriu_sai_com_o_inicio(self):  # UNIFEI 59, área 24, conferência de 28/12/2026
+        ev = [{"tipo_evento": "entrega_documento", "etapa_ref": "didatica",
+               "data": jan("2027-01-11", "2027-01-12", "08:30", "08:30"),
+               "descricao_literal": "Envio do plano de aula por e-mail, exclusivamente neste período"}]
+        ls = rodar(ev, self.H28, dt.date(2026, 12, 27))  # 15 dias antes do fim
+        self.assertEqual(ls, ["de 11/01/2027 (segunda), às 08:30 a 12/01/2027 (terça), até 08:30: Envio do plano de aula por e-mail, "
+                              "exclusivamente neste período (abre em 14 dias; termina em 15 dias)"])
+
+    def test_janela_ja_aberta_continua_ultimo_dia(self):  # a regra antiga vale quando o início já passou
+        ev = [{"tipo_evento": "entrega_documento", "etapa_ref": "titulos", "data": jan("2026-12-20", "2027-01-04", None, "17:00"),
+               "descricao_literal": "Envio dos títulos pelo sistema"}]
+        ls = rodar(ev, self.H28, dt.date(2026, 12, 27))  # 7 dias antes do fim
+        self.assertEqual(ls, ["04/01/2027 (segunda), até 17:00: último dia: Envio dos títulos pelo sistema (faltam 7 dias)"])
