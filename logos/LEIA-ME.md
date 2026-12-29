@@ -77,6 +77,17 @@ negativos ou em formato não processado.
 4. Sigla nova no `dados.js` fora de `instituicoes.json` aparece em `relatorio.md`;
    acrescenta-se a instituição e a busca é feita para ela.
 
+## Unidades da USP, da Unesp e da Unicamp
+
+O concurso de uma unidade chega da extração com três grafias de sigla: a da
+universidade (`USP`), a da unidade sozinha (`FAU`) ou a composta (`FAU-USP`). Por
+isso cada unidade entra em `siglas_alternativas` da universidade nas duas formas, a
+simples e a composta com a sigla da universidade (`FAU` e `FAU-USP`), e herda o
+logotipo e o estado dela. A composta é a que decide quando a simples pertence a duas
+universidades (`FMVZ`, `IQ`, `IB`, `FE`), porque o site da prova de desempenho
+didático não tira estado de sigla ambígua. Unidade nova se acrescenta sempre nas duas
+formas (correção de 29/12/2026).
+
 A regra "nada do Radar é publicado sem o Samuel ver" vale para o `dados.js`.
 Os logotipos são publicados direto porque o card cai no selo tipográfico quando
 o arquivo falta e porque qualquer troca se desfaz com um commit em `escolhas.json`.
