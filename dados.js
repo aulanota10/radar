@@ -91713,7 +91713,7 @@ window.CONCURSOS = [
     "instituicao": "Universidade Federal de Mato Grosso",
     "nivel": "Magistério Superior",
     "uf": "MT",
-    "numero_edital": "Edital nº 2/PROGEP/UFMT, de 17 de novembro de 2026, publicado em 18/11/2026, com 11 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 2/PROGEP/UFMT, de 17 de novembro de 2026, publicado em 18/11/2026, com 13 documentos de alteração publicados depois",
     "vagas": "112 vagas",
     "areas": "62 áreas, entre elas Direito / Direito Privado; Prática Jurídica Trabalhista e Previdenciária; Direito Processual do Trabalho; Direito Previdenciário, Direito / Direito Público; Prática Jurídica Criminal; Direito Processual Penal; Direito Penal, Educação Física / Treinamento Esportivo e Estágio Supervisionado, Educação Física / Esportes Individuais e Coletivos e Estágio Supervisionado e Agronomia/Fitotecnia",
     "campi": "Campus Universitário do Araguaia / Instituto de Ciências Humanas e Sociais / Curso de Direito, Campus Universitário do Araguaia / Instituto de Ciências Biológicas e da Saúde / Curso de Graduação em Educação Física - Licenciatura, Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Fitotecnia e Fitossanidade e Campus Universitário de Cuiabá / Faculdade de Agronomia e Zootecnia / Departamento de Zootecnia e Extensão Rural",
@@ -91771,7 +91771,7 @@ window.CONCURSOS = [
         "peso": "2",
         "temas": {
           "min": 6,
-          "max": 10
+          "max": 6
         }
       },
       {
@@ -100389,6 +100389,16 @@ window.CONCURSOS = [
         "muda": "datas, datas da prova escrita, datas da prova de títulos e datas da prova didática e outros pontos"
       },
       {
+        "data": "2026-12-24",
+        "documento": "Anexo V - Temas para a Prova Didática (retificado pelo Edital de Retificação nº…",
+        "muda": "prova didática"
+      },
+      {
+        "data": "2026-12-24",
+        "documento": "Anexo III - Conteúdo Programático e Bibliografia Básica da Prova Escrita (retificado pelo…",
+        "muda": "prova escrita"
+      },
+      {
         "data": "2026-12-04",
         "documento": "Edital de Retificação nº 05/PROGEP/UFMT/2026 ao Edital n.º 02/PROGEP/UFMT/2026",
         "muda": "vagas, prova escrita, prova didática e datas da prova escrita"
@@ -100422,11 +100432,6 @@ window.CONCURSOS = [
         "data": "2026-11-18",
         "documento": "Anexo V – Temas para a Prova Didática (Retificado em 19/11/2026)",
         "muda": "prova didática"
-      },
-      {
-        "data": "2026-11-18",
-        "documento": "Anexo III – Conteúdo Programático e Bibliografia Básica da Prova Escrita (Retificado em…",
-        "muda": "prova escrita"
       }
     ],
     "fonte_dados": {
@@ -100440,7 +100445,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "2/PROGEP/UFMT, de 17 de novembro de 2026",
       "publicacao": "2026-11-18",
-      "alteracoes": 11
+      "alteracoes": 13
     },
     "vagas_total": 112
   },
@@ -127517,7 +127522,27 @@ window.CONCURSOS = [
       "inicio": "2027-02-12",
       "fim": "2027-02-21"
     },
-    "no_radar_desde": "2026-12-28",
+    "logo": "ufr.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Engenharias",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01",
@@ -127616,7 +127641,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Biologia Estrutural",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -127760,7 +127785,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Química de Macromoléculas",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -127769,7 +127794,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Metabolismo e Bioenergética",
             "curso": null,
-            "familia": null,
+            "familia": "Biológicas",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -128242,7 +128267,7 @@ window.CONCURSOS = [
             "nivel": "doutorado",
             "area_literal": "Estudos Literários em Língua Inglesa",
             "curso": null,
-            "familia": null,
+            "familia": "Letras",
             "afins": false,
             "qualquer_area": false,
             "carater": "exigida"
@@ -128250,25 +128275,8 @@ window.CONCURSOS = [
         ]
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Computação",
-      "Engenharias",
-      "Humanas",
-      "Educação",
-      "Letras",
-      "Sociais Aplicadas"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Biológicas",
-      "Engenharias",
-      "Educação",
-      "Letras",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-28",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -128367,9 +128375,6 @@ window.CONCURSOS = [
       ],
       "formula": "NF = [(PE × 2) + (PD × 3) + (AT × 2)] / 7"
     },
-    "logo": "ufr.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [
       "Remuneração: o edital informa total de R$ 7.676,33, mas vencimento (R$ 6.397,19) mais retribuição (R$ 1.279,44) dão R$ 7.676,63. Pode ser erro de digitação do edital; confira no edital, que é a fonte oficial."
@@ -128388,5 +128393,881 @@ window.CONCURSOS = [
       "alteracoes": 0
     },
     "vagas_total": 19
+  },
+  {
+    "id": "uenp-385-2026",
+    "sigla": "UENP",
+    "instituicao": "Universidade Estadual do Norte do Paraná",
+    "nivel": "Magistério Superior",
+    "uf": "PR",
+    "numero_edital": "Edital nº 385/2026-PRORH, publicado em 18/12/2026, com 2 documentos de alteração publicados depois",
+    "vagas": "20 vagas",
+    "areas": "19 áreas, entre elas Ciências Contábeis/Contabilidade Geral, Letras/Literaturas Estrangeiras Modernas/Inglês, Medicina/Cardiologia, Medicina/Endocrinologia e Medicina/Infectologia",
+    "campi": "Cornélio Procópio, Jacarezinho, Bandeirantes, Campus de Cornélio Procópio; Centro de Ciências Sociais e Aplicadas (CCSA), Campus de Cornélio Procópio; Centro de Letras, Comunicação e Artes (CLCA), Campus de Cornélio Procópio; Centro de Ciências da Saúde, Exatas e da Natureza (CCSEN) e Campus de Jacarezinho; Centro de Ciências Humanas e da Educação (CCHE)",
+    "titulacao": "Conforme a área",
+    "regime": "Tempo integral e dedicação exclusiva (TIDE) e 20 horas semanais",
+    "remuneracao": "R$ 8.484,65 de vencimento básico em Tempo Integral e Dedicação Exclusiva (TIDE) (Doutor), chegando a R$ 17.393,53 com a maior titulação",
+    "banca": "Comissão própria da UENP",
+    "link_oficial": "https://uenp.edu.br/concurso-docentes/prorh-concurso-publico-docente-edital-385-2026-prorh",
+    "inscricao": {
+      "inicio": "2027-01-28",
+      "fim": "2027-03-10",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 400,00. Pedido de isenção de 28/01 a 10/02"
+    },
+    "etapas": [
+      {
+        "nome": "Prova escrita",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-31",
+          "fim": "2027-06-02",
+          "nota": "Datas por área: 08PDJ/Educação/Tópicos Específicos de Educação (Educação/Tópicos Específicos de Educação) e 09EFJ/Educação Física/Pedagogia dos Esportes (Educação Física/Pedagogia dos Esportes): 31/05; 01CCC/Ciências Contábeis/Contabilidade Geral (Ciências Contábeis/Contabilidade Geral), 02LTC/Letras/Literaturas Estrangeiras Modernas/Inglês (Letras/Literaturas Estrangeiras…), 03MDC/Medicina/Cardiologia (Medicina/Cardiologia), 04MDC/Medicina/Endocrinologia (Medicina/Endocrinologia), 05MDC/Medicina/Infectologia (Medicina/Infectologia), 06MDC/Medicina/Nefrologia (Medicina/Nefrologia) e 07MDC/Medicina/Reumatologia (Medicina/Reumatologia): 01/06; 10AGB/Agronomia/Fisiologia Vegetal (Agronomia/Fisiologia Vegetal), 11AGB/Agronomia/Mecanização (Agronomia/Mecanização), 12AGB/Agronomia/Manejo Biológico do Solo (Agronomia/Manejo Biológico do Solo), 13AGB/Agronomia/Agricultura Digital e Geoprocessamento (Agronomia/Agricultura Digital e…), 14CBB/Ciências Biológicas/Biologia Evolutiva (Ciências Biológicas/Biologia Evolutiva), 15CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Linguagens de Programação (Ciência da Computação/Metodologia e Técnicas…), 16CCB/Ciência da Computação/Matemática/Análise (Ciência da Computação/Matemática/Análise), 17CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Banco de Dados (Ciência da Computação/Metodologia e Técnicas…), 18CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Sistemas de Informação (Ciência da Computação/Metodologia e Técnicas…) e 19CCB/Ciência da Computação/Teoria da Computação/Análise de Algoritmos e Complexidade de Computação (Ciência da Computação/Teoria da…): 02/06"
+        },
+        "detalhe": {
+          "duracao": "4 horas",
+          "formato": "Sem consulta"
+        },
+        "peso": "3"
+      },
+      {
+        "nome": "Prova didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-07-06",
+          "fim": "2027-07-22",
+          "nota": "Datas por área: 08PDJ/Educação/Tópicos Específicos de Educação (Educação/Tópicos Específicos de Educação) e 09EFJ/Educação Física/Pedagogia dos Esportes (Educação Física/Pedagogia dos Esportes): 06/07 a 08/07; 01CCC/Ciências Contábeis/Contabilidade Geral (Ciências Contábeis/Contabilidade Geral), 02LTC/Letras/Literaturas Estrangeiras Modernas/Inglês (Letras/Literaturas Estrangeiras…), 03MDC/Medicina/Cardiologia (Medicina/Cardiologia), 04MDC/Medicina/Endocrinologia (Medicina/Endocrinologia), 05MDC/Medicina/Infectologia (Medicina/Infectologia), 06MDC/Medicina/Nefrologia (Medicina/Nefrologia) e 07MDC/Medicina/Reumatologia (Medicina/Reumatologia): 13/07 a 15/07; 10AGB/Agronomia/Fisiologia Vegetal (Agronomia/Fisiologia Vegetal), 11AGB/Agronomia/Mecanização (Agronomia/Mecanização), 12AGB/Agronomia/Manejo Biológico do Solo (Agronomia/Manejo Biológico do Solo), 13AGB/Agronomia/Agricultura Digital e Geoprocessamento (Agronomia/Agricultura Digital e…), 14CBB/Ciências Biológicas/Biologia Evolutiva (Ciências Biológicas/Biologia Evolutiva), 15CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Linguagens de Programação (Ciência da Computação/Metodologia e Técnicas…), 16CCB/Ciência da Computação/Matemática/Análise (Ciência da Computação/Matemática/Análise), 17CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Banco de Dados (Ciência da Computação/Metodologia e Técnicas…), 18CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Sistemas de Informação (Ciência da Computação/Metodologia e Técnicas…) e 19CCB/Ciência da Computação/Teoria da Computação/Análise de Algoritmos e Complexidade de Computação (Ciência da Computação/Teoria da…): 20/07 a 22/07"
+        },
+        "detalhe": {
+          "duracao": "De 40 a 50 minutos. Menos de 40 minutos elimina o candidato",
+          "arguicao": "Sim, por até 30 minutos, a critério da banca",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: 1. Plano de Aula: 1.1 Adequação dos objetivos 0,40; 1. Plano de Aula: 1.2 Dados essenciais do conteúdo 0,20; 1. Plano de Aula: 1.3 Seleção dos procedimentos didáticos 0,20; 1. Plano de Aula: 1.4 Pertinência do(s) instrumento(s) avaliativo(s)… 0,20; 1. Plano de Aula: 1.5 Indicações de referências pertinentes e… 0,20; 2. Desenvolvimento: 2.1 Introdução 0,60; 2. Desenvolvimento: 2.2 Apresentação sequencial do conteúdo 0,80; 2. Desenvolvimento: 2.3 Relevância dos dados em função dos objetivos 0,70; 2. Desenvolvimento: 2.4 Atualidade das informações 0,80; 2. Desenvolvimento: 2.5 Exatidão, domínio e segurança na exposição… 2,00; 2. Desenvolvimento: 2.6 Exposição clara e objetiva com dicção… 0,70; 2. Desenvolvimento: 2.7 Uso adequado de recursos didáticos e/ou… 0,70; 2. Desenvolvimento: 2.8 Síntese integradora: revisão, aplicação e… 0,80; 2. Desenvolvimento: 2.9 Adequação ao tempo disponível 0,50; 3. Arguição: 3.1 Informações corretas 0,60; 3. Arguição: 3.2 Coerência na resposta 0,60",
+          "plano_de_aula": "Exigido: 3 vias, entregues antes de iniciar a prova didática, à Banca Examinadora, com Objetivos, Conteúdo, Procedimentos didáticos, Instrumento(s) avaliativo(s) e Referências",
+          "recursos": "Fornecidos: recursos multimídias. O candidato pode usar recursos próprios (Serão disponibilizados recursos multimídias em todas as salas, sendo de responsabilidade do candidato levar seu próprio notebook). É de responsabilidade do candidato levar seu próprio notebook (10.37). Testes nos recursos multimídia da UENP só até duas horas após o sorteio do tema (10.37.1). A Comissão Organizadora não se responsabiliza pela configuração dos arquivos e programas; cabe ao candidato verificar a compatibilidade e usar adaptadores…"
+        },
+        "peso": "4",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de análise e arguição do plano de trabalho",
+        "tipo": "projeto",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-07-07",
+          "fim": "2027-07-23",
+          "nota": "Datas por área: 08PDJ/Educação/Tópicos Específicos de Educação (Educação/Tópicos Específicos de Educação) e 09EFJ/Educação Física/Pedagogia dos Esportes (Educação Física/Pedagogia dos Esportes): 07/07 a 09/07; 01CCC/Ciências Contábeis/Contabilidade Geral (Ciências Contábeis/Contabilidade Geral), 02LTC/Letras/Literaturas Estrangeiras Modernas/Inglês (Letras/Literaturas Estrangeiras…), 03MDC/Medicina/Cardiologia (Medicina/Cardiologia), 04MDC/Medicina/Endocrinologia (Medicina/Endocrinologia), 05MDC/Medicina/Infectologia (Medicina/Infectologia), 06MDC/Medicina/Nefrologia (Medicina/Nefrologia) e 07MDC/Medicina/Reumatologia (Medicina/Reumatologia): 14/07 a 16/07; 10AGB/Agronomia/Fisiologia Vegetal (Agronomia/Fisiologia Vegetal), 11AGB/Agronomia/Mecanização (Agronomia/Mecanização), 12AGB/Agronomia/Manejo Biológico do Solo (Agronomia/Manejo Biológico do Solo), 13AGB/Agronomia/Agricultura Digital e Geoprocessamento (Agronomia/Agricultura Digital e…), 14CBB/Ciências Biológicas/Biologia Evolutiva (Ciências Biológicas/Biologia Evolutiva), 15CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Linguagens de Programação (Ciência da Computação/Metodologia e Técnicas…), 16CCB/Ciência da Computação/Matemática/Análise (Ciência da Computação/Matemática/Análise), 17CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Banco de Dados (Ciência da Computação/Metodologia e Técnicas…), 18CCB/Ciência da Computação/Metodologia e Técnicas da Computação/Sistemas de Informação (Ciência da Computação/Metodologia e Técnicas…) e 19CCB/Ciência da Computação/Teoria da Computação/Análise de Algoritmos e Complexidade de Computação (Ciência da Computação/Teoria da…): 21/07 a 23/07"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Prova de títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-07-28",
+          "fim": "2027-07-29"
+        },
+        "detalhe": {},
+        "peso": "2"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-11-10"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-05-31",
+      "fim": "2027-07-22"
+    },
+    "no_radar_desde": "2026-12-28",
+    "areas_formacoes": [
+      {
+        "codigo": "01CCC",
+        "area": "Ciências Contábeis/Contabilidade Geral",
+        "campus": "Campus de Cornélio Procópio; Centro de Ciências Sociais e Aplicadas (CCSA)",
+        "vagas": 2,
+        "requisito": "Graduação em Ciências Contábeis, registro no Conselho Regional de Contabilidade (CRC), com Doutorado na área de Administração Pública e de Empresas, Ciências Contábeis e Turismo, Direito ou Economia.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 01CCC, p. 23",
+        "formacoes": [
+          {
+            "curso": "Ciências Contábeis",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração Pública e de Empresas, Ciências Contábeis e Turismo",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Direito",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02LTC",
+        "area": "Letras/Literaturas Estrangeiras Modernas/Inglês",
+        "campus": "Campus de Cornélio Procópio; Centro de Letras, Comunicação e Artes (CLCA)",
+        "vagas": 1,
+        "requisito": "Graduação em Letras, com habilitação em Inglês e Doutorado na área de Linguística e Literatura.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 02LTC, p. 23",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística e Literatura",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística e Literatura",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03MDC",
+        "area": "Medicina/Cardiologia",
+        "campus": "Campus de Cornélio Procópio; Centro de Ciências da Saúde, Exatas e da Natureza (CCSEN)",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; especialização em Cardiologia, comprovada por Residência Médica reconhecida pela Comissão Nacional de Residência Médica (CNRM) ou por Título de Especialista emitido pela respectiva sociedade médica vinculada à Associação Médica Brasileira (AMB); e respectivo Registro de Qualificação de Especialista (RQE) registrado no Conselho Regional de Medicina do Estado do Paraná (CRM-PR).",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas semanais",
+        "fonte": "Anexo I, 03MDC, p. 24",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Cardiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Cardiologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04MDC",
+        "area": "Medicina/Endocrinologia",
+        "campus": "Campus de Cornélio Procópio; Centro de Ciências da Saúde, Exatas e da Natureza (CCSEN)",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; especialização em Endocrinologia, comprovada por Residência Médica reconhecida pela Comissão Nacional de Residência Médica (CNRM) ou por Título de Especialista emitido pela respectiva sociedade médica vinculada à Associação Médica Brasileira (AMB); e respectivo Registro de Qualificação de Especialista (RQE) registrado no Conselho Regional de Medicina do Estado do Paraná (CRM-PR).",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas semanais",
+        "fonte": "Anexo I, 04MDC, p. 25",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Endocrinologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Endocrinologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "05MDC",
+        "area": "Medicina/Infectologia",
+        "campus": "Campus de Cornélio Procópio; Centro de Ciências da Saúde, Exatas e da Natureza (CCSEN)",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; especialização em Infectologia, comprovada por Residência Médica reconhecida pela Comissão Nacional de Residência Médica (CNRM) ou por Título de Especialista emitido pela respectiva sociedade médica vinculada à Associação Médica Brasileira (AMB); e respectivo Registro de Qualificação de Especialista (RQE) registrado no Conselho Regional de Medicina do Estado do Paraná (CRM-PR).",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas semanais",
+        "fonte": "Anexo I, 05MDC, p. 25",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Infectologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Infectologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "06MDC",
+        "area": "Medicina/Nefrologia",
+        "campus": "Campus de Cornélio Procópio; Centro de Ciências da Saúde, Exatas e da Natureza (CCSEN)",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; especialização em Nefrologia, comprovada por Residência Médica reconhecida pela Comissão Nacional de Residência Médica (CNRM) ou por Título de Especialista emitido pela respectiva sociedade médica vinculada à Associação Médica Brasileira (AMB); e respectivo Registro de Qualificação de Especialista (RQE) registrado no Conselho Regional de Medicina do Estado do Paraná (CRM-PR).",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas semanais",
+        "fonte": "Anexo I, 06MDC, p. 26",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Nefrologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Nefrologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07MDC",
+        "area": "Medicina/Reumatologia",
+        "campus": "Campus de Cornélio Procópio; Centro de Ciências da Saúde, Exatas e da Natureza (CCSEN)",
+        "vagas": 1,
+        "requisito": "Graduação em Medicina; especialização em Reumatologia, comprovada por Residência Médica reconhecida pela Comissão Nacional de Residência Médica (CNRM) ou por Título de Especialista emitido pela respectiva sociedade médica vinculada à Associação Médica Brasileira (AMB); e respectivo Registro de Qualificação de Especialista (RQE) registrado no Conselho Regional de Medicina do Estado do Paraná (CRM-PR).",
+        "nivel_minimo": "especializacao",
+        "regime": "20 horas semanais",
+        "fonte": "Anexo I, 07MDC, p. 27",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "especializacao",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "08PDJ",
+        "area": "Educação/Tópicos Específicos de Educação",
+        "campus": "Campus de Jacarezinho; Centro de Ciências Humanas e da Educação (CCHE)",
+        "vagas": 1,
+        "requisito": "Licenciatura em Pedagogia, com Doutorado na área de Educação.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 08PDJ, p. 28",
+        "formacoes": [
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09EFJ",
+        "area": "Educação Física/Pedagogia dos Esportes",
+        "campus": "Campus de Jacarezinho; Centro de Ciências da Saúde (CCS)",
+        "vagas": 1,
+        "requisito": "Graduação em Educação Física, com Doutorado na área de Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional, Educação ou Ensino.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 09EFJ, p. 28",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação Física, Fisioterapia, Fonoaudiologia e Terapia Ocupacional",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ensino",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10AGB",
+        "area": "Agronomia/Fisiologia Vegetal",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Agrárias (CCA)",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica, com Doutorado na área de Ciências Agrárias I.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 10AGB, p. 29",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias I",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11AGB",
+        "area": "Agronomia/Mecanização",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Agrárias (CCA)",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia, com Doutorado na área de Ciências Agrárias I.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 11AGB, p. 30",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias I",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "12AGB",
+        "area": "Agronomia/Manejo Biológico do Solo",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Agrárias (CCA)",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica, com Doutorado na área de Ciências Agrárias I.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 12AGB, p. 31",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias I",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "13AGB",
+        "area": "Agronomia/Agricultura Digital e Geoprocessamento",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Agrárias (CCA)",
+        "vagas": 1,
+        "requisito": "Graduação em Agronomia ou Engenharia Agronômica, com Doutorado na área de Ciências Agrárias I.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 13AGB, p. 31",
+        "formacoes": [
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Agronômica",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Agrárias I",
+            "curso": null,
+            "familia": "Agrárias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14CBB",
+        "area": "Ciências Biológicas/Biologia Evolutiva",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Biológicas (CCB)",
+        "vagas": 1,
+        "requisito": "Graduação em Ciências Biológicas, com Doutorado na área de Ciências Biológicas I ou Biodiversidade.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 14CBB, p. 32",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas I",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Biodiversidade",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15CCB",
+        "area": "Ciência da Computação/Metodologia e Técnicas da Computação/Linguagens de Programação",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Tecnológicas (CCT)",
+        "vagas": 1,
+        "requisito": "Graduação na área de Computação, com Mestrado em qualquer área.",
+        "nivel_minimo": "mestrado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 15CCB, p. 32",
+        "formacoes": [
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "16CCB",
+        "area": "Ciência da Computação/Matemática/Análise",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Tecnológicas (CCT)",
+        "vagas": 1,
+        "requisito": "Graduação em Matemática, com Doutorado em qualquer área.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 16CCB, p. 33",
+        "formacoes": [
+          {
+            "curso": "Matemática",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "17CCB",
+        "area": "Ciência da Computação/Metodologia e Técnicas da Computação/Banco de Dados",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Tecnológicas (CCT)",
+        "vagas": 1,
+        "requisito": "Graduação na área de Computação, com Doutorado em qualquer área.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 17CCB, p. 33",
+        "formacoes": [
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "18CCB",
+        "area": "Ciência da Computação/Metodologia e Técnicas da Computação/Sistemas de Informação",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Tecnológicas (CCT)",
+        "vagas": 1,
+        "requisito": "Graduação na área de Computação, com Doutorado em qualquer área.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 18CCB, p. 34",
+        "formacoes": [
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "19CCB",
+        "area": "Ciência da Computação/Teoria da Computação/Análise de Algoritmos e Complexidade de Computação",
+        "campus": "Campus Luiz Meneghel de Bandeirantes; Centro de Ciências Tecnológicas (CCT)",
+        "vagas": 1,
+        "requisito": "Graduação na área de Computação, com Doutorado em qualquer área.",
+        "nivel_minimo": "doutorado",
+        "regime": "Tempo integral e dedicação exclusiva (TIDE)",
+        "fonte": "Anexo I, 19CCB, p. 34",
+        "formacoes": [
+          {
+            "curso": "Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      }
+    ],
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Regime T-20 (Especialista)",
+          "titulacao": "Especialização",
+          "vb": 1893.95,
+          "rt": 568.18,
+          "total": 2462.13
+        },
+        {
+          "regime": "Regime T-20 (Especialista)",
+          "titulacao": "Mestrado",
+          "vb": 1893.95,
+          "rt": 1306.84,
+          "total": 3484.9
+        },
+        {
+          "regime": "Regime T-20 (Especialista)",
+          "titulacao": "Doutorado",
+          "vb": 1893.95,
+          "rt": 2873.84,
+          "total": 5610.83
+        },
+        {
+          "regime": "Tempo Integral e Dedicação Exclusiva (TIDE) (Mestre)",
+          "titulacao": "Mestrado",
+          "vb": 6751.93,
+          "rt": 4051.16,
+          "total": 10803.09
+        },
+        {
+          "regime": "Tempo Integral e Dedicação Exclusiva (TIDE) (Mestre)",
+          "titulacao": "Doutorado",
+          "vb": 6751.93,
+          "rt": 8908.88,
+          "total": 17393.53
+        }
+      ],
+      "fonte": "item 1.7, p. 2"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "4",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Projeto ou plano de trabalho",
+          "peso": "1",
+          "carater": "Classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "2",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "NF = [(PE × 3) + (PD × 4) + (PP × 1) + (PT × 2)] / 10, sendo NF = Nota Final, PE = Prova Escrita, PD = Prova Didática, PP = Prova de Análise e Arguição do Plano de Trabalho e PT = Prova de Títulos (11.1). Desempate (11.4): idade igual ou superior a 60 anos; maior nota na prova didática; na escrita; nos títulos; no plano de trabalho; maior idade."
+    },
+    "logo": "uenp.png",
+    "formacoes": [],
+    "observacao": "",
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [
+      {
+        "data": "2026-12-21",
+        "documento": "EDITAL nº 391/2026 - PRORH",
+        "muda": "vagas"
+      },
+      {
+        "data": "2026-12-19",
+        "documento": "EDITAL nº 387/2026 - PRORH",
+        "muda": "vagas"
+      }
+    ],
+    "fonte_dados": {
+      "origem": "extracao_v2",
+      "extracoes": [
+        "uenp-385-2026"
+      ],
+      "extraido_em": "2026-12-28",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "385/2026-PRORH",
+      "publicacao": "2026-12-18",
+      "alteracoes": 2
+    },
+    "vagas_total": 20
   }
 ];
