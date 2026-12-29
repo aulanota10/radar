@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 28/12/2026
+//  Última verificação: 29/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "28/12/2026";
+window.RADAR_ATUALIZADO = "29/12/2026";
 
 window.CONCURSOS = [
   {
@@ -128496,7 +128496,27 @@ window.CONCURSOS = [
       "inicio": "2027-05-31",
       "fim": "2027-07-22"
     },
-    "no_radar_desde": "2026-12-28",
+    "logo": "uenp.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Educação",
+      "Letras",
+      "Sociais Aplicadas"
+    ],
     "areas_formacoes": [
       {
         "codigo": "01CCC",
@@ -129149,25 +129169,8 @@ window.CONCURSOS = [
         "titulacoes": []
       }
     ],
-    "formacoes_status": "edital",
-    "familias": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Exatas",
-      "Computação",
-      "Educação",
-      "Letras",
-      "Sociais Aplicadas"
-    ],
-    "familias_pos": [
-      "Saúde",
-      "Biológicas",
-      "Agrárias",
-      "Educação",
-      "Letras",
-      "Sociais Aplicadas"
-    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-28",
     "remuneracao_tabela": {
       "linhas": [
         {
@@ -129238,9 +129241,6 @@ window.CONCURSOS = [
       ],
       "formula": "NF = [(PE × 3) + (PD × 4) + (PP × 1) + (PT × 2)] / 10, sendo NF = Nota Final, PE = Prova Escrita, PD = Prova Didática, PP = Prova de Análise e Arguição do Plano de Trabalho e PT = Prova de Títulos (11.1). Desempate (11.4): idade igual ou superior a 60 anos; maior nota na prova didática; na escrita; nos títulos; no plano de trabalho; maior idade."
     },
-    "logo": "uenp.png",
-    "formacoes": [],
-    "observacao": "",
     "detalhamento": "completo",
     "avisos_edital": [],
     "alteracoes": [
