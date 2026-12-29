@@ -2169,3 +2169,18 @@ class Conferencia2812(unittest.TestCase):
         ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])  # 15 dias antes
         self.assertTrue(ls[0].startswith("• 12/01/2027 (terça), às 13:00: Prova Escrita"), ls)
         self.assertTrue(ls[1].startswith("• com a antecedência especificada"), ls)
+
+    # Grupo 4: descrição cortada pela marca de previsão
+    def test_marca_de_previsao_longa_nao_corta_a_etapa_nem_a_presenca(self):  # UFVJM 101, áreas 101.1 e 101.2, conferência de 28/12/2026
+        marca = (" (cronograma previsto, que poderá ser alterado mediante divulgação de atualização com antecedência mínima de 10 dias "
+                 "úteis da realização da prova)")
+        r = A.rotulo({"tipo_evento": "outro", "descricao_literal":
+                      "Sessão de Abertura da prova didática, com presença obrigatória; o candidato deverá comparecer nas datas e horários "
+                      "estabelecidos, incluindo a sessão de abertura e os sorteios, e o não comparecimento ou o atraso implicará eliminação "
+                      "(2.4 das Instruções Específicas)" + marca})
+        self.assertTrue(r.startswith("Sessão de Abertura da prova didática, com presença obrigatória"), r)
+        self.assertIn("(sob pena de eliminação)", r)
+        self.assertTrue(r.endswith("(cronograma previsto)"), r)
+        # a descrição curta com a mesma marca continua inteira, como antes
+        curto = "Sorteio do tema da prova didática, com presença obrigatória" + marca
+        self.assertEqual(A.rotulo({"tipo_evento": "sorteio_tema", "descricao_literal": curto}), curto)

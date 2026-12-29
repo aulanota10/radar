@@ -595,6 +595,17 @@ def rotulo(e):
     # a marca de previsão que o extrator põe no fim do literal (regra de 12/10) não pode sumir no corte
     marca = re.search(r"\s*\((?:previs|prov[áa]vel|data prev|datas prov|data prov|cronograma previsto)[^)]*\)\s*$", lit, re.I)
     inteiro, lit = lit, corta(lit)
+    sufixo = ""
+    if marca and len(marca.group(0).strip()) > MARCA_LONGA and marca.group(0).strip() not in lit:
+        # Conferência de 28/12/2026, UFVJM 101, áreas 101.1 e 101.2: a marca de previsão do cronograma tem 150 caracteres
+        # ("cronograma previsto, que poderá ser alterado mediante...") e, para caber, a descrição era cortada em 28: "Sessão
+        # de Abertura da prova...", sem dizer que é a abertura da prova didática, com presença obrigatória, e que a falta
+        # elimina. A marca longa não tira espaço da descrição: a descrição é cortada no limite dela, e a marca fica só com
+        # a primeira oração ("(cronograma previsto)").
+        inteiro = inteiro[:marca.start()]
+        lit = corta(inteiro)
+        sufixo = " " + re.split(r"[,;:]", marca.group(0).strip(), maxsplit=1)[0].rstrip(" )") + ")"
+        marca = None
     if ELIMINA_NO_CORTE.search(inteiro) and not ELIMINA_NO_CORTE.search(lit):
         # Conferência de 13/12/2026, UFG 22: o corte tirava "...estará eliminado do concurso" do Ato de Instalação e
         # deixava só a presença obrigatória; a consequência eliminatória não pode sumir da linha
@@ -606,12 +617,14 @@ def rotulo(e):
         lit += f" ({onde.group(0).strip()})"
     if marca and marca.group(0).strip() not in lit:
         lit = corta(lit[: -len(marca.group(0))] if lit.endswith(marca.group(0)) else lit, 180 - len(marca.group(0))) + " " + marca.group(0).strip()
+    lit += sufixo
     if len(lit) >= 8:
         return lit[0].upper() + lit[1:]
     n = nome_evento(e)
     return n[0].upper() + n[1:]
 
 
+MARCA_LONGA = 60
 CODIGO_INTERNO = re.compile(r"\s*\((?:ev|pd|pe)-\d{3,4}\)", re.I)
 # "eliminado", "eliminação", "será eliminado", "desclassificado"; não casa com "preliminar" (ver ELIMINA)
 ELIMINA_NO_CORTE = re.compile(r"\belimina(?:d[oa]s?|[çc][ãa]o)\b|\bdesclassificad[oa]s?\b", re.I)
