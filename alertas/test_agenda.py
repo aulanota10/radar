@@ -2114,3 +2114,58 @@ class Conferencia2812(unittest.TestCase):
         self.assertEqual(len(ls), 2, ls)
         self.assertIn("• 12/01/2027 (terça), até 17:00: fim das inscrições; confira no edital a lista completa dos documentos "
                       "do pedido de inscrição (faltam 15 dias)", ls)
+
+    # Grupo 3: regra relativa sem data, sem explicação ou junto da data já marcada
+    REGRA_UFG = {"tipo_evento": "sorteio_tema", "etapa_ref": "didatica",
+                 "data": {"forma": "relativa", "quantidade": 24, "unidade": "horas", "sentido": "antes",
+                          "evento_ancora": "início da prova didática pelo primeiro candidato (prova)"},
+                 "descricao_literal": "Sorteio do ponto da prova didática pela Banca Examinadora, com a antecedência mínima de 24 horas "
+                                      "do início da prova pelo primeiro candidato"}
+
+    def test_sorteio_relativo_sai_com_a_data_calculada_e_ate(self):  # UFG 22, áreas 09, 25 e 26, conferência de 28/12/2026
+        evs = [self.REGRA_UFG, {"tipo_evento": "prova", "etapa_ref": "didatica", "data": fx("2027-01-26", "08:30"),
+                                "descricao_literal": "Prova Didática (26/01/2027, 8h30)"}]
+        ls = linhas(rodar_msgs(evs, dt.date(2026, 12, 27), dt.date(2026, 12, 26))[None])  # 30 dias antes da prova
+        self.assertTrue(ls[0].startswith("• até 25/01/2027 (segunda), 08:30: Sorteio do ponto da prova didática"), ls)
+        self.assertIn("antecedência mínima de 24 horas antes da prova, em 26/01/2027 (terça), às 08:30; o sorteio pode ser antes", ls[0])
+        self.assertTrue(ls[1].startswith("• 26/01/2027 (terça), às 08:30: Prova Didática"), ls)
+
+    def test_sorteio_relativo_com_a_prova_so_no_periodo_diz_o_dia_mais_proximo(self):  # USP RH 038, conferência de 28/12/2026
+        evs = [{"tipo_evento": "sorteio_tema", "etapa_ref": "didatica",
+                "data": {"forma": "relativa", "quantidade": 24, "unidade": "horas", "sentido": "antes",
+                         "evento_ancora": "início das apresentações da prova prática (prova)"},
+                "descricao_literal": "Sorteio de um tema, realizado com 24 horas de antecedência do início das apresentações"},
+               {"tipo_evento": "prova", "etapa_ref": "didatica", "data": jan("2027-01-12", "2027-01-15"),
+                "descricao_literal": "Realização da prova prática, em data a ser definida entre os dias 12/01 e 15/01/2027"}]
+        ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])  # 15 dias antes
+        s = next(l for l in ls if "Sorteio de um tema" in l)
+        self.assertIn("(a prova pode começar em 12/01/2027 (terça); nesse caso, o sorteio é em 11/01/2027 (segunda))", s)
+        self.assertFalse(ls[0].startswith("• 24 horas antes"), ls)  # a regra sem data própria não abre a mensagem
+
+    def test_sorteio_por_candidato_continua_sem_conta(self):  # UFC 50: "24 horas antes da prova de cada candidato"
+        e = dict(self.REGRA_UFG, descricao_literal="Sorteio individual do tema, 24 horas antes da prova de cada candidato")
+        p = {"tipo_evento": "prova", "etapa_ref": "didatica", "estado": "vigente", "escopo": "geral", "data": fx("2027-01-26", "08:30")}
+        self.assertIsNone(A.sorteio_relativo_datado(dict(e, estado="vigente", escopo="geral"), p, [p], None))
+
+    def test_regra_geral_da_primeira_prova_cai_com_o_sorteio_marcado(self):  # UFVJM 101, áreas 101.1 e 101.2, conferência de 28/12/2026
+        evs = [{"tipo_evento": "sorteio_tema", "etapa_ref": "didatica", "descricao_literal": "Sorteio do tema da prova didática, em sessão pública",
+                "data": {"forma": "relativa", "quantidade": 24, "unidade": "horas", "sentido": "antes",
+                         "evento_ancora": "realização da primeira prova didática (prova, didatica)"}},
+               {"tipo_evento": "sorteio_tema", "etapa_ref": "didatica", "data": fx("2027-01-25", "09:00"),
+                "descricao_literal": "Sorteio do tema da prova didática, com presença obrigatória"},
+               {"tipo_evento": "prova", "etapa_ref": "didatica", "data": fx("2027-01-27", "09:00"), "descricao_literal": "Prova didática (24h após sorteio)"}]
+        ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])
+        self.assertEqual(sum("Sorteio do tema" in l for l in ls), 1, ls)
+        self.assertFalse(any("24 horas antes" in l for l in ls), ls)
+
+    def test_onde_sai_o_horario_nao_some_no_corte_e_a_regra_nao_abre_a_mensagem(self):  # UFG 22, áreas 09, 22, 25 e 26
+        lit = ("Sorteio do ponto da prova escrita (único para todos os candidatos) ou da teórico-prática (único para o mesmo dia), com a "
+               "antecedência especificada nas normas complementares de cada área (Resolução CONSUNI nº 99/2021, art. 19, § 2º, e art. 20, § 1º); "
+               "os horários são divulgados no ato de instalação (art. 13, § 2º)")
+        self.assertIn("(os horários são divulgados no ato de instalação)", A.rotulo({"tipo_evento": "sorteio_tema", "descricao_literal": lit}))
+        evs = [{"tipo_evento": "sorteio_tema", "etapa_ref": "escrita", "descricao_literal": lit,
+                "data": {"forma": "condicionada", "condicao_literal": "com a antecedência especificada nas normas complementares do concurso"}},
+               {"tipo_evento": "prova", "etapa_ref": "escrita", "data": fx("2027-01-12", "13:00"), "descricao_literal": "Prova Escrita (12/01/2027, 13h)"}]
+        ls = linhas(rodar_msgs(evs, self.H28, dt.date(2026, 12, 27))[None])  # 15 dias antes
+        self.assertTrue(ls[0].startswith("• 12/01/2027 (terça), às 13:00: Prova Escrita"), ls)
+        self.assertTrue(ls[1].startswith("• com a antecedência especificada"), ls)

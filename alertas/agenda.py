@@ -599,6 +599,11 @@ def rotulo(e):
         # Conferência de 13/12/2026, UFG 22: o corte tirava "...estará eliminado do concurso" do Ato de Instalação e
         # deixava só a presença obrigatória; a consequência eliminatória não pode sumir da linha
         lit += " (sob pena de eliminação)"
+    onde = ONDE_SAI_O_HORARIO.search(inteiro)
+    if onde and norma_titulo(onde.group(0)) not in norma_titulo(lit):
+        # Conferência de 28/12/2026, UFG 22: o sorteio do ponto da prova escrita saía só com "com a antecedência especificada
+        # nas normas complementares", e o corte tirava "os horários são divulgados no ato de instalação"
+        lit += f" ({onde.group(0).strip()})"
     if marca and marca.group(0).strip() not in lit:
         lit = corta(lit[: -len(marca.group(0))] if lit.endswith(marca.group(0)) else lit, 180 - len(marca.group(0))) + " " + marca.group(0).strip()
     if len(lit) >= 8:
@@ -612,8 +617,70 @@ CODIGO_INTERNO = re.compile(r"\s*\((?:ev|pd|pe)-\d{3,4}\)", re.I)
 ELIMINA_NO_CORTE = re.compile(r"\belimina(?:d[oa]s?|[çc][ãa]o)\b|\bdesclassificad[oa]s?\b", re.I)
 
 
+# onde ou quando o horário é divulgado: "os horários são divulgados no ato de instalação", "local e horário divulgados no..."
+ONDE_SAI_O_HORARIO = re.compile(r"(?:\bos?\s+)?(?:\blocal\s+e\s+|\blocais\s+e\s+)?\bhor[áa]rios?\s+(?:(?:s[ãa]o|ser[ãa]o|[ée]|ser[áa])\s+)?"
+                                r"divulgad[oa]s?\s+[^;.()]{5,80}", re.I)
+
+
 SORTEIOS = {"sorteio_tema", "sorteio_ordem", "sorteio_turma"}
-SORTEIO_UNICO = re.compile(r"primeir[oa]s?\s+candidat|in[íi]cio\s+d[ao]s?\s+(?:prova|apresenta)", re.I)
+# Conferência de 28/12/2026, UFVJM 101, áreas 101.1 e 101.2: "24 horas antes da realização da primeira prova didática"
+# também é um sorteio só para todos, e a regra geral saía abaixo do sorteio já marcado no cronograma da área
+SORTEIO_UNICO = re.compile(r"primeir[oa]s?\s+candidat|in[íi]cio\s+d[ao]s?\s+(?:prova|apresenta)"
+                           r"|primeir[oa]s?\s+(?:prova|aula|apresenta)", re.I)
+ANTECEDENCIA_MINIMA = re.compile(r"m[íi]nim|pelo menos|ao menos", re.I)
+
+
+def sorteio_relativo_datado(c, p, eventos, d):
+    """Conferência de 28/12/2026 (UFG 22, áreas 09, 25 e 26; USP RH 038). O sorteio único que o edital marca "N horas antes do
+    início da prova" saía só com a regra, e o candidato tinha de fazer a conta e podia tomar a antecedência mínima por
+    hora exata. Quando a prova p é a primeira da etapa para o destinatário d, devolve (dia, hora ou None, firme): firme
+    quando a prova tem dia marcado (a conta dá o dia e, com a hora da prova, a hora); não firme quando a prova só tem
+    o período em que vai cair (a conta dá o dia mais próximo possível). None quando a conta não é certa: sorteio por
+    candidato, unidade que não se conta (dia útil), horas quebradas sem a hora da prova ou outra prova da etapa antes."""
+    dd = c.get("data") or {}
+    if c["tipo_evento"] not in SORTEIOS or dd.get("forma") != "relativa" or dd.get("sentido") != "antes" or p["tipo_evento"] != "prova":
+        return None
+    un, q = UNIDADES_CONTAVEIS.get(dd.get("unidade")), dd.get("quantidade")
+    if not un or not isinstance(q, (int, float)) or q <= 0:
+        return None
+    if SORTEIO_POR_CANDIDATO.search(f"{c.get('descricao_literal') or ''} {limpa_ancora(dd.get('evento_ancora'))}"):
+        return None
+    f, i, j, h = intervalo(p["data"])
+    if f not in ("fixa", "janela") or not i:
+        return None
+    for x in eventos:
+        if x is p or x.get("estado") != "vigente" or x["tipo_evento"] != "prova" or x.get("etapa_ref") != p.get("etapa_ref"):
+            continue
+        xi = intervalo(x["data"])[1]
+        if xi and xi < i and (x["escopo"] == "geral" or (d is not None and d in x["escopo"])):
+            return None
+    firme = f == "fixa" or i == j
+    if un == "dia":
+        return i - dt.timedelta(days=q), None, firme
+    if firme and minutos(h) is not None:
+        t1 = dt.datetime.combine(i, dt.time(minutos(h) // 60, minutos(h) % 60)) - dt.timedelta(hours=q)
+        return t1.date(), t1.strftime("%H:%M"), True
+    if q % 24:
+        return None
+    return i - dt.timedelta(days=q // 24), None, firme
+
+
+def linha_do_sorteio_relativo(c, p, calc, hoje):
+    """Texto da linha do sorteio com a data que a regra do edital dá (ver sorteio_relativo_datado)."""
+    nd, nh, firme = calc
+    dd = c["data"]
+    minima = bool(ANTECEDENCIA_MINIMA.search(f"{c.get('descricao_literal') or ''} {dd.get('evento_ancora')}"))
+    q, unid = dd["quantidade"], UNIDADE.get(dd.get("unidade"), dd.get("unidade"))
+    _, pi, _, ph = intervalo(p["data"])
+    rot = re.sub(r"[\s\-–—:;,]+$", "", sem_tempo_repetido(rotulo(c), texto_ev(c, hoje)))
+    if not firme:
+        return (f"{texto_ev(c, hoje)}: {rot} (a prova pode começar em {fmt(pi)}; nesse caso, o sorteio é "
+                f"{'até ' if minima else 'em '}{fmt(nd)})")
+    quando_p = fmt(pi) + (f", às {ph}" if ph else "")
+    if minima:
+        return (f"até {fmt(nd)}{', ' + nh if nh else ''}: {rot} (conta do edital: antecedência mínima de {q:g} {unid} "
+                f"antes da prova, em {quando_p}; o sorteio pode ser antes)")
+    return f"{fmt(nd)}{', às ' + nh if nh else ''}: {rot} (conta do edital: {q:g} {unid} antes da prova, em {quando_p})"
 SORTEIO_POR_CANDIDATO = re.compile(r"\bsua\b|\bseu\b|cada candidat|de cada|respectiv|individual", re.I)
 
 
@@ -1421,6 +1488,11 @@ def completar(avisos, slug, c, hoje, destinos, ordem, edital, nomes_area, cancel
                         "ev": id(e), "ordem": ordem.get(id(e), 0), "completa": True, "atrelado": True, "ref_ev": id(p),
                         "texto": f"{linha_com_data(texto_ev(e, hoje), rot)} (a referência é {corta(rotulo(p), 70)}, em {ref})",
                         "fonte": fonte}
+                rel = sorteio_relativo_datado(e, p, vig, d)
+                if rel and rel[0] >= hoje:
+                    item["texto"] = linha_do_sorteio_relativo(e, p, rel, hoje)
+                    if rel[2]:  # a conta dá o dia: a linha passa a ter data própria
+                        item.update(data=rel[0], hora=rel[1] or "", antes=False)
                 if NA_MESMA_DATA.search(referencia_sem_data(e)) and p["tipo_evento"] == "prova":
                     # Conferência de 25/12/2026, IFMG 1077: a regra saía no lugar da data, e o sorteio do tema da didática no dia
                     # da objetiva parecia dizer que a didática também era nesse dia
@@ -2315,8 +2387,18 @@ def executar(vigia, hoje, anterior):
                                         "texto": f"{fmt(ref)}, às {calc[0]}: {sem_tempo_repetido(rotulo(cpn), qd)}, {qd}, que é às {calc[1]} ({falta(ref, hoje)})",
                                         "fonte": dict(cpn.get("fonte") or {}, documento=(cpn.get("fonte") or {}).get("documento") or edital)})
                                     continue
+                                srd = None if ci2 else sorteio_relativo_datado(cpn, e, c["eventos"], d)
+                                if srd and srd[0] >= hoje:
+                                    firme = srd[2]
+                                    avisos[(slug, d)].append({"tipo": "agendado", "data": srd[0] if firme else ref, "hora": (srd[1] or "") if firme else "",
+                                        **({} if firme else {"antes": True, "ref_ev": id(e)}),
+                                        "ev": id(cpn), "ordem": ordem.get(id(cpn), 0),
+                                        "texto": linha_do_sorteio_relativo(cpn, e, srd, hoje),
+                                        "fonte": dict(cpn.get("fonte") or {}, documento=(cpn.get("fonte") or {}).get("documento") or edital)})
+                                    continue
                                 quando = f" ({falta(ci2, hoje)})" if ci2 else f" (antes de: {corta(rotulo(e), 70)})"
                                 avisos[(slug, d)].append({"tipo": "agendado", "data": ci2 or ref, "hora": ch2 or "", "antes": not ci2,
+                                    **({} if ci2 else {"ref_ev": id(e)}),
                                     **({"fim_hoje": fim_no_dia(cpn["data"], hoje)} if ci2 == hoje else {}),
                                     "ev": id(cpn), "ordem": ordem.get(id(cpn), 0),
                                     "texto": f"{linha_com_data(texto_ev(cpn, hoje), sem_tempo_repetido(rotulo(cpn), texto_ev(cpn, hoje)))}{quando}",
@@ -2637,6 +2719,9 @@ def chave_gemea(x):
     return (x["data"], (x.get("hora") or "")[:5], " ".join(re.findall(r"\w+", t)))
 
 
+COMECA_POR_DATA = re.compile(r"(?:até |de |a partir de )?\d{2}/\d{2}/\d{4}")
+
+
 def sem_linha_gemea(ag):
     """Conferência de 13/12/2026, UFRPE 21: o fechamento do acesso de cada turno saía duas vezes, uma pelo Anexo I
     ("FECHAMENTO DO ACESSO AO LOCAL DO SORTEIO às 8 horas. Sorteio dos Turnos...") e outra pelo evento que o extrator
@@ -2694,6 +2779,14 @@ def mensagem(c, area, itens, hoje, cota=False):
     # evento sem hora vai depois dos que têm hora no mesmo dia (UESC 050: "14/10 (08h): Sorteio; Prova Didática")
     ag = sorted((x for x in itens if x["tipo"] == "agendado"),
                 key=lambda x: (x["data"], 0 if x.get("antes") else 1, (x.get("hora") or "99:99")[:5], x.get("ordem", 0)))
+    # Conferência de 28/12/2026, UFG 22: a regra sem data própria ("com a antecedência especificada nas normas
+    # complementares: Sorteio do ponto da prova escrita") abria a mensagem, antes da primeira data. A linha que não começa
+    # por uma data nunca é a primeira: vai para logo depois do evento a que se refere, ou da primeira linha com data.
+    if len(ag) > 1 and ag[0].get("antes") and not COMECA_POR_DATA.match(ag[0]["texto"]):
+        k_ = next((n for n, x in enumerate(ag) if x.get("ev") == ag[0].get("ref_ev")), None)
+        k_ = k_ if k_ is not None else next((n for n, x in enumerate(ag) if not x.get("antes")), None)
+        if k_:
+            ag = ag[1:k_ + 1] + [ag[0]] + ag[k_ + 1:]
     ag = sem_linha_gemea(ag)
     if ag:
         out.append("Datas que se aproximam:")
