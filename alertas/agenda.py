@@ -1083,6 +1083,58 @@ def janela_por_abrir(e, marco, hoje):
                 and e["tipo_evento"] in PRAZOS and e["tipo_evento"] != "inscricao")
 
 
+# Conferência de 28/12/2026, grupo 8: o que o documento não diz, ou diz de forma incoerente, tem de ser sinalizado.
+# UFVJM 101, área 101.2: a entrega dos títulos está marcada para 26/01 "na sessão de abertura da prova didática", e o mesmo
+# cronograma põe a sessão em 25/01. O extrator registra o caso em conflitos_internos, com o campo "eventos[N]..."; o
+# leitor não sabe qual das duas datas vale e manda confirmar. A descrição do conflito é nota técnica e não vai ao aluno.
+NOTA_CONFLITO = " (atenção: os documentos do concurso se contradizem nesta data; confirme com a instituição)"
+# UNILAB 15, área 03: prova escrita, sorteio de pontos e leitura da prova em 12/01/2027, sem hora no cronograma.
+NOTA_SEM_HORARIO = " (o documento não informa o horário; confira com a instituição)"
+FALA_DE_HORARIO = re.compile(r"hor[áa]rio|\b\d{1,2}\s*h(?:oras?)?\b|\b\d{1,2}[h:]\d{2}", re.I)
+
+
+def marcar_conflitos(c):
+    """Marca os eventos que o extrator apontou em conflitos_internos (campo "eventos[N]" ou "eventos[N].data")."""
+    for ci in c.get("conflitos_internos") or []:
+        m = re.match(r"eventos\[(\d+)\]", str((ci or {}).get("campo") or ""))
+        if m and int(m.group(1)) < len(c["eventos"]):
+            c["eventos"][int(m.group(1))]["_conflito"] = True
+
+
+def sem_horario(e):
+    """Compromisso com dia marcado e sem hora (prova, sorteio, sessão com presença), quando o texto não trata do horário.
+    A prova de títulos, que a banca faz sem o candidato, e os prazos ficam de fora."""
+    f, i, j, h = intervalo(e["data"])
+    d = e["data"]
+    if not i or not (f == "fixa" or (f == "janela" and i == j)) or h or (d.get("inicio") or {}).get("hora") or (d.get("fim") or {}).get("hora"):
+        return False
+    t, lit = e["tipo_evento"], e.get("descricao_literal") or ""
+    if e.get("etapa_ref") == "titulos" or FALA_DE_HORARIO.search(lit) or SEM_CANDIDATO.search(lit):
+        return False
+    return t in ("prova", "sorteio_tema", "sorteio_ordem", "sorteio_turma") or (t == "outro" and bool(PRESENCA.search(lit) or LEITURA.search(lit)))
+
+
+def marcar_sem_horario(eventos):
+    """Marca o compromisso sem hora quando nenhum outro evento do mesmo dia e do mesmo público tem hora: se o fechamento
+    dos portões ou a sessão de instalação do dia dão a hora (IFMG 1077, UFMG 2229), a mensagem já a traz."""
+    vig = [e for e in eventos if e.get("estado") == "vigente"]
+    com_hora = collections.defaultdict(list)
+    for x in vig:
+        f, i, j, h = intervalo(x["data"])
+        if i and i == j and (h or (x["data"].get("fim") or {}).get("hora")):
+            com_hora[i].append(x["escopo"])
+    for e in vig:
+        if not sem_horario(e):
+            continue
+        dia, esc = intervalo(e["data"])[1], e["escopo"]
+        if not any(o == "geral" or esc == "geral" or set(o) & set(esc) for o in com_hora.get(dia, [])):
+            e["_sem_horario"] = True
+
+
+def notas_do_documento(e, periodo=False):
+    return (NOTA_CONFLITO if e.get("_conflito") else "") + (NOTA_SEM_HORARIO if e.get("_sem_horario") and not periodo else "")
+
+
 def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
     """Item 'Datas que se aproximam' de um evento, no marco ('ini' ou 'fim') que vence em ref."""
     f, i, j, h = intervalo(e["data"])
@@ -1098,6 +1150,7 @@ def item_agendado(e, marco, ref, hoje, fonte, periodo=False):
         if m:
             ordinal = ORDINAL_PERIODO.get(m.group(1).lower(), m.group(1).lower())
             rot = f"{'abertura' if marco == 'ini' else 'fim'} do {ordinal} período de inscrições"
+    rot += notas_do_documento(e, periodo)
     if periodo:
         quando = texto_ev(e, hoje)
         item = {"tipo": "agendado", "data": ref, "periodo": True,
@@ -2213,6 +2266,8 @@ def executar(vigia, hoje, anterior):
         for e in c["eventos"]:
             if isinstance(e.get("escopo"), list) and any(lot.get(x) for x in e["escopo"]):
                 e["_lotacao"] = sorted({lot[x] for x in e["escopo"] if lot.get(x)})
+        marcar_conflitos(c)
+        marcar_sem_horario(c["eventos"])
         triados = docs_triados(c)
         triagem = {x["caminho"]: x for x in c["_triagem"]}
         a = ant["concursos"].get(slug)
@@ -2450,7 +2505,7 @@ def executar(vigia, hoje, anterior):
                                     **({} if ci2 else {"ref_ev": id(e)}),
                                     **({"fim_hoje": fim_no_dia(cpn["data"], hoje)} if ci2 == hoje else {}),
                                     "ev": id(cpn), "ordem": ordem.get(id(cpn), 0),
-                                    "texto": f"{linha_com_data(texto_ev(cpn, hoje), sem_tempo_repetido(rotulo(cpn), texto_ev(cpn, hoje)))}{quando}",
+                                    "texto": f"{linha_com_data(texto_ev(cpn, hoje), sem_tempo_repetido(rotulo(cpn), texto_ev(cpn, hoje)))}{notas_do_documento(cpn) if ci2 else ''}{quando}",
                                     "fonte": dict(cpn.get("fonte") or {}, documento=(cpn.get("fonte") or {}).get("documento") or edital)})
             # Data calculada que aparece pela primeira vez depois de passados os gatilhos (a âncora foi datada tarde, ou a
             # conta é nova): avisa já, uma vez, se ainda está dentro da maior antecedência da regra (UFRGS 09, Lotação 07,

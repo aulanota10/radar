@@ -2222,3 +2222,25 @@ class Conferencia2812(unittest.TestCase):
         m = rodar_msgs(evs, self.H28, dt.date(2026, 12, 27), vagas=["02"])["02"]  # 30 dias antes da defesa de 27/01
         self.assertIn("26/01/2027 (terça)", m)
         self.assertIn("28/01/2027 (quinta)", m)  # a 31 dias: só entra por ser outro dia da mesma etapa
+
+    # Grupo 8: o que o documento não diz, ou diz de forma incoerente
+    def test_prova_sem_hora_diz_que_o_documento_nao_informa(self):  # UNILAB 15, área 03, conferência de 28/12/2026
+        evs = [{"tipo_evento": "prova", "etapa_ref": "escrita", "data": fx("2027-01-12"),
+                "descricao_literal": "Prova Escrita e Sorteio de Pontos da Prova Didática"}]
+        ls = rodar(evs, self.H28, dt.date(2026, 12, 27))  # 15 dias antes
+        self.assertEqual(ls, ["12/01/2027 (terça): Prova Escrita e Sorteio de Pontos da Prova Didática (o documento não informa o horário; "
+                              "confira com a instituição) (faltam 15 dias)"])
+
+    def test_prova_sem_hora_com_portoes_no_mesmo_dia_fica_sem_a_nota(self):  # IFMG 1077: os portões dão a hora
+        evs = [{"tipo_evento": "prova", "etapa_ref": "objetiva", "data": fx("2027-01-12"), "descricao_literal": "Realização das Provas"},
+               {"tipo_evento": "outro", "etapa_ref": "objetiva", "data": fx("2027-01-12", "07:45"),
+                "descricao_literal": "Fechamento dos portões às 07h45"}]
+        self.assertFalse(any("não informa o horário" in l for l in rodar(evs, self.H28, dt.date(2026, 12, 27))))
+
+    def test_evento_com_conflito_interno_manda_confirmar(self):  # UFVJM 101, área 101.2, conferência de 28/12/2026
+        evs = [{"tipo_evento": "entrega_documento", "etapa_ref": "titulos", "data": fx("2027-01-12", "08:15"),
+                "descricao_literal": "Entrega dos documentos para prova de títulos na sessão pública de abertura da prova didática"}]
+        m = rodar_msgs(evs, self.H28, dt.date(2026, 12, 27), extra={"conflitos_internos": [
+            {"campo": "eventos[0].data", "descricao": "o cronograma põe a entrega na sessão de abertura, mas em outro dia"}]})[None]
+        self.assertIn("(atenção: os documentos do concurso se contradizem nesta data; confirme com a instituição)", m)
+        self.assertNotIn("o cronograma põe a entrega", m)  # a nota técnica do extrator não vai ao aluno
