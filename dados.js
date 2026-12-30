@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 29/12/2026
+//  Última verificação: 30/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "29/12/2026";
+window.RADAR_ATUALIZADO = "30/12/2026";
 
 window.CONCURSOS = [
   {
@@ -11639,7 +11639,7 @@ window.CONCURSOS = [
     "instituicao": "Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais",
     "nivel": "EBTT",
     "uf": "MG",
-    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 24 documentos de alteração publicados depois",
+    "numero_edital": "Edital nº 188/2026, publicado em 27/07/2026, com 25 documentos de alteração publicados depois",
     "vagas": "19 vagas para Professor EBTT + cadastro de reserva",
     "areas": "15 áreas, entre elas Administração, Português/Espanhol, Zootecnia II - Suinocultura, Nutrição e Produção Animal, Informática e Biologia I",
     "campi": "Pouso Alegre/MG, Carmo de Minas, Inconfidentes, Machado e Muzambinho",
@@ -12471,6 +12471,11 @@ window.CONCURSOS = [
     "avisos_edital": [],
     "alteracoes": [
       {
+        "data": "2026-12-28",
+        "documento": "Resultado Preliminar do Concurso Público",
+        "muda": "datas"
+      },
+      {
         "data": "2026-12-21",
         "documento": "Resultado Preliminar - Prova de Títulos",
         "muda": "datas da prova de títulos"
@@ -12524,11 +12529,6 @@ window.CONCURSOS = [
         "data": "2026-11-17",
         "documento": "4ª Retificação ao Edital nº 188/2026",
         "muda": "datas da prova didática, datas da prova de títulos e datas"
-      },
-      {
-        "data": "2026-11-11",
-        "documento": "Comunicado N° 3",
-        "muda": "datas da prova didática e datas"
       }
     ],
     "inscritos": {
@@ -12562,7 +12562,7 @@ window.CONCURSOS = [
     "edital": {
       "numero": "188/2026",
       "publicacao": "2026-07-27",
-      "alteracoes": 24
+      "alteracoes": 25
     },
     "vagas_total": 19
   },
