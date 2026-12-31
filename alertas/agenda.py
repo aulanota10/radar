@@ -2615,6 +2615,12 @@ def executar(vigia, hoje, anterior):
                     if doc_cota or (q is not None and so_cota(q)):
                         item["so_cota"] = True
                     avisos[(slug, d)].append(item)
+                    if q is not None and q["tipo_evento"] == "resultado" and q.get("etapa_ref") and q.get("fase") != "final" \
+                            and not doc_cota and not RESULTADO_SEM_RECURSO.search(q.get("descricao_literal") or ""):
+                        # Conferência de 30/12/2026, UFVJM 101, área 101.2: resultado de etapa com evento próprio e a
+                        # regra geral de recurso do edital fora da mensagem; quem lia só o aviso perdia o prazo
+                        for r in recursos_do_resultado(c["eventos"], q["etapa_ref"], q.get("fase"), t, cam, edital, area=d, generico=True):
+                            avisos[(slug, d)].append(r)
             for p in ([] if frase else c.get("pendencias") or []):
                 if p["estado"] == "resolvida" and caminho_resolucao(p) == cam:
                     fr = next((v for pre, v in PEND_FRASE if p["campo"].startswith(pre)), None)
@@ -2766,23 +2772,45 @@ def resultado_pelo_titulo(eventos, titulo, t, cam, frase, edital=None):
     etapa = etapas.pop()
     nova = f"o resultado {fase + ' ' if fase else ''}da {NOME_ETAPA[etapa]}" if NOME_ETAPA[etapa].startswith(("prova", "defesa", "entrevista")) \
         else f"o resultado {fase + ' ' if fase else ''}do {NOME_ETAPA[etapa]}"
+    return nova, recursos_do_resultado(eventos, etapa, fase, t, cam, edital)
+
+
+RESULTADO_SEM_RECURSO = re.compile(r"recurs|definitiv|p[óo]s[- ]recurs", re.I)
+
+
+def recursos_do_resultado(eventos, etapa, fase, t, cam, edital=None, area=None, generico=False):
+    """Itens "prazo de recurso" que o edital conta a partir da publicação do resultado de uma etapa.
+
+    Conferência de 30/12/2026, UFVJM 101, área 101.2: o resultado da prova escrita saiu com evento próprio e sem o
+    prazo, porque a regra do edital vale para qualquer resultado ("2 dias úteis ... da publicação do ato ou do resultado
+    recorrido (resultado)") e a âncora não cita a etapa. Com generico, a âncora sem etapa também vale, desde que o
+    recurso não seja de outra etapa nem só de cota; havendo regra própria da etapa, ela prevalece sobre a geral."""
     pub = D(val(t.get("data_publicacao")))
-    itens = []
+    achados = []
     for r in eventos:
         d = r.get("data") or {}
         if r.get("estado") != "vigente" or r["tipo_evento"] != "recurso" or d.get("forma") != "relativa" or d.get("sentido") != "apos":
             continue
         anc = ancora_de(d.get("evento_ancora"))
-        if not anc or anc[1] != "resultado" or anc[2] != etapa or (anc[3] and fase and anc[3] != fase):
+        if not anc or anc[1] != "resultado" or (anc[3] and fase and anc[3] != fase):
+            continue
+        if anc[2] != etapa and not (generico and anc[2] is None and r.get("etapa_ref") in (None, etapa)):
+            continue
+        if generico and (so_cota(r) or (area is not None and r.get("escopo") != "geral" and area not in (r.get("escopo") or []))
+                         or (area is None and r.get("escopo") != "geral")):
             continue
         q, un = d.get("quantidade"), UNIDADE.get(d.get("unidade"), d.get("unidade"))
         if not isinstance(q, (int, float)):
             continue
+        if q == 1:
+            un = {"dias úteis": "dia útil", "dias": "dia", "horas": "hora"}.get(un, un)
         quando = f", em {fmt(pub)}" if pub else ""
-        itens.append({"tipo": "documento", "doc": cam, "fonte": dict(r.get("fonte") or {}, documento=(r.get("fonte") or {}).get("documento") or edital),
-                      "texto": f"prazo de recurso: {q:g} {un} a contar da publicação deste resultado{quando}"
-                               f", pelo item {(r.get('fonte') or {}).get('item') or '?'} do edital; confira a data final no documento"})
-    return nova, itens
+        achados.append((anc[2] is not None or r.get("etapa_ref") is not None,
+                        {"tipo": "documento", "doc": cam, "fonte": dict(r.get("fonte") or {}, documento=(r.get("fonte") or {}).get("documento") or edital),
+                         "texto": f"prazo de recurso: {q:g} {un} a contar da publicação deste resultado{quando}"
+                                  f", pelo item {(r.get('fonte') or {}).get('item') or '?'} do edital; confira a data final no documento"}))
+    proprios = [x for k, x in achados if k]
+    return proprios or [x for _, x in achados]
 
 
 def montar_fila(concursos, avisos, hoje, base):

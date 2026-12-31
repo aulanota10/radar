@@ -2244,3 +2244,44 @@ class Conferencia2812(unittest.TestCase):
             {"campo": "eventos[0].data", "descricao": "o cronograma põe a entrega na sessão de abertura, mas em outro dia"}]})[None]
         self.assertIn("(atenção: os documentos do concurso se contradizem nesta data; confirme com a instituição)", m)
         self.assertNotIn("o cronograma põe a entrega", m)  # a nota técnica do extrator não vai ao aluno
+
+
+class Conferencia3012(unittest.TestCase):
+    """Conferência de 30/12/2026, UFVJM 101, área 101.2: o resultado da prova escrita, com evento próprio, saiu sem o prazo
+    de recurso, porque a regra do edital vale para qualquer resultado e a âncora dela não cita a etapa."""
+    QUA, TER = dt.date(2026, 12, 30), dt.date(2026, 12, 29)
+    DOC = "documentos/t/Resultado e Espelho da Prova Escrita.pdf"
+    GERAL = {"tipo_evento": "recurso", "descricao_literal": "Recurso contra os resultados das provas", "fonte": {"item": "13.3"},
+             "data": {"forma": "relativa", "quantidade": 2, "unidade": "dias_uteis", "sentido": "apos",
+                      "evento_ancora": "publicação do ato ou do resultado recorrido (resultado)"}}
+
+    def msg(self, extras=(), literal="Resultado e Espelho da Prova Escrita", **res):
+        evs = [dict({"tipo_evento": "resultado", "etapa_ref": "escrita", "descricao_literal": literal,
+                     "data": fx("2026-12-28"), "fonte": {"documento": self.DOC}}, **res)] + list(extras)
+        tri = [{"caminho": self.DOC, "sha256": "s", "tipo": "resultado_etapa", "pertence": {"valor": "sim"},
+                "data_publicacao": {"valor": "2026-12-28"}, "escopo": {"valor": "geral"}}]
+        return rodar_msgs(evs, self.QUA, self.TER, triagem=tri)[None]
+
+    def test_regra_geral_de_recurso_vai_com_o_resultado(self):
+        ls = linhas(self.msg([self.GERAL]))
+        self.assertTrue(ls[0].startswith("• Saiu o resultado de uma etapa: Resultado e Espelho"), ls)
+        self.assertIn("Prazo de recurso: 2 dias úteis a contar da publicação deste resultado, em 28/12/2026 (segunda), pelo item 13.3", ls[1])
+
+    def test_regra_da_etapa_prevalece_e_a_de_outra_etapa_nao_entra(self):
+        da_etapa = dict(self.GERAL, etapa_ref="escrita", fonte={"item": "9.9"},
+                        data=dict(self.GERAL["data"], quantidade=1, evento_ancora="resultado (escrita)"))
+        de_outra = dict(self.GERAL, etapa_ref="didatica", fonte={"item": "10.9"})
+        m = self.msg([self.GERAL, da_etapa, de_outra])
+        self.assertIn("Prazo de recurso: 1 dia útil a contar", m)
+        self.assertNotIn("13.3", m)
+        self.assertNotIn("10.9", m)
+
+    def test_nao_repete_quando_o_resultado_ja_fala_do_recurso_nem_no_definitivo(self):
+        self.assertNotIn("Prazo de recurso", self.msg([self.GERAL], literal="Resultado da Prova Escrita; cabe recurso em 2 dias úteis (13.3)"))
+        self.assertNotIn("Prazo de recurso", self.msg([self.GERAL], literal="Resultado da Prova Escrita após recursos"))
+        self.assertNotIn("Prazo de recurso", self.msg([self.GERAL], fase="final"))
+
+    def test_recurso_de_cota_nao_entra(self):
+        cota = dict(self.GERAL, descricao_literal="Recurso contra o resultado da heteroidentificação dos candidatos negros",
+                    data=dict(self.GERAL["data"], evento_ancora="divulgação do resultado (procedimento_cotas, resultado)"))
+        self.assertNotIn("Prazo de recurso", self.msg([cota]))
