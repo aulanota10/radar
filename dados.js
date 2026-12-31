@@ -112705,7 +112705,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-12-14",
       "fim": "2026-12-30",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 358,00"
     },
     "etapas": [
@@ -119280,7 +119280,7 @@ window.CONCURSOS = [
     "inscricao": {
       "inicio": "2026-11-30",
       "fim": "2026-12-30",
-      "situacao": "aberta",
+      "situacao": "encerrada",
       "taxa": "R$ 120,75. Inscrições por 30 dias corridos a contar da publicação do edital no DOU; confira a data final no edital"
     },
     "etapas": [
