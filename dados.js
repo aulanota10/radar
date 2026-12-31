@@ -1,6 +1,6 @@
 // ═══════════════════════════════════════════════════════════════════════
 //  DADOS DO RADAR DE CONCURSOS · Aula Nota 10
-//  Última verificação: 30/12/2026
+//  Última verificação: 31/12/2026
 //
 //  ESTE É O ÚNICO ARQUIVO QUE VOCÊ PRECISA EDITAR PARA ATUALIZAR O SITE.
 //  Não mexa no index.html.
@@ -35,7 +35,7 @@
 // Gerado por compilar_radar.py a partir das extrações v2 (vigia-documentos/extracoes).
 // Para corrigir um dado, corrija a extração e rode o compilador de novo.
 
-window.RADAR_ATUALIZADO = "30/12/2026";
+window.RADAR_ATUALIZADO = "31/12/2026";
 
 window.CONCURSOS = [
   {
@@ -129269,5 +129269,1930 @@ window.CONCURSOS = [
       "alteracoes": 2
     },
     "vagas_total": 20
+  },
+  {
+    "id": "ufjf-77-2026",
+    "sigla": "UFJF",
+    "instituicao": "Universidade Federal de Juiz de Fora",
+    "nivel": "Magistério Superior",
+    "uf": "MG",
+    "numero_edital": "Edital nº 77/2026, publicado em 30/12/2026",
+    "vagas": "47 vagas (9 PcD, 12 pessoas negras, 1 indígena, 1 quilombola)",
+    "areas": "34 áreas, entre elas Estudos Organizacionais, Microeconometria, Robótica e Automação Industrial, Inteligência Artificial, Bioquímica Básica e Bioquímica Fisiológica e Direito civil, empresarial e prática",
+    "campi": "Juiz de Fora e Governador Valadares",
+    "titulacao": "Doutorado na maioria das áreas. Mestrado em 30 (Libras, em Governador Valadares) e 34 (Direito). Residência médica ou título de especialista em 14, 15, 17, 18 e 31 (Medicina)",
+    "regime": "Dedicação Exclusiva, 40h e 20h",
+    "remuneracao": "R$ 6.397,19 de vencimento básico em Dedicação Exclusiva, chegando a R$ 13.753,96 com a maior titulação",
+    "banca": "Comissão própria da UFJF",
+    "link_oficial": "https://www2.ufjf.br/concursos/concursos-publicos-efetivos/concurso-docentes/editais-2026/77-2026-campi-juiz-de-fora-e-governador-valadares/",
+    "inscricao": {
+      "inicio": "2027-01-26",
+      "fim": "2027-02-19",
+      "situacao": "abre_em_breve",
+      "taxa": "R$ 195,00. Pedido de isenção de 26/01 a 29/01/2027. Pagamento até 22/02/2027"
+    },
+    "etapas": [
+      {
+        "nome": "Prova Escrita Dissertativa",
+        "tipo": "discursiva",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "periodo",
+          "valor": "2027-05-03",
+          "fim": "2027-06-07",
+          "nota": "Datas por área: 02, 03, 08, 17, 20 e 21: 03/05; 01, 05, 16, 18, 19, 24 e 25: 10/05; 06, 07, 23 e 30: 17/05; 31 e 32: 18/05; 04, 09, 11, 12, 14, 15, 22, 26, 27, 29, 33 e 34: 31/05; 10, 13 e 28: 07/06. É o dia da instalação da banca, e a escrita começa logo em seguida"
+        },
+        "detalhe": {
+          "duracao": "3 horas",
+          "formato": "Com consulta durante 1 hora, em material impresso ou manuscrito, antes da redação. Máximo de 12 páginas. Seguem as 10 maiores notas por vaga",
+          "nota_minima": "7 em 10"
+        },
+        "peso": "2"
+      },
+      {
+        "nome": "Prova Prática",
+        "tipo": "pratica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "Só na área 02 (Som no audiovisual). A data sai no cronograma da banca"
+        },
+        "detalhe": {},
+        "peso": "3"
+      },
+      {
+        "nome": "Prova Didática",
+        "tipo": "didatica",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "A banca divulga a data no cronograma do concurso, depois do resultado da escrita"
+        },
+        "detalhe": {
+          "duracao": "50 minutos. De 45 a 55 não há desconto; fora disso, perde 0,2 por minuto. Menos de 40 ou mais de 60 minutos elimina o candidato",
+          "arguicao": "Não há arguição na prova didática",
+          "sorteio": "Tema sorteado com pelo menos 24 horas de antecedência",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: conhecimento, domínio, análise e espírito crítico 3; organização, transmissão e adequação da linguagem 3; recursos e métodos 2; coerência entre o plano de aula e a aula 1; síntese, clareza e adequação ao tempo 1",
+          "plano_de_aula": "Exigido: uma via impressa para cada membro titular da banca, entregue antes da primeira aula do grupo. Quem não entrega fica com zero no critério do plano",
+          "modalidade": "Presencial, em sessão pública"
+        },
+        "peso": "2",
+        "temas": {
+          "min": 10,
+          "max": 10
+        }
+      },
+      {
+        "nome": "Prova de Memorial e Plano de Atuação Profissional",
+        "tipo": "memorial",
+        "carater": "Eliminatória e classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "A banca divulga a data no cronograma do concurso, depois do resultado da didática"
+        },
+        "detalhe": {
+          "duracao": "Apresentação de até 20 minutos, seguida de arguição de até 30 minutos",
+          "formato": "Documento único de até 20 páginas, em 3 vias, entregue em até 2 horas após o resultado da didática",
+          "nota_minima": "7 em 10",
+          "criterios": "10 pontos: documento escrito 4; apresentação e arguição 6"
+        },
+        "peso": "1"
+      },
+      {
+        "nome": "Avaliação de Títulos",
+        "tipo": "titulos",
+        "carater": "Classificatória",
+        "data": {
+          "tipo": "nao_divulgada",
+          "nota": "O resultado sai depois do resultado do memorial"
+        },
+        "detalhe": {},
+        "peso": "1"
+      },
+      {
+        "nome": "Resultado final",
+        "tipo": "resultado",
+        "carater": "",
+        "data": {
+          "tipo": "exata",
+          "valor": "2027-06-15",
+          "nota": "A partir das 16h, no site de concursos da UFJF"
+        },
+        "detalhe": {}
+      }
+    ],
+    "periodo_provas": {
+      "inicio": "2027-05-03",
+      "fim": "2027-06-07"
+    },
+    "logo": "ufjf.png",
+    "formacoes_status": "edital",
+    "familias": [
+      "Saúde",
+      "Biológicas",
+      "Agrárias",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Arquitetura e Design",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "formacoes": [],
+    "familias_pos": [
+      "Saúde",
+      "Biológicas",
+      "Exatas",
+      "Computação",
+      "Engenharias",
+      "Humanas",
+      "Educação",
+      "Letras",
+      "Artes",
+      "Sociais Aplicadas",
+      "Abrangentes"
+    ],
+    "areas_formacoes": [
+      {
+        "codigo": "01",
+        "area": "Estudos Organizacionais",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Bacharelado em Administração; Pós-Graduação: Doutorado em Sociologia ou em Economia ou em Administração",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 01",
+        "formacoes": [
+          {
+            "curso": "Administração",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Administração",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "02",
+        "area": "Som no audiovisual; Pós-produção audiovisual; Design e produção multimídia",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Graduação na área de Comunicação, ou na área de Artes, ou na área de Cinema, ou na área de Artes do Vídeo; Pós-Graduação: Doutorado em Letras, ou em Comunicação, ou em Artes, ou em Ciência da Informação, ou em Ciências Humanas",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 02",
+        "formacoes": [
+          {
+            "curso": "Comunicação",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Artes",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Cinema",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Comunicação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Informação",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Humanas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "03",
+        "area": "Microeconometria",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Economia; Pós-Graduação: Doutorado em Economia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 03",
+        "formacoes": [
+          {
+            "curso": "Economia",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "04",
+        "area": "Educação Física e Relações Étnico-Raciais, Didática da Educação Física, Ensino da Educação Física no Ensino Médio e EJA, Supervisão de Estágios e Orientação de Trabalho de Conclusão de Curso",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Licenciatura em Educação Física; Pós-Graduação: Doutorado em qualquer área do conhecimento",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 04",
+        "formacoes": [
+          {
+            "curso": "Educação Física",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "05",
+        "area": "Enfermagem na saúde do adulto e do idoso, Enfermagem em saúde mental, Enfermagem em centro de material e esterilização, Práticas educativas em saúde",
+        "campus": "Juiz de Fora",
+        "vagas": 2,
+        "requisito": "Graduação: Enfermagem; Pós-Graduação: Doutorado em qualquer área do conhecimento. Registro no Conselho Regional de Enfermagem (COREN)",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 05",
+        "formacoes": [
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "06",
+        "area": "Robótica e Automação Industrial",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Engenharia Elétrica; ou Engenharia de Controle e Automação; ou Engenharia de Computação; ou Engenharia Mecatrônica; ou Engenharia Eletrônica; ou Engenharia de Robôs; ou Engenharia de Controle; ou Engenharia Robótica; ou Engenharia de Sistemas; Pós-Graduação: Doutorado em uma das seguintes áreas: Engenharia Elétrica; ou Engenharia de Controle e Automação; ou Engenharia de Computação; ou Engenharia Mecatrônica; ou Engenharia Eletrônica; ou Engenharia de Robôs; ou Engenharia de Controle; ou Engenharia Robótica; ou Engenharia de Sistemas",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 06",
+        "formacoes": [
+          {
+            "curso": "Engenharia Elétrica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Controle e Automação",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Mecatrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Eletrônica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Robôs",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Controle",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Robótica",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Sistemas",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Elétrica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Controle e Automação",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Mecatrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia Eletrônica",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Sistemas",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "07",
+        "area": "Técnicas Fisioterapêuticas Manuais, Fisioterapia na Saúde do Trabalhador e Estágio Supervisionado em Atenção Primária à Saúde",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Fisioterapia; Pós-Graduação: Doutorado em qualquer área do conhecimento. Registro no Conselho Regional de Fisioterapia e Terapia Ocupacional (CREFITO)",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 07",
+        "formacoes": [
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": []
+      },
+      {
+        "codigo": "08",
+        "area": "Pragmática e Sociolinguística",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Licenciatura em Letras; ou Bacharelado em Letras; ou Licenciatura em Linguística; ou Bacharelado em Linguística; Pós-Graduação: Doutorado em Linguística",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 08",
+        "formacoes": [
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Linguística",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "09",
+        "area": "Processamento de Língua Natural",
+        "campus": "Juiz de Fora",
+        "vagas": 2,
+        "requisito": "Graduação: Qualquer área do conhecimento. Pós-Graduação: Doutorado em Linguística, ou Doutorado na área de Ciência da Computação",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 09",
+        "formacoes": [
+          {
+            "curso": "Graduação não especificada no requisito",
+            "familia": "Abrangentes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "10",
+        "area": "Inteligência Artificial",
+        "campus": "Juiz de Fora",
+        "vagas": 2,
+        "requisito": "Graduação: Ciência da Computação. Pós-Graduação: Doutorado em Linguística, ou Doutorado na área da Ciência da Computação",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 10",
+        "formacoes": [
+          {
+            "curso": "Ciência da Computação",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "11",
+        "area": "Tradução e Interpretação em Língua Brasileira de Sinais (Libras) / Língua Portuguesa",
+        "campus": "Juiz de Fora",
+        "vagas": 5,
+        "requisito": "Graduação: Licenciatura em Letras-Libras; ou Bacharelado em Letras-Libras; ou Bacharelado em Tradução e Interpretação em Libras-Língua Portuguesa; ou Bacharelado em Letras com Habilitação em Tradução e Interpretação em Libras. Pós-Graduação: Doutorado em Estudos da Tradução, ou Doutorado em Linguística e Literatura",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 11",
+        "formacoes": [
+          {
+            "curso": "Letras-Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Tradução e Interpretação em Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística e Literatura",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "12",
+        "area": "Ensino de Libras",
+        "campus": "Juiz de Fora",
+        "vagas": 3,
+        "requisito": "Graduação: Licenciatura em Letras-Libras; ou Bacharelado em Letras-Libras; ou Licenciatura em Letras com domínio de Libras; ou Bacharelado em Letras com domínio de Libras; ou Licenciatura em Letras: Língua Portuguesa com domínio de Libras; ou Licenciatura em Língua de Sinais Brasileira/Português como segunda língua. Pós-Graduação: Doutorado na área de Educação, ou Doutorado na área de Linguística e Literatura",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 12",
+        "formacoes": [
+          {
+            "curso": "Letras-Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Língua de Sinais Brasileira/Português como segunda língua",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística e Literatura",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "13",
+        "area": "Linguística das Línguas de Sinais",
+        "campus": "Juiz de Fora",
+        "vagas": 3,
+        "requisito": "Graduação: Licenciatura em Letras-Libras; ou Bacharelado em Letras-Libras; ou Licenciatura em Letras; ou Bacharelado em Letras; ou Licenciatura em Linguística; ou Bacharelado em Linguística. Pós-Graduação: Doutorado em Estudos da Tradução; ou Doutorado na área de Linguística e Literatura",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 13",
+        "formacoes": [
+          {
+            "curso": "Letras-Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Linguística",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Estudos da Tradução",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Linguística e Literatura",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "14",
+        "area": "Cirurgia Geral - Urgência e Emergência",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina; Pós-Graduação: Residência Médica em Cirurgia Geral. Registro no Conselho Regional de Medicina (CRM)",
+        "nivel_minimo": "especializacao",
+        "regime": "20h",
+        "fonte": "Anexo I, Concurso 14",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Cirurgia Geral",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "15",
+        "area": "Ginecologia",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina; Pós-Graduação: Residência Médica em Ginecologia e Obstetrícia com título de Especialista em Ginecologia e Obstetrícia pela Sociedade Científica da Especialidade. Registro no Conselho Regional de Medicina (CRM)",
+        "nivel_minimo": "especializacao",
+        "regime": "40h",
+        "fonte": "Anexo I, Concurso 15",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Ginecologia e Obstetrícia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "16",
+        "area": "Semiologia Médica e Reumatologia",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina; Pós-Graduação: Doutorado em qualquer área e Residência Médica em Reumatologia; ou Doutorado em qualquer área e Pós-Graduação lato sensu em Reumatologia e título de Especialista pela Sociedade Brasileira de Reumatologia. Registro no Conselho Regional de Medicina (CRM)",
+        "nivel_minimo": "doutorado",
+        "regime": "40h",
+        "fonte": "Anexo I, Concurso 16",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Reumatologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "17",
+        "area": "Patologia Geral, Patologia Especial, Patologia de Órgãos e Sistemas, Preceptoria em Residência Médica, Preceptoria nos Estágios do Curso de Medicina, Temas Integradores de Clínica Ampliada",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina; Pós-Graduação: Residência Médica em qualquer área, credenciada pelo MEC, com Registro de Qualificação de Especialista (RQE). Registro no Conselho Regional de Medicina (CRM)",
+        "nivel_minimo": "especializacao",
+        "regime": "40h",
+        "fonte": "Anexo I, Concurso 17",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": null,
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "18",
+        "area": "Patologia Cirúrgica e Citopatologia, Preceptoria nos Estágios do Curso de Medicina e Preceptoria na Residência Médica em Anatomia Patológica",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina; Pós-Graduação: Residência Médica em Anatomia Patológica credenciada pelo Ministério da Educação (MEC), com Registro de Qualificação de Especialista (RQE); ou Pós-Graduação lato sensu com título de Especialista em Anatomia Patológica pela Associação Médica Brasileira, com Registro de Qualificação de Especialista (RQE). Registro no Conselho Regional de Medicina (CRM)",
+        "nivel_minimo": "especializacao",
+        "regime": "20h",
+        "fonte": "Anexo I, Concurso 18",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Anatomia Patológica",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "19",
+        "area": "Bioquímica Básica e Bioquímica Fisiológica",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Ciências Biológicas, ou Bioquímica, ou qualquer curso na Área da Saúde, ou Química, ou Medicina Veterinária, ou Engenharia de Bioprocessos e Biotecnologia. Pós-Graduação: Doutorado em uma das áreas de Ciências Biológicas (I, II ou III); ou Doutorado em Química; ou Doutorado em Ciências da Saúde",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 19",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Bioquímica",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciências da Saúde",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Química",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia de Bioprocessos e Biotecnologia",
+            "familia": "Engenharias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Química",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "20",
+        "area": "Zoologia de Helmintos",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Ciências Biológicas; ou Medicina Veterinária; ou Zootecnia; ou Ecologia; Pós-Graduação: Doutorado na área de Zoologia; ou Doutorado na área de Ecologia; ou Doutorado na área de Genética; ou Doutorado na área de Parasitologia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 20",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Medicina Veterinária",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Zootecnia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ecologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Zoologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Genética",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Parasitologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "21",
+        "area": "Fisiologia e propagação de plantas ornamentais, tóxicas e medicinais",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Ciências Biológicas; ou Agronomia ou Engenharia Florestal. Pós-Graduação: Doutorado na área de Ecologia; ou Doutorado na área de Botânica",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 21",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Florestal",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "22",
+        "area": "Restauração Ecológica de Comunidades Vegetais",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Ciências Biológicas, ou Ecologia, ou Agronomia, ou Engenharia Florestal, ou Agroecologia; Pós-Graduação: Doutorado na área de Ecologia; ou Doutorado na área de Botânica",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 22",
+        "formacoes": [
+          {
+            "curso": "Ciências Biológicas",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ecologia",
+            "familia": "Biológicas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agronomia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Engenharia Florestal",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Agroecologia",
+            "familia": "Agrárias",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ecologia",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Botânica",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "23",
+        "area": "Física da Matéria Condensada (Estrutura Eletrônica e Simulação Computacional)",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Licenciatura em Física; ou Bacharelado em Física; Pós-Graduação: Doutorado em Física; ou Doutorado na área de Materiais",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 23",
+        "formacoes": [
+          {
+            "curso": "Física",
+            "familia": "Exatas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Física",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Materiais",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "24",
+        "area": "Ciência de Dados, Estatística e Probabilidade",
+        "campus": "Juiz de Fora",
+        "vagas": 3,
+        "requisito": "Graduação: Bacharelado em Estatística; ou Bacharelado em Ciências de Dados; Pós-Graduação: Doutorado em uma das áreas: Probabilidade e Estatística; ou Ciência da Computação; ou Engenharia de Produção; ou Engenharias IV; ou Interdisciplinar",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 24",
+        "formacoes": [
+          {
+            "curso": "Estatística",
+            "familia": "Exatas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Ciência de Dados",
+            "familia": "Computação",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Probabilidade e Estatística",
+            "curso": null,
+            "familia": "Exatas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência da Computação",
+            "curso": null,
+            "familia": "Computação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharia de Produção",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Engenharias IV",
+            "curso": null,
+            "familia": "Engenharias",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Interdisciplinar",
+            "curso": null,
+            "familia": "Abrangentes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "25",
+        "area": "História da Arte",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: História ou Arquitetura e Urbanismo ou Artes Visuais ou Comunicação ou Filosofia ou História da Arte; Pós-Graduação: Doutorado na área de História; ou Doutorado na área de História da Arte; ou Doutorado na área de Artes Visuais",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 25",
+        "formacoes": [
+          {
+            "curso": "História",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Arquitetura e Urbanismo",
+            "familia": "Arquitetura e Design",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Artes Visuais",
+            "familia": "Artes",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Comunicação",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Filosofia",
+            "familia": "Humanas",
+            "carater": "exigida"
+          },
+          {
+            "curso": "História da Arte",
+            "familia": "Artes",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História da Arte",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Artes Visuais",
+            "curso": null,
+            "familia": "Artes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "26",
+        "area": "Teoria das Relações Internacionais e Estudos do Sul Global",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Relações Internacionais. Pós-Graduação: Doutorado em Relações Internacionais; ou Doutorado em Ciências Sociais; ou Doutorado em Ciência Política; ou Doutorado em Sociologia; ou Doutorado em Antropologia; ou Doutorado em Filosofia; ou Doutorado em História; ou Doutorado em Geografia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 26",
+        "formacoes": [
+          {
+            "curso": "Relações Internacionais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Relações Internacionais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Política",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Antropologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Filosofia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "27",
+        "area": "Política Internacional, Organizações Internacionais e Governança Global",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Relações Internacionais. Pós-Graduação: Doutorado em Relações Internacionais; ou Doutorado em Ciências Sociais; ou Doutorado em Ciência Política; ou Doutorado em Sociologia; ou Doutorado em Economia; ou Doutorado em História; ou Doutorado em Geografia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 27",
+        "formacoes": [
+          {
+            "curso": "Relações Internacionais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Relações Internacionais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Política",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "28",
+        "area": "História das Relações Internacionais",
+        "campus": "Juiz de Fora",
+        "vagas": 1,
+        "requisito": "Graduação: Relações Internacionais. Pós-Graduação: Doutorado em Relações Internacionais; ou Doutorado em Ciências Sociais; ou Doutorado em Ciência Política; ou Doutorado em Sociologia; ou Doutorado em Economia; ou Doutorado em História; ou Doutorado em Geografia",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo I, Concurso 28",
+        "formacoes": [
+          {
+            "curso": "Relações Internacionais",
+            "familia": "Humanas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Relações Internacionais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Sociais",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciência Política",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Sociologia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Economia",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "História",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Geografia",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "29",
+        "area": "Produção e Controle de Qualidade de Produtos Farmacêuticos",
+        "campus": "Governador Valadares",
+        "vagas": 1,
+        "requisito": "Graduação: Farmácia; Pós-Graduação: Doutorado em uma das áreas: Ciências Farmacêuticas, ou Ciências da Saúde ou Ciências Biológicas II",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo II, Concurso 29",
+        "formacoes": [
+          {
+            "curso": "Farmácia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Farmacêuticas",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências da Saúde",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "doutorado",
+            "area_literal": "Ciências Biológicas II",
+            "curso": null,
+            "familia": "Biológicas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "30",
+        "area": "Língua Brasileira de Sinais (Libras), Tradução e Interpretação em Libras, Literatura e Cultura Surda",
+        "campus": "Governador Valadares",
+        "vagas": 1,
+        "requisito": "Graduação: - Licenciatura ou Bacharelado em Letras-Libras; ou - Licenciatura ou Bacharelado em Letras com comprovação de fluência em Libras (mínimo de 360h) ou certificado de proficiência em Libras; ou - Licenciatura ou Bacharelado em Pedagogia com comprovação de fluência em Libras (mínimo de 360h) ou certificado de proficiência em Libras; ou - Licenciatura em Letras, com habilitação em Língua Portuguesa com comprovação de fluência em Libras (mínimo de 360h) ou certificado de proficiência em Libras; ou - Licenciatura em Língua de Sinais Brasileira/Português como Segunda Língua. Pós-Graduação: Mestrado em Educação; ou em Linguística, incluindo a subárea Linguística Aplicada; ou em Letras",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo II, Concurso 30",
+        "formacoes": [
+          {
+            "curso": "Letras-Libras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Letras",
+            "familia": "Letras",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Pedagogia",
+            "familia": "Educação",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Língua de Sinais Brasileira/Português como Segunda Língua",
+            "familia": "Letras",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Educação",
+            "curso": null,
+            "familia": "Educação",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Linguística Aplicada",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Letras",
+            "curso": null,
+            "familia": "Letras",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "31",
+        "area": "Medicina da Família e Comunidade",
+        "campus": "Governador Valadares",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina; Pós-Graduação: Residência Médica em Medicina da Família e Comunidade com Registro de Qualificação de Especialista (RQE) em Medicina da Família e Comunidade. Registro no Conselho Regional de Medicina",
+        "nivel_minimo": "especializacao",
+        "regime": "20h",
+        "fonte": "Anexo II, Concurso 31",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "residencia",
+            "area_literal": "Medicina da Família e Comunidade",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "32",
+        "area": "Sistemas de Saúde; Atenção Primária à Saúde; Saúde, Ambiente e Trabalho; Temas Integradores em Clínica Ampliada",
+        "campus": "Governador Valadares",
+        "vagas": 1,
+        "requisito": "Graduação: Medicina, ou Enfermagem, ou Fisioterapia, ou Nutrição, ou Odontologia, ou Farmácia; Pós-Graduação: Doutorado na Grande Área da Saúde Coletiva",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo II, Concurso 32",
+        "formacoes": [
+          {
+            "curso": "Medicina",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Enfermagem",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Fisioterapia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Nutrição",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          },
+          {
+            "curso": "Farmácia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Saúde Coletiva",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "33",
+        "area": "Prótese Dentária, Disfunção Temporomandibular e Clínicas Integradas",
+        "campus": "Governador Valadares",
+        "vagas": 1,
+        "requisito": "Graduação: Odontologia; Pós-Graduação: Especialização lato sensu em Prótese Dentária e Doutorado na área de avaliação Odontologia. Registro no Conselho Federal de Odontologia (CFO)",
+        "nivel_minimo": "doutorado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo II, Concurso 33",
+        "formacoes": [
+          {
+            "curso": "Odontologia",
+            "familia": "Saúde",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "doutorado",
+            "area_literal": "Odontologia",
+            "curso": null,
+            "familia": "Saúde",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      },
+      {
+        "codigo": "34",
+        "area": "Direito civil, empresarial e prática",
+        "campus": "Governador Valadares",
+        "vagas": 1,
+        "requisito": "Graduação: Direito; Pós-graduação: Mestrado em uma das seguintes áreas: Ciências Sociais Aplicadas, ou Ciências Humanas, ou Multidisciplinar. Inscrição definitiva nos quadros da Ordem dos Advogados do Brasil (OAB)",
+        "nivel_minimo": "mestrado",
+        "regime": "Dedicação Exclusiva",
+        "fonte": "Anexo II, Concurso 34",
+        "formacoes": [
+          {
+            "curso": "Direito",
+            "familia": "Sociais Aplicadas",
+            "carater": "exigida"
+          }
+        ],
+        "titulacoes": [
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Sociais Aplicadas",
+            "curso": null,
+            "familia": "Sociais Aplicadas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Ciências Humanas",
+            "curso": null,
+            "familia": "Humanas",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          },
+          {
+            "nivel": "mestrado",
+            "area_literal": "Interdisciplinar",
+            "curso": null,
+            "familia": "Abrangentes",
+            "afins": false,
+            "qualquer_area": false,
+            "carater": "exigida"
+          }
+        ]
+      }
+    ],
+    "observacao": "",
+    "no_radar_desde": "2026-12-31",
+    "remuneracao_tabela": {
+      "linhas": [
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Doutorado",
+          "vb": 6397.19,
+          "rt": 7356.77,
+          "total": 13753.96
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Mestrado",
+          "vb": 6397.19,
+          "rt": 3198.59,
+          "total": 9595.78
+        },
+        {
+          "regime": "Dedicação Exclusiva",
+          "titulacao": "Especialização",
+          "vb": 6397.19,
+          "rt": 1279.44,
+          "total": 7676.63
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Doutorado",
+          "vb": 4478.03,
+          "rt": 3862.3,
+          "total": 8340.33
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Mestrado",
+          "vb": 4478.03,
+          "rt": 1679.26,
+          "total": 6157.29
+        },
+        {
+          "regime": "40h",
+          "titulacao": "Especialização",
+          "vb": 4478.03,
+          "rt": 671.71,
+          "total": 5149.74
+        },
+        {
+          "regime": "20h",
+          "titulacao": "Doutorado",
+          "vb": 3198.59,
+          "rt": 1839.19,
+          "total": 5037.78
+        },
+        {
+          "regime": "20h",
+          "titulacao": "Mestrado",
+          "vb": 3198.59,
+          "rt": 799.65,
+          "total": 3998.24
+        },
+        {
+          "regime": "20h",
+          "titulacao": "Especialização",
+          "vb": 3198.59,
+          "rt": 319.86,
+          "total": 3518.45
+        }
+      ],
+      "fonte": "item 2.8, tabelas 1 a 3"
+    },
+    "nota_final": {
+      "fases": [
+        {
+          "etapa": "Prova escrita",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova prática",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "3",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova didática",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "2",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Memorial",
+          "vale": "10",
+          "minimo": "7",
+          "peso": "1",
+          "carater": "Eliminatória e classificatória"
+        },
+        {
+          "etapa": "Prova de títulos",
+          "vale": "10",
+          "peso": "1",
+          "carater": "Classificatória"
+        }
+      ],
+      "formula": "Sem prova prática: (2 × escrita + 2 × didática + memorial + títulos) ÷ 6. Com prova prática, só na área 02: (2 × escrita + 3 × prática + 2 × didática + memorial + títulos) ÷ 9. Desempate: idade igual ou superior a 60 anos; maior nota na escrita, na didática, nos títulos, no memorial e na prática; exercício da função de jurado; maior idade (9.1 e 9.4)."
+    },
+    "detalhamento": "completo",
+    "avisos_edital": [],
+    "alteracoes": [],
+    "fonte_dados": {
+      "origem": "leitura_do_edital",
+      "extracoes": [],
+      "extraido_em": "2026-12-31",
+      "em_conferencia": true
+    },
+    "edital": {
+      "numero": "77/2026",
+      "publicacao": "2026-12-30",
+      "alteracoes": 0
+    },
+    "vagas_total": 47
   }
 ];
