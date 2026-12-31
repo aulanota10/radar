@@ -30,6 +30,7 @@ on:
 
 permissions:
   contents: write
+  actions: write  # só para a reserva da rodada diária do Radar, no último passo
 
 concurrency:
   group: agenda-area
@@ -89,3 +90,22 @@ jobs:
           done
           echo "Não consegui gravar depois de 4 tentativas." >&2
           exit 1
+
+      # 31/12/2026: o agendamento do GitHub atrasou a Rodada diária do Radar em 28, 29 e 30/12 (saiu às 21h19, 18h57
+      # e 18h40 de Fortaleza, no lugar de 12h47), e o site e a conferência dos conflitos ficaram com o dado da véspera.
+      # Este fluxo roda de hora em hora, chamado pela área do aluno, e por isso serve de reserva: a partir das 13h de
+      # Fortaleza, se nenhuma rodada começou desde as 12h40, ele a dispara. A rodada agendada que chegar depois se
+      # dispensa sozinha (passo "porteiro" do rodada-semanal-radar.yml).
+      - name: Reserva da rodada diária do Radar
+        if: always()
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          DIA="$(TZ=America/Fortaleza date +%F)"
+          HORA="$(TZ=America/Fortaleza date +%H%M)"
+          if [ "$HORA" -lt 1300 ]; then echo "Antes das 13h: nada a fazer."; exit 0; fi
+          N="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/rodada-semanal-radar.yml/runs?created=%3E%3D${DIA}T15:40:00Z&per_page=5" --jq '.total_count')"
+          if [ "$N" != "0" ]; then echo "A rodada de $DIA já começou ($N execução(ões))."; exit 0; fi
+          echo "Nenhuma rodada desde as 12h40 de $DIA: disparando."
+          gh workflow run rodada-semanal-radar.yml --repo "$GITHUB_REPOSITORY" --ref main

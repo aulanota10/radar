@@ -41,7 +41,39 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # 31/12/2026: quando o agendamento atrasa, o agenda-area.yml dispara a rodada (passo "Reserva da rodada diária do
+  # Radar"). A execução agendada que chegar depois de outra já iniciada desde as 12h40 do mesmo dia se dispensa, para
+  # não regravar o relatorios/ultima-rodada.json com "sem mudança" por cima do registro da publicação. A execução
+  # pedida à mão (workflow_dispatch) nunca é dispensada.
+  porteiro:
+    runs-on: ubuntu-latest
+    outputs:
+      rodar: ${{ steps.ver.outputs.rodar }}
+    steps:
+      - id: ver
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EVENTO: ${{ github.event_name }}
+          ESTA: ${{ github.run_id }}
+        run: |
+          RODAR=true
+          if [ "$EVENTO" = "schedule" ]; then
+            DIA="$(TZ=America/Fortaleza date +%F)"
+            HORA="$(TZ=America/Fortaleza date +%H%M)"
+            if [ "$HORA" -ge 1240 ]; then
+              N="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/rodada-semanal-radar.yml/runs?created=%3E%3D${DIA}T15:40:00Z&per_page=20" \
+                    --jq "[.workflow_runs[] | select(.id != $ESTA and (.conclusion == null or .conclusion == \"success\"))] | length" || echo 0)"
+              if [ "$N" != "0" ]; then
+                echo "Já há rodada de $DIA iniciada depois das 12h40 ($N). Esta execução agendada, atrasada, se dispensa."
+                RODAR=false
+              fi
+            fi
+          fi
+          echo "rodar=$RODAR" >> "$GITHUB_OUTPUT"
+
   rodada:
+    needs: porteiro
+    if: needs.porteiro.outputs.rodar == 'true'
     runs-on: ubuntu-latest
     steps:
       - name: Conferir o segredo de leitura do vigia
