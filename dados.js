@@ -126874,7 +126874,7 @@ window.CONCURSOS = [
     "nivel": "Magistério Superior",
     "uf": "MG",
     "numero_edital": "Edital nº 2867/2026, publicado em 18/12/2026",
-    "vagas": "1 vaga",
+    "vagas": "1 vaga, reservada preferencialmente a pessoa com deficiência",
     "areas": "Física",
     "campi": "INSTITUTO DE CIÊNCIAS AGRÁRIAS",
     "titulacao": "Doutorado",
